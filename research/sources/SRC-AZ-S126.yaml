@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-AZ-S126
+author: codex-desert
+status: pending
+title: A.R.S. § 32-126
+publisher: Arizona Legislature
+source_type: statute
+jurisdiction: Arizona
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.azleg.gov/ars/32/00126.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: cfda2e38cd2182dff160076a42dbe640f06b0cd7dbe4887571fb14243388399c
+notes: No publication or provision commencement date established from this section. Consult session laws.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

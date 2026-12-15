@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-RULE-05
+author: codex-desert
+source: SRC-NV-RULE
+section: NAC 625.666(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Vertical certainty
+finding: Vertical boundary positional certainty is plus or minus 0.15 feet.
+classification: legal
+applicability: Nevada · Land boundary surveys
+exceptions: []
+locator: NAC 625.666(2)
+limitations:
+- Read with 625.651 and 625.664.
+provision:
+  jurisdiction: Nevada
+  activity: Vertical certainty
+  actors:
+  - Land surveyors
+  trigger: Land boundary surveys
+  exemptions: []
+  effective: 2025-08-20
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.15'
+  original: '0.15'
+  unit: feet
+  relation: ±
+  measurement_type: Positional certainty
+  dimensionality: Vertical
+  reference_frame: Relative to controlling monument
+  confidence: not less than 95 percent
+  conditions: Land boundary survey vertical component
+  survey_class: Land boundary

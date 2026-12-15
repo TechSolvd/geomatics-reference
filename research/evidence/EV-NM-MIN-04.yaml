@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-MIN-04
+author: codex-desert
+source: SRC-NM-MIN
+section: 12.8.2.9(K) NMAC
+page: '5'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Boundary plat trigger
+finding: The rule specifies county clerk recording for a parcel without a prior recorded plat or remonumentation
+  with significantly different field dimensions. The sixty days run from final required government approval,
+  otherwise signature or seal.
+classification: legal
+applicability: New Mexico · Subsection J boundary plats
+exceptions: []
+locator: 12.8.2.9(K) NMAC
+limitations:
+- Rule version date. Reconcile with section 61-23-28.2 and the separate ALTA/NSPS recording clause before
+  relying on any limitation.
+provision:
+  jurisdiction: New Mexico
+  activity: Boundary plat trigger
+  actors:
+  - Land surveyors
+  trigger: Subsection J boundary plats
+  exemptions: []
+  effective: 2022-03-12
+  expires: null
+  binding: conditional
+conflicts:
+- EV-NM-LAW-10

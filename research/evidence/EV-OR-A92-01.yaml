@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A92-01
+author: codex-pacific
+source: SRC-OR-A92
+section: ORS 92.050(1)–(3)
+page: '8'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Subdivision and partition
+finding: In the 2023 edition, a registered professional land surveyor prepared both survey and plat. Recording
+  submission followed compliance with ORS 209.250 and the applicable plat requirements.
+classification: historical
+applicability: Oregon · 2023 archive only · Subdivision or partition
+exceptions: []
+locator: ORS 92.050(1)–(3)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Subdivision and partition
+  actors:
+  - Professional land surveyors
+  trigger: 2023 archive only · Subdivision or partition
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

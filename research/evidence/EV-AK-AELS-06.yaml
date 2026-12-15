@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-AELS-06
+author: codex-islands
+source: SRC-AK-AELS
+section: AS 08.48.191(c), 12 AAC 36.107(a)–(c), .100(d)
+page: PDF 6, 24, 27
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey comity
+finding: Comity entails application, current registration based on comparable standards when granted,
+  and exams including NCEES fundamentals and professional surveying and a state exam. Experience paths
+  include 36 months in responsible charge verified by a supervising registered surveyor or, for registered
+  applicants practicing five years or more, two current registered surveyor references.
+classification: legal
+applicability: Alaska · Seeking Alaska registration by comity
+exceptions: []
+locator: AS 08.48.191(c), 12 AAC 36.107(a)–(c), .100(d)
+limitations:
+- Provision date unresolved.
+- Check detailed exam credit and separate filing rules.
+provision:
+  jurisdiction: Alaska
+  activity: Survey comity
+  actors:
+  - Registered out-of-jurisdiction surveyors
+  trigger: Seeking Alaska registration by comity
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

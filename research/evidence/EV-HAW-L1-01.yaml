@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-L1-01
+author: codex-islands
+source: SRC-HAW-L1
+section: HRS § 464-1, land surveying (1)–(5)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Boundary and cadastral practice
+finding: Specialized measurement for property location and description includes evaluating boundary evidence,
+  locating and recovering monuments, topographic surveys, authoritative easement and right-of-way interpretation,
+  subdivision plats and editing descriptions for conveyance.
+classification: fact
+applicability: Hawaii · Classifying boundary and topographic work
+exceptions:
+- Other licensed practice within its scope when the person does not purport to be a land surveyor.
+locator: HRS § 464-1, land surveying (1)–(5)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Hawaii
+  activity: Boundary and cadastral practice
+  actors:
+  - Survey service providers
+  trigger: Classifying boundary and topographic work
+  exemptions:
+  - Other licensed practice within its scope when the person does not purport to be a land surveyor.
+  effective: null
+  expires: null
+  binding: unknown

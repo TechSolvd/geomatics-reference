@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-AELS-07
+author: codex-islands
+source: SRC-AK-AELS
+section: 12 AAC 36.065(a)(2), (h)(2)
+page: PDF 19–20
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: GIS education
+finding: The specified four-year program route includes GIS, GNSS, adjustment and error analysis, geodesy
+  and projections in geomatics and surveying coursework.
+classification: fact
+applicability: Alaska · Board-approved course route
+exceptions: []
+locator: 12 AAC 36.065(a)(2), (h)(2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Curriculum content cannot establish a licensing threshold for GIS products.
+provision:
+  jurisdiction: Alaska
+  activity: GIS education
+  actors:
+  - Survey examination applicants
+  trigger: Board-approved course route
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

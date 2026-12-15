@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A672-08
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.060(17)–(18)
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-GIS
+subject: Cadastre and thematic databases
+finding: In the 2023 edition, the tax and zoning map and public data cadastre exception under the listed
+  tax provisions required only graphical modifications and clearly nonauthoritative boundary intent. A
+  distinct resource mapping and database exception limited intended boundary, terrain and fixed-work precision.
+classification: historical
+applicability: Oregon · 2023 archive only · Public data transcription or resource depiction
+exceptions: []
+locator: ORS 672.060(17)–(18)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Cadastre and thematic databases
+  actors:
+  - Data compilers
+  trigger: 2023 archive only · Public data transcription or resource depiction
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

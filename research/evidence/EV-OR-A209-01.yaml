@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A209-01
+author: codex-pacific
+source: SRC-OR-A209
+section: ORS 209.200
+page: 5–6
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Federal corner restoration
+finding: In the 2023 edition, GLO or successor established and approved corners governed federal land
+  resurveys. Restore the original position if determinable, otherwise refer to the current United States
+  Manual of Surveying Instructions.
+classification: historical
+applicability: Oregon · 2023 archive only · Resurvey of federally surveyed lands
+exceptions: []
+locator: ORS 209.200
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Federal corner restoration
+  actors:
+  - County or registered professional surveyor
+  trigger: 2023 archive only · Resurvey of federally surveyed lands
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

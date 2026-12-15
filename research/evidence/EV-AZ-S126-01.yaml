@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S126-01
+author: codex-desert
+source: SRC-AZ-S126
+section: A.R.S. § 32-126(A), (C)–(D)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Interstate examinations
+finding: Applicants for land surveyor registration meeting a subsection A route, including qualifying
+  out-of-state registration, still take the board-prescribed Arizona methods and legal principles portion.
+classification: legal
+applicability: Arizona · Applying with examination waiver credentials
+exceptions: []
+locator: A.R.S. § 32-126(A), (C)–(D)
+limitations:
+- Provision date unresolved.
+- A separate in-training waiver addresses approved graduates with at least twelve years of experience
+  after graduation.
+provision:
+  jurisdiction: Arizona
+  activity: Interstate examinations
+  actors:
+  - Surveyor applicants
+  trigger: Applying with examination waiver credentials
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

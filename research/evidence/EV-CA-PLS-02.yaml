@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-02
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8725
+page: '5'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Offer and practice
+finding: Practice, offers and representations as a surveyor require a license or specific exemption. The
+  section also addresses removing, setting, resetting or replacing survey monuments on land in which the
+  actor has no legal interest.
+classification: legal
+applicability: California · Practice or offer
+exceptions:
+- Specific statutory exemptions including § 8730.
+locator: BPC § 8725
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: California
+  activity: Offer and practice
+  actors:
+  - Surveyors
+  trigger: Practice or offer
+  exemptions:
+  - Specific statutory exemptions including § 8730.
+  effective: null
+  expires: null
+  binding: unknown

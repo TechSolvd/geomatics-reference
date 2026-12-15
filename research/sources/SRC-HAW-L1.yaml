@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-HAW-L1
+author: codex-islands
+status: pending
+title: Hawaii Revised Statutes § 464-1
+publisher: Hawaii Legislature
+source_type: statute
+jurisdiction: Hawaii
+edition: HRS current online text, § 464-1
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0464/HRS_0464-0001.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: c746f35cdaaaddfc6f6e4d4bbe3b72ee5bba52d73dba0900b5faca54d249c1d2
+notes: Chapter amendments given by year. Exact commencement of selected language and publication date
+  unresolved. Read with 2026 Act 64.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

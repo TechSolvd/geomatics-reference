@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-RCW18-04
+author: codex-pacific
+source: SRC-WA-RCW18
+section: RCW 18.43.130(2)
+page: '11'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Employee exception
+finding: Covered employees and subordinates may work without final design or decisions under direct responsibility,
+  checking and supervision of a registrant or lawful excepted practitioner.
+classification: legal
+applicability: Washington · Assistance under statutory supervision
+exceptions: []
+locator: RCW 18.43.130(2)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Washington
+  activity: Employee exception
+  actors:
+  - Employees and subordinates
+  trigger: Assistance under statutory supervision
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-MIN-08
+author: codex-desert
+source: SRC-NM-MIN
+section: 12.8.2.16(B) NMAC
+page: '8'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Urban positional accuracy entry
+finding: The urban column lists positional accuracy of 0.10 ft. for boundary, easement and right-of-way
+  surveys.
+classification: fact
+applicability: New Mexico · Urban column, boundary, easement or right-of-way field accuracy
+exceptions: []
+locator: 12.8.2.16(B) NMAC
+limitations:
+- Rule version date. The rule points to 12.8.2.7(I), which defines GPS. Classes appear in (J). Resolve
+  before assigning a class. Tabulated value only, not a traverse ratio or confidence limit.
+provision:
+  jurisdiction: New Mexico
+  activity: Urban positional accuracy entry
+  actors:
+  - Land surveyors
+  trigger: Urban column, boundary, easement or right-of-way field accuracy
+  exemptions: []
+  effective: 2016-07-24
+  expires: null
+  binding: unknown
+measurement:
+  value: '0.10'
+  original: '0.10'
+  unit: ft.
+  relation: '='
+  measurement_type: Tabulated positional accuracy
+  conditions: Urban column in 12.8.2.16(B)
+  survey_class: Urban

@@ -1,0 +1,23 @@
+schema_version: '2'
+status: pending
+id: EV-AZ-AGO-01
+source: SRC-AZ-AGO
+author: codex-cases
+clearance: public
+section: I22-006, Summary Answer and Conclusion
+page: 1, 5
+discipline: Professional practice
+subject_id: SUB-PLAT
+subject: Physical access in county land division review
+finding: The Attorney General concluded that a county could not insist on a land survey in place of a
+  licensed surveyor’s or engineer’s qualifying statement on access by two-wheel-drive passenger vehicle
+  when the other division criteria were met.
+classification: fact
+applicability: Arizona · 2022 advisory interpretation of A.R.S. § 11-831(B)(3) for the county review addressed.
+exceptions:
+- Other acceptable access evidence may include a survey.
+locator: I22-006, pp. 1 and 5
+limitations:
+- Check subsequent changes to § 11-831. No conclusion on other county approvals, subdivisions, private
+  contracts or boundary work.
+notes: Advisory interpretation only. No judicial holding or general permission for unlicensed work.

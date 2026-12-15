@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-05
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8726(a)(7), (13)–(14)
+page: '6'
+discipline: Land surveying
+subject_id: SUB-GIS
+subject: Data and accuracy statements
+finding: The definition reaches determination of map or document information for activities (1)–(6), electronic
+  data creation, preparation or modification for (1)–(6), (11) and (12), and statements on map or measured
+  survey data accuracy.
+classification: fact
+applicability: California · Enumerated data tasks
+exceptions: []
+locator: BPC § 8726(a)(7), (13)–(14)
+limitations:
+- Textual scope only. Commencement unresolved.
+- No classification by software alone. Check overlap with § 6731.1.
+provision:
+  jurisdiction: California
+  activity: Data and accuracy statements
+  actors:
+  - Geospatial practitioners
+  trigger: Enumerated data tasks
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

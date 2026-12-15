@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A672-10
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.060(14)–(15)
+page: '7'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Offers from outside Oregon
+finding: In the 2023 edition, holders of qualifying outside surveying or photogrammetric certificates
+  could offer corresponding services with written nonregistration disclosure and commitment to Oregon-registered
+  responsible charge before work.
+classification: historical
+applicability: Oregon · 2023 archive only · Offer only
+exceptions: []
+locator: ORS 672.060(14)–(15)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Offers from outside Oregon
+  actors:
+  - Outside registrants
+  trigger: 2023 archive only · Offer only
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

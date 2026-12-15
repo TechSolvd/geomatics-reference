@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-AELS-09
+author: codex-islands
+source: SRC-AK-AELS
+section: 12 AAC 36.250
+page: PDF 37
+discipline: Land surveying
+subject_id: SUB-STANDARDS
+subject: Minimum practice incorporation
+finding: The rule adopts chapter 2 of the Alaska Society of Professional Land Surveyors ASPLS Standards
+  of Practice Manual, 2013, as a minimum for currently registered surveyors.
+classification: legal
+applicability: Alaska · Professional survey work
+exceptions: []
+locator: 12 AAC 36.250
+limitations:
+- Provision date unresolved.
+- Fixed reference in board text. External chapter not accessed or reproduced. Confirm subsequent amendments
+  and authorized access.
+provision:
+  jurisdiction: Alaska
+  activity: Minimum practice incorporation
+  actors:
+  - Current land survey registrants
+  trigger: Professional survey work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

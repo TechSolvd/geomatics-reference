@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S101-02
+author: codex-desert
+source: SRC-AZ-S101
+section: A.R.S. § 32-101(B)(11), (22)(d)–(e)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying in engineering practice
+finding: Engineering practice requiring professional education, training and experience to protect public
+  interests may include the feature measurement and record work in (22)(d) and setting, resetting or replacing
+  points to guide new construction in (22)(e).
+classification: fact
+applicability: Arizona · Classifying topographic and construction services
+exceptions: []
+locator: A.R.S. § 32-101(B)(11), (22)(d)–(e)
+limitations:
+- Textual scope only. Commencement unresolved.
+- The cross-reference is limited to two subdivisions. Check engineering scope and independent boundary
+  functions separately.
+provision:
+  jurisdiction: Arizona
+  activity: Surveying in engineering practice
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Classifying topographic and construction services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

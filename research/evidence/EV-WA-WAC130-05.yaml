@@ -1,0 +1,41 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-WAC130-05
+author: codex-pacific
+source: SRC-WA-WAC130
+section: WAC 332-130-090(1)(b)–(e), (2)(b)
+page: '11'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Traverse closure
+finding: City and suburban residential and subdivision lots, section subdivision, new subdivision boundaries
+  for residential lots and interior monument control, rural forest and cultivated areas carry minimum
+  linear closure 1:5,000 after azimuth adjustment and maximum angular error 30 √n seconds where n counts
+  angles in the closed traverse.
+classification: legal
+applicability: Washington · Boundary field traverse assessment for the listed classes
+exceptions: []
+locator: WAC 332-130-090(1)(b)–(e), (2)(b)
+limitations:
+- Higher precision expected where warranted. Check overlapping classes.
+provision:
+  jurisdiction: Washington
+  activity: Traverse closure
+  actors:
+  - Surveyors
+  trigger: Boundary field traverse assessment for the listed classes
+  exemptions: []
+  effective: 1990-04-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '5000'
+  original: 1:5,000
+  unit: ratio denominator
+  measurement_type: Linear closure
+  relation: '>='
+  conditions: Denominator of 1:n after azimuth adjustment.
+  survey_class: City and suburban residential and subdivision lots, section subdivision, new subdivision
+    boundaries for residential lots and interior monument control, rural forest and cultivated areas
+  methodology: Field traverse

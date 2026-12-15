@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S101-01
+author: codex-desert
+source: SRC-AZ-S101
+section: A.R.S. § 32-101(B)(22)(a)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Land surveying scope
+finding: The listed services include measuring monument or reference positions for area or description,
+  boundary, easement and right-of-way monument work, and subdivision platting or plotting.
+classification: fact
+applicability: Arizona · Classifying property-related services
+exceptions: []
+locator: A.R.S. § 32-101(B)(22)(a)–(c)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Arizona
+  activity: Land surveying scope
+  actors:
+  - Land surveyors
+  trigger: Classifying property-related services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

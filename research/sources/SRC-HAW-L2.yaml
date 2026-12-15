@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-HAW-L2
+author: codex-islands
+status: pending
+title: Hawaii Revised Statutes § 464-2
+publisher: Hawaii Legislature
+source_type: statute
+jurisdiction: Hawaii
+edition: HRS current online text, § 464-2
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0464/HRS_0464-0002.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: dad114f921bc51a255e46c3d3dfaf273d74c0e45db2fd92663567f5a13d69804
+notes: Chapter amendments given by year. Exact commencement of selected language and publication date
+  unresolved. Read with 2026 Act 64.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

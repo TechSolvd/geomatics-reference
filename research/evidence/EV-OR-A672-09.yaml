@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A672-09
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.060(12)–(13)
+page: '7'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Property work
+finding: In the 2023 edition, one exception covered specified property interests affected exclusively,
+  subject to public or employee health and safety. A separate exception covered work within a landowner’s
+  boundaries by the owner or a regular employee on official duties.
+classification: historical
+applicability: Oregon · 2023 archive only · Work confined to property
+exceptions: []
+locator: ORS 672.060(12)–(13)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Property work
+  actors:
+  - Owners and employees
+  trigger: 2023 archive only · Work confined to property
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-HARNEW-03
+author: codex-islands
+source: SRC-HAW-HARNEW
+section: HAR 16-115-10(4)
+page: PDF 19
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Plan stamping
+finding: Sealing, stamping or certifying work neither prepared nor supervised by the licensee is listed
+  as misconduct.
+classification: legal
+applicability: Hawaii · Certifying another person’s work
+exceptions: []
+locator: HAR 16-115-10(4)
+limitations:
+- Section amendment date. Compiled again in 2013 and 2023.
+provision:
+  jurisdiction: Hawaii
+  activity: Plan stamping
+  actors:
+  - Survey licensees
+  trigger: Certifying another person’s work
+  exemptions: []
+  effective: 2001-10-26
+  expires: null
+  binding: conditional

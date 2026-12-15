@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-AZ-S144
+author: codex-desert
+status: pending
+title: A.R.S. § 32-144
+publisher: Arizona Legislature
+source_type: statute
+jurisdiction: Arizona
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.azleg.gov/ars/32/00144.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 019eaf26e44d342d81a4abcbc145fcca7002b15a29fb6547617b516cd59f0e5f
+notes: No publication or provision commencement date established from this section. Consult session laws.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-LAW-06
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.540(1)(a)(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice restriction
+finding: Practicing, offering or soliciting land surveying and setting, resetting or replacing survey
+  monuments require proper licensing or exemption.
+classification: legal
+applicability: Nevada · Practicing or offering land surveying
+exceptions:
+- Check applicable chapter exemptions.
+locator: NRS 625.540(1)(a)(1)–(2)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Nevada
+  activity: Practice restriction
+  actors:
+  - Surveying practitioners
+  trigger: Practicing or offering land surveying
+  exemptions:
+  - Check applicable chapter exemptions.
+  effective: null
+  expires: null
+  binding: unknown

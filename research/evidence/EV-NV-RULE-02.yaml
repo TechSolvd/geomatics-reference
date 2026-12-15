@@ -1,0 +1,41 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-RULE-02
+author: codex-desert
+source: SRC-NV-RULE
+section: NAC 625.666(1)(a), 625.740
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Urban horizontal certainty
+finding: Urban boundary work has horizontal positional certainty of plus or minus 0.05 feet.
+classification: legal
+applicability: Nevada · Urban class under 625.740
+exceptions:
+- Use the urban requirement to establish monument locations in a land title survey.
+locator: NAC 625.666(1)(a), 625.740
+limitations:
+- Read with 625.651 and 625.664. Check geographic and development criteria. Distinct from monument acceptance.
+provision:
+  jurisdiction: Nevada
+  activity: Urban horizontal certainty
+  actors:
+  - Land surveyors
+  trigger: Urban class under 625.740
+  exemptions:
+  - Use the urban requirement to establish monument locations in a land title survey.
+  effective: 2025-08-20
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.05'
+  original: '0.05'
+  unit: feet
+  relation: ±
+  measurement_type: Positional certainty
+  dimensionality: Horizontal
+  reference_frame: Relative to controlling monument
+  confidence: not less than 95 percent
+  conditions: See 625.740 title survey override
+  survey_class: Urban land boundary

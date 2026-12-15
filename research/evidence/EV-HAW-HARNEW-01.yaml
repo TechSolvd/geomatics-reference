@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-HARNEW-01
+author: codex-islands
+source: SRC-HAW-HARNEW
+section: HAR 16-115-2, direct control and supervision definitions
+page: PDF 7–8, 13
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Professional supervision
+finding: Direct charge requires personal preparation or direct supervision of preparation and personal
+  review of service instruments. Supervision can use physical or communications oversight with control
+  and detailed professional knowledge or substantial reworking of documents. Responsibility within discipline
+  remains.
+classification: legal
+applicability: Hawaii · Direct charge or supervision
+exceptions: []
+locator: HAR 16-115-2, direct control and supervision definitions
+limitations:
+- Check duty-specific limits. Remote contact alone cannot establish control.
+provision:
+  jurisdiction: Hawaii
+  activity: Professional supervision
+  actors:
+  - Survey licensees
+  trigger: Direct charge or supervision
+  exemptions: []
+  effective: 2023-09-22
+  expires: null
+  binding: conditional

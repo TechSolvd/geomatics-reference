@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-L3-01
+author: codex-islands
+source: SRC-HAW-L3
+section: HRS § 464-3
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Federal work
+finding: The exemption covers practice solely as US officers or employees.
+classification: legal
+applicability: Hawaii · Surveying or engineering solely in federal employment
+exceptions: []
+locator: HRS § 464-3
+limitations:
+- Provision date unresolved.
+- Do not extend to contractors or outside engagements.
+provision:
+  jurisdiction: Hawaii
+  activity: Federal work
+  actors:
+  - US officers and employees
+  trigger: Surveying or engineering solely in federal employment
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

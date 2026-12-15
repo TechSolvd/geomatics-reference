@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-LAW-07
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-27.9(A)–(C)
+page: '14'
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Business practice
+finding: The Act provides for professional surveying through an entity without licensing the entity itself.
+  An authorized officer and employed surveyor in responsible charge file and maintain a signed board affidavit.
+classification: legal
+applicability: New Mexico · Offering or providing surveying through an entity
+exceptions: []
+locator: NMSA 1978 § 61-23-27.9(A)–(C)
+limitations:
+- Provision date unresolved.
+- Partnerships require a surveyor partner. For other entities check the responsible surveyor’s power to
+  bind by contract and applicable seals.
+provision:
+  jurisdiction: New Mexico
+  activity: Business practice
+  actors:
+  - Surveying businesses
+  trigger: Offering or providing surveying through an entity
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

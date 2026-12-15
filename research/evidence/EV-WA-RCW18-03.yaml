@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-RCW18-03
+author: codex-pacific
+source: SRC-WA-RCW18
+section: RCW 18.43.100(1)
+page: '9'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Outside credentials
+finding: The board may register outside engineering or surveying certificate holders qualified by examination
+  who meet chapter and rule requirements and remain in good standing, on application and payment.
+classification: legal
+applicability: Washington · Registration application
+exceptions: []
+locator: RCW 18.43.100(1)
+limitations:
+- Provision date unresolved.
+- Confirm commencement of 2026 c 134 § 10.
+provision:
+  jurisdiction: Washington
+  activity: Outside credentials
+  actors:
+  - Outside registrants
+  trigger: Registration application
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

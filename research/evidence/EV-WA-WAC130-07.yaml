@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-WAC130-07
+author: codex-pacific
+source: SRC-WA-WAC130
+section: WAC 332-130-145(1)–(2)
+page: 12–13
+discipline: Land surveying
+subject_id: SUB-GIS
+subject: Topographic disclosures
+finding: Covered maps require vertical datum, signature and seal, identification and other map elements.
+  Clarify intended use, contour source, accuracy, limitations, boundary source and relation method. County
+  GIS is an example source. The professional determines project precision and accuracy.
+classification: legal
+applicability: Washington · Maps including topographic elements
+exceptions: []
+locator: WAC 332-130-145(1)–(2)
+limitations:
+- Check separate utility disclosures in (3). Examples alone do not prescribe an accuracy class.
+provision:
+  jurisdiction: Washington
+  activity: Topographic disclosures
+  actors:
+  - Professionals registered under chapters 18.43 and 18.210 RCW
+  trigger: Maps including topographic elements
+  exemptions: []
+  effective: 2018-09-13
+  expires: null
+  binding: conditional

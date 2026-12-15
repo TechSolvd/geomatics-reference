@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-LAW-05
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.090, 625.096(1)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Public employees and assistants
+finding: Surveying exceptions include state, county, city or district employees directly responsible to
+  a professional surveyor, qualifying subordinates while assisting under direct supervision and federally
+  qualified and authorized government survey personnel.
+classification: legal
+applicability: Nevada · Assessing public or subordinate work
+exceptions: []
+locator: NRS 625.090, 625.096(1)–(4)
+limitations:
+- Provision date unresolved.
+- Federal exception does not authorize private practice. Check the separate mining engineer clause.
+provision:
+  jurisdiction: Nevada
+  activity: Public employees and assistants
+  actors:
+  - Public employees and supervised assistants
+  trigger: Assessing public or subordinate work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

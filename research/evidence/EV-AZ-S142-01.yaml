@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S142-01
+author: codex-desert
+source: SRC-AZ-S142
+section: A.R.S. § 32-142(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Public works
+finding: Listed state and political subdivision public works products and construction observation require
+  a registrant in the category or direct supervision by one. Public land surveying maps and surveys require
+  a qualified registrant or personal direction by one.
+classification: legal
+applicability: Arizona · Covered public work or public land surveying
+exceptions: []
+locator: A.R.S. § 32-142(A)–(B)
+limitations:
+- Provision date unresolved.
+- Reconcile federal activity separately.
+provision:
+  jurisdiction: Arizona
+  activity: Public works
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Covered public work or public land surveying
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

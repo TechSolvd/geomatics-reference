@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-NV-LAW
+author: codex-desert
+status: pending
+title: Nevada Revised Statutes Chapter 625
+publisher: Nevada Legislature
+source_type: statute
+jurisdiction: Nevada
+edition: 2025 codification, revision displayed April 15, 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.leg.state.nv.us/nrs/NRS-625.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 6f033fa67a99497ee2067a1540c5c378950488de68877fa01caa54b9ecc9c178
+notes: Website revision timestamp does not establish enactment or publication. Confirm provision dates
+  and intervening session laws.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

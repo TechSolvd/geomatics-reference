@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-MAP-02
+author: codex-islands
+source: SRC-HAW-MAP
+section: Helpful Guide for Land Court Mapping, Mathematical Closure, easements
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Land Court mathematical closure for easements
+finding: The guide suggests closure within 0.02 foot for easements.
+classification: fact
+applicability: Hawaii · Land Court mapping of easements
+exceptions: []
+locator: Helpful Guide for Land Court Mapping, Mathematical Closure, easements
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency guidance phrased as should. No field precision, confidence or binding force inferred.
+provision:
+  jurisdiction: Hawaii
+  activity: Land Court mathematical closure for easements
+  actors:
+  - Map preparers
+  trigger: Land Court mapping of easements
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '0.02'
+  original: two hundredths of a foot
+  relation: <=
+  unit: ft
+  measurement_type: Mathematical closure
+  conditions: Advisory Land Court map guidance for easements

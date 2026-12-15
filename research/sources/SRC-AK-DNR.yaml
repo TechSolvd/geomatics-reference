@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-AK-DNR
+author: codex-islands
+status: pending
+title: Survey and platting rules, 11 AAC 53
+publisher: Alaska Department of Natural Resources
+source_type: rule
+jurisdiction: Alaska
+edition: 11 AAC 53, DNR undated reading copy
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://dnr.alaska.gov/mlw/survey/pdf/11AAC53.pdf
+rights: © State of Alaska. Only public operative statutory and regulatory provisions for review. Exclude
+  editorial matter, private standards and compilation. Cite and paraphrase.
+sharing: public
+digest: 2db0eae1fd59bb0d38688585046a4cd27ec38afb3896638133825714bbcf7d8c
+notes: Publication date and currency unresolved. Verify current rules and municipal requirements before
+  reliance.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

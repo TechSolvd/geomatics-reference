@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-LAW-03
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.040(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Photogrammetric limitation
+finding: Aerial photographs or photogrammetry outside the practices listed in subsection 1 are outside
+  this surveying definition.
+classification: legal
+applicability: Nevada · Assessing products against subsection 1
+exceptions: []
+locator: NRS 625.040(3)
+limitations:
+- Provision date unresolved.
+- Read the exclusive geological or landscaping purpose language in context. No blanket exemption for topographic
+  or boundary outputs.
+provision:
+  jurisdiction: Nevada
+  activity: Photogrammetric limitation
+  actors:
+  - Aerial and photogrammetric practitioners
+  trigger: Assessing products against subsection 1
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

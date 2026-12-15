@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-MIN-02
+author: codex-desert
+source: SRC-NM-MIN
+section: 12.8.2.9(A)–(F) NMAC
+page: '3'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary investigation
+finding: Review relevant documents and plats, inspect the site for monuments, possession and use, locate
+  found monuments and tag accepted pertinent ones. Set new corner monuments absent an existing permanent
+  monument.
+classification: legal
+applicability: New Mexico · Boundary surveys
+exceptions:
+- Clearly identified government agency monuments need not be tagged.
+locator: 12.8.2.9(A)–(F) NMAC
+limitations:
+- 'Rule version date. '
+provision:
+  jurisdiction: New Mexico
+  activity: Boundary investigation
+  actors:
+  - Land surveyors
+  trigger: Boundary surveys
+  exemptions:
+  - Clearly identified government agency monuments need not be tagged.
+  effective: 2022-03-12
+  expires: null
+  binding: conditional

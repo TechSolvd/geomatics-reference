@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-DNR-05
+author: codex-islands
+source: SRC-AK-DNR
+section: 11 AAC 53.100, .190(a), (d)
+page: PDF 2, 9–10
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Disturbed monuments
+finding: Disturbed monuments and accessories are to be restored as nearly as possible to original position
+  and condition or replaced to preserve position.
+classification: legal
+applicability: Alaska · State land subject to 11 AAC 53.100
+exceptions:
+- Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+  by law when warranted. Check approved alternative monument types and field conditions.
+locator: 11 AAC 53.100, .190(a), (d)
+limitations:
+- Provision date unresolved.
+- DNR copy undated. Check current AAC and local authority before use.
+provision:
+  jurisdiction: Alaska
+  activity: Disturbed monuments
+  actors:
+  - Surveyors
+  trigger: State land subject to 11 AAC 53.100
+  exemptions:
+  - Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+    by law when warranted. Check approved alternative monument types and field conditions.
+  effective: null
+  expires: null
+  binding: unknown

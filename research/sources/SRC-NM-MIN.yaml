@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-NM-MIN
+author: codex-desert
+status: pending
+title: 12.8.2 NMAC
+publisher: New Mexico Board of Licensure for Professional Engineers and Professional Surveyors
+source_type: rule
+jurisdiction: New Mexico
+edition: Board standards effective March 12, 2022
+published: null
+effective: 2022-03-12
+accessed: 2026-12-15
+url: https://www.sblpes.state.nm.us/wp-content/uploads/2022/03/12.8.2-Complete-Book.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: eab5d7617096330900bb9bdb8b753b6adad655d527258e1f864f066fc89a93f0
+notes: Publication date unknown. Individual section amendment dates differ. Use the board version incorporating
+  2022 amendments to sections 7 and 9.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

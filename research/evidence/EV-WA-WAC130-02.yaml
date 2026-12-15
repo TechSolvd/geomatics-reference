@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-WAC130-02
+author: codex-pacific
+source: SRC-WA-WAC130
+section: WAC 332-130-070(1)–(2)
+page: 9–10
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Field assessment and datum
+finding: Use relative accuracy or field traverse standards, with relative accuracy required if traverse
+  analysis is unavailable. Washington Plane Coordinate System documents must report datum tag and coordinate
+  epoch date.
+classification: legal
+applicability: Washington · Land boundary surveys
+exceptions: []
+locator: WAC 332-130-070(1)–(2)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Washington
+  activity: Field assessment and datum
+  actors:
+  - Surveyors
+  trigger: Land boundary surveys
+  exemptions: []
+  effective: 2019-01-13
+  expires: null
+  binding: conditional

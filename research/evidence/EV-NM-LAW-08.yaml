@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-LAW-08
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-27.10
+page: '15'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: In-house surveying
+finding: The employee exception requires exclusively operational surveying for the employer or affiliate
+  within qualifying owned, leased or lawfully operated property, without public offers by employer or
+  employee.
+classification: legal
+applicability: New Mexico · Testing operational in-house work
+exceptions:
+- Excludes tract boundary determination, description, portrayal, measurement and monumentation. Public
+  works and off-premises easements remain subject to the Act.
+locator: NMSA 1978 § 61-23-27.10
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: New Mexico
+  activity: In-house surveying
+  actors:
+  - Employed surveyors
+  trigger: Testing operational in-house work
+  exemptions:
+  - Excludes tract boundary determination, description, portrayal, measurement and monumentation. Public
+    works and off-premises easements remain subject to the Act.
+  effective: null
+  expires: null
+  binding: unknown

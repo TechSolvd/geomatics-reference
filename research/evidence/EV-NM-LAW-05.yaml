@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-LAW-05
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-3(V), 61-23-19(D)
+page: 3, 8–9
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Supplemental engineering surveys
+finding: An engineer with primary responsibility and control may augment earlier survey or site information
+  incidentally on a project for which that engineer provides design services.
+classification: legal
+applicability: New Mexico · Supplementing data for the engineer’s project
+exceptions:
+- Excludes establishing real property boundaries, rights-of-way and easements and dependent or independent
+  public land surveys or resurveys.
+locator: NMSA 1978 § 61-23-3(V), 61-23-19(D)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: New Mexico
+  activity: Supplemental engineering surveys
+  actors:
+  - Professional engineers
+  trigger: Supplementing data for the engineer’s project
+  exemptions:
+  - Excludes establishing real property boundaries, rights-of-way and easements and dependent or independent
+    public land surveys or resurveys.
+  effective: null
+  expires: null
+  binding: unknown

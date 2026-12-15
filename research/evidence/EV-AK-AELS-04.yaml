@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-AELS-04
+author: codex-islands
+source: SRC-AK-AELS
+section: AS 08.48.331(a)(1)–(2), (7)
+page: PDF 10–11
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Contractor and earthwork roles
+finding: Exemptions cover contractors executing designs by specified professionals, contractor construction
+  supervisors or superintendents and customary duties such as earthwork. Specialty contractor provisions
+  address designed work in scope and specific contractor drawings.
+classification: legal
+applicability: Alaska · Construction roles described in the exemptions
+exceptions: []
+locator: AS 08.48.331(a)(1)–(2), (7)
+limitations:
+- Provision date unresolved.
+- Exemption for independent survey layout or boundary work unresolved.
+provision:
+  jurisdiction: Alaska
+  activity: Contractor and earthwork roles
+  actors:
+  - Contractors and workers
+  trigger: Construction roles described in the exemptions
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

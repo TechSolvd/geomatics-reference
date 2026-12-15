@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-HARNEW-02
+author: codex-islands
+source: SRC-HAW-HARNEW
+section: HAR 16-115-9(a), (e) and § 16-115-2, digital signature
+page: PDF 7–8, 13, 17, 19
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Survey authentication
+finding: For covered public filings, authenticate below the seal with preparation or supervision statement,
+  signature and license expiration. Original or qualifying digital signatures are accepted under this
+  rule. The digital definition calls for encryption, document verification and sender authentication.
+  Rubber signature stamps and other facsimiles are barred.
+classification: legal
+applicability: Hawaii · Filing maps, surveys or descriptions with public officials
+exceptions:
+- Applicable land court, file plan and other legal authorities control authentication form.
+locator: HAR 16-115-9(a), (e) and § 16-115-2, digital signature
+limitations:
+- Check filing system requirements independently.
+provision:
+  jurisdiction: Hawaii
+  activity: Survey authentication
+  actors:
+  - Survey licensees
+  trigger: Filing maps, surveys or descriptions with public officials
+  exemptions:
+  - Applicable land court, file plan and other legal authorities control authentication form.
+  effective: 2023-09-22
+  expires: null
+  binding: conditional

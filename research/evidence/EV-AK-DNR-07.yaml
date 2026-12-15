@@ -1,0 +1,41 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-DNR-07
+author: codex-islands
+source: SRC-AK-DNR
+section: 11 AAC 53.600, .610, .670(a)–(b)
+page: PDF 19–20, 23
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Field traverse closure
+finding: Use a closed traverse or another generally accepted field procedure to verify accuracy. Field
+  traverse closure error cannot exceed 1:5000.
+classification: legal
+applicability: Alaska · DNR as platting authority implementing AS 40.15.300–380
+exceptions:
+- Check § .610, including conditional lease, aliquot-part and federal approval exclusions.
+locator: 11 AAC 53.600, .610, .670(a)–(b)
+limitations:
+- Provision date unresolved.
+- DNR copy undated. Check current AAC and local authority before use.
+provision:
+  jurisdiction: Alaska
+  activity: Field traverse closure
+  actors:
+  - Surveyors
+  trigger: DNR as platting authority implementing AS 40.15.300–380
+  exemptions:
+  - Check § .610, including conditional lease, aliquot-part and federal approval exclusions.
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '5000'
+  original: 1:5000
+  relation: '>='
+  unit: ratio denominator
+  measurement_type: Field traverse closure
+  conditions: Subject subdivisions with DNR platting authority
+  statistic: Denominator of reciprocal closure error
+  procedure: Field survey traverse

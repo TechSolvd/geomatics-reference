@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-LAW-01
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.040(1)(a)–(g), (4)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying scope
+finding: Public and private surveying scope includes boundary, road, right-of-way and related fixed works
+  alignments or elevations, subdivisions, monuments, geodetic, cadastral and topographic surveys and determining
+  associated map information. The definition excludes engineering design of structures and fixed works.
+classification: fact
+applicability: Nevada · Classifying professional work
+exceptions: []
+locator: NRS 625.040(1)(a)–(g), (4)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Review the specific design and document provisions in NRS 625.565 separately.
+provision:
+  jurisdiction: Nevada
+  activity: Surveying scope
+  actors:
+  - Land surveyors
+  trigger: Classifying professional work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-AELS-03
+author: codex-islands
+source: SRC-AK-AELS
+section: AS 08.48.281(a), .341(4)–(5)
+page: PDF 9, 12
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Registration and entity authority
+finding: Practice, offers and representations of status as surveyor or engineer generally require registration.
+  Listed entities including corporations and LLCs need chapter authorization for practice through registered
+  individuals.
+classification: legal
+applicability: Alaska · Alaska practice or offer
+exceptions:
+- Screen AS 08.48.331 exemptions.
+locator: AS 08.48.281(a), .341(4)–(5)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Alaska
+  activity: Registration and entity authority
+  actors:
+  - Individuals and listed firms
+  trigger: Alaska practice or offer
+  exemptions:
+  - Screen AS 08.48.331 exemptions.
+  effective: null
+  expires: null
+  binding: unknown

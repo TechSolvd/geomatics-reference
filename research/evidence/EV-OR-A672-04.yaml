@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A672-04
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.025(1)–(2)
+page: 4–5
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Registration and seal
+finding: In the 2023 edition, the baseline required registration and a valid surveying certificate. Survey
+  registrants signed and sealed final documents to certify personal preparation or supervision and control.
+classification: historical
+applicability: Oregon · 2023 archive only · Practice and final issuance
+exceptions:
+- Registration exceptions in § 672.060.
+locator: ORS 672.025(1)–(2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Registration and seal
+  actors:
+  - Surveyors
+  trigger: 2023 archive only · Practice and final issuance
+  exemptions:
+  - Registration exceptions in § 672.060.
+  effective: null
+  expires: null
+  binding: unknown

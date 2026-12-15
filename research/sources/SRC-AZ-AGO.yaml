@@ -1,0 +1,21 @@
+schema_version: '2'
+status: pending
+id: SRC-AZ-AGO
+author: codex-cases
+clearance: public
+title: A.R.S. § 11-831 and Land Surveys
+publisher: Arizona Attorney General
+jurisdiction: Arizona
+edition: Opinion I22-006 (R22-008)
+source_type: agency
+published: 2022-12-16
+effective: null
+accessed: 2026-12-15
+rights: Official advisory interpretation. Attribute issuer. Paraphrase only and exclude third-party editorial
+  content.
+sharing: public
+digest: 422a964d766f866741af6702454672e2e229dca3e3bb457d4cca0f385a003b62
+url: https://www.azag.gov/sites/default/files/2025-06/I22-006.pdf
+notes: Advisory text. No statutory commencement assigned.
+limitations:
+- Attorney General opinion. No subsequent history or present reliance established.

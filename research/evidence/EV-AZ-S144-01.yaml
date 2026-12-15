@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S144-01
+author: codex-desert
+source: SRC-AZ-S144
+section: A.R.S. § 32-144(A)(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Federal and employee exceptions
+finding: Federal officers and employees practicing as such are excepted. Employees of registrants or exempt
+  persons qualify where employment excludes direct responsibility for design, inspection or supervision.
+classification: legal
+applicability: Arizona · Testing chapter exceptions
+exceptions: []
+locator: A.R.S. § 32-144(A)(1)–(2)
+limitations:
+- Provision date unresolved.
+- No general exclusion for all government or contractor work.
+provision:
+  jurisdiction: Arizona
+  activity: Federal and employee exceptions
+  actors:
+  - Federal personnel and employees
+  trigger: Testing chapter exceptions
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

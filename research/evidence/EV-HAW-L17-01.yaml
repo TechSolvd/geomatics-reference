@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-L17-01
+author: codex-islands
+source: SRC-HAW-L17
+section: HRS § 464-17(a)–(f)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Conditional survey entry
+finding: Licensed surveyors and directly supervised assistants have limited reasonable-time entry for
+  requested surveys on subject and adjoining lands. Required written notice precedes entry by at least
+  ten days. Check recipients, contents, delivery, timing negotiations, photo ID, notice copy and license
+  or seal evidence.
+classification: legal
+applicability: Hawaii · Owner or interested person requests survey
+exceptions:
+- Excludes buildings, structures, residences and vehicles. Written objection by the owner at least 72
+  hours before work bars entry to that property under this section.
+locator: HRS § 464-17(a)–(f)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Hawaii
+  activity: Conditional survey entry
+  actors:
+  - Licensed land surveyor and directly supervised assistant
+  trigger: Owner or interested person requests survey
+  exemptions:
+  - Excludes buildings, structures, residences and vehicles. Written objection by the owner at least 72
+    hours before work bars entry to that property under this section.
+  effective: null
+  expires: null
+  binding: unknown

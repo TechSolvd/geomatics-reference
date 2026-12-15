@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A209-02
+author: codex-pacific
+source: SRC-OR-A209
+section: ORS 209.250(1)
+page: '6'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Boundary monument filing
+finding: In the 2023 edition, establishing or reestablishing a boundary monument triggered permanent map
+  submission to the county surveyor for review within 45 days.
+classification: historical
+applicability: Oregon · 2023 archive only · Boundary survey
+exceptions:
+- If unable to finish and submit, provide written reasons, a time estimate not exceeding 180 days and
+  temporary monument map within 45 days.
+locator: ORS 209.250(1)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Boundary monument filing
+  actors:
+  - Professional land surveyors
+  trigger: 2023 archive only · Boundary survey
+  exemptions:
+  - If unable to finish and submit, provide written reasons, a time estimate not exceeding 180 days and
+    temporary monument map within 45 days.
+  effective: null
+  expires: null
+  binding: unknown

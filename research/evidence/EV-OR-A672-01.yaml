@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A672-01
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.005(1)
+page: '3'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: In the 2023 edition, engineering for others included services requiring engineering education,
+  training and experience, area and topographic surveys, lines, grades, elevations, material quantities,
+  infrastructure design and layout surveys and photogrammetric mapping.
+classification: historical
+applicability: Oregon · 2023 archive only · Engineering services for others
+exceptions: []
+locator: ORS 672.005(1)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Engineering scope
+  actors:
+  - Engineers
+  trigger: 2023 archive only · Engineering services for others
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

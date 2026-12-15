@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-MIN-01
+author: codex-desert
+source: SRC-NM-MIN
+section: 12.8.2.7(P) NMAC
+page: '2'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Digital geospatial data
+finding: The definition includes GIS and LIS and outputs from scanners, lidar, radar, lasers, photography
+  and UAV or airborne sensors.
+classification: fact
+applicability: New Mexico · Identifying electronically referenced spatial data
+exceptions: []
+locator: 12.8.2.7(P) NMAC
+limitations:
+- Rule version date. A data definition alone does not classify standalone acquisition or processing.
+provision:
+  jurisdiction: New Mexico
+  activity: Digital geospatial data
+  actors:
+  - Land surveyors
+  trigger: Identifying electronically referenced spatial data
+  exemptions: []
+  effective: 2022-03-12
+  expires: null
+  binding: unknown

@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-OR-A92
+author: codex-pacific
+status: pending
+title: Oregon Revised Statutes, Chapter 92
+publisher: Oregon Legislative Assembly
+source_type: statute
+jurisdiction: Oregon
+edition: 2023 archived edition
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.oregonlegislature.gov/bills_laws/Archive/2023ors092.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: c731721048cfd5d84ba96e78f46ce41c87f867e5ef47157b0a0d9f5cd5d28192
+notes: Historical benchmark only. Current HTML unavailable for broker extraction. Check current ORS and
+  later session laws before reliance.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

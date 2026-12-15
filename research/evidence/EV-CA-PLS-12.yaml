@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-12
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8761(b)–(d)
+page: '15'
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Survey documents
+finding: Survey documents require authorized preparation or responsible charge and name and license number.
+  Interim documents identify intended use. Finals carry signature, seal or stamp and signing and sealing
+  or stamping date.
+classification: legal
+applicability: California · Producing survey documents
+exceptions: []
+locator: BPC § 8761(b)–(d)
+limitations:
+- Provision date unresolved.
+- See (d) for minimum placement on multipage documents and other applicable law.
+provision:
+  jurisdiction: California
+  activity: Survey documents
+  actors:
+  - Authorized survey practitioners
+  trigger: Producing survey documents
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

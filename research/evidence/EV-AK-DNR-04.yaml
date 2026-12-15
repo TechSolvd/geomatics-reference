@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-DNR-04
+author: codex-islands
+source: SRC-AK-DNR
+section: 11 AAC 53.100, .160(a)
+page: PDF 2, 6
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Metes and bounds origin
+finding: A preliminary and a final plat are specified. The description starts at a monumented corner and
+  gives an origin of bearing and distance call to an officially recognized monument tied to the rectangular
+  system. Both need class-appropriate geographic coordinates, one stated in the description.
+classification: legal
+applicability: Alaska · State land subject to 11 AAC 53.100 metes and bounds surveys
+exceptions:
+- Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+  by law when warranted.
+locator: 11 AAC 53.100, .160(a)
+limitations:
+- Provision date unresolved.
+- DNR copy undated. Check current AAC and local authority before use.
+provision:
+  jurisdiction: Alaska
+  activity: Metes and bounds origin
+  actors:
+  - Surveyors
+  trigger: State land subject to 11 AAC 53.100 metes and bounds surveys
+  exemptions:
+  - Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+    by law when warranted.
+  effective: null
+  expires: null
+  binding: unknown

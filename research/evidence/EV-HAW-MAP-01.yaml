@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-MAP-01
+author: codex-islands
+source: SRC-HAW-MAP
+section: Helpful Guide for Land Court Mapping, Mathematical Closure, newly created lots
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Land Court mathematical closure for newly created lots
+finding: The guide suggests closure within 0.01 foot for newly created lots.
+classification: fact
+applicability: Hawaii · Land Court mapping of newly created lots
+exceptions:
+- Guide excepts cases where the original lot fails that closure.
+locator: Helpful Guide for Land Court Mapping, Mathematical Closure, newly created lots
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency guidance phrased as should. No field precision, confidence or binding force inferred.
+provision:
+  jurisdiction: Hawaii
+  activity: Land Court mathematical closure for newly created lots
+  actors:
+  - Map preparers
+  trigger: Land Court mapping of newly created lots
+  exemptions:
+  - Guide excepts cases where the original lot fails that closure.
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '0.01'
+  original: one hundredths of a foot
+  relation: <=
+  unit: ft
+  measurement_type: Mathematical closure
+  conditions: Advisory Land Court map guidance for newly created lots. Guide excepts cases where the original
+    lot fails that closure.

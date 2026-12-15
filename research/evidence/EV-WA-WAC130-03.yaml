@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-WAC130-03
+author: codex-pacific
+source: SRC-WA-WAC130
+section: WAC 332-130-085
+page: 10–11
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Relative accuracy
+finding: The maximum is 0.07 feet plus 200 parts per million of mapped distance between tested positions
+  at ninety-five percent confidence. Report reasons, monuments and amounts for exceedances. Higher accuracy
+  is expected where value or conditions warrant.
+classification: legal
+applicability: Washington · Boundary survey using relative accuracy
+exceptions: []
+locator: WAC 332-130-085
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Washington
+  activity: Relative accuracy
+  actors:
+  - Surveyors
+  trigger: Boundary survey using relative accuracy
+  exemptions: []
+  effective: 2019-01-13
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.07'
+  original: 0.07 feet plus 200 parts per million
+  unit: feet
+  measurement_type: Relative accuracy
+  relation: <=
+  conditions: Constant term only. Add 200 ppm of distance between tested positions shown on map.
+  confidence: ninety-five percent
+  survey_class: Land boundary

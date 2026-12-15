@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-WAC130-01
+author: codex-pacific
+source: SRC-WA-WAC130
+section: WAC 332-130-030(1)
+page: 3–4
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Public land recovery
+finding: Use applicable GLO or BLM plats and field notes and the appropriate Manual of Surveying Instructions,
+  supplements and circulars. Describe methods on the survey map. Consider relevant judicial decisions.
+classification: legal
+applicability: Washington · Lost GLO or BLM corner reestablishment or section subdivision
+exceptions:
+- Where judged unnecessary, explain or show departures on the survey map.
+locator: WAC 332-130-030(1)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Washington
+  activity: Public land recovery
+  actors:
+  - Surveyors
+  trigger: Lost GLO or BLM corner reestablishment or section subdivision
+  exemptions:
+  - Where judged unnecessary, explain or show departures on the survey map.
+  effective: 2019-01-13
+  expires: null
+  binding: conditional

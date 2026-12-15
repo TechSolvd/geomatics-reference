@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-RULE-07
+author: codex-desert
+source: SRC-NV-RULE
+section: NAC 625.770(1)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Construction control checks
+finding: Match control, benchmark and vertical locations to engineering plans and notify the owner’s representative
+  of material control differences. For insufficient details notify that representative and the engineer
+  or architect of record and request necessary information.
+classification: legal
+applicability: Nevada · Construction surveying
+exceptions: []
+locator: NAC 625.770(1)–(3)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Nevada
+  activity: Construction control checks
+  actors:
+  - Land surveyors
+  trigger: Construction surveying
+  exemptions: []
+  effective: 1997-11-14
+  expires: null
+  binding: conditional

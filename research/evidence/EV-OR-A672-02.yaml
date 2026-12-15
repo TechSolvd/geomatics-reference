@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OR-A672-02
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.005(2)(a)–(f), (j)
+page: 3–4
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Survey scope
+finding: In the 2023 edition, surveying included professional geometric measurement and survey products,
+  geodetic work for others, control surveys, property, easement and road boundary retracement, subdivision
+  and consolidation, and fixed-work layout for others.
+classification: historical
+applicability: Oregon · 2023 archive only · Enumerated work
+exceptions: []
+locator: ORS 672.005(2)(a)–(f), (j)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Survey scope
+  actors:
+  - Surveyors
+  trigger: 2023 archive only · Enumerated work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

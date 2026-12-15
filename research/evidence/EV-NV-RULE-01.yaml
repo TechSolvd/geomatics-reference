@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-RULE-01
+author: codex-desert
+source: SRC-NV-RULE
+section: NAC 625.666(3), 625.670(1)–(6)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary evidence and checks
+finding: Search records and physical evidence, consider retracement and conflicting calls, verify measurements
+  computationally and show measured alongside pertinent recorded information for material discrepancies.
+  Acceptance of an existing controlling monument is separate from positional certainty.
+classification: legal
+applicability: Nevada · Land boundary surveys
+exceptions: []
+locator: NAC 625.666(3), 625.670(1)–(6)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Nevada
+  activity: Boundary evidence and checks
+  actors:
+  - Land surveyors
+  trigger: Land boundary surveys
+  exemptions: []
+  effective: 2025-08-20
+  expires: null
+  binding: conditional

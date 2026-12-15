@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-RCW58-02
+author: codex-pacific
+source: SRC-WA-RCW58
+section: RCW 58.09.130
+page: 6–7
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Construction and monuments
+finding: Where adequate records exist, locate and reference affected subdivision, tract, street or highway
+  monuments under surveyor direction. Reset in new construction when practical and otherwise set permanent
+  witnesses. Those undertaking the work must provide for monumentation.
+classification: legal
+applicability: Washington · Street or highway reconstruction or relocation or activities affecting monument
+  perpetuation
+exceptions: []
+locator: RCW 58.09.130
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Washington
+  activity: Construction and monuments
+  actors:
+  - Construction parties and surveyors
+  trigger: Street or highway reconstruction or relocation or activities affecting monument perpetuation
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

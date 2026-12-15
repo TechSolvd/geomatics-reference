@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-09
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8731
+page: '9'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Civil engineer authority
+finding: Section 8731 grants surveying authority to licensed or Chapter 7 exempt civil engineers subject
+  to a proviso requiring civil engineers licensed after January 1, 1982 to obtain surveying licensure
+  before practicing as defined in this chapter.
+classification: legal
+applicability: California · Practice under the surveying chapter
+exceptions: []
+locator: BPC § 8731
+limitations:
+- Provision date unresolved.
+- Read with separate engineering authority in § 6731.1. Exact cutoff cases require interpretation.
+provision:
+  jurisdiction: California
+  activity: Civil engineer authority
+  actors:
+  - Civil engineers
+  trigger: Practice under the surveying chapter
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

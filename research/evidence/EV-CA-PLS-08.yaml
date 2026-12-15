@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-08
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8730(a)–(b)
+page: '8'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Government and subordinate exemptions
+finding: Federal personnel acting solely in official capacity, listed state and local employees directly
+  responsible to a licensed surveyor or registered civil engineer, and subordinates acting only in that
+  role receive conditional exemptions.
+classification: legal
+applicability: California · Official or supervised functions
+exceptions:
+- Federal exemption excludes exterior boundary surveys of federal lands.
+locator: BPC § 8730(a)–(b)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: California
+  activity: Government and subordinate exemptions
+  actors:
+  - Government staff and subordinates
+  trigger: Official or supervised functions
+  exemptions:
+  - Federal exemption excludes exterior boundary surveys of federal lands.
+  effective: null
+  expires: null
+  binding: unknown

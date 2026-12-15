@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-WA-WAC130
+author: codex-pacific
+status: pending
+title: Washington Administrative Code, Chapter 332-130
+publisher: Washington State Legislature, Office of the Code Reviser
+source_type: rule
+jurisdiction: Washington
+edition: Certified 2025-02-25
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://lawfilesext.leg.wa.gov/law/wacpdf/WAC%20332%20%20TITLE/WAC%20332%20-130%20%20CHAPTER/WAC%20332%20-130%20%20COMBINEDCHAPTER.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 2e58351edbc6021bd268acc05ec08f3164936a072435aaf04b97010b34119dea
+notes: Certification of combined chapter. Use rule-specific effective dates where stated. Confirm later
+  amendments.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

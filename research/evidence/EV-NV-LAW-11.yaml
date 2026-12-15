@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-LAW-11
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.565(2)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Signature and stamp
+finding: The text prohibits signing or stamping covered documents not prepared by the professional or
+  for which the professional lacked responsible charge.
+classification: legal
+applicability: Nevada · Signing or stamping survey or engineering work
+exceptions: []
+locator: NRS 625.565(2)–(3)
+limitations:
+- Provision date unresolved.
+- Check additional sealing rules and document-specific scope.
+provision:
+  jurisdiction: Nevada
+  activity: Signature and stamp
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Signing or stamping survey or engineering work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

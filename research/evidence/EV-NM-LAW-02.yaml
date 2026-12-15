@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-LAW-02
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-3(H), (Q)(1)–(3)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Photogrammetric scope
+finding: Engineering includes trained application of engineering principles and data, including construction
+  compliance review, and may include photogrammetric derivation of topography. The surveying definition
+  includes photogrammetric derivation alongside spatial measurements, boundary marking and subdivision
+  work.
+classification: fact
+applicability: New Mexico · Classifying measurement services
+exceptions: []
+locator: NMSA 1978 § 61-23-3(H), (Q)(1)–(3)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Construction review alone does not imply responsibility for site supervision. Resolve overlap using
+  project scope.
+provision:
+  jurisdiction: New Mexico
+  activity: Photogrammetric scope
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Classifying measurement services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

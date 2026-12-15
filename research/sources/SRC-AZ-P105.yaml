@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-AZ-P105
+author: codex-desert
+status: pending
+title: A.R.S. § 33-105
+publisher: Arizona Legislature
+source_type: statute
+jurisdiction: Arizona
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.azleg.gov/ars/33/00105.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 7280fd652d0c414b8f3cd9019fb143f07526bb3949e7c4b5cc485c7a3d2dfb4c
+notes: No publication or provision commencement date established from this section. Consult session laws.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

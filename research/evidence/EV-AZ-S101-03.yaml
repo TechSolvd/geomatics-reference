@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S101-03
+author: codex-desert
+source: SRC-AZ-S101
+section: A.R.S. § 32-101(B)(23)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Mineral employer exclusion
+finding: A full-time surveyor employed exclusively in that role for a qualifying mineral development,
+  mining or treatment employer falls outside the chapter’s surveying practice definition if neither presented
+  nor self-represented as available to others.
+classification: legal
+applicability: Arizona · Exclusive mineral employer work
+exceptions: []
+locator: A.R.S. § 32-101(B)(23)
+limitations:
+- Provision date unresolved.
+- Engineering has separate text in paragraph 11.
+provision:
+  jurisdiction: Arizona
+  activity: Mineral employer exclusion
+  actors:
+  - In-house land surveyors
+  trigger: Exclusive mineral employer work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

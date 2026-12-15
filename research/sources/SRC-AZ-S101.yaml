@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-AZ-S101
+author: codex-desert
+status: pending
+title: A.R.S. § 32-101
+publisher: Arizona Legislature
+source_type: statute
+jurisdiction: Arizona
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.azleg.gov/ars/32/00101.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 111b339591dc8e4764c3b69264ee7a7b43798ebd5672462520a9909ec98ff8ce
+notes: No publication or provision commencement date established from this section. Consult session laws.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

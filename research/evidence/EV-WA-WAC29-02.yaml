@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-WAC29-02
+author: codex-pacific
+source: SRC-WA-WAC29
+section: WAC 196-29-110(1)–(4)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Marking a line
+finding: Marking between existing corner monuments requires direct registered surveyor supervision, evaluation
+  of both monuments and chapter 332-130 field standards. Failure to comply with chapter 58.09 RCW or chapter
+  332-130 WAC constitutes misconduct or malpractice.
+classification: legal
+applicability: Washington · Boundary marking between existing corners
+exceptions:
+- Survey filing exception where both corners meet the specific survey or land corner record criteria in
+  (4).
+locator: WAC 196-29-110(1)–(4)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Washington
+  activity: Marking a line
+  actors:
+  - Professional land surveyors
+  trigger: Boundary marking between existing corners
+  exemptions:
+  - Survey filing exception where both corners meet the specific survey or land corner record criteria
+    in (4).
+  effective: 2017-01-20
+  expires: null
+  binding: conditional
