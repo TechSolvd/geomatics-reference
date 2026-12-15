@@ -63,7 +63,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    Where base flood elevations are used, the text identifies the lowest floor including basement for new and substantially improved structures. It also identifies the floodproofing elevation for structures floodproofed under (c)(3)(ii). Both references are to mean sea level. The community keeps the information with its designated official.
+    Where base flood elevations are used, the text identifies the lowest floor including basement for new and substantially improved structures. It also identifies the floodproofing elevation for structures floodproofed under (c)(3)(ii). Both references are to mean sea level. The community obtains the specified information and maintains a record with its designated official.
 
 ## Classification
 

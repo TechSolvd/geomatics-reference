@@ -9,9 +9,9 @@ page: '62699'
 discipline: Land surveying
 subject_id: SUB-UNITS
 subject: Federal foot transition
-finding: The notice set December 31, 2022 for U.S. survey foot deprecation. For new US survey and mapping
-  data expressed in feet from January 1, 2023 it specifies the international definition, exactly 0.3048
-  meter per foot.
+finding: The determination set December 31, 2022 for U.S. survey foot deprecation. After that date, data
+  derived from or published as a result of surveying, mapping or other US activity and expressed in feet
+  should use the international definition of exactly 0.3048 meter per foot.
 classification: fact
 applicability: United States · Foot-based data under the 2020 determination.
 exceptions:

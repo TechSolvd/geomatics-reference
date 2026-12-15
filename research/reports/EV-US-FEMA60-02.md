@@ -63,7 +63,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The coastal record identifies the bottom of the lowest structural member of the lowest floor relative to mean sea level, excludes pilings and columns, and includes whether a basement exists. The text assigns recordkeeping to the community through its designated official.
+    The coastal record identifies the bottom of the lowest structural member of the lowest floor relative to mean sea level, excludes pilings and columns, and includes whether a basement exists. The community obtains the specified information and maintains a record with its designated official.
 
 ## Classification
 

@@ -21,7 +21,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "This criterion does not set a positional error or spacing for all marks. Verify the applicable submission regime."
+      "This criterion does not set a positional error or spacing for all marks. Verify the applicable submission regime.",
+      "The notice gives January 13, 2027 as the deadline for submissions creating or updating control within the current NSRS. Recheck before use, particularly after that date."
     ]
 
 ## Replaces
@@ -58,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The NGS submission guidance allows tie marks on different geological units or a linear separation of at least 500 m.
+    For submission, NGS requires tie marks either on different geological units or at least 500 m apart by linear distance.
 
 ## Classification
 

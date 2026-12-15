@@ -9,8 +9,8 @@ page: null
 discipline: Land surveying
 subject_id: SUB-CONTROL
 subject: Separation of tie marks
-finding: The NGS submission guidance allows tie marks on different geological units or a linear separation
-  of at least 500 m.
+finding: For submission, NGS requires tie marks either on different geological units or at least 500 m
+  apart by linear distance.
 classification: fact
 applicability: United States · Distinct benchmarks used as ties for NGS submission.
 exceptions:
@@ -19,6 +19,8 @@ locator: Geodetic Leveling § 5, additional submission conditions
 limitations:
 - This criterion does not set a positional error or spacing for all marks. Verify the applicable submission
   regime.
+- The notice gives January 13, 2027 as the deadline for submissions creating or updating control within
+  the current NSRS. Recheck before use, particularly after that date.
 measurement:
   value: '500'
   original: 500m

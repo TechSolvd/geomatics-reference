@@ -21,7 +21,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Confirm applicable specifications, submission window and datum. No fixed tie count inferred."
+      "Confirm applicable specifications, submission window and datum. No fixed tie count inferred.",
+      "The notice gives January 13, 2027 as the deadline for submissions creating or updating control within the current NSRS. Recheck before use, particularly after that date."
     ]
 
 ## Replaces
