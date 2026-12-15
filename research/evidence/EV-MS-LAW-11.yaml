@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MS-LAW-11
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 22, § 73-13-43, lines 965–985
+page: 39–40
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm authorization
+finding: Covered entities need a board certificate of authority with a Mississippi licensee in a specified
+  principal role managing the practice and making consequential technical or contractual judgments.
+classification: legal
+applicability: Mississippi · Practice of professional engineering or surveying
+exceptions:
+- Licensee-owned and operated sole proprietorships and specified professional associations have exceptions
+  with active-license and service limits.
+locator: HB 1150 § 22, § 73-13-43, lines 965–985
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Firm authorization
+  actors:
+  - Corporations, firms and partnerships
+  trigger: Practice of professional engineering or surveying
+  exemptions:
+  - Licensee-owned and operated sole proprietorships and specified professional associations have exceptions
+    with active-license and service limits.
+  effective: 2026-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 1045e2088efa063f47c045047abcef7268832fb5267621c353b97d3b7020bfb5

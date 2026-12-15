@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+id: SRC-AR-LAW
+author: codex-delta
+status: verified
+title: Board rules and laws handbook
+publisher: Arkansas Board of Licensure for Professional Engineers and Professional Surveyors
+source_type: statute
+jurisdiction: Arkansas
+edition: Board handbook, 2026 file. Surveyor law through 2025, engineer law through 2020, with Part 285
+  rules.
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://labor.arkansas.gov/wp-content/uploads/2026-Board-rules-and-laws-handbook.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 2ef3f95e37bf472ee8c7d30cff960333c8d9e6a88c5347cf4e05f99c8e014bd6
+notes: Board reading copy, including administrative rules and statutes of different dates. No single publication
+  or effective date. Separate later amendments, including recodification, require confirmation. Claude
+  checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 81b60a5794d0b999a156e4ae118941e8e839027450167e7fe95556b36e498bca

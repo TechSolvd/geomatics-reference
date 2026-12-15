@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-S1233-03
+author: codex-central
+source: SRC-MO-S1233
+section: § 327.381
+page: '65'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: External licensure
+finding: The board has discretion to license qualifying holders of other US, Canadian provincial or foreign
+  credentials. Qualifications must be at least equivalent and the application must carry the fee. The
+  board may set examination conditions by rule.
+classification: legal
+applicability: Missouri · Application from another jurisdiction
+exceptions: []
+locator: § 327.381
+limitations:
+- Provision date unresolved.
+- Revisor lists 2026-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: External licensure
+  actors:
+  - Engineers and surveyors licensed elsewhere
+  trigger: Application from another jurisdiction
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

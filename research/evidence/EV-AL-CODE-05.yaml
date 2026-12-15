@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AL-CODE-05
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-1(14)b.8, d–e
+page: 6–7
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geographic data and certification
+finding: The definition covers electronic land or geographic information data work tied to listed activities.
+  It excludes GIS Certification Institute professionals holding its certification and remote sensing professionals
+  certified by ASPRS or another qualifying board-recognized group.
+classification: fact
+applicability: Alabama · Data work relative to enumerated activities
+exceptions:
+- Mapping, plotting, locating and similar GPS or GIS data use by nonlicensees is preserved if not used
+  for conveyance. Check actual service and credential scope.
+locator: § 34-11-1(14)b.8, d–e
+limitations:
+- Textual scope only. Commencement unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Geographic data and certification
+  actors:
+  - Geospatial practitioners
+  trigger: Data work relative to enumerated activities
+  exemptions:
+  - Mapping, plotting, locating and similar GPS or GIS data use by nonlicensees is preserved if not used
+    for conveyance. Check actual service and credential scope.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: f22e26f7d3e6c4e2614c6f2df4247d27951eabff50acd6fae7b2002906cd0ccb

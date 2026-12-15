@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-MW-DATA
+subject_id: SUB-TECH
+subject: Describe the operation before classifying data work
+evidence:
+- EV-IA-542B-04
+- EV-IL-GUIDE-03
+- EV-MO-S833-03
+- EV-WI-S443-07
+classification: recommendation
+proposal: Describe who produces or changes each layer, the source activity and the intended property use.
+  Request local review of any claimed exception.
+rationale: The actor, use and property effect can change the inquiry.
+applicability: Preliminary scope review only
+alternatives:
+- Obtain a written scope review from a local professional.
+jurisdiction_exceptions:
+- Check state-specific links, agency limits and exact disclaimer terms. Several commencement dates remain
+  unresolved.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/midwest/checks.md

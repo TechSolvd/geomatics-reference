@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-ND-PLAT
+author: codex-prairie
+status: verified
+title: North Dakota Century Code 40-50.1
+publisher: North Dakota Legislative Branch
+source_type: statute
+jurisdiction: North Dakota
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://ndlegis.gov/prod/cencode/t40c50-1.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 53c80235a4e1545a1318cee7d4fd22dd5ed47996d7a1131a4bf8a16ae8d5b038
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 5fa3a0d248e8bcb6282cf7ef30332f690a101f3634c166ec09a12787b470fb94

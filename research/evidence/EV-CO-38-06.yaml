@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CO-38-06
+author: codex-rockies
+source: SRC-CO-38
+section: § 38-53-104(1)–(2)
+page: 1447–1448
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Electronic monument records
+finding: Specified control use or establishment, restoration or rehabilitation of listed public land survey
+  corners calls for an electronic record describing at least two accessories or reference points. Submit
+  within six months of the triggering work.
+classification: legal
+applicability: Colorado · Covered control monuments and public land corners
+exceptions:
+- The control-use provision turns on whether an existing qualifying record substantially describes monument
+  and accessories.
+locator: § 38-53-104(1)–(2)
+limitations:
+- SB 26-025 changed (1)(a) and (b). The time and content provisions trace to the 2013 version.
+provision:
+  jurisdiction: Colorado
+  activity: Electronic monument records
+  actors:
+  - Professional surveyors
+  trigger: Covered control monuments and public land corners
+  exemptions:
+  - The control-use provision turns on whether an existing qualifying record substantially describes monument
+    and accessories.
+  effective: 2026-08-12
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: ac72073d39274582b1fb8aca893e750f2fb759648ff7e9087328d67799e329ab

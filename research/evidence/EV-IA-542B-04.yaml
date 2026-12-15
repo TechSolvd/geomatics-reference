@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IA-542B-04
+author: codex-central
+source: SRC-IA-542B
+section: § 542B.2(10)(a)(6)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geographic systems
+finding: Creating, preparing or modifying electronic data including geographic and land information systems
+  falls within the definition when related to the activities in (1) through (5).
+classification: fact
+applicability: Iowa · Data work linked to listed surveying activities
+exceptions: []
+locator: § 542B.2(10)(a)(6)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Geographic systems
+  actors:
+  - Geographic data practitioners
+  trigger: Data work linked to listed surveying activities
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 45d0bac7dc8ee1fb6cfbc0d94f242075e24991a8b30284320d9054ea81950e47

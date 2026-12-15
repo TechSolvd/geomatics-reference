@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-S21-01
+author: codex-plains
+source: SRC-OK-S21
+section: 59 O.S. § 475.21(A), (F)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Dual-service firms
+finding: The certificate-of-authority provision calls for licensed personnel and designated managing agents
+  covering engineering and surveying when the firm offers both.
+classification: legal
+applicability: Oklahoma · Firm practice or offers
+exceptions:
+- Check firm definition in § 475.2(11), including sole proprietorship under the individual’s name.
+locator: 59 O.S. § 475.21(A), (F)
+limitations:
+- Provision date unresolved.
+- Managing-agent authority and entity-specific conditions require separate checks. Reconcile staffing
+  with § 475.22(3).
+provision:
+  jurisdiction: Oklahoma
+  activity: Dual-service firms
+  actors:
+  - Firms offering both services
+  trigger: Firm practice or offers
+  exemptions:
+  - Check firm definition in § 475.2(11), including sole proprietorship under the individual’s name.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

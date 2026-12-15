@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IN-ENTRY-01
+author: codex-lakes
+source: SRC-IN-ENTRY
+section: Professional Surveyor by Examination and by Comity · References
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: References
+finding: PLA lists five references including three professional surveyors for both examination and comity
+  applications.
+classification: fact
+applicability: Indiana · Preparing examination or comity materials
+exceptions: []
+locator: Professional Surveyor by Examination and by Comity · References
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text.
+provision:
+  jurisdiction: Indiana
+  activity: References
+  actors:
+  - Surveyor applicants
+  trigger: Preparing examination or comity materials
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 55255432d6183c34fa589c3ced4bd0ba92a01ec911e7e2c2b89f3a05dece1e67

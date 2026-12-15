@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-L6-01
+author: codex-prairie
+source: SRC-SD-L6
+section: SDCL 43-18-6
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Resurvey authority
+finding: Resurveys and subdivisions follow United States laws and instructions of the officials responsible
+  for public land surveys.
+classification: legal
+applicability: South Dakota · Resurveying or subdividing land
+exceptions: []
+locator: SDCL 43-18-6
+limitations:
+- Provision date unresolved.
+- No edition named. Check separate directions for certain fractional sections.
+provision:
+  jurisdiction: South Dakota
+  activity: Resurvey authority
+  actors:
+  - Land surveyors
+  trigger: Resurveying or subdividing land
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

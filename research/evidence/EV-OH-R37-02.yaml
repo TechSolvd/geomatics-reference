@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OH-R37-02
+author: codex-lakes
+source: SRC-OH-R37
+section: O.A.C. 4733-37-02(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Written and field evidence
+finding: Review documents including adjacent deeds, then investigate in the field for monuments and occupation,
+  analyze evidence and consult owners when necessary.
+classification: legal
+applicability: Ohio · Boundary surveys
+exceptions: []
+locator: O.A.C. 4733-37-02(A)–(B)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Ohio
+  activity: Written and field evidence
+  actors:
+  - Land surveyors
+  trigger: Boundary surveys
+  exemptions: []
+  effective: 2003-11-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 2102168ca6529a570d8635e25a23a55de06403efbc1edfc6db1f53d93ea4d8e7

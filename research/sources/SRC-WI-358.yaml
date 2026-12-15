@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-WI-358
+author: codex-north
+status: verified
+title: 2013 Wisconsin Act 358
+publisher: Wisconsin Legislative Reference Bureau
+source_type: statute
+jurisdiction: Wisconsin
+edition: 2013 Wisconsin Act 358, published April 24, 2014
+published: 2014-04-24
+effective: 2014-08-01
+accessed: 2026-12-15
+url: https://docs.legis.wisconsin.gov/2013/related/acts/358.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 8f5cc63d9f2568ced3a8e7b1ebe746b3dcb205accdb8ab4394539fea3835f9f4
+notes: Section 154 specifies the first day of the fourth month beginning after publication. Check separate
+  initial applicability provisions. Use consolidated text to resolve edit marks. Claude checked selected
+  original passages at f92aec3e. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 578257a8c3287f06b97a2cd4c05f81dabed166176f4db9f2fc7ba7fe2e9fa610

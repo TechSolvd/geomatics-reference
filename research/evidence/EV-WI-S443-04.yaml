@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WI-S443-04
+author: codex-north
+source: SRC-WI-S443
+section: Wis. Stat. § 443.06(2)(am)–(d)
+page: '4'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Credential pathways
+finding: Approved bachelor and associate routes pair at least four and two years of study respectively
+  with at least two and four years of satisfactory practice. An unexpired credential from a jurisdiction
+  meeting or exceeding the subsection’s requirements provides another path. These routes involve examination.
+classification: legal
+applicability: Wisconsin · Applicants submitting the application, fee and required evidence
+exceptions:
+- The ten-year experience paragraph applies to a historical application window ending before July 1, 2019.
+locator: Wis. Stat. § 443.06(2)(am)–(d)
+limitations:
+- Provision version date based on 2013 Wis. Act 358 and its § 154. Check any separate initial applicability.
+provision:
+  jurisdiction: Wisconsin
+  activity: Credential pathways
+  actors:
+  - Surveyor applicants
+  trigger: Applicants submitting the application, fee and required evidence
+  exemptions:
+  - The ten-year experience paragraph applies to a historical application window ending before July 1,
+    2019.
+  effective: 2014-08-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: ae846b5d0d123bd1b4cfb69b7be137394736608c9a16ed96e8c963db66092d53

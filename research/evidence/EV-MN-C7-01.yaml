@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MN-C7-01
+author: codex-north
+source: SRC-MN-C7
+section: 2015 Minn. Laws ch. 7, §§ 7–9 and signature line
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plat amendment chronology
+finding: The governor signed the chapter on April 21, 2015. Sections 7 through 9 amended the mathematical
+  data, easement and certification subdivisions of § 505.021.
+classification: fact
+applicability: Minnesota · Version of subdivisions 5, 7 and 9
+exceptions: []
+locator: 2015 Minn. Laws ch. 7, §§ 7–9 and signature line
+limitations:
+- Version date inferred under § 645.02. No separate applicable commencement clause located in chapter
+  7. Existing clauses can predate the amendments.
+provision:
+  jurisdiction: Minnesota
+  activity: Plat amendment chronology
+  actors:
+  - Plat preparers
+  trigger: Version of subdivisions 5, 7 and 9
+  exemptions: []
+  effective: 2015-08-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 908f649bf18a61e0bcde08b6a556e646600d7c19e011001416619f8c40010793

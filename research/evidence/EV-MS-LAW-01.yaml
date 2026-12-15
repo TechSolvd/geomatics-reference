@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MS-LAW-01
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 26, lines 1281–1285
+page: '52'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Superseded licensure provisions
+finding: The repeal enumerates former surveying licensure sections including 73-13-71 and 73-13-105. The
+  provision lists individual sections.
+classification: fact
+applicability: Mississippi · Reconciliation of prior code references
+exceptions: []
+locator: HB 1150 § 26, lines 1281–1285
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Superseded licensure provisions
+  actors:
+  - Survey practitioners
+  trigger: Reconciliation of prior code references
+  exemptions: []
+  effective: 2026-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: d38eff7665e435db08722352dad7b1215140ced3127d02659e139b9e28a94352

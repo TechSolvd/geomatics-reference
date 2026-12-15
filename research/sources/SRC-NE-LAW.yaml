@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-NE-LAW
+author: codex-prairie
+status: verified
+title: Title 234, Nebraska Administrative Code, Rules and Regulations
+publisher: Nebraska State Board of Examiners for Land Surveyors
+source_type: rule
+jurisdiction: Nebraska
+edition: Board compilation effective September 28, 2022
+published: null
+effective: 2022-09-28
+accessed: 2026-12-15
+url: https://nbels.nebraska.gov/pdf/RulesRegsBook2023web.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: c22774a6a3f8b1b8342140ea52e3fdc7cf086211afb95f64b3bfa791ab1f205b
+notes: Edition effective date on cover, publication date unknown. Check later amendments. Flattened Appendix
+  I requires visual review before interpreting any row. Claude checked selected original passages at 4fb5aa3d.
+  Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: baf14f923ab62f17c2f888e02b9224e75e4ea5130be454d81000ea69b842b6b7

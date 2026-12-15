@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AR-LAW-04
+author: codex-delta
+source: SRC-AR-LAW
+section: A.C.A. § 17-48-203(b)(1)–(2)
+page: PDF 66
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Qualification routes
+finding: The four-year baccalaureate route includes 30 approved semester hours or equivalent and at least
+  three years of supervised responsible-charge experience. The specified associate route uses at least
+  six such years. Both involve intern and written examinations.
+classification: legal
+applicability: Arkansas · Qualified degree holders meeting the other board requirements
+exceptions: []
+locator: A.C.A. § 17-48-203(b)(1)–(2)
+limitations:
+- Date expressly stated in (b). Confirm overlap with (a), including age and comity provisions, later amendments
+  and detailed experience rules before applying.
+provision:
+  jurisdiction: Arkansas
+  activity: Qualification routes
+  actors:
+  - Professional surveyor applicants
+  trigger: Qualified degree holders meeting the other board requirements
+  exemptions: []
+  effective: 2017-01-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 6f8023783c1868f261413f85449a8e2eea61ec56a6d6dfd8b8c8a30019cc60c7

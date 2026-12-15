@@ -1,0 +1,42 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WY-33-03
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-402(b)–(c), 403(c)–(d)
+page: PDF 490–492
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Professional surveyor qualifications
+finding: The intern route calls for fundamentals and approved curricula of at least four years or two
+  years, both including 30 or more surveying semester credits. The shorter route adds supervised experience
+  conditions. Professional entry includes intern qualifications, the practice exam and four additional
+  progressively responsible years. Both stages include background criteria.
+classification: legal
+applicability: Wyoming · Land surveyor applicants
+exceptions:
+- Check the two-year experience requirement including a year in charge under supervision for the shorter
+  curriculum. Faculty modifications may be authorized. Intern status alone does not allow professional
+  practice.
+locator: W.S. 33-29-402(b)–(c), 403(c)–(d)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: Professional surveyor qualifications
+  actors:
+  - Applicants
+  trigger: Land surveyor applicants
+  exemptions:
+  - Check the two-year experience requirement including a year in charge under supervision for the shorter
+    curriculum. Faculty modifications may be authorized. Intern status alone does not allow professional
+    practice.
+  effective: 2018-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 449587481c6964614c49a6c309ae225d59c080881210f35d60ec9ae024e10a07

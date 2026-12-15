@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-RULE-02
+author: codex-rockies
+source: SRC-UT-RULE
+section: R156-22-302c(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geomatics coursework
+finding: One equivalent-program route lists photogrammetry among course areas and allows geodesy and GIS
+  among remaining subjects.
+classification: fact
+applicability: Utah · Related-degree curriculum in the rule text
+exceptions: []
+locator: R156-22-302c(3)
+limitations:
+- Educational scope only. The rule references § 58-22-302(3)(d), now examinations. Confirm interaction
+  with 2026 statutory alternatives before applying.
+provision:
+  jurisdiction: Utah
+  activity: Geomatics coursework
+  actors:
+  - Survey licensure applicants
+  trigger: Related-degree curriculum in the rule text
+  exemptions: []
+  effective: 2017-08-21
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 6c437a225f1c180874f4c727ed9d56635b917d1e0e7d62baa06a1e7518032e72

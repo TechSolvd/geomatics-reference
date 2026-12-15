@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MO-S833-02
+author: codex-central
+source: SRC-MO-S833
+section: § 327.272(2)
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Conditional exclusivity
+finding: The tasks in subdivisions (4) through (13) are not exclusive to surveyors unless they affect
+  a recordable interest in real estate as it affects boundary location.
+classification: fact
+applicability: Missouri · Assessing overlap with surveying
+exceptions:
+- A separate savings clause addresses utility and communications provider documents prepared between August
+  27, 2014 and August 28, 2015. Nonexclusivity here does not settle other licensing laws.
+locator: § 327.272(2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Revisor lists 2016-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Conditional exclusivity
+  actors:
+  - Potential providers of listed services
+  trigger: Assessing overlap with surveying
+  exemptions:
+  - A separate savings clause addresses utility and communications provider documents prepared between
+    August 27, 2014 and August 28, 2015. Nonexclusivity here does not settle other licensing laws.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: cb4ebee6e576a948197f861bfb01086ef81d7d2a74fcddd9f7cf88d89ce0c1d9

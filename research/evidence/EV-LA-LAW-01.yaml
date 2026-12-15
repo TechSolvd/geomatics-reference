@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-LA-LAW-01
+author: codex-delta
+source: SRC-LA-LAW
+section: R.S. 37:682(14)–(15)
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying scope and responsible charge
+finding: The statute includes land and water measurement for description, boundary work, monumentation,
+  subdivision plotting, mapping and topography. Responsible charge means direct control and personal supervision.
+classification: fact
+applicability: Louisiana · Definitions in the August 2024 compilation
+exceptions: []
+locator: R.S. 37:682(14)–(15)
+limitations:
+- Latest section amendment date in the compilation. No first enactment date inferred.
+provision:
+  jurisdiction: Louisiana
+  activity: Surveying scope and responsible charge
+  actors:
+  - Individuals and firms
+  trigger: Definitions in the August 2024 compilation
+  exemptions: []
+  effective: 2021-01-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 6d74b5c27f3da85e5405d89e24efc52a8eac2447295365991c3e73bb46d8d1e6

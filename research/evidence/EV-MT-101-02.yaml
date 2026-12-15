@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MT-101-02
+author: codex-high
+source: SRC-MT-101
+section: MCA 37-67-101(5), (7) and (8)(h)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering survey limits
+finding: Engineering includes engineering surveys and construction compliance inspection. Project support
+  surveys exclude real property surveying to establish boundaries, rights-of-way and easements and public
+  land system surveys or resurveys. Surveying also addresses fixed works alignments or elevations.
+classification: fact
+applicability: Montana · Project work classified under the chapter
+exceptions:
+- Ordinary operation or maintenance of specified facilities and equipment is excluded from engineering.
+  Resolve overlapping project work by purpose.
+locator: MCA 37-67-101(5), (7) and (8)(h)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Montana
+  activity: Engineering survey limits
+  actors:
+  - Engineering and surveying professionals
+  trigger: Project work classified under the chapter
+  exemptions:
+  - Ordinary operation or maintenance of specified facilities and equipment is excluded from engineering.
+    Resolve overlapping project work by purpose.
+  effective: 2015-02-12
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 5d1c300c2b273a0da74b8868feb5f39a5d12016d09aa85b648482734db663c55

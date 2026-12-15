@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MS-LAW-03
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 2, § 73-13-3(4), lines 71–99
+page: 3–4
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering practice
+finding: Engineering services involving relevant expertise and safeguarding life, health or property include
+  project surveys and review of construction for conformity to drawings and specifications.
+classification: fact
+applicability: Mississippi · Surveys supporting engineered projects
+exceptions:
+- Engineering surveys exclude the separately defined practice of surveying.
+locator: HB 1150 § 2, § 73-13-3(4), lines 71–99
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Engineering practice
+  actors:
+  - Engineers
+  trigger: Surveys supporting engineered projects
+  exemptions:
+  - Engineering surveys exclude the separately defined practice of surveying.
+  effective: 2026-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 117c14207b546d3caa82959d83d3fd8e42f17fe420bde99cb3daccbb326bf74b

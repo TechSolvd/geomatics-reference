@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AR-LAW-09
+author: codex-delta
+source: SRC-AR-LAW
+section: A.C.A. § 17-48-105(a)
+page: PDF 63
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Delivery and filing
+finding: The licensee affixes signature and personal seal before delivery to the client or offering the
+  survey document for public filing.
+classification: legal
+applicability: Arkansas · Covered survey documents
+exceptions: []
+locator: A.C.A. § 17-48-105(a)
+limitations:
+- Provision date unresolved.
+- Check municipal language in § 106(c) and electronic transmission rules.
+provision:
+  jurisdiction: Arkansas
+  activity: Delivery and filing
+  actors:
+  - Licensed professional surveyors
+  trigger: Covered survey documents
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

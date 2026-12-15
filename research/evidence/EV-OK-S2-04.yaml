@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OK-S2-04
+author: codex-plains
+source: SRC-OK-S2
+section: 59 O.S. § 475.2(7)(a)(5)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Electronic surveying data
+finding: The list includes creating, preparing or modifying digital data, including portions of GIS or
+  land information systems, relative to surveying practice.
+classification: fact
+applicability: Oklahoma · Electronic data work tied to surveying
+exceptions: []
+locator: 59 O.S. § 475.2(7)(a)(5)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Neither a general GIS exemption nor a conclusion about every database update.
+provision:
+  jurisdiction: Oklahoma
+  activity: Electronic surveying data
+  actors:
+  - Survey service providers
+  trigger: Electronic data work tied to surveying
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 28970d8101fead53935efcf9fc5a798a404a991344f2e37abcbd3933a8054abb

@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IA-R1052-01
+author: codex-central
+source: SRC-IA-R1052
+section: 481—1052.2(2)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Technical competence
+finding: Licensees need relevant education or experience and must engage or advise use of experts when
+  that best serves the client or employer.
+classification: legal
+applicability: Iowa · Accepting technical assignments
+exceptions:
+- For broader projects the licensee may restrict services to phases within competence.
+locator: 481—1052.2(2)
+limitations:
+- Rule history date. Editorial transfer from 193C on June 24, 2026. Check scheduled April 2029 rescission
+  and any replacement.
+provision:
+  jurisdiction: Iowa
+  activity: Technical competence
+  actors:
+  - Engineering and surveying licensees
+  trigger: Accepting technical assignments
+  exemptions:
+  - For broader projects the licensee may restrict services to phases within competence.
+  effective: 2024-04-10
+  expires: 2029-04-10
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 0bde11286455ec75d59805b524f607055db2c6a7e4ac37d579b0aef37f958339

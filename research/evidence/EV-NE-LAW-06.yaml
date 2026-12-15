@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NE-LAW-06
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC ch. 12 (J)(2)
+page: PDF 35
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Record retention
+finding: The professional surveyor or employer or both must keep survey record copies, other client plats,
+  field notes and pertinent data retrievable for at least 10 years.
+classification: legal
+applicability: Nebraska · Nebraska land surveys
+exceptions: []
+locator: 234 NAC ch. 12 (J)(2)
+limitations:
+- 'Version effective date from board cover, not original enactment. Check subsequent rules. '
+provision:
+  jurisdiction: Nebraska
+  activity: Record retention
+  actors:
+  - Land surveyors
+  trigger: Nebraska land surveys
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 7bcfa99954dbccdcb2c9b29b90633bcec24c0d96507165e22b5ae37f5a2981ab

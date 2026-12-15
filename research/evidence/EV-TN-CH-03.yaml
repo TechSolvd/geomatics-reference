@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TN-CH-03
+author: codex-gulf
+source: SRC-TN-CH
+section: SB 1814, PC 1097
+page: '53'
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Monument protection
+finding: The legislative abstract listing a July 1, 2026 effective date describes a Class A misdemeanor for intentional movement, alteration,
+  destruction or removal of a monument known or reasonably knowable to be a property corner, historic
+  surveying or geodetic control monument.
+classification: fact
+applicability: Tennessee · Legislative history of monument protection
+exceptions: []
+locator: SB 1814, PC 1097
+limitations:
+- Obtain full chapter for exceptions and elements. No inference about authorized recovery or resetting.
+provision:
+  jurisdiction: Tennessee
+  activity: Monument protection
+  actors:
+  - Persons handling monuments
+  trigger: Legislative history of monument protection
+  exemptions: []
+  effective: 2026-07-01
+  expires: null
+  binding: unknown
+notes: Reopened after review of cc1fc03. The listed effective date does not establish enactment.

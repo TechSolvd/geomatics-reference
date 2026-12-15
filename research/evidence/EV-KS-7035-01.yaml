@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KS-7035-01
+author: codex-high
+source: SRC-KS-7035
+section: K.S.A. 74-7035(a), (e)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Delegation and public review
+finding: Employee, consultant and subordinate work under direct responsibility and supervision excludes
+  final designs, decisions and responsible charge of design. Specified official review, information and
+  inspection duties are outside technical practice.
+classification: legal
+applicability: Kansas · Supervised work for licensees or public duties within employment scope
+exceptions: []
+locator: K.S.A. 74-7035(a), (e)
+limitations:
+- Review subsection (b) separately before claiming an internal-use exception.
+provision:
+  jurisdiction: Kansas
+  activity: Delegation and public review
+  actors:
+  - Supervised personnel and public officers or employees
+  trigger: Supervised work for licensees or public duties within employment scope
+  exemptions: []
+  effective: 2014-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 2150fbe4d476ef846e54f8785f324378fa9067603304c3b4c0bf06edf819180b

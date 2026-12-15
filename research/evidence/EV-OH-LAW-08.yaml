@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OH-LAW-08
+author: codex-lakes
+source: SRC-OH-LAW
+section: R.C. 4733.18(A), 4733.19
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Temporary and interstate registration
+finding: Temporary registration on proper application and payment under Chapter 4796 lasts only during
+  registration consideration. Section 4733.19 separately directs qualifying interstate applicants to Chapter
+  4796.
+classification: legal
+applicability: Ohio · Temporary or interstate registration
+exceptions: []
+locator: R.C. 4733.18(A), 4733.19
+limitations:
+- Confirm eligibility under Chapter 4796. The work experience route in section 4733.19 includes education
+  and examination.
+provision:
+  jurisdiction: Ohio
+  activity: Temporary and interstate registration
+  actors:
+  - Applicants
+  trigger: Temporary or interstate registration
+  exemptions: []
+  effective: 2023-12-29
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: c83a24b420949be9b87ded23108a26a2582fcfa2a8f81a3e21680741ae5f2c9a

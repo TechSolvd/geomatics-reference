@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-KY-ACT
+author: codex-delta
+status: verified
+title: Kentucky Acts 2008, Chapter 149, HB 510
+publisher: Kentucky Legislative Research Commission
+source_type: statute
+jurisdiction: Kentucky
+edition: 2008 Regular Session, chapter 149
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://apps.legislature.ky.gov/law/acts/08RS/documents/0149.pdf
+rights: Kentucky Legislative Research Commission © 2024 for site material. Restrict use to public legal
+  text, factual dates, attribution and original paraphrase. No third-party content or editorial reuse.
+sharing: public
+digest: 7d5e5e7087566d12234aeb2dd047c6852da78786412b7a7681360369820b7933
+notes: Historical enactment only. Signature date is not proof of publication or commencement. No subsequent
+  codification verified. Exclude bracketed deletions. Claude checked selected original passages at 3627fcb6.
+  Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 19444603f7b2013f0a89dd1fc6b7eff8574c3869290ce88b3a7c033150da1c91

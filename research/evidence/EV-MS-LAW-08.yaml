@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MS-LAW-08
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 12, § 73-13-23(3), (5)
+page: 20–22
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Geomatics degree pathway
+finding: One route combines a board-approved bachelor’s in geomatics, surveying or surveying technology
+  with at least 120 semester hours or equivalent in surveying curriculum subjects and four years of qualifying
+  surveying experience. Board exams and character requirements apply.
+classification: legal
+applicability: Mississippi · Professional surveyor license
+exceptions:
+- Other routes appear in (3)(a)(ii)–(v).
+locator: HB 1150 § 12, § 73-13-23(3), (5)
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Geomatics degree pathway
+  actors:
+  - Applicants
+  trigger: Professional surveyor license
+  exemptions:
+  - Other routes appear in (3)(a)(ii)–(v).
+  effective: 2026-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: cb3714260c637fa0b1a41209e8f2a26e4228ee13d47ffccb57552689ddf1d519

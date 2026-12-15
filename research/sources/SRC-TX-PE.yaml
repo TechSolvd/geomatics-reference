@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-TX-PE
+author: codex-plains
+status: verified
+title: Occupations Code Chapter 1001, Texas Board of Professional Engineers and Land Surveyors
+publisher: Texas Legislature
+source_type: statute
+jurisdiction: Texas
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://tcss.legis.texas.gov/resources/OC/htm/OC.1001.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 9e86fc59bbc9abf9cb35c4ba626ddb43f2d42b3e1d1a8be53ac6a9ebea62fe77
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+  Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 92189b178edfdd4458068a2537ebb493c1545cc57c34c33b900d57ce15f31346

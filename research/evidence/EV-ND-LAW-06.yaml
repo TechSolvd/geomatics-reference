@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-LAW-06
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-16.1(1)
+page: '6'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Intern transition
+finding: The transition lets applicants qualify under section 16.1 or 16.2 before July 1, 2028. It points
+  qualified applicants to section 16.2 alone after June 30, 2028.
+classification: legal
+applicability: North Dakota · Selecting an intern route under section 43-19.1-16.1
+exceptions: []
+locator: NDCC 43-19.1-16.1(1)
+limitations:
+- Provision date unresolved.
+- Expiry recorded for the transition provision only. Recheck successor at transition.
+provision:
+  jurisdiction: North Dakota
+  activity: Intern transition
+  actors:
+  - Surveyor intern applicants
+  trigger: Selecting an intern route under section 43-19.1-16.1
+  exemptions: []
+  effective: null
+  expires: 2028-06-30
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

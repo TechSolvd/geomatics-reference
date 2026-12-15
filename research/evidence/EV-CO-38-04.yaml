@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CO-38-04
+author: codex-rockies
+source: SRC-CO-38
+section: § 38-51-107
+page: '1434'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Monumented survey plat deposit
+finding: An accepted monument not recorded in either specified public office, or one set under § 38-51-104,
+  triggers plat preparation and deposit on a monumented survey under the stated conditions.
+classification: legal
+applicability: Colorado · Monumented land survey
+exceptions:
+- Exception for accepted or set monuments within a platted subdivision filed in the clerk and recorder’s
+  office within the preceding twenty years.
+locator: § 38-51-107
+limitations:
+- Provision version from the statutory source history. Confirm applicable board rules.
+provision:
+  jurisdiction: Colorado
+  activity: Monumented survey plat deposit
+  actors:
+  - Professional surveyors
+  trigger: Monumented land survey
+  exemptions:
+  - Exception for accepted or set monuments within a platted subdivision filed in the clerk and recorder’s
+    office within the preceding twenty years.
+  effective: 2004-05-28
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: ee2ea14e3ff4253283ec26934e0d9820ce60b7a41c7bd620df1918947b0e28df

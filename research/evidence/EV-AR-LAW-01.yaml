@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AR-LAW-01
+author: codex-delta
+source: SRC-AR-LAW
+section: A.C.A. § 17-48-101(2)(A)–(B)
+page: PDF 60
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying scope
+finding: The statutory definition covers boundary and corner determination and specified plats, including
+  subdivision and access rights-of-way. It excludes acreage measurement of timber, cotton, rice or other
+  agricultural crops.
+classification: fact
+applicability: Arkansas · Surveying definition in the 2025 law compilation
+exceptions: []
+locator: A.C.A. § 17-48-101(2)(A)–(B)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Arkansas
+  activity: Surveying scope
+  actors:
+  - Practitioners and firms
+  trigger: Surveying definition in the 2025 law compilation
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 26d7796e119ad73716f46829579b7e74107d13ce75631bddaf2d5a1c3c0f4bbb

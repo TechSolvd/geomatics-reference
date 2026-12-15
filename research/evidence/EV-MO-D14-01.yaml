@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MO-D14-01
+author: codex-central
+source: SRC-MO-D14
+section: SB 809, Last Action and Effective Date
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: SB 809 enactment chronology
+finding: The Senate records gubernatorial signature July 1, 2014 and effect August 28, 2014.
+classification: fact
+applicability: Missouri · Tracing the 2014 engineering definition
+exceptions: []
+locator: SB 809, Last Action and Effective Date
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Missouri
+  activity: SB 809 enactment chronology
+  actors:
+  - Practitioners
+  trigger: Tracing the 2014 engineering definition
+  exemptions: []
+  effective: 2014-08-28
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 697adfb44bc9f59b4daf90beaf64e7193f12c63e96176399ab9a5015cc7afc22

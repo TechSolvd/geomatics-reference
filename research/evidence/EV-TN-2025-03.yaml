@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TN-2025-03
+author: codex-gulf
+source: SRC-TN-2025
+section: § 62-18-109(b)(2)(A)–(D)
+page: '528'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Professional registration examinations
+finding: The text lists a complete application, character and reputation, five character references with
+  three qualifying knowledgeable referees, and both the practice and state jurisdiction examinations in
+  addition to a pathway in (E).
+classification: fact
+applicability: Tennessee · 2025 codification of registration pathways
+exceptions: []
+locator: § 62-18-109(b)(2)(A)–(D)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical code text. Confirm subsequent amendments and board transition before use.
+provision:
+  jurisdiction: Tennessee
+  activity: Professional registration examinations
+  actors:
+  - Survey registration applicants
+  trigger: 2025 codification of registration pathways
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 40934dd6f79857605e9832d9660329d8108756b5237e53287707275f15cd8d8d

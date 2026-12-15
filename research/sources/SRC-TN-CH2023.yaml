@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-TN-CH2023
+author: codex-gulf
+status: verified
+title: Tennessee public chapters 2023
+publisher: Tennessee General Assembly
+source_type: agency
+jurisdiction: Tennessee
+edition: 2023 effective dates list
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://capitol.tn.gov/Archives/Joint/publications/PublicChapters/2023/PublicChapters_202301.pdf
+rights: Tennessee General Assembly. Cite and paraphrase the official legislative action, dates and identifiers.
+  Restrict review to these public legislative entries.
+sharing: excerpt-only
+digest: 73ed6e41e52a5464978c48f1884642100fb3d55c91ca33d319c823c2f944e5f8
+notes: No single publication or commencement date assigned to the list. Codification action only. Claude
+  checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 38c0779bdad173c09b8c426645def0f7cf432ae89004f4c898b202a20a13d78c

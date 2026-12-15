@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IL-ENTRY-03
+author: codex-lakes
+source: SRC-IL-ENTRY
+section: Examination · § 1270.20
+page: '2'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey examinations
+finding: The agency guide states that passing FS, PS and Illinois Jurisdiction examinations is required
+  for licensure.
+classification: fact
+applicability: Illinois · Documenting examinations
+exceptions: []
+locator: Examination · § 1270.20
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text.
+provision:
+  jurisdiction: Illinois
+  activity: Survey examinations
+  actors:
+  - Surveyor applicants
+  trigger: Documenting examinations
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: ae13247ccc613ab88323446f42413dbf8ddf0a8db019fc89958cb6ef1cd80bfb

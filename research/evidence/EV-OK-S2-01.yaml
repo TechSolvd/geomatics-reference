@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OK-S2-01
+author: codex-plains
+source: SRC-OK-S2
+section: 59 O.S. § 475.2(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering survey limits
+finding: Engineering can include incidental field measurements supplementing existing-condition documentation.
+  Boundary, right-of-way and easement determinations and public land system surveys and resurveys are
+  excluded from that incidental scope.
+classification: fact
+applicability: Oklahoma · Engineering services requiring engineering education, training and experience
+  with potential public impact
+exceptions: []
+locator: 59 O.S. § 475.2(4)
+limitations:
+- Textual scope only. Commencement unresolved.
+- The assumed-coordinate condition also applies absent qualifying surveyor control. Board reading copy.
+  Verify current session amendments before use.
+provision:
+  jurisdiction: Oklahoma
+  activity: Engineering survey limits
+  actors:
+  - Engineers
+  trigger: Engineering services requiring engineering education, training and experience with potential
+    public impact
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 3106def44e3a9f7438df4d346020acc868bc2c9c10f15f7db77c024753369c10

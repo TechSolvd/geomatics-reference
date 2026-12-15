@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AR-MIN-07
+author: codex-delta
+source: SRC-AR-MIN
+section: § 4.1(B)(1), (3)–(4)
+page: '7'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Distribution period
+finding: The standard defines completion by dating, sealing, signature and payment and specifies distribution
+  within 30 days of completion to the client and State Surveyor’s office.
+classification: legal
+applicability: Arkansas · Completed plats under the 2020 standard
+exceptions:
+- Check local recording sequence for subdivisions and optional filing for previously surveyed and filed
+  municipal subdivisions. Compare § 17-48-106 separately.
+locator: § 4.1(B)(1), (3)–(4)
+limitations:
+- 2020 edition only. Check current codification, more stringent requirements and any necessary deviations
+  explained on the plat.
+provision:
+  jurisdiction: Arkansas
+  activity: Distribution period
+  actors:
+  - Licensed surveyors
+  trigger: Completed plats under the 2020 standard
+  exemptions:
+  - Check local recording sequence for subdivisions and optional filing for previously surveyed and filed
+    municipal subdivisions. Compare § 17-48-106 separately.
+  effective: 2020-08-07
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: bc5586b00140ebcfef96426539b9d3b4bb0614413f3bd72939d58e55f1925cb5

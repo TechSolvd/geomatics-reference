@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KY-ACT-03
+author: codex-delta
+source: SRC-KY-ACT
+section: 2008 Ky. Acts ch. 149 § 1, KRS 322.010(10)(a)1.d–e
+page: '2'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Construction and improvements
+finding: The act lists layout referenced to property boundaries and post-construction measurement and
+  plans depicting improvements in relation to those boundaries.
+classification: fact
+applicability: Kentucky · Historical statutory wording
+exceptions: []
+locator: 2008 Ky. Acts ch. 149 § 1, KRS 322.010(10)(a)1.d–e
+limitations:
+- Textual scope only. Commencement unresolved.
+- 2008 enactment only. Confirm later amendments and current statute independently.
+provision:
+  jurisdiction: Kentucky
+  activity: Construction and improvements
+  actors:
+  - Professional service providers
+  trigger: Historical statutory wording
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 04b4701b2d2c5d2f7b9e68690ddf873706c469c9bd4811da3e711f2d41d32ec4

@@ -1,0 +1,48 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OK-R13-03
+author: codex-plains
+source: SRC-OK-R13
+section: OAC 245:15-13-2(d)(12)(A), (F), (13)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Urban closure
+finding: The stated closure option for the zero lot line case limits horizontal linear closure error relative
+  to total horizontal traverse distance to 1:10,000.
+classification: legal
+applicability: Oklahoma · Small high-density urban tracts with existing or planned zero lot line construction
+exceptions:
+- Clause (A) also gives a positional error option.
+locator: OAC 245:15-13-2(d)(12)(A), (F), (13)
+limitations:
+- Clause (A) uses alternatives. Check (F) separately for correction and traverse adjustment constraints.
+  Special conditions and necessary deviations belong on the drawing and cannot circumvent the standards.
+  See SRC-OK-R1 for the ratio definition.
+provision:
+  jurisdiction: Oklahoma
+  activity: Urban closure
+  actors:
+  - Professional surveyors
+  trigger: Small high-density urban tracts with existing or planned zero lot line construction
+  exemptions:
+  - Clause (A) also gives a positional error option.
+  effective: 2026-09-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '10000'
+  original: 1:10,000
+  measurement_type: Closure error
+  relation: '>='
+  unit: ratio denominator with numerator one
+  conditions: Small high-density urban tracts with existing or planned zero lot line construction
+  dimensionality: Horizontal
+  survey_class: Land or boundary
+  procedure: Traverse computations or GNSS survey results under (12)
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 1913de946953b820d0c84a9b3af939401b7e052d1e8374e941ce60d710a2c9db

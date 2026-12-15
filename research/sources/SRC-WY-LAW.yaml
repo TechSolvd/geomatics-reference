@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-WY-LAW
+author: codex-high
+status: verified
+title: 2013 Wyoming Session Laws, Chapter 11
+publisher: Wyoming Legislature
+source_type: statute
+jurisdiction: Wyoming
+edition: 2013 Wyoming Session Laws, chapter 11
+published: null
+effective: 2013-07-01
+accessed: 2026-12-15
+url: https://wyoleg.gov/2013/Session%20Laws.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 6e3a67740a41a991de2de934013741661f02f89655eb43a43717befc5e1a3fd0
+notes: Date specified in the act. Publication date unknown. Plain text loses legislative editing marks.
+  Use the compilation to read amended provisions. Claude checked selected original passages at 4fb5aa3d.
+  Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: dd2bb64acffa47ac5cf19962dc6b7006293dda8052f1f0b4de7399c8416dd920

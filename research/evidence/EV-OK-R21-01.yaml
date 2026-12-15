@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OK-R21-01
+author: codex-plains
+source: SRC-OK-R21
+section: OAC 245:15-21-2(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Certified Corner Records
+finding: Record filing is due within 90 days of completion for covered public land corners, including
+  use as control. Monument establishment, plat or drawing submission or the specified field-note submission
+  can each mark completion.
+classification: legal
+applicability: Oklahoma · Specified corner work, including monumenting or accepting an existing center
+  quarter monument
+exceptions:
+- Corner and accessories substantially as described in a filed Certified Corner Record.
+locator: OAC 245:15-21-2(a)–(b)
+limitations:
+- Use Board form and adopted instruction manual. Confirm treatment of the field-note wording with the
+  Board.
+provision:
+  jurisdiction: Oklahoma
+  activity: Certified Corner Records
+  actors:
+  - Professional surveyors
+  trigger: Specified corner work, including monumenting or accepting an existing center quarter monument
+  exemptions:
+  - Corner and accessories substantially as described in a filed Certified Corner Record.
+  effective: 2026-09-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: baca0035a2a8d2aae756894a147ddfc07b50809e7b14176d037784bb41d35001

@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-16
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-35.1(d)(1)–(2)
+page: 28–29
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Qualification-based procurement
+finding: The board must provide for qualification-based solicitation and prohibit bidding solely on price
+  or fee under these rules.
+classification: legal
+applicability: Alabama · Solicitation of engineering and surveying services
+exceptions:
+- Private-land boundary surveys not intended for engineering design at preparation fall outside those
+  rules unless prepared to ALTA and NSPS standards. No edition is identified here.
+locator: § 34-11-35.1(d)(1)–(2)
+limitations:
+- Provision date unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Qualification-based procurement
+  actors:
+  - Board and practitioners
+  trigger: Solicitation of engineering and surveying services
+  exemptions:
+  - Private-land boundary surveys not intended for engineering design at preparation fall outside those
+    rules unless prepared to ALTA and NSPS standards. No edition is identified here.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

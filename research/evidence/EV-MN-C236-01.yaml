@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MN-C236-01
+author: codex-north
+source: SRC-MN-C236
+section: 2014 Minn. Laws ch. 236, § 2 and signature line
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Survey definition amendment
+finding: Chapter 236 amended the land surveying definition, expressly addressing public land survey system
+  corners and lines. The governor signed on May 13, 2014.
+classification: fact
+applicability: Minnesota · Version of § 326.02, subd. 4
+exceptions: []
+locator: 2014 Minn. Laws ch. 236, § 2 and signature line
+limitations:
+- Version date inferred from the default in § 645.02. No separate applicable commencement clause located
+  in chapter 236.
+provision:
+  jurisdiction: Minnesota
+  activity: Survey definition amendment
+  actors:
+  - Professional service providers
+  trigger: Version of § 326.02, subd. 4
+  exemptions: []
+  effective: 2014-08-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 8e4516f739f9cdbc91b659c3086d1604739d5b858ab64bb9293f5f9029ebd628

@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-KY-KAR092
+author: codex-delta
+status: verified
+title: 201 KAR 18:092. Surveying core curriculum
+publisher: Kentucky Legislative Research Commission
+source_type: rule
+jurisdiction: Kentucky
+edition: 201 KAR 18:092 at access, amendment effective 2005-08-05
+published: null
+effective: 2005-08-05
+accessed: 2026-12-15
+url: https://apps.legislature.ky.gov/law/kar/titles/201/018/092/
+rights: Kentucky Legislative Research Commission © 2024 for site material. Restrict use to public legal
+  text, factual dates, attribution and original paraphrase. No third-party content or editorial reuse.
+sharing: public
+digest: c914c37a78f3e77c7ec0ec87fd0138cc8fb1d405277f0e942a66f4994d1c02d4
+notes: Current text as labelled at access. Rule dates follow the latest amendment, distinct from certification
+  or expiration. Publication date unknown. Claude checked selected original passages at 3627fcb6. Limited
+  to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f9c7a335395b0d5e483124e48563d3d68ea6ec04dc42aa2b4b77a60915410437

@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-AG-01
+author: codex-plains
+source: SRC-TX-AG
+section: KP-0409, Summary
+page: '5'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Subdivision interpretation
+finding: In 2022 the Attorney General predicted a court would read § 232.023(b)(1) to call for both surveyor
+  and engineer attestations for their respective specialties or as specified elsewhere in (b).
+classification: fact
+applicability: Texas · Opinion concerning the county plat provision
+exceptions: []
+locator: KP-0409, Summary
+limitations:
+- Advisory opinion. No legal effective date applies.
+- Advisory prediction only. No judicial holding inferred. Investigate subsequent treatment, including
+  the 2025 change to § 232.022, before use.
+provision:
+  jurisdiction: Texas
+  activity: Subdivision interpretation
+  actors:
+  - Surveyors and engineers
+  trigger: Opinion concerning the county plat provision
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: b33ae6424f75866a3c235ffa9748946b515e56200066a282ce99f4adcfbbc017

@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-PE-04
+author: codex-plains
+source: SRC-TX-PE
+section: Occupations Code §§ 1001.051 and 1001.052
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Engineering support
+finding: An engineer’s employee or subordinate is exempt from the chapter’s licensing requirements for
+  work outside responsible charge of design or supervision, subject to the public-offer limit.
+classification: legal
+applicability: Texas · No public offer to perform engineering and no responsible charge of design or supervision
+exceptions:
+- Responsible charge of design or supervision excluded.
+locator: Occupations Code §§ 1001.051 and 1001.052
+limitations:
+- Date for § 1001.052. The selected § 1001.051 version is dated September 1, 2003. Subject to the separate
+  no-public-offer condition in § 1001.051. Chapter 1071 scope remains a separate question.
+provision:
+  jurisdiction: Texas
+  activity: Engineering support
+  actors:
+  - Employees or subordinates of engineers
+  trigger: No public offer to perform engineering and no responsible charge of design or supervision
+  exemptions:
+  - Responsible charge of design or supervision excluded.
+  effective: 2003-06-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 51b0b3a43a9a068764c6aac561a28074e9b4de7b4629667d1408c64ce8cd830b

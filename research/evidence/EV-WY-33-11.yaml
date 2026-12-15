@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WY-33-11
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-903–904
+page: PDF 503
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Corner filing
+finding: Complete, sign and file a written corner record with the local county clerk within 90 days for
+  public survey corners and accessories established, restored, used as control or otherwise handled as
+  listed. Section 904 permits additional filings.
+classification: legal
+applicability: Wyoming · Listed public land survey corner and accessory activities
+exceptions:
+- An existing compliant record substantially describing the corner and accessories can obviate a new filing.
+locator: W.S. 33-29-903–904
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: Corner filing
+  actors:
+  - Professional land surveyors
+  trigger: Listed public land survey corner and accessory activities
+  exemptions:
+  - An existing compliant record substantially describing the corner and accessories can obviate a new
+    filing.
+  effective: 2013-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 66da43899a9136d0b5015ebfd834f278569607ad95db2e86dd22f8f0fa503853

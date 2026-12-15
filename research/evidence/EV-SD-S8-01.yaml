@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S8-01
+author: codex-prairie
+source: SRC-SD-S8
+section: SDCL 36-18A-8
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice and offers
+finding: Covered individuals and business entities must demonstrate qualifications to the board and obtain
+  licensure to practice or offer engineering or surveying.
+classification: legal
+applicability: South Dakota · Practicing or offering technical services
+exceptions:
+- Check SDCL 36-18A-9 exemptions and separate business authorization.
+locator: SDCL 36-18A-8
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: South Dakota
+  activity: Practice and offers
+  actors:
+  - Persons and business entities
+  trigger: Practicing or offering technical services
+  exemptions:
+  - Check SDCL 36-18A-9 exemptions and separate business authorization.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

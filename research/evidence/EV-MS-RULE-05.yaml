@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MS-RULE-05
+author: codex-gulf
+source: SRC-MS-RULE
+section: Part 901, Rule 7.3, final paragraph
+page: '36'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Public lands manual
+finding: The rule directs compliance with the referenced US public lands survey instructions manual and
+  state subdivision requirements. The paragraph does not identify the manual edition.
+classification: legal
+applicability: Mississippi · Application of survey requirements
+exceptions: []
+locator: Part 901, Rule 7.3, final paragraph
+limitations:
+- Temporary version only. Check expiration, supersession and permanent adoption before reliance.
+provision:
+  jurisdiction: Mississippi
+  activity: Public lands manual
+  actors:
+  - Licensees
+  trigger: Application of survey requirements
+  exemptions: []
+  effective: 2026-10-16
+  expires: null
+  binding: conditional
+notes: Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link. Claude checked
+  selected original passages at 3627fcb6. Limited to the cited edition and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: e7d202e6146e87219d5ddb65bc6163ae7e054974f81a2cc5645ae4bc32f2fc1e

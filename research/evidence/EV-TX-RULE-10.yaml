@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-RULE-10
+author: codex-plains
+source: SRC-TX-RULE
+section: 22 TAC § 138.77(a)–(d)
+page: '98'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Surveying offices
+finding: The firm rule addresses current Board registration, at least one full-time active registration
+  holder and performance or direct supervision of registration-dependent work by an active registration
+  holder across primary, branch, remote and project offices.
+classification: legal
+applicability: Texas · Public surveying services
+exceptions:
+- An active sole practitioner satisfies the regular full-time employee condition.
+locator: 22 TAC § 138.77(a)–(d)
+limitations:
+- Apply alongside § 1071.352(a). Do not infer that one enterprise hire suffices at all offer locations.
+provision:
+  jurisdiction: Texas
+  activity: Surveying offices
+  actors:
+  - Survey firms
+  trigger: Public surveying services
+  exemptions:
+  - An active sole practitioner satisfies the regular full-time employee condition.
+  effective: 2021-01-01
+  expires: null
+  binding: conditional
+notes: Stage 02C extended the pilot reading to the selected passages on pages 95–101. See the page field
+  for this provision. Claude checked selected original passages at 3627fcb6. Limited to the cited edition
+  and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 693740e24465e2aa97bda98e8284a866babd849e10bcda51423990cbdf1ed19c

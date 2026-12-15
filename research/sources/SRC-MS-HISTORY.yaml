@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-MS-HISTORY
+author: codex-gulf
+status: verified
+title: 2026 summary of legislation
+publisher: Mississippi Senate Legislative Services Office
+source_type: agency
+jurisdiction: Mississippi
+edition: 2026 regular session, April 29, 2026
+published: 2026-04-29
+effective: null
+accessed: 2026-12-15
+url: https://www.legislature.ms.gov/media/1368/26-summary.pdf
+rights: Mississippi Senate. Cite and paraphrase. Brief factual passage for independent verification of
+  legislative action.
+sharing: excerpt-only
+digest: 2748bb6368761b21ba2187dcbe3db291e3a9d969d5fedf4cbc31b177e27e1c70
+notes: Session summary only. No single legal commencement. Use for signature and effective dates, not
+  operative language. Claude checked selected original passages at 3627fcb6. Limited to the cited edition
+  and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 81495221a80f4176dbc4cece7be0e6d39b469f7dfcb5f5052144aad8be44b059

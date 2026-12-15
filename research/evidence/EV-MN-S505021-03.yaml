@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MN-S505021-03
+author: codex-north
+source: SRC-MN-S505021
+section: Minn. Stat. § 505.021, subd. 9(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plat certification
+finding: The certifier performs or directly supervises both survey and plat preparation and acknowledges
+  the certification before a notarial officer. Certification addresses boundary representation, mathematical
+  data, labels, monuments, water, wetlands and public ways.
+classification: legal
+applicability: Minnesota · Statutory plats under § 505.021
+exceptions: []
+locator: Minn. Stat. § 505.021, subd. 9(a)
+limitations:
+- Version date from 2015 chapter 7 and § 645.02. The requirement may predate this version. Check other
+  approval and recording certificates.
+provision:
+  jurisdiction: Minnesota
+  activity: Plat certification
+  actors:
+  - Professional land surveyors
+  trigger: Statutory plats under § 505.021
+  exemptions: []
+  effective: 2015-08-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: a255099eeeffcfe83d3126f78026ac30b31c232da567bed13e11fbddf127f191

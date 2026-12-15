@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-ND-RULE
+author: codex-prairie
+status: verified
+title: NDAC 28-03.1-01
+publisher: North Dakota Legislative Branch
+source_type: rule
+jurisdiction: North Dakota
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://ndlegis.gov/prod/acdata/pdf/28-03.1-01.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: d833f0bc04f351a01509e2d614f4d4e9a49f8f07a8252634be15f31bcf164f2a
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 948bef9ae9ddba6754ebc0433476577e650b857ddbd9039a1ed0f39baa9b2397

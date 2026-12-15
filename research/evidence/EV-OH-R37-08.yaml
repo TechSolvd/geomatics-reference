@@ -1,0 +1,43 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OH-R37-08
+author: codex-lakes
+source: SRC-OH-R37
+section: O.A.C. 4733-37-04(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Distance error ratio
+finding: The ratio limits distance error to reported distance divided by ten thousand. The rule gives
+  a separate linear error limit below two hundred feet.
+classification: legal
+applicability: Ohio · Boundary distance reported at two hundred feet or more
+exceptions: []
+locator: O.A.C. 4733-37-04(B)
+limitations:
+- See EV-OH-R37-04 for short distances. This is not traverse closure.
+provision:
+  jurisdiction: Ohio
+  activity: Distance error ratio
+  actors:
+  - Land surveyors
+  trigger: Boundary distance reported at two hundred feet or more
+  exemptions: []
+  effective: 2022-07-27
+  expires: null
+  binding: conditional
+measurement:
+  value: '10000'
+  original: ten thousand
+  unit: divisor of reported distance
+  relation: '='
+  measurement_type: Allowable distance error divisor
+  conditions: Reported distance of at least two hundred feet
+  survey_class: Boundary
+  procedure: Divide the distance established by the survey by this divisor to obtain the maximum error
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 92210a33353371cd3bd6f9b37d3337b172b21cab9fab5d179ade6b09959dccfb

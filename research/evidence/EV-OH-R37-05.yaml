@@ -1,0 +1,43 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OH-R37-05
+author: codex-lakes
+source: SRC-OH-R37
+section: O.A.C. 4733-37-04(C)–(D)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Description and plat closure
+finding: In new descriptions and survey plats, mathematical boundary closure error is limited to 0.02
+  feet each in latitude and departure. Metric equivalents use the U.S. survey foot conversion factor.
+classification: legal
+applicability: Ohio · Boundary dimensions reported in new descriptions and plats
+exceptions: []
+locator: O.A.C. 4733-37-04(C)–(D)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Ohio
+  activity: Description and plat closure
+  actors:
+  - Land surveyors
+  trigger: Boundary dimensions reported in new descriptions and plats
+  exemptions: []
+  effective: 2022-07-27
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.02'
+  original: '0.02'
+  unit: feet per component
+  relation: <=
+  measurement_type: Mathematical closure error
+  conditions: New descriptions and plats
+  survey_class: Boundary
+  procedure: Compute latitude and departure from reported lengths and directions
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 0b0736acf3a06f6f382e3d338237aab83a0c80e1231eccda2c2aff3fbc598e2c

@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KY-KAR092-01
+author: codex-delta
+source: SRC-KY-KAR092
+section: 201 KAR 18:092 §§ 1–2
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveying curriculum
+finding: One core route calls for 24 semester hours including at least 12 across three or more listed
+  subjects. GIS is among those subjects. Photogrammetry and remote sensing appear among choices for the
+  remainder.
+classification: legal
+applicability: Kentucky · KRS 322.045(1)(c)2 curriculum at a board-approved institution
+exceptions:
+- Section 2 identifies a distinct 12-hour route under (1)(c)3. Curriculum language does not determine
+  regulated practice.
+locator: 201 KAR 18:092 §§ 1–2
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kentucky
+  activity: Surveying curriculum
+  actors:
+  - Applicants
+  trigger: KRS 322.045(1)(c)2 curriculum at a board-approved institution
+  exemptions:
+  - Section 2 identifies a distinct 12-hour route under (1)(c)3. Curriculum language does not determine
+    regulated practice.
+  effective: 2005-08-05
+  expires: 2033-11-30
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: ac9c49f3b8fad38898b6f6c2d348055dab8dce2472f84319fb61969cfe3e8ffd

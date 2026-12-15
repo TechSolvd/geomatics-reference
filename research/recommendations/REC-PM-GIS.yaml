@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-PM-GIS
+subject_id: SUB-TECH
+subject: Describe the intended authority of a map
+evidence:
+- EV-ND-LAW-03
+- EV-SD-S4-02
+- EV-ID-54-04
+- EV-CO-38-01
+- EV-MT-RULES-02
+classification: recommendation
+proposal: Record the source of control, intended boundary use and accuracy claims for each mapped product.
+  Flag changes in intended use for professional review.
+rationale: The data format alone cannot establish its professional purpose.
+applicability: Preliminary mapping scope
+alternatives:
+- Request a local review of a sample deliverable.
+jurisdiction_exceptions:
+- Recheck current rules, listed tasks and the proposed use before relying on an exclusion.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/plains-and-mountain/checks.md

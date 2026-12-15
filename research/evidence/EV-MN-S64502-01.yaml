@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MN-S64502-01
+author: codex-north
+source: SRC-MN-S64502
+section: Minn. Stat. § 645.02, first paragraph and history
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: General commencement rule
+finding: The default for an ordinary nonappropriation act is August 1 after final enactment unless the
+  act specifies a different date.
+classification: fact
+applicability: Minnesota · Minnesota session law version checks
+exceptions:
+- Special local approval and appropriation rules differ.
+locator: Minn. Stat. § 645.02, first paragraph and history
+limitations:
+- Textual scope only. Commencement unresolved.
+- Check individual acts. The statute history predates the selected 2014 and 2015 chapters.
+provision:
+  jurisdiction: Minnesota
+  activity: General commencement rule
+  actors:
+  - Readers determining provision dates
+  trigger: Minnesota session law version checks
+  exemptions:
+  - Special local approval and appropriation rules differ.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 095489b996b05ad80a80d62a59255a73b0923f565f974c46a5d9861940cc6b1a

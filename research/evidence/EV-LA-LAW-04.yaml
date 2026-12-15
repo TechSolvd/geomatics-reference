@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-LAW-04
+author: codex-delta
+source: SRC-LA-LAW
+section: R.S. 37:701(A) and 702(3), (6)
+page: 20, 22
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Supervised and federal service
+finding: Subprofessional workers and construction or process superintendents and foremen can work without
+  personal licensure subject to discipline-specific professional supervision. Separate protections address
+  employees under responsible charge and federal officers or employees practicing for the federal government.
+classification: legal
+applicability: Louisiana · Only in the identified roles and scope
+exceptions: []
+locator: R.S. 37:701(A) and 702(3), (6)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Louisiana
+  activity: Supervised and federal service
+  actors:
+  - Covered workers, supervisors and federal personnel
+  trigger: Only in the identified roles and scope
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

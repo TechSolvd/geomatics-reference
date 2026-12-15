@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-LA-RULE-03
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.909.A.1–2
+page: '16'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Initial and comity paths
+finding: One route specifies intern status or eligibility and at least four years of combined office and
+  field experience including two or more progressive years under surveyor supervision. The other addresses
+  licenses from qualifying US jurisdictions with comparable requirements and reciprocity. Both include
+  Louisiana law testing.
+classification: fact
+applicability: Louisiana · General application routes in A
+exceptions: []
+locator: LAC 46:LXI.909.A.1–2
+limitations:
+- Section amendment date per SRC-LA-DATE, April 20, 2025 list. May repromulgation effects unexamined.
+- Check all examinations, character, references, application conditions and alternative military routes.
+  April 2025 amendment repromulgated in May.
+provision:
+  jurisdiction: Louisiana
+  activity: Initial and comity paths
+  actors:
+  - Surveyor applicants
+  trigger: General application routes in A
+  exemptions: []
+  effective: 2025-04-20
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: ea5b9652c23f09747186964d1b4859c333ad626e440dbb3fac3b6fe536eea14f

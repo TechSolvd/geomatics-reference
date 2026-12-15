@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MT-101-03
+author: codex-high
+source: SRC-MT-101
+section: MCA 37-67-101(11)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: The section limits responsible charge to professional engineers and professional land surveyors
+  and calls for direct control and personal supervision.
+classification: legal
+applicability: Montana · Responsible charge of engineering or surveying
+exceptions: []
+locator: MCA 37-67-101(11)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Montana
+  activity: Responsible charge
+  actors:
+  - Engineering and surveying professionals
+  trigger: Responsible charge of engineering or surveying
+  exemptions: []
+  effective: 2015-02-12
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 863e44b94f46fe6b8a610f385980b4e059647573beaea5cf61d235ffeb5e93d7

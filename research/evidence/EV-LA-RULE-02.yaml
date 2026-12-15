@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-LA-RULE-02
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.105, Subprofessional Work (b) and Topographical Survey
+page: 3–4
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Survey support and laser scanning
+finding: Field data collection and boundary and site staking appear as support activities for R.S. 37:701(A).
+  The topographical definition includes depiction of measured features and expressly contemplates LiDAR
+  and scanning.
+classification: fact
+applicability: Louisiana · Definitions for field support and topography
+exceptions: []
+locator: LAC 46:LXI.105, Subprofessional Work (b) and Topographical Survey
+limitations:
+- Apply the separate responsible charge provisions. The sensor alone does not establish the classification
+  of a deliverable.
+provision:
+  jurisdiction: Louisiana
+  activity: Survey support and laser scanning
+  actors:
+  - Professional land surveyors
+  trigger: Definitions for field support and topography
+  exemptions: []
+  effective: 2026-10-20
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 1b32b1e260ab68b568a6c0215b3cd14597e14421590489698b928eb46b9e30ba

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-LAW-03
+author: codex-delta
+source: SRC-LA-LAW
+section: R.S. 37:681 and 689(A)–(B)
+page: 1, 7
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and firm applications
+finding: Licensure generally applies to offering or practicing either profession. Specified domestic corporations
+  and LLCs have 30 days from the applicable state certificate to file for licensure, and covered foreign
+  counterparts from qualification.
+classification: legal
+applicability: Louisiana · Louisiana practice or offers within the chapter
+exceptions:
+- Check §§ 701–702. No permission inferred to practice while an application is pending.
+locator: R.S. 37:681 and 689(A)–(B)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Louisiana
+  activity: Licensure and firm applications
+  actors:
+  - Individuals and firms
+  trigger: Louisiana practice or offers within the chapter
+  exemptions:
+  - Check §§ 701–702. No permission inferred to practice while an application is pending.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

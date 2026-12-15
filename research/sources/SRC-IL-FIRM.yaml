@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-IL-FIRM
+author: codex-lakes
+status: verified
+title: Professional design firm
+publisher: Illinois Department of Financial and Professional Regulation
+source_type: agency
+jurisdiction: Illinois
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://idfpr.illinois.gov/profs/professional-design-firm.html
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: 764839cc356c233e9b1f183947eec5e065951e203504e0669afb3de6b941bfee
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+  Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: c9d9244be00226d53af9322cd8888d4ae70d410e4caec947e74299082986208e

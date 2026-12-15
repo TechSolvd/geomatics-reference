@@ -1,11 +1,24 @@
 ---
 title: State reference index
-description: Northeast research, limits and links to selected state provisions.
+description: Regional research, limits and links to selected state provisions.
 kind: educational-draft
 citations: []
 ---
 
-These pages cover selected provisions and editions examined in December 2026. Start with a question, then open the research record to check the actors, exceptions, dates and limitations. The [decision archive](/research/) also lists candidates held back from the pages. Silence on an activity leaves its status open.
+These pages cover selected provisions and editions examined in December 2026. Start with a question, then open the research record to check the actors, exceptions, dates and limitations. The [decision archive](/research/) also lists candidates held back from the pages. Silence on an activity leaves its status open. See also the [Plains and Mountain state references](/practice/plains-and-mountain/).
+
+## Midwest
+
+- [Illinois](/practice/midwest/il/) — Data operations in agency guidance
+- [Indiana](/practice/midwest/in/) — References for surveyor applications
+- [Iowa](/practice/midwest/ia/) — Geographic data tied to surveying
+- [Michigan](/practice/midwest/mi/) — Reading subdivision closure
+- [Minnesota](/practice/midwest/mn/) — Plat geometry
+- [Missouri](/practice/midwest/mo/) — Electronic data and property rights
+- [Ohio](/practice/midwest/oh/) — Boundary dimensions and engineering firm management
+- [Wisconsin](/practice/midwest/wi/) — Property survey maps and agency GIS work
+
+[Regional comparisons](/practice/midwest/comparisons/) · [Draft project checks](/practice/midwest/checks/)
 
 ## Northeast
 
@@ -19,6 +32,19 @@ These pages cover selected provisions and editions examined in December 2026. St
 - [Rhode Island](/practice/northeast/ri/) — Source attribution, layout and field records
 - [Vermont](/practice/northeast/vt/) — Rights data, supervision and parcel records
 
+## South Central
+
+- [Alabama](/practice/south-central/al/) — Where engineering surveys stop
+- [Arkansas](/practice/south-central/ar/) — Reading a corner tolerance
+- [Kentucky](/practice/south-central/ky/) — Delegation and digital signatures
+- [Louisiana](/practice/south-central/la/) — What does the layout establish?
+- [Mississippi](/practice/south-central/ms/) — Supervision and geographic data
+- [Oklahoma](/practice/south-central/ok/) — Disagreement between surveys
+- [Tennessee](/practice/south-central/tn/) — How deed descriptions changed
+- [Texas](/practice/south-central/tx/) — Who certifies the plat?
+
+[Regional comparisons](/practice/south-central/comparisons/) · [Draft project checks](/practice/south-central/checks/)
+
 ## Earlier pilot studies
 
-South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). Their expanded reviews belong to later batches. Interstate synthesis awaits all six regional reviews.
+South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). Interstate synthesis awaits all six regional reviews.

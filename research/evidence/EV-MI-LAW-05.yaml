@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MI-LAW-05
+author: codex-north
+source: SRC-MI-LAW
+section: MCL 339.2004(3)
+page: '4'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor qualifications
+finding: The applicant documents eight or more acceptable years including at most five education years,
+  a surveying degree or related degree with acceptable courses, examinations and good moral character.
+classification: legal
+applicability: Michigan · Professional surveyor licensure
+exceptions:
+- The department and board may accept equivalent qualification evidence in place of fundamentals and professional
+  practice exams. Check implementing rules.
+locator: MCL 339.2004(3)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Michigan
+  activity: Surveyor qualifications
+  actors:
+  - Surveyor applicants
+  trigger: Professional surveyor licensure
+  exemptions:
+  - The department and board may accept equivalent qualification evidence in place of fundamentals and
+    professional practice exams. Check implementing rules.
+  effective: 2017-04-04
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: e1d493698ac075333ee96e8771b0a60ad7407c6c2c65ba2d282f42fd43ded909

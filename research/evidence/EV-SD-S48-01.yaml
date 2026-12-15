@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S48-01
+author: codex-prairie
+source: SRC-SD-S48
+section: SDCL 36-18A-48
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Business entity charge
+finding: The business applies to the board for authorization and cannot designate an occasional, part-time
+  or consulting licensee in responsible charge of entity activities. Employment does not remove personal
+  accountability.
+classification: legal
+applicability: South Dakota · Practicing engineering or surveying
+exceptions:
+- Check exempt business status under SDCL 36-18A-50.
+locator: SDCL 36-18A-48
+limitations:
+- Provision date unresolved.
+- Distinguish entity and office roles under sections 47 and 48.
+provision:
+  jurisdiction: South Dakota
+  activity: Business entity charge
+  actors:
+  - Business entities
+  trigger: Practicing engineering or surveying
+  exemptions:
+  - Check exempt business status under SDCL 36-18A-50.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

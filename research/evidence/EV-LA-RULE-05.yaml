@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-RULE-05
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.2905.A–B
+page: '38'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary survey classes
+finding: Class assignment considers present use and disclosed development. Class A requires maximum accuracy
+  and includes urban business districts and highly developed commercial properties. Class B calls for
+  high accuracy and includes commercial and higher priced residential properties outside those areas.
+  Class C includes other residential and suburban areas. D covers the remainder.
+classification: legal
+applicability: Louisiana · Boundary surveys under chapter 29
+exceptions: []
+locator: LAC 46:LXI.2905.A–B
+limitations:
+- Use the full class definitions. Geographic labels alone may mislead.
+provision:
+  jurisdiction: Louisiana
+  activity: Boundary survey classes
+  actors:
+  - Professional land surveyors
+  trigger: Boundary surveys under chapter 29
+  exemptions: []
+  effective: 2024-08-20
+  expires: null
+  binding: conditional
+notes: At 3627fcb Claude flagged a missing Class A example. Expanded to distinguish highly developed commercial
+  property from Class B. Pending independent check of the revised summary.

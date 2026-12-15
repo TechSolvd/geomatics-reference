@@ -1,0 +1,46 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AR-MIN-01
+author: codex-delta
+source: SRC-AR-MIN
+section: §§ 1.2–1.3, 2.1 Table 1, Class A
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Relative positional tolerance
+finding: The table gives a horizontal tolerance of ±0.25 feet for Class A.
+classification: legal
+applicability: Arkansas · Class A (Urban) property, relative positions of corners within the same survey
+exceptions: []
+locator: §§ 1.2–1.3, 2.1 Table 1, Class A
+limitations:
+- 2020 edition only. Check current codification, more stringent requirements and any necessary deviations
+  explained on the plat.
+provision:
+  jurisdiction: Arkansas
+  activity: Relative positional tolerance
+  actors:
+  - Licensed surveyors
+  trigger: Class A (Urban) property, relative positions of corners within the same survey
+  exemptions: []
+  effective: 2020-08-07
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.25'
+  original: ±(0.25)
+  unit: ft
+  measurement_type: Horizontal positional tolerance
+  relation: ±
+  conditions: Class A (Urban) property, relative positions of corners within the same survey. Distance
+    without direction between measured marker and computed position. No confidence or adjustment method
+    inferred.
+  survey_class: A
+  statistic: Maximum allowable positional tolerance
+  dimensionality: 2D
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: cc001dbd63419c2e519371d797adcb1bd2a7e0a3c1d8986e83c033b09e6b6ca7

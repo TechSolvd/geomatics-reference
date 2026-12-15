@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TN-CH-01
+author: codex-gulf
+source: SRC-TN-CH
+section: HB 1970, PC 996
+page: '17'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Later deed description change
+finding: The May 2026 enactment abstract describes two preparer options for a deed conveying property
+  not previously described in a recorded instrument. It identifies a registered land surveyor or a licensed
+  attorney using a survey prepared by a registered land surveyor.
+classification: fact
+applicability: Tennessee · Description in deed of conveyance
+exceptions: []
+locator: HB 1970, PC 996
+limitations:
+- The summary does not settle whether the government exception in the 2025 summary continues. Confirm
+  actual amended text.
+provision:
+  jurisdiction: Tennessee
+  activity: Later deed description change
+  actors:
+  - Surveyors and attorneys
+  trigger: Description in deed of conveyance
+  exemptions: []
+  effective: 2026-05-19
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 862539e3be8dfead771bcb12aae6b5d1aea7734474b91e97fe77ae07668b0171

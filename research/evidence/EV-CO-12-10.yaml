@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CO-12-10
+author: codex-rockies
+source: SRC-CO-12
+section: § 12-120-313(2)(a), (2)(b)(I), (3)
+page: 470–471
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveying graduate route
+finding: One route combines a board-approved surveying program of at least four years, two years of progressive
+  experience under a professional surveyor or qualifying federal employee, Colorado surveyor-intern enrollment
+  and the adopted and Colorado law exams.
+classification: legal
+applicability: Colorado · Education, experience and examination
+exceptions:
+- Other routes apply. The board may substitute approved academic years for experience up to three years
+  subject to the provision.
+locator: § 12-120-313(2)(a), (2)(b)(I), (3)
+limitations:
+- Version of (2)(a) under HB 24-1329. Check the substitution rule with the board before claiming credit.
+provision:
+  jurisdiction: Colorado
+  activity: Surveying graduate route
+  actors:
+  - Survey applicants
+  trigger: Education, experience and examination
+  exemptions:
+  - Other routes apply. The board may substitute approved academic years for experience up to three years
+    subject to the provision.
+  effective: 2024-08-07
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: ba7e172c037156fd44738ba6f46ccc8a470e8ec334c9b3b5ccc2b797465b4f19
