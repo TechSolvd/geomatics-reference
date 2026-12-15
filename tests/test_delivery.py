@@ -10,7 +10,7 @@ from unittest.mock import call, patch
 from scripts import delivery, public_guard
 
 TASK = "stage-test"
-BRANCH = "research/test-subject"
+BRANCH = "feat/test-subject"
 SHA = "a" * 64
 BASE = "b" * 64
 REVIEW = {
@@ -56,6 +56,48 @@ def checks(*runs):
 
 
 class Delivery(unittest.TestCase):
+    def setUp(self):
+        self.start = patch("scripts.delivery.removals", return_value=[])
+        self.removed = self.start.start()
+        self.addCleanup(self.start.stop)
+
+    def test_removal_and_lock_scope(self):
+        from scripts.review import removals
+
+        with tempfile.TemporaryDirectory() as tmp, chdir(tmp):
+            git = delivery.ref
+            git("init", "--quiet", "-b", "main")
+            git("config", "user.name", "Fixture")
+            git("config", "user.email", "test@example.invalid")
+            git("config", "commit.gpgsign", "false")
+            paths = ["tests/a.py", ".github/workflows/verify.yml", "old.txt"]
+            for name in paths:
+                path = Path(name)
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text("fixture")
+            git("add", ".")
+            git("commit", "-qm", "test: base")
+            base = git("rev-parse", "HEAD")
+            git("mv", "old.txt", "new.txt")
+            git("rm", *paths[:2])
+            for name in ["uv.lock", "pnpm-lock.yaml", ".gitkeep"]:
+                Path(name).write_text("changed")
+            git("add", ".")
+            git("commit", "-qm", "test: change scope")
+            head = git("rev-parse", "HEAD")
+            self.assertEqual(set(removals(base, head)), set(paths))
+            self.assertEqual(
+                delivery.check_history(base, head),
+                set(paths + ["new.txt", "uv.lock", "pnpm-lock.yaml", ".gitkeep"]),
+            )
+            path = Path("research/evidence/EV-A.yaml")
+            path.parent.mkdir(parents=True)
+            path.write_text("fixture")
+            git("add", ".")
+            git("commit", "-qm", "test: canonical")
+            with self.assertRaisesRegex(ValueError, "preserve"):
+                removals(git("rev-parse", "HEAD"), head)
+
     def test_readiness(self):
         def check(review=REVIEW, branch=BRANCH, body=NOTE, passed=True, clear=True):
             delivery.ready(TASK, branch, SHA, review, body, passed, clear)

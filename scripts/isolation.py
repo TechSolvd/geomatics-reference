@@ -96,7 +96,11 @@ def validate(config):
     ):
         raise ValueError("Unsafe development configuration")
     verify = config["services"]["verify"]
-    if verify.get("network_mode") != "none" or verify.get("profiles") != ["checks"]:
+    if (
+        verify.get("network_mode") != "none"
+        or verify.get("profiles") != ["checks"]
+        or verify.get("command") != ["bash", "/input/scripts/verify.sh"]
+    ):
         raise ValueError("Unsafe verification configuration")
 
 

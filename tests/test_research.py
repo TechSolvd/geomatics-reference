@@ -314,6 +314,30 @@ class Publication(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unreviewed"):
             self.check()
 
+    def test_unreviewed_claim_labels(self):
+        path = self.docs / "draft.md"
+        for kind in ("proposal", "educational-draft", "example"):
+            header = f"---\ntitle: Draft\ndescription: Draft\nkind: {kind}\ncitations: []\n---\n"
+            for label in (*LABELS.values(), "approved guidance"):
+                with self.subTest(kind=kind, label=label):
+                    path.write_text(header + f"**{label}** A claim.")
+                    with self.assertRaisesRegex(ValueError, "unreviewed"):
+                        self.check()
+        for text in (
+            "HISTORICAL\n practice",
+            "**Industry** standard provision",
+            "Alternative&#32;method",
+        ):
+            path.write_text(header + text)
+            with self.assertRaisesRegex(ValueError, "unreviewed"):
+                self.check()
+        for field in ("title", "description"):
+            path.write_text(
+                header.replace(f"{field}: Draft", f"{field}: Professional practice")
+            )
+            with self.assertRaisesRegex(ValueError, "unreviewed"):
+                self.check()
+
     def test_pilot_publication(self):
         # Exercise publication with fictional inputs only.
         shutil.copytree(
@@ -399,7 +423,9 @@ class Publication(unittest.TestCase):
             "origin",
             "https://github.com/TechSolvd/geomatics-reference.git",
         )
-        (self.root/".gitignore").write_text(Path(".gitignore").read_text()+"\n.venv\n")
+        (self.root / ".gitignore").write_text(
+            Path(".gitignore").read_text() + "\n.venv\n"
+        )
         git("add", ".")
         git(
             "-c",
@@ -444,16 +470,16 @@ class Publication(unittest.TestCase):
         index = (self.root / "dist/research/index.html").read_text()
         for keyword in ("Simulated TX", "Training", "SUB-INTERVAL"):
             self.assertIn(keyword, index)
-        for route in ("src/pages/guidance.md","public/bypass.html"):
-            unsafe=self.root/route
+        for route in ("src/pages/guidance.md", "public/bypass.html"):
+            unsafe = self.root / route
             unsafe.parent.mkdir(exist_ok=True)
             unsafe.write_text("Undeclared content")
             self.assertIn("unreviewed route", build(False, False))
             unsafe.unlink()
-        renderer=self.root/"src/components/ManualContent.astro"
-        original=renderer.read_text()
-        renderer.write_text(original+"\n")
-        self.assertIn("differ from pinned",build(True,False))
+        renderer = self.root / "src/components/ManualContent.astro"
+        original = renderer.read_text()
+        renderer.write_text(original + "\n")
+        self.assertIn("differ from pinned", build(True, False))
         renderer.write_text(original)
         file = self.data / "sources/SRC-SC.yaml"
         file.write_text(file.read_text() + "\n")

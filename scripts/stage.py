@@ -38,6 +38,10 @@ class Package(Model):
     subject_id: SubjectID
     authority: Text
     records: list[SourceID | EvidenceID] = Field(min_length=1)
+    expected: dict[
+        SourceID | EvidenceID,
+        Literal["verified", "pending", "disputed", "rejected", "superseded"],
+    ] = Field(default_factory=dict)
     depends_on: list[PackageID] = Field(default_factory=list)
     status: Literal["queued", "running", "blocked", "integrated"] = "queued"
     limitations: list[Text] = Field(default_factory=list)
@@ -68,14 +72,22 @@ class Package(Model):
 
     @model_validator(mode="after")
     def check_state(self) -> Self:
+        if self.expected.keys() - set(self.records):
+            raise ValueError("expected dispositions must refer to assigned records")
+        if (
+            set(self.expected.values()) - {"verified", "pending"}
+            and not self.limitations
+        ):
+            raise ValueError("negative outcomes require package limitations")
         if bool(self.blocker) != (self.status == "blocked") or (
             self.escalation and not self.blocker
         ):
             raise ValueError("record a reason for blocked packages only")
         return self
 
-    def check_records(self, data, *, status):
+    def check_records(self, data, *, handoff=False):
         for key in self.records:
+            status = "pending" if handoff else self.expected.get(key, "verified")
             record = data.get(key)
             if not record or record.status != status or record.author != self.owner:
                 raise ValueError(f"{self.id}: expected {status} {key} by {self.owner}")
@@ -90,7 +102,7 @@ class Package(Model):
                     or record.discipline != self.discipline
                 ):
                     raise ValueError(f"{key}: outside assigned subject or discipline")
-                if status == "verified":
+                if not handoff or record.source in data:
                     source = data[record.source]
                     if (
                         source.jurisdiction != self.jurisdiction
@@ -112,7 +124,7 @@ class Package(Model):
                 actual.add("research/" + path.relative_to(folder).as_posix())
         if actual != set(self.files):
             raise ValueError("return must contain exactly the assigned files")
-        self.check_records(records(folder), status="pending")
+        self.check_records(records(folder), handoff=True)
 
 
 class Stage(Model):
@@ -189,17 +201,28 @@ class Stage(Model):
             "files": {p.id: p.files for p in self.packages},
         }
 
-    def check_integration(self, root=Path("research"), docs=Path("src/content/docs")):
+    def check_integration(
+        self, root=Path("research"), docs=Path("src/content/docs"), *, changed=()
+    ):
         """Check research coverage only. Claude review and PR gates are separate."""
         if any(p.status != "integrated" for p in self.packages):
             raise ValueError("unfinished work packages")
+        owned = {path for package in self.packages for path in package.files}
+        for path in changed:
+            name = Path(path).as_posix()
+            if (
+                name.startswith(("research/sources/", "research/evidence/"))
+                and name.endswith(".yaml")
+                and name not in owned
+            ):
+                raise ValueError(f"{name}: unassigned research change")
         data = validate(root, docs)
         reports(root, data)
         subjects = {}
         for package in self.packages:
-            package.check_records(data, status="verified")
+            package.check_records(data)
             for key in package.records:
-                if isinstance(data[key], Evidence):
+                if isinstance(data[key], Evidence) and data[key].status == "verified":
                     subjects.setdefault(package.subject_id, set()).add(key)
         for key in self.comparisons:
             item = data.get(key)

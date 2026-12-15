@@ -11,7 +11,7 @@ from pathlib import Path
 from scripts.public_guard import check_history as scan_history
 from scripts.public_guard import inspect_file
 from scripts.publication import REPOSITORY
-from scripts.review import Result, latest
+from scripts.review import Result, latest, removals
 
 REPO = f"repos/{REPOSITORY}"
 BRANCH = re.compile(
@@ -117,20 +117,13 @@ def check_history(base, revision):
             "-z",
             base,
             revision,
-            "--diff-filter=ACMRT",
             "--",
         )
         .decode()
         .split("\0")
     )
     scan_history(base, revision)
-    return {
-        path
-        for path in changed
-        if path
-        and path not in ("pnpm-lock.yaml", "uv.lock")
-        and not path.endswith("/.gitkeep")
-    }
+    return set(changed) - {""}
 
 
 def check_pr(pr, number, branch, sha, user_id):
@@ -180,7 +173,9 @@ def monitor(number, branch, revision, user_id, attempts=180):
     )
 
 
-def deliver(task, branch, review, body, *, checks_passed, disclosure_cleared, pr=None):
+def deliver(
+    task, branch, review, body, *, checks_passed, disclosure_cleared, pr=None, plan=None
+):
     revision = ref("rev-parse", "--verify", "HEAD^{commit}")
     ready(task, branch, revision, review, body, checks_passed, disclosure_cleared)
     require(
@@ -196,6 +191,18 @@ def deliver(task, branch, review, body, *, checks_passed, disclosure_cleared, pr
         )
     base = ref("rev-parse", "--verify", "refs/remotes/origin/main")
     changed = check_history(base, revision)
+    if sorted(removals(base, revision)) != sorted(
+        review.get("removed", {}).get(base, [])
+    ):
+        raise ValueError(
+            "include main deletions in independent review with --base origin/main"
+        )
+    if review["role"] == "research" or branch.startswith("research/"):
+        require(
+            plan is not None and plan.id == task and review["role"] == "research",
+            "matching research review and plan required",
+        )
+        plan.check_integration(changed=changed)
     records_changed = {
         path
         for path in changed
@@ -281,14 +288,13 @@ def main():
         plan = load_plan(args.plan)
         require(plan.id == args.task, "assignment mismatch")
     os.chdir(args.workspace)
-    if plan:
-        plan.check_integration()
     deliver(
         args.task,
         args.branch,
         review,
         body,
         pr=args.pr,
+        plan=plan,
         checks_passed=args.checks_passed,
         disclosure_cleared=args.disclosure_cleared,
     )

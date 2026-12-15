@@ -26,10 +26,4 @@ services:
     network_mode: none
     volumes:
       - ..:/input:ro
-    command: >-
-      bash -euo pipefail -c '
-        for file in package.json uv.lock pyproject.toml mise.toml pnpm-lock.yaml pnpm-workspace.yaml; do
-          cmp "$$file" "/input/$$file" || exit 1;
-        done;
-        tar -C /input --exclude=.git --exclude=node_modules --exclude=.venv --exclude=.generated --exclude=.astro --exclude=dist --exclude=.worktrees --exclude=.local-sources --exclude=.env --exclude=".env.*" -cf - . | tar -xf -;
-        just check'
+    command: ["bash", "/input/scripts/verify.sh"]

@@ -90,6 +90,7 @@ class Independent(unittest.TestCase):
 
     def test_history_and_remediation(self):
         args = Namespace(
+            base=None,
             task="R1",
             revision=OID,
             paths=["A"],
@@ -116,6 +117,7 @@ class Independent(unittest.TestCase):
             ),
             patch("scripts.review.launch") as provider,
             patch("scripts.review.subprocess.run"),
+            patch("scripts.review.removals", return_value=["removed.txt"]),
         ):
             folder = Path(tmp)
             provider.side_effect = [
@@ -143,10 +145,42 @@ class Independent(unittest.TestCase):
             self.assertEqual(run(args, folder), 0)
             outcome = json.loads((folder / "attempt-0003.json").read_text())
             self.assertEqual(outcome["cycle"], 1)
+            self.assertEqual(outcome["removed"], {OID: ["removed.txt"]})
             self.assertEqual(outcome["revision"], args.revision)
             self.assertNotIn("input", outcome)
             self.assertIn(b"test regression", provider.call_args.args[2])
             self.assertEqual(provider.call_args.args[1], "claude")
+
+    def test_yaml_failure_receipt(self):
+        args = Namespace(
+            task="R1",
+            revision=OID,
+            role="research",
+            paths=["research"],
+            limit=3,
+            criteria="Audit",
+            decisions=None,
+            image="trusted",
+            source=["SRC-A"],
+            base=None,
+        )
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch("scripts.review.git", side_effect=[BASE, ""]),
+            patch(
+                "scripts.review.snapshot",
+                return_value={
+                    "revision": OID,
+                    "files": {"research/sources/SRC-A.yaml": "id: ["},
+                },
+            ),
+            patch("scripts.review.launch") as provider,
+        ):
+            self.assertEqual(run(args, Path(tmp)), 3)
+            result = json.loads((Path(tmp) / "attempt-0001.json").read_text())
+            self.assertEqual(result["status"], "failed")
+            self.assertIn("Error", result["error"])
+            provider.assert_not_called()
 
     def test_bound(self):
         history = [

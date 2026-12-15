@@ -572,6 +572,26 @@ def claims(name, body, page, data):
         raise ValueError(f"{name}: citation IDs disagree with claims")
 
 
+def uses_reviewed_label(page, body):
+    from markdown_it import MarkdownIt
+
+    # Check visible text too, including labels split by inline formatting.
+    visible = [
+        "".join(
+            " " if child.type in ("softbreak", "hardbreak") else child.content
+            for child in token.children
+        )
+        for token in MarkdownIt().parse(body)
+        if token.children
+    ]
+    text = " ".join(
+        " ".join([page.title, page.description, body, *visible]).casefold().split()
+    )
+    return any(
+        label.casefold() in text for label in (*LABELS.values(), "approved guidance")
+    )
+
+
 def validate(root=Path("research"), docs=Path("src/content/docs")):
     data = records(root)
     check_graph(data)
@@ -586,11 +606,7 @@ def validate(root=Path("research"), docs=Path("src/content/docs")):
             raise ValueError(f"{name}: unsupported content extension or hidden page")
         page, body = read_page(path)
         if page.kind in ("proposal", "educational-draft", "example") and (
-            path.suffix != ".md"
-            or re.search(
-                r"(?i)reviewed recommendation|verified fact|regulatory requirement|approved guidance",
-                body + " " + page.title,
-            )
+            path.suffix != ".md" or uses_reviewed_label(page, body)
         ):
             raise ValueError(f"{name}: unreviewed content must remain clearly labelled")
         pages[name] = page

@@ -11,6 +11,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Annotated, Literal
 
+import yaml
 from pydantic import Field, TypeAdapter
 
 from scripts.agent import git, launch, snapshot
@@ -152,6 +153,30 @@ def next_cycle(history, revision, limit, decisions):
     return previous["cycle"] + 1, previous
 
 
+def removals(base, revision):
+    """List removed paths without sending old file contents to a provider."""
+    output = subprocess.check_output(
+        [
+            "git",
+            "--no-replace-objects",
+            "diff",
+            "--no-ext-diff",
+            "--no-textconv",
+            "--no-renames",
+            "--name-only",
+            "-z",
+            "--diff-filter=D",
+            base,
+            revision,
+            "--",
+        ]
+    )
+    names = output.decode().split("\0")[:-1]
+    if any(name.startswith("research/") and name.endswith(".yaml") for name in names):
+        raise ValueError("preserve canonical records and record a disposition")
+    return names
+
+
 def run(args, folder):
     task = TypeAdapter(Identifier).validate_python(args.task)
     launcher = git("rev-parse", "--verify", "HEAD^{commit}")
@@ -171,6 +196,14 @@ def run(args, folder):
         args.decisions.read_bytes() if args.decisions else b"[]"
     )
     cycle, prior = next_cycle(history, revision, args.limit, decisions)
+    removed = {}
+    if args.base:
+        base = git("rev-parse", "--verify", "--end-of-options", args.base + "^{commit}")
+        removed[base] = removals(base, revision)
+    if prior:
+        for base in [*prior.get("removed", {}), prior["revision"]]:
+            removed[base] = removals(base, revision)
+    scope = set(target["files"]).union(*removed.values())
     if prior:
         subprocess.run(
             [
@@ -183,7 +216,7 @@ def run(args, folder):
             ],
             check=True,
         )
-        if not set(prior["scope"]) <= set(target["files"]):
+        if not set(prior["scope"]) <= scope:
             raise ValueError("review scope narrowed")
     attempt = folder / f"attempt-{len(history) + 1:04}.json"
     log = {
@@ -193,7 +226,8 @@ def run(args, folder):
         "launcher": launcher,
         "limit": args.limit,
         "cycle": cycle,
-        "scope": sorted(target["files"]),
+        "scope": sorted(scope),
+        "removed": removed,
         "status": "failed",
         "disposition": "blocked",
         "started": datetime.now(UTC).isoformat(),
@@ -211,6 +245,7 @@ def run(args, folder):
         bundle = {
             "task": task,
             **target,
+            "removed_since_revision": removed,
             "originals": packets,
             "scope_description": args.criteria,
             "previous": prior and prior["findings"],
@@ -222,13 +257,14 @@ def run(args, folder):
             + "\n"
             + json.dumps(bundle, ensure_ascii=False)
         ).encode()
-        if len(payload) > 450000:
+        if len(payload) > 520000:
             raise ValueError("split review into bounded assignments")
         log["input_digest"] = hashlib.sha256(payload).hexdigest()
         log["source_digests"] = {k: v["metadata"]["sha256"] for k, v in packets.items()}
         raw = launch(args.image, "claude", payload, structured=True)
         log.update(parse(raw, task, revision, packets), status="completed")
     except (
+        yaml.YAMLError,
         ValueError,
         KeyError,
         TypeError,
@@ -275,6 +311,9 @@ def main():
     parser.add_argument("role", choices=["implementation", "research", "smoke"])
     parser.add_argument("criteria")
     parser.add_argument("paths", nargs="+")
+    parser.add_argument(
+        "--base", help="Compare removals against the fetched main revision"
+    )
     parser.add_argument("--source", action="append", default=[])
     parser.add_argument("--limit", type=int, choices=range(11), default=3)
     parser.add_argument("--decisions", type=Path)

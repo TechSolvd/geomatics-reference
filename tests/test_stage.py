@@ -9,7 +9,7 @@ from pathlib import Path
 import yaml
 
 from scripts.publication import reports
-from scripts.research import read_yaml, records
+from scripts.research import read_yaml, records, review_digest
 from scripts.stage import Stage, load_plan
 
 FIX = Path("tests/fixtures")
@@ -154,6 +154,11 @@ class Assignments(unittest.TestCase):
                 stage.check_integration(root, docs)
             reports(root, records(root), True)
             self.assertIn("EV-DEMO", stage.check_integration(root, docs))
+            stage.check_integration(root, docs, changed=stage.packages[0].files)
+            with self.assertRaisesRegex(ValueError, "unassigned"):
+                stage.check_integration(
+                    root, docs, changed=["research/evidence/EV-OTHER.yaml"]
+                )
             for patch in [
                 {"subject_id": "SUB-OTHER"},
                 {"authority": "other"},
@@ -164,3 +169,52 @@ class Assignments(unittest.TestCase):
                     plan(package | patch).check_integration(root, docs)
             with self.assertRaisesRegex(ValueError, "missing reviewed comparison"):
                 plan(package, comparisons=["CMP-MISSING"]).check_integration(root, docs)
+
+    def test_planned_dispositions(self):
+        package = PACKAGE | {"status": "integrated"}
+        with self.assertRaisesRegex(ValueError, "assigned records"):
+            plan(package | {"expected": {"EV-OTHER": "pending"}})
+        with self.assertRaisesRegex(ValueError, "limitations"):
+            plan(package | {"expected": {"EV-DEMO": "rejected"}})
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "research"
+            docs = Path(tmp) / "pages"
+            docs.mkdir()
+            for kind in ("sources", "evidence"):
+                shutil.copytree(FIX / "valid" / kind, root / kind)
+            path = root / "evidence/EV-DEMO.yaml"
+            original = read_yaml(path.read_text(encoding="utf-8"))
+            for status in ("pending", "rejected", "disputed", "superseded"):
+                entry = original | {"status": status}
+                expected = package | {"expected": {"EV-DEMO": status}}
+                if status == "pending":
+                    for key in (
+                        "reviewer",
+                        "reviewer_kind",
+                        "reviewed_on",
+                        "review_digest",
+                        "notes",
+                    ):
+                        del entry[key]
+                else:
+                    expected["limitations"] = [
+                        "This exercise has no confirmed interval."
+                    ]
+                    path.write_text(yaml.safe_dump(entry), encoding="utf-8")
+                    data = records(root)
+                    entry["review_digest"] = review_digest(data["EV-DEMO"], data)
+                path.write_text(yaml.safe_dump(entry), encoding="utf-8")
+                reports(root, records(root), True)
+                plan(expected).check_integration(root, docs)
+                with self.assertRaisesRegex(ValueError, "expected verified"):
+                    plan(package).check_integration(root, docs)
+                with self.assertRaisesRegex(ValueError, "outside assigned authority"):
+                    plan(
+                        expected | {"records": ["EV-DEMO"], "authority": "Other"}
+                    ).check_integration(root, docs)
+            path.unlink()
+            (root / "reports/EV-DEMO.md").unlink()
+            with self.assertRaisesRegex(ValueError, "expected superseded"):
+                plan(expected).check_integration(
+                    root, docs, changed=["research/evidence/EV-DEMO.yaml"]
+                )

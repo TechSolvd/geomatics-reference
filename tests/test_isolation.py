@@ -43,7 +43,7 @@ def resolved():
             | {
                 "profiles": ["checks"],
                 "network_mode": "none",
-                "command": ["bash", "-euo", "pipefail", "-c", "just check"],
+                "command": ["bash", "/input/scripts/verify.sh"],
                 "volumes": [
                     {
                         "type": "bind",
@@ -64,6 +64,23 @@ class Isolation(unittest.TestCase):
         config = resolved()
         config["services"]["development"]["networks"]["default"] = {}
         validate(config)
+
+    def test_verification_command_required(self):
+        for command in (
+            None,
+            [],
+            ["true"],
+            ["bash", "/input/scripts/verify.sh", "extra"],
+        ):
+            with self.subTest(command=command):
+                config = resolved()
+                service = config["services"]["verify"]
+                if command is None:
+                    del service["command"]
+                else:
+                    service["command"] = command
+                with self.assertRaisesRegex(ValueError, "Unsafe verification"):
+                    validate(config)
 
     def test_extra_service_keys(self):
         for role in ("development", "verify"):
