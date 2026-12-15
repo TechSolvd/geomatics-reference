@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7209-04
+source: SRC-NY-7209
+section: Education Law § 7209(9)(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Monumentation
+finding: A surveyor or directed person can replace a substandard boundary marker at the same location
+  with an upgrade documented on the survey map.
+classification: legal
+applicability: New York · Licensed land surveyors and directed persons · Marker upgrade
+exceptions: []
+locator: Education Law § 7209(9)(a)–(b)
+limitations:
+- Check the cross-reference in (b) and property access rights. No general relocation permission.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Monumentation
+  actors:
+  - Licensed land surveyors and directed persons
+  trigger: Marker upgrade
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

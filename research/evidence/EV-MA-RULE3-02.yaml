@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE3-02
+author: codex-north
+source: SRC-MA-RULE3
+section: 250 CMR 3.09(1)–(3)
+page: '10'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Temporary permit
+finding: The permit rule describes 30 consecutive calendar days annually and conditions including good
+  standing, qualifying exams, Massachusetts oral and jurisprudence passes and no prior Massachusetts license.
+classification: legal
+applicability: Massachusetts · Qualifying nonresidents without a local business or residents within the
+  last 12 months
+exceptions:
+- A complete registration application extends validity until Board action.
+locator: 250 CMR 3.09(1)–(3)
+limitations:
+- Provision date unresolved.
+- Resolve consecutive versus aggregate wording with § 81R(b) and verify all eligibility criteria before
+  practice.
+provision:
+  jurisdiction: Massachusetts
+  activity: Temporary permit
+  actors:
+  - Land surveyor applicants
+  trigger: Qualifying nonresidents without a local business or residents within the last 12 months
+  exemptions:
+  - A complete registration application extends validity until Board action.
+  effective: null
+  expires: null
+  binding: unknown

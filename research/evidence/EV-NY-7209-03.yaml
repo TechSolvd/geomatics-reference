@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7209-03
+source: SRC-NY-7209
+section: Education Law § 7209(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm organization
+finding: The text permits listed professions including engineers and land surveyors to combine through
+  specified entities including design professional service corporations.
+classification: legal
+applicability: New York · Listed design professionals · Organizing multidisciplinary entities
+exceptions: []
+locator: Education Law § 7209(4)
+limitations:
+- Check naming requirements, registration and separate entity laws.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Firm organization
+  actors:
+  - Listed design professionals
+  trigger: Organizing multidisciplinary entities
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

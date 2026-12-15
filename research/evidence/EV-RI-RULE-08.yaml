@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-RULE-08
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.9.6(A)(1)(a)–(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: A secondary-source compilation can draw on GIS. The plan discloses sources and quality and carries
+  a prominent certification disclaimer. It is unsuitable for conveyance.
+classification: legal
+applicability: Rhode Island · Compilation plans, including those supplemented by fieldwork.
+exceptions: []
+locator: § 1.9.6(A)(1)(a)–(d)
+limitations:
+- No general GIS exemption inferred. The required disclaimer must be checked in the original.
+provision:
+  jurisdiction: Rhode Island
+  activity: Geospatial and engineering activities
+  actors:
+  - Professional land surveyors
+  trigger: Compilation plans, including those supplemented by fieldwork.
+  exemptions: []
+  effective: 2022-01-04
+  expires: null
+  binding: binding

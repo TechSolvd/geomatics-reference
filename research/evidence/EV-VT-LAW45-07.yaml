@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VT-LAW45-07
+author: codex-north
+source: SRC-VT-LAW45
+section: 26 V.S.A. § 2595(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Subordinate work
+finding: Employees or subordinates of a licensee qualify for the exemption when a licensee supervises
+  and verifies the work.
+classification: legal
+applicability: Vermont · Work for a licensed land surveyor
+exceptions: []
+locator: 26 V.S.A. § 2595(a)
+limitations:
+- Section version per Act 116 §§ 34, 71. Reading copy controls transcription.
+provision:
+  jurisdiction: Vermont
+  activity: Subordinate work
+  actors:
+  - Employees or subordinates
+  trigger: Work for a licensed land surveyor
+  exemptions: []
+  effective: 2012-07-01
+  expires: null
+  binding: conditional

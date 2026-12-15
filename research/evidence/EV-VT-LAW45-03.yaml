@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VT-LAW45-03
+author: codex-north
+source: SRC-VT-LAW45
+section: 26 V.S.A. § 2503(a)(3), (b)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Assessment mapping
+finding: The license restriction on practice and responsible charge leaves room for assessment, current
+  use valuation and similar maps clearly outside authoritative boundary or extent determination.
+classification: legal
+applicability: Vermont · Non-authoritative mapping
+exceptions: []
+locator: 26 V.S.A. § 2503(a)(3), (b)
+limitations:
+- Provision date unresolved.
+- Separate incidental occupation exception. No waiver of protected titles inferred.
+provision:
+  jurisdiction: Vermont
+  activity: Assessment mapping
+  actors:
+  - Assessment map producers
+  trigger: Non-authoritative mapping
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

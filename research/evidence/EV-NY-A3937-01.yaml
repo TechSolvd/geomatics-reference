@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-A3937-01
+source: SRC-NY-A3937
+section: A3937A §§ 1–2, Education Law § 7206-a(2-b), signed chapter 322
+page: '2'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The amendment permits eight years of acceptable practice in lieu of the degree and experience
+  criteria until the April 3, 2029 repeal.
+classification: legal
+applicability: New York · Survey applicants · Experience substitution under chapter 322
+exceptions:
+- Each acceptable full college year in engineering or land surveying can replace one experience year at
+  Department discretion.
+locator: A3937A §§ 1–2, Education Law § 7206-a(2-b), signed chapter 322 · 2
+limitations:
+- Department discretion. Other licensing criteria remain. Check the consolidation before applying.
+provision:
+  jurisdiction: New York
+  activity: Licensure and entry
+  actors:
+  - Survey applicants
+  trigger: Experience substitution under chapter 322
+  exemptions:
+  - Each acceptable full college year in engineering or land surveying can replace one experience year
+    at Department discretion.
+  effective: 2021-04-03
+  expires: 2029-04-03
+  binding: conditional

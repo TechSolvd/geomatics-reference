@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-LAW-01
+author: codex-coast
+source: SRC-RI-LAW
+section: § 5-8.1-2(13)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying practice
+finding: The statutory practice definition links specialized science and legal evidence to measurement
+  for areas and volumes, property monumentation, land and subdivision layout and related survey records.
+classification: legal
+applicability: Rhode Island · Chapter definition subject to context.
+exceptions: []
+locator: § 5-8.1-2(13)
+limitations:
+- See SRC-RI-ACT for section version. No conclusion about standalone sensor operation.
+provision:
+  jurisdiction: Rhode Island
+  activity: Surveying practice
+  actors:
+  - Professional land surveyors
+  trigger: Chapter definition subject to context.
+  exemptions: []
+  effective: 2013-07-15
+  expires: null
+  binding: binding

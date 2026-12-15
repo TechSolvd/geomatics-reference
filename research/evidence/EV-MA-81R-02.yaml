@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-81R-02
+author: codex-north
+source: SRC-MA-81R
+section: c. 112 § 81R(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Subordinate work
+finding: Covered staff work depends on direct responsibility, checking and supervision by a registrant
+  or lawful (b) or (c) practitioner.
+classification: legal
+applicability: Massachusetts · Work for qualifying practitioner or entity
+exceptions:
+- Final designs or decisions excluded.
+locator: c. 112 § 81R(d)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Subordinate work
+  actors:
+  - Employees and subordinates listed in (d)
+  trigger: Work for qualifying practitioner or entity
+  exemptions:
+  - Final designs or decisions excluded.
+  effective: null
+  expires: null
+  binding: unknown

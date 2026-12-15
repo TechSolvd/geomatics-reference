@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-PA-RULE-05
+source: SRC-PA-RULE
+section: 49 Pa. Code § 37.81 opening and (3)–(4) and section source note
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Supervision and responsible charge
+finding: Listed misconduct includes delegating responsible charge despite knowledge or reason to know
+  the recipient lacks qualifications for independent performance.
+classification: legal
+applicability: Pennsylvania · Licensed professionals · Entrusting work to others
+exceptions: []
+locator: 49 Pa. Code § 37.81 opening and (3)–(4) and section source note
+limitations:
+- Assess actual training and experience. Supervision failures are separately listed.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Supervision and responsible charge
+  actors:
+  - Licensed professionals
+  trigger: Entrusting work to others
+  exemptions: []
+  effective: 1996-10-26
+  expires: null
+  binding: conditional

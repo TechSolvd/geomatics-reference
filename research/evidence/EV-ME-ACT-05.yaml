@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ME-ACT-05
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA § 18203(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The federal exception addresses officers and employees of the United States doing surveying in
+  Maine for the federal government.
+classification: legal
+applicability: Maine · Survey service for the federal government.
+exceptions: []
+locator: § 5, 32 MRSA § 18203(2)
+limitations:
+- No extension to private contractors inferred.
+provision:
+  jurisdiction: Maine
+  activity: Exceptions to licensure
+  actors:
+  - Federal officers and employees
+  trigger: Survey service for the federal government.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding

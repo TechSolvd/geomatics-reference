@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NJ-LAW-01
+source: SRC-NJ-LAW
+section: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of professional practice
+finding: Engineering includes specialized analysis and administration of construction for compliance with
+  drawings and specifications where safeguarding life, health or property is involved.
+classification: legal
+applicability: New Jersey · Engineering practitioners · Public or private projects requiring engineering
+  knowledge
+exceptions:
+- Ordinary equipment operation and maintenance are excluded.
+locator: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(b)
+limitations:
+- Building design has separate qualifications.
+provision:
+  jurisdiction: New Jersey
+  activity: Scope of professional practice
+  actors:
+  - Engineering practitioners
+  trigger: Public or private projects requiring engineering knowledge
+  exemptions:
+  - Ordinary equipment operation and maintenance are excluded.
+  effective: 2016-01-11
+  expires: null
+  binding: conditional

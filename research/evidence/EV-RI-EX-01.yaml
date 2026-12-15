@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-EX-01
+author: codex-coast
+source: SRC-RI-EX
+section: § 2, § 5-8.1-13(a)(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: An employee or subordinate of a registrant falls under the exception for work directly supervised
+  or checked by a registrant.
+classification: legal
+applicability: Rhode Island · Work under supervision or check.
+exceptions:
+- Final surveying work and decisions are excluded.
+locator: § 2, § 5-8.1-13(a)(1)
+limitations: []
+provision:
+  jurisdiction: Rhode Island
+  activity: Exceptions to licensure
+  actors:
+  - Employees and subordinates of registered professionals
+  trigger: Work under supervision or check.
+  exemptions:
+  - Final surveying work and decisions are excluded.
+  effective: 2016-07-06
+  expires: null
+  binding: binding

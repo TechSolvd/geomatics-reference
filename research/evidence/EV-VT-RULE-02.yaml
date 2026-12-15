@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VT-RULE-02
+author: codex-north
+source: SRC-VT-RULE
+section: Rule 5.5(d)
+page: '18'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Monument replacement
+finding: Replacement of missing or inadequate monuments calls for documentation recorded in public land
+  records. Set monuments carry the responsible surveyor’s license number.
+classification: legal
+applicability: Vermont · Replacing monuments
+exceptions: []
+locator: Rule 5.5(d)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Vermont
+  activity: Monument replacement
+  actors:
+  - Surveyors
+  trigger: Replacing monuments
+  exemptions: []
+  effective: 2013-01-07
+  expires: null
+  binding: conditional

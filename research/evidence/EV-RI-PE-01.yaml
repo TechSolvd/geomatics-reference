@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-PE-01
+author: codex-coast
+source: SRC-RI-PE
+section: § 5-8-2(h)(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: Engineering practice includes evaluation surveys and specification-compliance construction supervision
+  when engineering preparation and specialized knowledge are needed on projects implicating public welfare
+  or protection of life, health or property.
+classification: legal
+applicability: Rhode Island · Public or private projects within the definition.
+exceptions: []
+locator: § 5-8-2(h)(1)
+limitations:
+- Determine overlap with boundary work separately.
+provision:
+  jurisdiction: Rhode Island
+  activity: Geospatial and engineering activities
+  actors:
+  - Engineering practitioners
+  trigger: Public or private projects within the definition.
+  exemptions: []
+  effective: 2021-07-06
+  expires: null
+  binding: binding

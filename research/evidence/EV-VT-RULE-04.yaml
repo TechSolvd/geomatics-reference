@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VT-RULE-04
+author: codex-north
+source: SRC-VT-RULE
+section: Rule 5.5(a), (b)(2)(A)
+page: 16–17
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Urban traverse precision
+finding: Urban minimum traverse precision is 1:10,000 after balancing angles and calculating closure.
+classification: legal
+applicability: Vermont · Urban property survey under 5.5(a)(1)
+exceptions:
+- Positional tolerance is the alternative selected according to project needs.
+locator: Rule 5.5(a), (b)(2)(A)
+limitations:
+- No statistical confidence specified for this route.
+provision:
+  jurisdiction: Vermont
+  activity: Urban traverse precision
+  actors:
+  - Surveyors
+  trigger: Urban property survey under 5.5(a)(1)
+  exemptions:
+  - Positional tolerance is the alternative selected according to project needs.
+  effective: 2013-01-07
+  expires: null
+  binding: conditional
+measurement:
+  value: '10000'
+  original: 1:10,000
+  measurement_type: Traverse precision
+  unit: ratio denominator
+  relation: '>='
+  conditions: Traverse precision alternative
+  survey_class: Urban
+  procedure: Balance angles and calculate closure

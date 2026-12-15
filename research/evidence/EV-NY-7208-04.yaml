@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7208-04
+source: SRC-NY-7208
+section: Education Law § 7208 opening and (f)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Supervision and responsible charge
+finding: Employing or supervising qualified assistants leaves responsibility with the engineer or surveyor
+  despite delegation.
+classification: legal
+applicability: New York · Engineers and surveyors · Use of interns or qualified assistants
+exceptions: []
+locator: Education Law § 7208 opening and (f)
+limitations:
+- Subject to the opening restriction on misleading representations. Separate conditions govern junior
+  titles.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Supervision and responsible charge
+  actors:
+  - Engineers and surveyors
+  trigger: Use of interns or qualified assistants
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

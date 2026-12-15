@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-LAW-01
+author: codex-north
+source: SRC-NH-LAW
+section: RSA 310-A:54 IV
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Land surveying
+finding: Specialist measurements for areas, volumes, boundary monuments, parcel layout, street grades
+  and related survey records fall within the definition.
+classification: legal
+applicability: New Hampshire · Land surveys under the subdivision
+exceptions:
+- RSA 310-A:74 exceptions apply.
+locator: RSA 310-A:54 IV
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: New Hampshire
+  activity: Land surveying
+  actors:
+  - Practitioners
+  trigger: Land surveys under the subdivision
+  exemptions:
+  - RSA 310-A:74 exceptions apply.
+  effective: 2024-07-01
+  expires: null
+  binding: conditional

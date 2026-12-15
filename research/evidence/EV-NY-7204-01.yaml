@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7204-01
+source: SRC-NY-7204
+section: Education Law § 7204
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Survey practice and the land surveyor title call for licensure or other Article 145 authority.
+classification: legal
+applicability: New York · Practitioners · Practice or title use
+exceptions:
+- Other Article 145 authorization.
+locator: Education Law § 7204
+limitations:
+- Determine actual authorization and limits of practice.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Licensure and entry
+  actors:
+  - Practitioners
+  trigger: Practice or title use
+  exemptions:
+  - Other Article 145 authorization.
+  effective: null
+  expires: null
+  binding: unknown

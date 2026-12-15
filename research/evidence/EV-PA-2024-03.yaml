@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-PA-2024-03
+source: SRC-PA-2024
+section: Act 32 of 2024 § 2, Registration Law § 4.3(b)(3)
+page: 4 (PDF)
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Survey applicant experience includes at least twenty-five percent each in field and office work.
+classification: legal
+applicability: Pennsylvania · Survey applicants · Showing diversified experience
+exceptions: []
+locator: Act 32 of 2024 § 2, Registration Law § 4.3(b)(3) · 4 (PDF)
+limitations:
+- Confirm applicability to individual pathways, especially teaching and examination alternatives.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Licensure and entry
+  actors:
+  - Survey applicants
+  trigger: Showing diversified experience
+  exemptions: []
+  effective: 2024-08-27
+  expires: null
+  binding: conditional

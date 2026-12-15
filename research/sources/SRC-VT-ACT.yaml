@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-VT-ACT
+author: codex-north
+status: pending
+title: Act 116 (2012)
+publisher: Vermont General Assembly
+source_type: statute
+jurisdiction: Vermont
+edition: No. 116 as enacted, approved May 9, 2012
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://legislature.vermont.gov/Documents/2012/Docs/ACTS/ACT116/ACT116%20As%20Enacted.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 674226d48dc47818b29be6348a6d135809ca1b41e3c68baac3f8b8ef34467653
+notes: Approval is distinct from publication. Section 71 provides several effective dates. Only commencement,
+  numbering and the new endorsement route are examined. Extraction loses legislative strikeout and insertion
+  marks.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

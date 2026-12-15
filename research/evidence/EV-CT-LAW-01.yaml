@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-01
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-299(2)(C)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying practice
+finding: The surveyor definition includes evaluating, mapping and marking boundaries, subdivision lot
+  lines, easements, rights-of-way and street lines.
+classification: legal
+applicability: Connecticut · Boundary and line work within the statutory definition.
+exceptions: []
+locator: § 20-299(2)(C)
+limitations: []
+provision:
+  jurisdiction: Connecticut
+  activity: Surveying practice
+  actors:
+  - Licensed land surveyors
+  trigger: Boundary and line work within the statutory definition.
+  exemptions: []
+  effective: 2000-07-01
+  expires: null
+  binding: binding

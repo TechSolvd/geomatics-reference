@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-RULE-03
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.9.2(A)(3)(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary evidence
+finding: Comprehensive boundary work includes subject and abutter description review, relevant record
+  searches and assessing recovered physical evidence and monuments.
+classification: legal
+applicability: Rhode Island · Comprehensive boundary surveys.
+exceptions: []
+locator: § 1.9.2(A)(3)(a)–(b)
+limitations:
+- Search for unrecorded survey material where appropriate. Separate monument-setting standards apply.
+provision:
+  jurisdiction: Rhode Island
+  activity: Boundary evidence
+  actors:
+  - Professional land surveyors
+  trigger: Comprehensive boundary surveys.
+  exemptions: []
+  effective: 2022-01-04
+  expires: null
+  binding: binding

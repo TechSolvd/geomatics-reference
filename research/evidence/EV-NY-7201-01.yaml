@@ -1,0 +1,19 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7201-01
+source: SRC-NY-7201
+section: Education Law § 7201
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of professional practice
+finding: The definition links services such as design and construction supervision to engineering principles
+  and data where life, health and property are at stake.
+classification: fact
+applicability: New York · Engineering practitioners · Project services under Article 145
+exceptions: []
+locator: Education Law § 7201
+limitations:
+- Definition only. No inference of separate geomatics licensure.

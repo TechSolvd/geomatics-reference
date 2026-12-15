@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-81R-03
+author: codex-north
+source: SRC-MA-81R
+section: c. 112 § 81R(e)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Government service
+finding: The exception covers US government officers and employees practicing engineering or surveying
+  for that government.
+classification: legal
+applicability: Massachusetts · Work in Massachusetts for the federal government
+exceptions: []
+locator: c. 112 § 81R(e)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Government service
+  actors:
+  - Federal personnel
+  trigger: Work in Massachusetts for the federal government
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

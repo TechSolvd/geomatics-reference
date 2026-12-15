@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-L14-01
+author: codex-coast
+source: SRC-RI-L14
+section: § 5-8.1-14
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Practice, offers and titles implying surveyor status are subject to registration.
+classification: legal
+applicability: Rhode Island · Practice in Rhode Island.
+exceptions:
+- Chapter exemptions apply.
+locator: § 5-8.1-14
+limitations:
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Rhode Island
+  activity: Licensure and entry
+  actors:
+  - Persons practicing or representing themselves as surveyors
+  trigger: Practice in Rhode Island.
+  exemptions:
+  - Chapter exemptions apply.
+  effective: null
+  expires: null
+  binding: unknown

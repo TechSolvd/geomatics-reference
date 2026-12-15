@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-06
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-302 opening paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The chapter covers offers, practice and use of titles implying land surveyor or professional
+  engineer status.
+classification: legal
+applicability: Connecticut · License threshold for engineering and land surveying.
+exceptions:
+- Chapter exemptions including § 20-309 apply.
+locator: § 20-302 opening paragraph
+limitations: []
+provision:
+  jurisdiction: Connecticut
+  activity: Licensure and entry
+  actors:
+  - Persons practicing or offering regulated services
+  trigger: License threshold for engineering and land surveying.
+  exemptions:
+  - Chapter exemptions including § 20-309 apply.
+  effective: 2016-07-01
+  expires: null
+  binding: binding

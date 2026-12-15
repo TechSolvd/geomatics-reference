@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-LAW-04
+author: codex-north
+source: SRC-NH-LAW
+section: RSA 310-A:53 IV–V
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Entity authorization
+finding: A covered entity needs authorization and licensed personnel. It files a licensed individual in
+  charge and reports changes in designation within 30 days.
+classification: legal
+applicability: New Hampshire · Surveying as a material business component
+exceptions: []
+locator: RSA 310-A:53 IV–V
+limitations:
+- Designated person must be a full-time officer, partner, owner or full-time employee. Check entity forms
+  separately.
+provision:
+  jurisdiction: New Hampshire
+  activity: Entity authorization
+  actors:
+  - Firms offering land surveying
+  trigger: Surveying as a material business component
+  exemptions: []
+  effective: 2024-07-01
+  expires: null
+  binding: conditional

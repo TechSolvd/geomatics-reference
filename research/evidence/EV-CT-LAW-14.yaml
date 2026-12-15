@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-14
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-300b, final two sentences
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Measurement and accuracy
+finding: The statute directs the commissioner to set minimum accuracy, content and certification standards
+  for surveys and maps by regulation after committee consultation.
+classification: legal
+applicability: Connecticut · Survey and map standards rulemaking.
+exceptions: []
+locator: § 20-300b, final two sentences
+limitations:
+- Regulatory text unavailable through the broker. No numerical rule inferred.
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Connecticut
+  activity: Measurement and accuracy
+  actors:
+  - Commissioner of Consumer Protection
+  trigger: Survey and map standards rulemaking.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

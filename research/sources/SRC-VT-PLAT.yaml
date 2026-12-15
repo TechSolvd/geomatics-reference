@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-VT-PLAT
+author: codex-north
+status: pending
+title: Vermont Statutes, Title 27, Chapter 17
+publisher: Vermont General Assembly
+source_type: statute
+jurisdiction: Vermont
+edition: Vermont Statutes Online including 2026 session actions, unofficial reading copy
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://legislature.vermont.gov/statutes/fullchapter/27/017
+rights: State of Vermont © 2026, all rights reserved for site material. Use only enacted legal text. Original
+  paraphrase and attribution. Exclude editorial matter.
+sharing: public
+digest: f7b81e0afeb956ce899ed9237e074327d4be3e5368ba4e87beaed23dae89512b
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

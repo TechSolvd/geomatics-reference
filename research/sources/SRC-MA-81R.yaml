@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-MA-81R
+author: codex-north
+status: pending
+title: General Laws, c. 112, § 81R
+publisher: General Court of the Commonwealth of Massachusetts
+source_type: statute
+jurisdiction: Massachusetts
+edition: 194th General Court website, reading text at access
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112/Section81R
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 17d9ed949d6db4928b72c1e388b6a24d38be641e22ad1eb0298d36a9c61f9ee3
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

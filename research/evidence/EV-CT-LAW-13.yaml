@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-13
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-309(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The federal exception covers federal officers and employees practicing engineering or land surveying
+  in Connecticut for the federal government.
+classification: legal
+applicability: Connecticut · Performance for the United States.
+exceptions: []
+locator: § 20-309(4)
+limitations:
+- No state, local or contractor extension inferred.
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Connecticut
+  activity: Exceptions to licensure
+  actors:
+  - Federal officers and employees
+  trigger: Performance for the United States.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

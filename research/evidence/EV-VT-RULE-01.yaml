@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VT-RULE-01
+author: codex-north
+source: SRC-VT-RULE
+section: Rules 5.4(a)–(c)
+page: 15–16
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Conflicting evidence
+finding: Survey work includes abstract preparation and conflict investigation. Without a defensible location
+  opinion, seek further evidence or report controlling evidence, conclusions and irregularities.
+classification: legal
+applicability: Vermont · Property survey
+exceptions: []
+locator: Rules 5.4(a)–(c)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Vermont
+  activity: Conflicting evidence
+  actors:
+  - Surveyors
+  trigger: Property survey
+  exemptions: []
+  effective: 2013-01-07
+  expires: null
+  binding: conditional

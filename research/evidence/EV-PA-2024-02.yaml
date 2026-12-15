@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-PA-2024-02
+source: SRC-PA-2024
+section: Act 32 of 2024 § 1, Registration Law § 2(a)(2)
+page: 1 (PDF)
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The engineering clause permits qualified persons to perform related services including construction
+  and maintenance without licensure under this act.
+classification: legal
+applicability: Pennsylvania · Other qualified persons · Related services under paragraph (2)
+exceptions: []
+locator: Act 32 of 2024 § 1, Registration Law § 2(a)(2) · 1 (PDF)
+limitations:
+- Do not extend to independent surveying, connected engineering surveys or construction management without
+  analysis.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Exceptions to licensure
+  actors:
+  - Other qualified persons
+  trigger: Related services under paragraph (2)
+  exemptions: []
+  effective: 2024-08-27
+  expires: null
+  binding: conditional

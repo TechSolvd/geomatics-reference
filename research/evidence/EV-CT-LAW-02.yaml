@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-02
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-299(2)(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: The definition covers topographic and planimetric mapping and determining positions against horizontal
+  or vertical datums to establish mapping control.
+classification: legal
+applicability: Connecticut · Topographic, planimetric or cadastral control.
+exceptions: []
+locator: § 20-299(2)(A)–(B)
+limitations:
+- No determination of licensing for raw sensor collection or GIS maintenance alone.
+provision:
+  jurisdiction: Connecticut
+  activity: Geospatial and engineering activities
+  actors:
+  - Licensed land surveyors
+  trigger: Topographic, planimetric or cadastral control.
+  exemptions: []
+  effective: 2000-07-01
+  expires: null
+  binding: binding

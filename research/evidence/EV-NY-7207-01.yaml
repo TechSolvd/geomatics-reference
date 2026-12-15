@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7207-01
+source: SRC-NY-7207
+section: Education Law § 7207(2), (4)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: A limited permit can specify dates totaling up to thirty days per calendar year for a nonresident
+  qualified at home with no established New York practice location.
+classification: legal
+applicability: New York · Engineers, surveyors and professional geologists · Temporary practice by permit
+exceptions: []
+locator: Education Law § 7207(2), (4)
+limitations:
+- Issuance discretionary and fee applies. Distinguish the engineering project route in subdivision 1.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Licensure and entry
+  actors:
+  - Engineers, surveyors and professional geologists
+  trigger: Temporary practice by permit
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

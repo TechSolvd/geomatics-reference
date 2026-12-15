@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NJ-2011-05
+source: SRC-NJ-2011
+section: P.L. 2011 c. 217 § 1, N.J.S. 46:26B-3(a), (b)(6)
+page: null
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Monumentation
+finding: Where designated monument placement is impossible, the subdivision rule calls for a nearby reference
+  monument with its relationship documented.
+classification: legal
+applicability: New Jersey · Subdivision surveyors · Impossible placement at designated control points
+exceptions:
+- Right-of-way parcel maps have separate treatment.
+locator: P.L. 2011 c. 217 § 1, N.J.S. 46:26B-3(a), (b)(6)
+limitations:
+- Check offset marking and map alternatives, and any municipal bonding for later installation.
+provision:
+  jurisdiction: New Jersey
+  activity: Monumentation
+  actors:
+  - Subdivision surveyors
+  trigger: Impossible placement at designated control points
+  exemptions:
+  - Right-of-way parcel maps have separate treatment.
+  effective: 2012-05-01
+  expires: null
+  binding: conditional

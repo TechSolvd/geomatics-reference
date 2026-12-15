@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NJ-LAW-03
+source: SRC-NJ-LAW
+section: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(e), first paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Technology and regulated work
+finding: The definition expressly includes horizontal and vertical control associated with construction
+  stake-out.
+classification: legal
+applicability: New Jersey · Surveying practitioners · Control for construction layout
+exceptions:
+- Separate allowance for specified engineer measurements in the last paragraph.
+locator: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(e), first paragraph
+limitations:
+- No project accuracy limit derived.
+provision:
+  jurisdiction: New Jersey
+  activity: Technology and regulated work
+  actors:
+  - Surveying practitioners
+  trigger: Control for construction layout
+  exemptions:
+  - Separate allowance for specified engineer measurements in the last paragraph.
+  effective: 2016-01-11
+  expires: null
+  binding: conditional

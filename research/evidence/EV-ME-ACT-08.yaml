@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ME-ACT-08
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA §§ 18201(6), 18222
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Licenses attach to individuals. A firm may practice or offer surveying when a Maine-licensed
+  professional land surveyor performs the surveying.
+classification: legal
+applicability: Maine · Providing or offering surveying services.
+exceptions: []
+locator: § 5, 32 MRSA §§ 18201(6), 18222
+limitations:
+- Separate business registration laws unexamined.
+provision:
+  jurisdiction: Maine
+  activity: Licensure and entry
+  actors:
+  - Firms, companies, partnerships, LLCs and corporations
+  trigger: Providing or offering surveying services.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding

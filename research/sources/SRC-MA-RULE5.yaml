@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-MA-RULE5
+author: codex-north
+status: pending
+title: 250 CMR 5.00, professional practice
+publisher: Massachusetts Board of Registration of Professional Engineers and Land Surveyors
+source_type: rule
+jurisdiction: Massachusetts
+edition: Massachusetts Register 1568
+published: 2026-02-27
+effective: null
+accessed: 2026-12-15
+url: https://www.mass.gov/doc/250-cmr-5-professional-practice/download
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: a5518cda2613a1bee88995b469fbfca32b29a41c4363f4ba2ce75305484a0b5c
+notes: Massachusetts Register edition. The footer gives an issue date. Commencement and later changes
+  need separate confirmation. The PDF has no continuous printed pagination. Page references count physical
+  sheets.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

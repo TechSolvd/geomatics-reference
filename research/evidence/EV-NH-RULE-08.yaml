@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-08
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 503.02(i)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Land title survey definition
+finding: The definition names the 2016 ALTA/NSPS Minimum Standard Detail Requirements for Land Title Surveys
+  as an alternative to the particular title insurer’s requirements.
+classification: fact
+applicability: New Hampshire · Land title survey definition in 2016 text
+exceptions: []
+locator: Lan 503.02(i)
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+- Fixed edition citation only. Appendix B and underlying standard not checked. No claim of compliance
+  or adoption of a successor.
+provision:
+  jurisdiction: New Hampshire
+  activity: Land title survey definition
+  actors:
+  - Surveyors
+  trigger: Land title survey definition in 2016 text
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: unknown

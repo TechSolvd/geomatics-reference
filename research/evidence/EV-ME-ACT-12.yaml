@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ME-ACT-12
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA § 18212
+page: null
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Professional conduct
+finding: The board has rulemaking authority covering a conduct code and standards of practice.
+classification: legal
+applicability: Maine · Chapter administration.
+exceptions: []
+locator: § 5, 32 MRSA § 18212
+limitations:
+- The delegation does not supply a measurement tolerance or detailed ethical rule.
+provision:
+  jurisdiction: Maine
+  activity: Professional conduct
+  actors:
+  - Board of Licensure for Professional Land Surveyors
+  trigger: Chapter administration.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-01
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 502.01(a), (b)(1)–(8)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Record research
+finding: Research extends to the subject and abutting tracts, with retained support and reconciliation
+  of record discrepancies.
+classification: legal
+applicability: New Hampshire · Real property surveys
+exceptions: []
+locator: Lan 502.01(a), (b)(1)–(8)
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+- Field investigation accompanies record evaluation where appropriate.
+provision:
+  jurisdiction: New Hampshire
+  activity: Record research
+  actors:
+  - Surveyors
+  trigger: Real property surveys
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: conditional

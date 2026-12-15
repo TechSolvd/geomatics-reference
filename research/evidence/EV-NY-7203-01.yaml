@@ -1,0 +1,19 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7203-01
+source: SRC-NY-7203
+section: Education Law § 7203
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of professional practice
+finding: The definition includes measurement and plotting of areas, objects, boundary lengths and directions,
+  surface contours and local subdivision requirements.
+classification: fact
+applicability: New York · Survey practitioners · Article 145 terminology
+exceptions: []
+locator: Education Law § 7203
+limitations:
+- No sensor-specific classification follows from this text alone.

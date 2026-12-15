@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NJ-2019-02
+source: SRC-NJ-2019
+section: P.L. 2019 c. 117 § 1, N.J.S.A. 45:8-35(2)d
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The Board can accept outside registration on comparable historical requirements with issuer attestation
+  and passage of the current state component and outstanding required national portions.
+classification: legal
+applicability: New Jersey · Survey applicants registered elsewhere · Recognition of another jurisdiction’s
+  credential
+exceptions: []
+locator: P.L. 2019 c. 117 § 1, N.J.S.A. 45:8-35(2)d
+limitations:
+- Compare rules when applying in the issuing jurisdiction. Acceptance is discretionary.
+provision:
+  jurisdiction: New Jersey
+  activity: Licensure and entry
+  actors:
+  - Survey applicants registered elsewhere
+  trigger: Recognition of another jurisdiction’s credential
+  exemptions: []
+  effective: 2019-11-01
+  expires: null
+  binding: conditional

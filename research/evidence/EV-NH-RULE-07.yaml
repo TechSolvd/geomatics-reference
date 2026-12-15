@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-07
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 503.06(j), tolerance of a closed loop
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Level misclosure of a closed loop
+finding: Tolerance of a closed loop is 0.04 foot times the square root of loop distance in miles.
+classification: legal
+applicability: New Hampshire · Differential leveling for benchmarks
+exceptions: []
+locator: Lan 503.06(j), tolerance of a closed loop
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+- No confidence level given in this clause.
+provision:
+  jurisdiction: New Hampshire
+  activity: Level misclosure of a closed loop
+  actors:
+  - Surveyors
+  trigger: Differential leveling for benchmarks
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.04'
+  original: 0.04' square root of M
+  measurement_type: Level misclosure coefficient
+  unit: feet per square root mile
+  relation: <=
+  conditions: M is loop distance in miles
+  dimensionality: Vertical
+  procedure: Level run of a closed loop
+  methodology: Differential leveling

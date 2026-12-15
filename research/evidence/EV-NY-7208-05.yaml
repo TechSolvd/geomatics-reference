@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7208-05
+source: SRC-NY-7208
+section: Education Law § 7208 opening and (h), (p)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: Execution and superintendence of professionally designed work appear in the exclusions, alongside
+  contractor or builder construction management and contract administration.
+classification: legal
+applicability: New York · Contractors and other covered actors · Execution of engineer or surveyor designs
+  or covered management
+exceptions: []
+locator: Education Law § 7208 opening and (h), (p)
+limitations:
+- Subject to the opening restriction on misleading representations. Independent staking remains unresolved.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Exceptions to licensure
+  actors:
+  - Contractors and other covered actors
+  trigger: Execution of engineer or surveyor designs or covered management
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

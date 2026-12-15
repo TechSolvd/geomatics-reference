@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NJ-LAW-07
+source: SRC-NJ-LAW
+section: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(g)(2)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Supervision and responsible charge
+finding: Engineering responsible charge calls for personal direction and quality control over consequential
+  subordinate work. A cursory review is insufficient.
+classification: legal
+applicability: New Jersey · Professional engineers · Supervision of materially consequential work
+exceptions: []
+locator: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(g)(2)–(4)
+limitations:
+- Inspect or review personally where necessary. Confirm personal availability when circumstances require.
+provision:
+  jurisdiction: New Jersey
+  activity: Supervision and responsible charge
+  actors:
+  - Professional engineers
+  trigger: Supervision of materially consequential work
+  exemptions: []
+  effective: 2016-01-11
+  expires: null
+  binding: conditional

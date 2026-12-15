@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-09
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 503.09(b)(24)–(25)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plat certification
+finding: A plat certification reports method and class or achieved precision and accuracy. Coordinates
+  bring unit, datum, horizontal system and bearing basis information.
+classification: legal
+applicability: New Hampshire · Where appropriate to the survey purpose
+exceptions: []
+locator: Lan 503.09(b)(24)–(25)
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+provision:
+  jurisdiction: New Hampshire
+  activity: Plat certification
+  actors:
+  - Surveyors
+  trigger: Where appropriate to the survey purpose
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ME-ACT-10
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA § 18227
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: An outside licensee in good standing may establish equivalent qualifications to the board’s satisfaction.
+  Exams remain possible.
+classification: legal
+applicability: Maine · Equivalence route in the 2013 act.
+exceptions: []
+locator: § 5, 32 MRSA § 18227
+limitations:
+- Later § 18227-A and current endorsement rules require separate examination. No temporary permission
+  inferred.
+provision:
+  jurisdiction: Maine
+  activity: Licensure and entry
+  actors:
+  - Applicants licensed elsewhere
+  trigger: Equivalence route in the 2013 act.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding

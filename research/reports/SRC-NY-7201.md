@@ -1,0 +1,81 @@
+# Research record SRC-NY-7201
+
+Disposition **pending**
+
+This report documents a research decision. Only reviewed manual pages provide guidance.
+
+[Canonical YAML](../sources/SRC-NY-7201.yaml)
+
+## Schema version
+
+    2
+
+## Clearance
+
+    public
+
+## Author
+
+    codex-atlantic
+
+## Notes
+
+    Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete extracted text.
+
+## Limitations
+
+    [
+      "Check later amendments and transitional provisions. Exact publication date unconfirmed."
+    ]
+
+## Replaces
+
+    []
+
+## Status
+
+    pending
+
+## Id
+
+    SRC-NY-7201
+
+## Title
+
+    Education Law § 7201 · Definition of practice of engineering
+
+## Publisher
+
+    New York State Senate
+
+## Source type
+
+    statute
+
+## Jurisdiction
+
+    New York
+
+## Edition
+
+    Open Legislation revision 2014-09-22
+
+## Accessed
+
+    2026-12-15
+
+## Url
+
+    https://www.nysenate.gov/legislation/laws/EDN/7201
+
+## Rights
+
+    Public government edict. Cite the issuing body and paraphrase. Share only the selected operative text or official decision for review. Exclude third-party matter and site content.
+
+## Sharing
+
+    public
+
+## Digest
+
+    6ea0dcb1711104d3b976c0228ae0a4a708400dd83bf1ef752523345f4ceca284

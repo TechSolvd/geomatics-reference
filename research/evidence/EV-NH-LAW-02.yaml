@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-LAW-02
+author: codex-north
+source: SRC-NH-LAW
+section: RSA 310-A:2 III–IV, :53 III
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: Engineering covers judgment-intensive services such as design and construction oversight involving
+  public welfare or protection of life, health or property. Survey authority alone grants no engineering
+  design rights.
+classification: legal
+applicability: New Hampshire · Professional engineering services
+exceptions: []
+locator: RSA 310-A:2 III–IV, :53 III
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: New Hampshire
+  activity: Engineering scope
+  actors:
+  - Engineers and surveyors
+  trigger: Professional engineering services
+  exemptions: []
+  effective: 2024-07-01
+  expires: null
+  binding: conditional

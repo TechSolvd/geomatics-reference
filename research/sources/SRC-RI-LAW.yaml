@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+author: codex-coast
+id: SRC-RI-LAW
+status: pending
+title: General Laws § 5-8.1-2
+publisher: Rhode Island General Assembly
+jurisdiction: Rhode Island
+source_type: statute
+edition: General Laws, § 5-8.1-2 through 2013 chapter 378 in section history
+published: null
+effective: 2013-07-15
+accessed: 2026-12-15
+rights: Public legislative or regulatory text. Retain issuer attribution. Reuse limited here to legal
+  passages for verification and original public summaries. No third-party material.
+sharing: public
+digest: 971c1415dd5d797b187d129f2a969bc887b2166c0569fbac0c49c846d07f1589
+url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-8.1/5-8.1-2.htm
+limitations:
+- Exact publication date unconfirmed. Effective date identifies the cited version only.
+notes: Section date follows SRC-RI-ACT §§ 3 and 7, not the first appearance of these definitions. Check
+  companion enactment chapter 298 for historical application.

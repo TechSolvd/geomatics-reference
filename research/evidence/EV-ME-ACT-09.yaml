@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ME-ACT-09
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA §§ 18221, 18224(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The professional route combines Maine trainee status or a qualifying similar outside license
+  with two additional years of acceptable progressive combined office and field experience and an approved
+  exam.
+classification: legal
+applicability: Maine · Section 18224 route, with application, fee and minimum age of 18.
+exceptions: []
+locator: § 5, 32 MRSA §§ 18221, 18224(2)
+limitations:
+- Additional routes and board qualification rules need separate checks.
+provision:
+  jurisdiction: Maine
+  activity: Licensure and entry
+  actors:
+  - Professional license applicants
+  trigger: Section 18224 route, with application, fee and minimum age of 18.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding

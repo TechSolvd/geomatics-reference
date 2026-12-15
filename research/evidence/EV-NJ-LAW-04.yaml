@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NJ-LAW-04
+source: SRC-NJ-LAW
+section: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(e), final paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: Board-licensed professional engineers may make necessary measurements for project design, construction
+  stake-out, construction and post-construction records within stated line exclusions.
+classification: legal
+applicability: New Jersey · Board-licensed professional engineers · Engineering project measurements
+exceptions:
+- Measurements related to property, lot, easement or right-of-way lines fall outside this allowance.
+locator: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(e), final paragraph
+limitations:
+- No blanket exclusion for contractors.
+provision:
+  jurisdiction: New Jersey
+  activity: Exceptions to licensure
+  actors:
+  - Board-licensed professional engineers
+  trigger: Engineering project measurements
+  exemptions:
+  - Measurements related to property, lot, easement or right-of-way lines fall outside this allowance.
+  effective: 2016-01-11
+  expires: null
+  binding: conditional

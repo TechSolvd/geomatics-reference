@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-RULE-02
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.8(B)(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Professional conduct
+finding: Registrants whose professional judgment is overruled amid danger to life, health and public welfare
+  notify their employer or client and the appropriate authority.
+classification: legal
+applicability: Rhode Island · Professional judgment overruled under the stated danger conditions.
+exceptions: []
+locator: § 1.8(B)(1)
+limitations: []
+provision:
+  jurisdiction: Rhode Island
+  activity: Professional conduct
+  actors:
+  - Registrants
+  trigger: Professional judgment overruled under the stated danger conditions.
+  exemptions: []
+  effective: 2022-01-04
+  expires: null
+  binding: binding

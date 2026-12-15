@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-11
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-308(a), first two sentences
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: A reciprocity applicant may request time-limited written practice permission while the application
+  is pending. Board authorization depends on apparent good order and is discretionary.
+classification: legal
+applicability: Connecticut · Pending application under standards compatible with the chapter and at least
+  equivalent to § 20-302.
+exceptions: []
+locator: § 20-308(a), first two sentences
+limitations:
+- External registration alone does not establish temporary permission.
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Connecticut
+  activity: Licensure and entry
+  actors:
+  - Applicants presenting qualifying external credentials
+  trigger: Pending application under standards compatible with the chapter and at least equivalent to
+    § 20-302.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

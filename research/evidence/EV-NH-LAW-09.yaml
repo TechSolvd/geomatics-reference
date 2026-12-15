@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-LAW-09
+author: codex-north
+source: SRC-NH-LAW
+section: RSA 310-A:67 II–III
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Authentication
+finding: Licensees seal and sign plans, plats and reports while licensed. Temporary certificate documents
+  show the number and both dates and bear the holder’s signature.
+classification: legal
+applicability: New Hampshire · Licensed survey documents
+exceptions: []
+locator: RSA 310-A:67 II–III
+limitations:
+- Does not establish eligibility for temporary practice.
+provision:
+  jurisdiction: New Hampshire
+  activity: Authentication
+  actors:
+  - Surveyors
+  trigger: Licensed survey documents
+  exemptions: []
+  effective: 2025-09-13
+  expires: null
+  binding: conditional

@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-LAW-08
+author: codex-north
+source: SRC-NH-LAW
+section: RSA 310-A:74 III
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Federal service
+finding: The exception covers US officers and employees surveying for their government within the state.
+classification: legal
+applicability: New Hampshire · Federal survey assignment
+exceptions: []
+locator: RSA 310-A:74 III
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: New Hampshire
+  activity: Federal service
+  actors:
+  - Federal personnel
+  trigger: Federal survey assignment
+  exemptions: []
+  effective: 1996-01-01
+  expires: null
+  binding: conditional

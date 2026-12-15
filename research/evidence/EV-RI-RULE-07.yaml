@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-RULE-07
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.9.4(A), (B)(2)(a)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: Construction survey fieldwork includes verifying project datum references and making enough check
+  measurements to verify observations.
+classification: legal
+applicability: Rhode Island · Positioning proposed construction horizontally and vertically.
+exceptions: []
+locator: § 1.9.4(A), (B)(2)(a)–(c)
+limitations:
+- Control points and lines for layout are established, adjusted and monumented where appropriate. No conclusion
+  on exemptions for other actors.
+provision:
+  jurisdiction: Rhode Island
+  activity: Geospatial and engineering activities
+  actors:
+  - Professional land surveyors
+  trigger: Positioning proposed construction horizontally and vertically.
+  exemptions: []
+  effective: 2022-01-04
+  expires: null
+  binding: binding

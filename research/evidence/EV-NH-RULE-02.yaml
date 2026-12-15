@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-02
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 503.03(b)–(c), 503.06(r)–(t)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Layout checks
+finding: Building, structure and foundation layouts close the perimeter or, for rectangles, measure diagonals.
+  Measurement precision tracks project tolerances.
+classification: legal
+applicability: New Hampshire · Construction surveys
+exceptions: []
+locator: Lan 503.03(b)–(c), 503.06(r)–(t)
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+provision:
+  jurisdiction: New Hampshire
+  activity: Layout checks
+  actors:
+  - Surveyors
+  trigger: Construction surveys
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: conditional

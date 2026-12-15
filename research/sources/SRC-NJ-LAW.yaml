@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: SRC-NJ-LAW
+limitations:
+- Check later amendments and transitional provisions. Exact publication date unconfirmed.
+accessed: 2026-12-15
+published: null
+effective: 2016-01-11
+digest: 80a15515d21ddc895d8f818b15d35a7b0f122ae2c7654ff69915b4c569bd17d5
+source_type: statute
+rights: Public government edict. Cite the issuing body and paraphrase. Share only the selected operative
+  text or official decision for review. Exclude third-party matter and site content.
+sharing: public
+jurisdiction: New Jersey
+edition: Corrected copy, approved January 11, 2016
+title: P.L. 2015, c. 200 · Professional practice definitions
+publisher: New Jersey Legislature
+url: https://pub.njleg.state.nj.us/Bills/2014/PL15/200_.HTM
+notes: Section 4 provides immediate effect. Section 1 supplies the cited version, not the entire license
+  law.

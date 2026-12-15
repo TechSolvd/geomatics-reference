@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ME-ACT-02
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA § 18201(4), first paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: The statutory description extends to street topography, alignment and grades in land layout and
+  to preparing and preserving maps, record plats, field-note records and descriptions representing surveys.
+classification: legal
+applicability: Maine · Subdivision work and associated documentation.
+exceptions: []
+locator: § 5, 32 MRSA § 18201(4), first paragraph
+limitations:
+- No conclusion on standalone GIS or sensor acquisition.
+provision:
+  jurisdiction: Maine
+  activity: Geospatial and engineering activities
+  actors:
+  - Professional land surveyors
+  trigger: Subdivision work and associated documentation.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding

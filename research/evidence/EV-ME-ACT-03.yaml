@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ME-ACT-03
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA §§ 18201(4), 18202–18203
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The license bar encompasses practice, advertising and offers to survey. Representations of ability
+  to provide surveying services figure in the definition.
+classification: legal
+applicability: Maine · Offering or performing land surveying.
+exceptions:
+- Section 18203 covers specified other professions, federal work, certain corporate employees and supervised
+  work.
+locator: § 5, 32 MRSA §§ 18201(4), 18202–18203
+limitations: []
+provision:
+  jurisdiction: Maine
+  activity: Licensure and entry
+  actors:
+  - Individuals
+  trigger: Offering or performing land surveying.
+  exemptions:
+  - Section 18203 covers specified other professions, federal work, certain corporate employees and supervised
+    work.
+  effective: 2014-01-01
+  expires: null
+  binding: binding

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-81J-01
+author: codex-north
+source: SRC-MA-81J
+section: c. 112 § 81J(2)(a) and final character clause
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey registration
+finding: One route combines an approved BS with at least four additional office and field years, including
+  three in responsible charge under a registered surveyor, required exams and good character and reputation.
+classification: legal
+applicability: Massachusetts · Bachelor of science route only
+exceptions: []
+locator: c. 112 § 81J(2)(a) and final character clause
+limitations:
+- Provision date unresolved.
+- Check other routes and Board application rules independently.
+provision:
+  jurisdiction: Massachusetts
+  activity: Survey registration
+  actors:
+  - Land surveyor applicants
+  trigger: Bachelor of science route only
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

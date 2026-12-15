@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-VT-LAW20
+author: codex-north
+status: pending
+title: Vermont Statutes, Title 26, Chapter 20, Professional Engineering
+publisher: Vermont General Assembly
+source_type: statute
+jurisdiction: Vermont
+edition: Vermont Statutes Online including 2026 session actions, unofficial reading copy
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://legislature.vermont.gov/statutes/fullchapter/26/020
+rights: State of Vermont © 2026, all rights reserved for site material. Use only enacted legal text. Original
+  paraphrase and attribution. Exclude editorial matter.
+sharing: public
+digest: 5020a5a0eaff96abfba361758a02511b5219885a5943e2e130d17b09547b8274
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

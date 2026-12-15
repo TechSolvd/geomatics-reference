@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-EX-03
+author: codex-coast
+source: SRC-RI-EX
+section: § 2, § 5-8.1-13(b)(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The firm authorization provision combines a board certificate with registered individuals directly
+  controlling the practice and personally supervising professional and technical personnel.
+classification: legal
+applicability: Rhode Island · Practice or offers through individuals.
+exceptions: []
+locator: § 2, § 5-8.1-13(b)(1)
+limitations:
+- Check remaining authorization conditions separately.
+provision:
+  jurisdiction: Rhode Island
+  activity: Licensure and entry
+  actors:
+  - Sole proprietors, partnerships, LLPs, corporations and LLCs
+  trigger: Practice or offers through individuals.
+  exemptions: []
+  effective: 2016-07-06
+  expires: null
+  binding: binding

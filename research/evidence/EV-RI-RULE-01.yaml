@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-RULE-01
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.6(A)(2)–(4), § 1.8(C)(2)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plans and certification
+finding: A digital seal facsimile is allowed, while signature across the seal is by hand in ink with dating
+  below. The rule excludes electronic signatures and electronic dating.
+classification: legal
+applicability: Rhode Island · Sealed surveying documents under responsible control.
+exceptions:
+- Clearly marked preliminary or incomplete documents need no signature or seal.
+locator: § 1.6(A)(2)–(4), § 1.8(C)(2)–(4)
+limitations:
+- Check later electronic filing laws separately.
+provision:
+  jurisdiction: Rhode Island
+  activity: Plans and certification
+  actors:
+  - Professional land surveyors
+  trigger: Sealed surveying documents under responsible control.
+  exemptions:
+  - Clearly marked preliminary or incomplete documents need no signature or seal.
+  effective: 2022-01-04
+  expires: null
+  binding: binding

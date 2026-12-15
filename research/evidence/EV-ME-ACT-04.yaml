@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ME-ACT-04
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA § 18203(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: Other Maine licensees retain the ability to perform the work their own licenses authorize.
+classification: legal
+applicability: Maine · Within the scope of the separate Maine license.
+exceptions: []
+locator: § 5, 32 MRSA § 18203(1)
+limitations:
+- No additional boundary authority inferred.
+provision:
+  jurisdiction: Maine
+  activity: Exceptions to licensure
+  actors:
+  - Other state-licensed professionals
+  trigger: Within the scope of the separate Maine license.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding

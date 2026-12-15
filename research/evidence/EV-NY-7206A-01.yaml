@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7206A-01
+source: SRC-NY-7206A
+section: Education Law § 7206-a(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Alongside the bachelor’s or higher surveying path the text lists a surveying associate degree
+  or qualifying engineering, math or related science degrees with acceptable surveying credits.
+classification: legal
+applicability: New York · Survey applicants · Educational routes
+exceptions:
+- Subdivision 2-b has a time-limited substitute.
+locator: Education Law § 7206-a(1)–(2)
+limitations:
+- Additional requirements include satisfactory experience and examination. Confirm implementing rules
+  and any superseding eligibility law.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Licensure and entry
+  actors:
+  - Survey applicants
+  trigger: Educational routes
+  exemptions:
+  - Subdivision 2-b has a time-limited substitute.
+  effective: null
+  expires: null
+  binding: unknown

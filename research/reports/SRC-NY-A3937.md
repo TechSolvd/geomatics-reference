@@ -1,0 +1,85 @@
+# Research record SRC-NY-A3937
+
+Disposition **pending**
+
+This report documents a research decision. Only reviewed manual pages provide guidance.
+
+[Canonical YAML](../sources/SRC-NY-A3937.yaml)
+
+## Schema version
+
+    2
+
+## Clearance
+
+    public
+
+## Author
+
+    codex-atlantic
+
+## Notes
+
+    Signed A print only. Section 2 gives eighteen months for substantive provisions and immediate authority for implementing rules. Dynamic markup, compare complete extracted text.
+
+## Limitations
+
+    [
+      "Check later amendments and transitional provisions. Exact publication date unconfirmed."
+    ]
+
+## Replaces
+
+    []
+
+## Status
+
+    pending
+
+## Id
+
+    SRC-NY-A3937
+
+## Title
+
+    Laws of 2019, chapter 322 · Surveyor licensing amendment
+
+## Publisher
+
+    New York State Senate
+
+## Source type
+
+    statute
+
+## Jurisdiction
+
+    New York
+
+## Edition
+
+    Assembly A3937A signed October 3, 2019
+
+## Effective
+
+    2021-04-03
+
+## Accessed
+
+    2026-12-15
+
+## Url
+
+    https://www.nysenate.gov/legislation/bills/2019/A3937/amendment/A
+
+## Rights
+
+    Public government edict. Cite the issuing body and paraphrase. Share only the selected operative text or official decision for review. Exclude third-party matter and site content.
+
+## Sharing
+
+    public
+
+## Digest
+
+    391c1dd65eb24cf6c3e27a0dd602325e190d23e9d0de0b85c593e360566b26aa

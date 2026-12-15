@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE5-04
+author: codex-north
+source: SRC-MA-RULE5
+section: 250 CMR 5.02(1)(a)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Professional ethics
+finding: When an override of professional judgment may endanger public health, property or welfare, the
+  registrant notifies an appropriate employer, client or authority.
+classification: legal
+applicability: Massachusetts · Professional judgment overruled with potential public danger
+exceptions: []
+locator: 250 CMR 5.02(1)(a)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Professional ethics
+  actors:
+  - Registered engineers and surveyors
+  trigger: Professional judgment overruled with potential public danger
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

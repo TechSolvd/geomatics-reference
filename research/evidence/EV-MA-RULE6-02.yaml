@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE6-02
+author: codex-north
+source: SRC-MA-RULE6
+section: 250 CMR 6.01(2)(b)–(f)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Control and adjustment
+finding: The rule links field precision to purpose and uses redundant control observations. Least squares
+  is preferred for large or complex networks.
+classification: legal
+applicability: Massachusetts · Control measurements
+exceptions:
+- Other measurements use redundancy when practical.
+locator: 250 CMR 6.01(2)(b)–(f)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Control and adjustment
+  actors:
+  - Surveyors
+  trigger: Control measurements
+  exemptions:
+  - Other measurements use redundancy when practical.
+  effective: null
+  expires: null
+  binding: unknown

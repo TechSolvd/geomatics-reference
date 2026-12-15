@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VT-LAW45-09
+author: codex-north
+source: SRC-VT-LAW45
+section: 26 V.S.A. § 2596(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Survey certification
+finding: Before client delivery or filing submission, the licensed surveyor signs and seals completed
+  documents and certifies the survey basis and consistency with that information.
+classification: legal
+applicability: Vermont · Completed survey documents
+exceptions: []
+locator: 26 V.S.A. § 2596(a)–(b)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Vermont
+  activity: Survey certification
+  actors:
+  - Surveyors
+  trigger: Completed survey documents
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

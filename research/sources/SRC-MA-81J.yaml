@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-MA-81J
+author: codex-north
+status: pending
+title: General Laws, c. 112, § 81J
+publisher: General Court of the Commonwealth of Massachusetts
+source_type: statute
+jurisdiction: Massachusetts
+edition: 194th General Court website, reading text at access
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112/Section81J
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: f5747820f9474f69b431e5d5228899462db4aed842d54d84b9338d332c50b3c0
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

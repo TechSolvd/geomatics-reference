@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NJ-LAW-02
+source: SRC-NJ-LAW
+section: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(d)–(e)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of professional practice
+finding: Survey practice covers specialized measurement of natural and built features for area and volume
+  determination, property boundary monumentation and subdivision layout.
+classification: legal
+applicability: New Jersey · Surveying practitioners · Land measurement applying mathematical, scientific
+  and legal knowledge
+exceptions: []
+locator: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(d)–(e)
+limitations:
+- The definition extends to features in air and underground. Technology choice alone is inconclusive.
+provision:
+  jurisdiction: New Jersey
+  activity: Scope of professional practice
+  actors:
+  - Surveying practitioners
+  trigger: Land measurement applying mathematical, scientific and legal knowledge
+  exemptions: []
+  effective: 2016-01-11
+  expires: null
+  binding: conditional

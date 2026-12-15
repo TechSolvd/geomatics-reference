@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-81D-02
+author: codex-north
+source: SRC-MA-81D
+section: c. 112 § 81D, practice of engineering
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering and survey overlap
+finding: The engineering definition includes qualified design and construction supervision. Incidental
+  civil surveying covers fixed work location.
+classification: fact
+applicability: Massachusetts · Incidental survey for engineering work
+exceptions:
+- Property line determination excluded from this allowance.
+locator: c. 112 § 81D, practice of engineering
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Engineering and survey overlap
+  actors:
+  - Registered engineers qualified in civil engineering
+  trigger: Incidental survey for engineering work
+  exemptions:
+  - Property line determination excluded from this allowance.
+  effective: null
+  expires: null
+  binding: unknown
