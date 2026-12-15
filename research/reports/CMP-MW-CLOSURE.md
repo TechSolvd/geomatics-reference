@@ -59,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Analysis
 
-    Ohio specifies latitude and departure individually. Minnesota names plat figures without that component wording. Michigan addresses relative error for subdivisions and Wisconsin addresses a closed traverse on the map.
+    Ohio specifies latitude and departure individually. Minnesota names plat figures without that component wording. Michigan addresses relative error for subdivisions and Wisconsin addresses the latitude and departure closure ratio for a closed traverse on the map.
 
 ## Disagreements
 
