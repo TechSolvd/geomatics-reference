@@ -23,7 +23,7 @@ This is the authoritative project policy for agent permissions. Use the least ca
 
 Use short-lived branches and Conventional Commits. Writable profiles may make local commits within their assignment. Researchers return pending findings. They may not modify governance, approve their findings or publish recommendations. No agent may commit or push directly to main, merge, enable auto-merge, force-push, rewrite shared history, delete protected branches, bypass hooks or weaken protections.
 
-Codex has standing authorization to push completed task branches to TechSolvd/geomatics-reference, open pull requests against main, update its own task branches and PR descriptions, and inspect checks. Review the entire outgoing history and PR text for disclosure before sharing. Repository settings changes, deployment and publication require separate explicit authorization. The human maintainer retains project direction, architectural decisions, professional approval, final merge and release authority.
+Codex has standing authorization to push completed task branches to TechSolvd/geomatics-reference, open pull requests against main, update its own task branches and PR descriptions, and inspect checks. Review the entire outgoing history and PR text for disclosure before sharing. Codex also has standing authorization to manage this repository’s issues, milestones, labels and Project items under [GitHub Project coordination](#github-project-coordination). Repository settings changes, deployment and publication require separate explicit authorization. The human maintainer retains project direction, architectural decisions, professional approval, final merge and release authority.
 
 ## Coordinator workflow
 
@@ -42,7 +42,7 @@ Only the primary coordinator manages this repository's issues, milestones, label
 2. **In progress** — Update dependencies and progress using cleared summaries and record IDs. Mark affected work **Blocked** when a dependency prevents progress. Record the next check, retain pending evidence and continue independent work under the escalation rules.
 3. **Independent review** — Invoke Claude on the exact candidate under the coordinator workflow. Move confirmed defects to **Remediation**. Preserve findings and dispositions, rerun affected gates and obtain fresh review of each changed candidate under the same task.
 4. **Human review** — Link the PR and issues in both directions. Record the reviewed revision, checks, limitations and outstanding decisions. Monitor CI and request human review only at readiness or material escalation. Keep professional, editorial, licensing, merge and release decisions separate.
-5. **Done** — Close only when the repository documents delivery against all acceptance criteria. Check required sub-issues and dependencies before closing a parent. Reopen affected issues and reviews when evidence changes, review becomes stale or guidance needs correction. Preserve prior decisions in Git.
+5. **Done** — Close delivery issues only after the human-approved PR merges into main and the repository documents delivery against all acceptance criteria. Document any non-delivery closure separately. Check required sub-issues and dependencies before closing a parent. Reopen affected issues and reviews when evidence changes, review becomes stale or guidance needs correction. Preserve prior decisions in Git.
 
 ## Escalation and continued work
 
