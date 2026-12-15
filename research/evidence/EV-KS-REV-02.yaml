@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KS-REV-02
+author: codex-high
+source: SRC-KS-REV
+section: K.S.A. 74-7003(g), (p), (t)(2), (u)–(v)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering overlap and responsible charge
+finding: Engineering includes engineering surveys supporting projects but excludes establishment of real
+  property boundaries, rights-of-way, easements and public land system surveys or resurveys from that
+  term. The definitions recognize shared services within scope. Responsible charge combines personal supervision,
+  judgment and detailed knowledge of the submission.
+classification: fact
+applicability: Kansas · Technical services within the respective definitions
+exceptions: []
+locator: K.S.A. 74-7003(g), (p), (t)(2), (u)–(v)
+limitations:
+- Resolve mutual exclusions and common technical services before allocating overlapping work. No general
+  privilege inferred from project type.
+provision:
+  jurisdiction: Kansas
+  activity: Engineering overlap and responsible charge
+  actors:
+  - Engineers and surveyors
+  trigger: Technical services within the respective definitions
+  exemptions: []
+  effective: 2015-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: dc67feb788bc0e59157fecc127df54aa9826d386bfd2c7cb6431d2a7d3cbe093

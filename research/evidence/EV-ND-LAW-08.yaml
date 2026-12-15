@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-LAW-08
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-21, 43-19.1-27(5)(e)
+page: 8, 10
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Issued and working documents
+finding: Covered final documents presented to clients, contractors, subconsultants or public agencies
+  require date, signature and seal. Working or unfinished documents must identify their preliminary status
+  and exclude construction, recording and implementation.
+classification: legal
+applicability: North Dakota · Issuing engineering or surveying documents
+exceptions: []
+locator: NDCC 43-19.1-21, 43-19.1-27(5)(e)
+limitations:
+- Provision date unresolved.
+- Check section 21 seal facsimile language and organizational practice conditions.
+provision:
+  jurisdiction: North Dakota
+  activity: Issued and working documents
+  actors:
+  - Engineers and land surveyors
+  trigger: Issuing engineering or surveying documents
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

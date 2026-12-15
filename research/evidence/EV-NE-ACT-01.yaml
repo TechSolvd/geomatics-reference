@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NE-ACT-01
+author: codex-prairie
+source: SRC-NE-ACT
+section: Neb. Rev. Stat. § 81-8,109
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying scope
+finding: The definition addresses corners, boundaries and parcel determination, with listed purposes including
+  conveyance descriptions, subdivision, acreage, property topography, control and improvement location
+  reports.
+classification: fact
+applicability: Nebraska · Classifying real property work
+exceptions: []
+locator: Neb. Rev. Stat. § 81-8,109
+limitations:
+- Textual scope only. Commencement unresolved.
+- Read the purpose and parcel conditions before classifying a service.
+provision:
+  jurisdiction: Nebraska
+  activity: Surveying scope
+  actors:
+  - Land surveyors
+  trigger: Classifying real property work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: e2537c9b11dfe58e654925260b0a57a299923ee06bf5e0daecb78aed541341c5

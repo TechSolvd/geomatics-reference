@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+id: SRC-CO-38
+author: codex-rockies
+status: verified
+title: Colorado Revised Statutes 2026, title 38
+publisher: Colorado General Assembly
+source_type: statute
+jurisdiction: Colorado
+edition: Colorado Revised Statutes 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://olls.info/crs/crs2026-title-38.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 47c371d7a091282124e6a69349bf386b1da1e0966b8a5d085e46f46b69178b03
+notes: General Assembly download linked by the Office of Legislative Legal Services. Cite only public
+  statutory provisions and source histories. Exclude annotations. Individual version dates vary. No separate
+  publication date established. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 1c6de3513c46b055a692f286196a9d4b5e9f9c935e3204bfd7d72422f7aaeeac

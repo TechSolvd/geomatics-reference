@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-ND-LAW-03
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-02(9)(a)(7)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Data operations
+finding: The definition includes creating, preparing or modifying electronic or other data for boundary
+  determinations connected with listed activities (1) through (6).
+classification: fact
+applicability: North Dakota · Classifying data operations by purpose
+exceptions: []
+locator: NDCC 43-19.1-02(9)(a)(7)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Does not classify all GIS maintenance.
+provision:
+  jurisdiction: North Dakota
+  activity: Data operations
+  actors:
+  - Geospatial practitioners
+  trigger: Classifying data operations by purpose
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 3504f997b0f1a04eadf10d93b4acf0a42e2896fadee43cc9059a08a72b6513ac

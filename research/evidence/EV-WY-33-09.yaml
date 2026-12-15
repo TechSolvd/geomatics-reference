@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WY-33-09
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-604(a)(iv)–(vi) and W.S. 33-29-201(a)(viii)(A)
+page: PDF 485, 497
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Measurement exceptions
+finding: Exceptions address regulated utility or telecommunications work, specified geometric measurement
+  and information gathering on qualifying owned or leased lands, and irrigation company elevations and
+  distances necessary to market equipment.
+classification: legal
+applicability: Wyoming · Only the listed entities, workers, land interests and purposes
+exceptions:
+- For the entity-held land provision the individual must own an interest in a non-publicly-traded entity.
+  Do not extend the exception to every survey product.
+locator: W.S. 33-29-604(a)(iv)–(vi) and W.S. 33-29-201(a)(viii)(A)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: Measurement exceptions
+  actors:
+  - Qualifying companies, employees and land interest holders
+  trigger: Only the listed entities, workers, land interests and purposes
+  exemptions:
+  - For the entity-held land provision the individual must own an interest in a non-publicly-traded entity.
+    Do not extend the exception to every survey product.
+  effective: 2013-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 70cae6c0ea22e010a167e6507d32a74bcf0584206006c2a95287f0e666cbe3c5

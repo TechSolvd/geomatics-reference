@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NE-LAW-01
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC ch. 12 (B)(1)–(2)
+page: PDF 25
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: PLSS instructions
+finding: Apply the latest applicable BLM Manual instructions to covered PLSS corners and lines, and applicable
+  State Surveyor instructions where issued.
+classification: legal
+applicability: Nebraska · Land surveys involving covered corners or lines
+exceptions: []
+locator: 234 NAC ch. 12 (B)(1)–(2)
+limitations:
+- Version effective date from board cover, not original enactment. Check subsequent rules. Rolling language.
+  Identify the controlling edition for the survey date. Higher statutory, rule and ordinance standards
+  also matter.
+provision:
+  jurisdiction: Nebraska
+  activity: PLSS instructions
+  actors:
+  - Land surveyors
+  trigger: Land surveys involving covered corners or lines
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 2fb4955d5d7f53dc97435ec1949a7ee60d04ccb3e69f5e63fe09af747da8619f

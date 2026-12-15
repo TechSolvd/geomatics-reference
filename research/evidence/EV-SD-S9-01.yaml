@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S9-01
+author: codex-prairie
+source: SRC-SD-S9
+section: SDCL 36-18A-9(2)–(3), final paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Public employment
+finding: The federal exception requires exclusive federal employment on federal projects within federally
+  owned land. The state and political subdivision exception requires exclusive service to that employer
+  and retains subdivision (8) size limits for building projects.
+classification: legal
+applicability: South Dakota · Engineering or surveying as a government employee
+exceptions: []
+locator: SDCL 36-18A-9(2)–(3), final paragraph
+limitations:
+- Provision date unresolved.
+- Title restriction remains. Check each building limit separately.
+provision:
+  jurisdiction: South Dakota
+  activity: Public employment
+  actors:
+  - Public employees
+  trigger: Engineering or surveying as a government employee
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

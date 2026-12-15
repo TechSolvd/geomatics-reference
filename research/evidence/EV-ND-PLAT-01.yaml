@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-PLAT-01
+author: codex-prairie
+source: SRC-ND-PLAT
+section: NDCC 40-50.1-01(3), -03
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plat evidence
+finding: Covered plats identify outside boundary and set interior monuments and provide retracement information.
+  The surveyor certifies survey representation, distances, monument placement and exterior boundary designation
+  under oath.
+classification: legal
+applicability: North Dakota · Platting townsites, additions or subdivisions
+exceptions: []
+locator: NDCC 40-50.1-01(3), -03
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: North Dakota
+  activity: Plat evidence
+  actors:
+  - Land surveyors
+  trigger: Platting townsites, additions or subdivisions
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

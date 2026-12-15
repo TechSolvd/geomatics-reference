@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CO-12-06
+author: codex-rockies
+source: SRC-CO-12
+section: § 12-120-303(1)
+page: 460–461
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Employee and federal coverage
+finding: Part 3 preserves work by staff under a professional land surveyor’s responsible charge, federal
+  surveying in Colorado by employees authorized under the cited federal provisions within their employment,
+  and rights of other legally recognized professions.
+classification: legal
+applicability: Colorado · Delegated work and authorized federal service
+exceptions: []
+locator: § 12-120-303(1)
+limitations:
+- Provision version from the statutory source history. Confirm applicable board rules.
+provision:
+  jurisdiction: Colorado
+  activity: Employee and federal coverage
+  actors:
+  - Survey staff and federal employees
+  trigger: Delegated work and authorized federal service
+  exemptions: []
+  effective: 2019-10-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 29dad36723411217e24cad96bfad854bc42bf13966eed43e604e024dc235ddfd

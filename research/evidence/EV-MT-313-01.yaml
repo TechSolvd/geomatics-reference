@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MT-313-01
+author: codex-high
+source: SRC-MT-313
+section: MCA 37-67-313
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Comity and experience shortfall
+finding: Comity requires application, § 37-67-325 qualifications and principles and practices and Montana
+  examination passage. An initial out-of-state experience shortfall calls for two postlicensure years
+  for each missing year.
+classification: legal
+applicability: Montana · Holders of qualifying other-jurisdiction credentials
+exceptions: []
+locator: MCA 37-67-313
+limitations:
+- Confirm the reach of the final sentence for non-state credentials and board acceptance of postlicensure
+  experience.
+provision:
+  jurisdiction: Montana
+  activity: Comity and experience shortfall
+  actors:
+  - Comity applicants
+  trigger: Holders of qualifying other-jurisdiction credentials
+  exemptions: []
+  effective: 2015-02-12
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 8c4d69b96d7a88667aa8e992cfcd4c9a8c7b3a6ec81e59a8450ccf566410cb5d

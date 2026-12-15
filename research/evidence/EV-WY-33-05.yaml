@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WY-33-05
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-601(b)–(f)
+page: PDF 494–495
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Professional seal
+finding: Sealing includes signature and date and certifies competence and personal preparation or responsible
+  charge. Final documents filed or recorded under § 801 require these credentials.
+classification: legal
+applicability: Wyoming · Use of professional seals
+exceptions:
+- Check § 801 exceptions. No delegation of seal use or use when expired, inactive, suspended or revoked.
+locator: W.S. 33-29-601(b)–(f)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: Professional seal
+  actors:
+  - Licensees
+  trigger: Use of professional seals
+  exemptions:
+  - Check § 801 exceptions. No delegation of seal use or use when expired, inactive, suspended or revoked.
+  effective: 2013-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 01bdfb5bdeadbbed1647940608a55f352e03564b65c2fbc35e9f5606341477d3

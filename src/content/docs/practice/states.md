@@ -1,11 +1,11 @@
 ---
 title: State reference index
-description: Northeast research, limits and links to selected state provisions.
+description: Regional research, limits and links to selected state provisions.
 kind: educational-draft
 citations: []
 ---
 
-These pages cover selected provisions and editions examined in December 2026. Start with a question, then open the research record to check the actors, exceptions, dates and limitations. The [decision archive](/research/) also lists candidates held back from the pages. Silence on an activity leaves its status open.
+These pages cover selected provisions and editions examined in December 2026. Start with a question, then open the research record to check the actors, exceptions, dates and limitations. The [decision archive](/research/) also lists candidates held back from the pages. Silence on an activity leaves its status open. See also the [Plains and Mountain state references](/practice/plains-and-mountain/).
 
 ## Northeast
 

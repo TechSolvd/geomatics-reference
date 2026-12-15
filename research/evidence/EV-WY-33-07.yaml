@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WY-33-07
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-603(a)–(b)
+page: PDF 496
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Public works direction
+finding: Professional engineers direct preparation of listed engineering documents and supervise construction
+  of the engineering works. Public works maps and surveys require preparation by or under a professional
+  surveyor’s personal direction and surveying requires direct professional surveyor supervision.
+classification: legal
+applicability: Wyoming · State and political subdivision public works
+exceptions: []
+locator: W.S. 33-29-603(a)–(b)
+limitations:
+- Check § 604 and the particular work product. This does not classify all private layout.
+provision:
+  jurisdiction: Wyoming
+  activity: Public works direction
+  actors:
+  - Engineering and surveying professionals
+  trigger: State and political subdivision public works
+  exemptions: []
+  effective: 2013-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 868ded4fd3720cf2bb379e1bb96f87955aebe6ef9237d2aa629aa9096932c311

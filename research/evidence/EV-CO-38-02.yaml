@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CO-38-02
+author: codex-rockies
+source: SRC-CO-38
+section: § 38-51-101, 38-51-103
+page: 1424, 1427–1428
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Federal instructions and section subdivision
+finding: For parcels located by public land survey nomenclature the statute invokes the applicable rules
+  in the current US public lands survey instructions manual. Section subdivision allows field surveying
+  necessary aliquot lines or computation after surveying required control corners. Find or restore the
+  originally monumented federal control corners and respect applicable original locations and procedures.
+classification: legal
+applicability: Colorado · Locating parcels described by the public land survey system
+exceptions:
+- Monumentation follows § 38-51-104. Article 51 excludes specified mining claim location and relocation.
+locator: § 38-51-101, 38-51-103
+limitations:
+- Rolling manual reference. Confirm applicable edition and corner records. The statutory description identifies
+  the US Government Printing Office as publisher.
+provision:
+  jurisdiction: Colorado
+  activity: Federal instructions and section subdivision
+  actors:
+  - Professional land surveyors
+  trigger: Locating parcels described by the public land survey system
+  exemptions:
+  - Monumentation follows § 38-51-104. Article 51 excludes specified mining claim location and relocation.
+  effective: 1994-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: c90784c64450dff6475608c37efdef17dcc0ad5edcdc7eb4338de2f5c5f12632

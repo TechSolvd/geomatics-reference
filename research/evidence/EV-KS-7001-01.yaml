@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KS-7001-01
+author: codex-high
+source: SRC-KS-7001
+section: K.S.A. 74-7001(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: License and authorization
+finding: Practice or offers of covered technical professions generally require a license or applicable
+  authorization under § 74-7036.
+classification: legal
+applicability: Kansas · Kansas practice or offers
+exceptions:
+- Check entity staffing conditions and statutory exceptions. Entity authorization alone does not establish
+  an individual’s qualification.
+locator: K.S.A. 74-7001(a)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kansas
+  activity: License and authorization
+  actors:
+  - Individuals and entities
+  trigger: Kansas practice or offers
+  exemptions:
+  - Check entity staffing conditions and statutory exceptions. Entity authorization alone does not establish
+    an individual’s qualification.
+  effective: 2014-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 8b1749f305d0c343336818c7d852ab976ae50b198dab1fc319fe296b4386fd79

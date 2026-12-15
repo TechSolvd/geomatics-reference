@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NE-LAW-10
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC ch. 12 (C), opening paragraph
+page: PDF 25
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: External definitions
+finding: For undefined terms, use the most current ACSM Definitions of Surveying and Associated Terms.
+  The local definitions control where they differ.
+classification: legal
+applicability: Nebraska · Interpreting Nebraska land survey standards
+exceptions: []
+locator: 234 NAC ch. 12 (C), opening paragraph
+limitations:
+- Version effective date from board cover, not original enactment. Check subsequent rules. Rolling reference.
+  Confirm publisher succession and applicable edition independently.
+provision:
+  jurisdiction: Nebraska
+  activity: External definitions
+  actors:
+  - Land surveyors
+  trigger: Interpreting Nebraska land survey standards
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: d778f27557a283e0d9e1ac92c3fa4592018f2f2f848d92601c7308b60581a1d0

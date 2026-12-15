@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-UT-S302
+author: codex-rockies
+status: verified
+title: Utah Code § 58-22-302
+publisher: Utah Legislature
+source_type: statute
+jurisdiction: Utah
+edition: Utah Code, version effective 2026-05-06
+published: null
+effective: 2026-05-06
+accessed: 2026-12-15
+url: https://le.utah.gov/xcode/Title58/Chapter22/C58-22-S302_2026050620260506.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 15a64b920675ecff4ca9b05405713e4a5e33ea320e578479dba9da3a47265bee
+notes: Section-specific effective date printed in this version. Publication date not separately established.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 8259e35f2e3f31ab6f2b6a1b2015b301f50271c5783f625118a7f6f12a0eea82
