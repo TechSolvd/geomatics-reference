@@ -32,16 +32,17 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Review digest
 
-    ae7eb4bebcb38f3ec46dc0eb8d718dcf323df7fec99df0dffa3dcedada90826e
+    59fb1ca31932bfced902e5589c7a96247f31f0a30fb0b507d96b1a7407d1cef6
 
 ## Notes
 
-    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition. Claude confirmed the cross-reference to EV-TX-RULE-07 at 7754ac5.
 
 ## Limitations
 
     [
-      "Do not generalize to construction staking or boundary layout. Obtain advice on ambiguous easement applications."
+      "Do not generalize to construction staking or boundary layout. Obtain advice on ambiguous easement applications.",
+      "For construction estimate see 22 TAC §138.97(c) on a possible easement route for planning purposes."
     ]
 
 ## Replaces
@@ -102,7 +103,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "The chapter dispenses with an RPLS for an easement or construction estimate involving no monumentation, delineation or preparation of a metes-and-bounds description.",
       "exemptions": [
-        "Do not generalize to construction staking or boundary layout. Obtain advice on ambiguous easement applications."
+        "No RPLS under this clause for the specified easement or planning depiction within its stated conditions."
       ],
       "effective": "2003-06-01",
       "incorporated": [],

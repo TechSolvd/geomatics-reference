@@ -64,7 +64,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Rationale
 
-    Checkpoint survey accuracy affects the result. A pooled value can hide differences between terrain classes.
+    Checkpoint survey accuracy affects the result. A pooled value can hide differences between terrain classes. The proposal for independence from calibration and checkpoint distribution draws on supplemental commentary in EV-AS-OVERVIEW-03, discussed in CMP-REMOTE. Confirm the normative basis before approval.
 
 ## Applicability
 

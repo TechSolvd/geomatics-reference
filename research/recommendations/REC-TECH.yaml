@@ -12,6 +12,7 @@ evidence:
 - EV-NC-RULE-14
 - EV-TX-LAW-02
 - EV-TX-LAW-06
+- EV-TX-RULE-07
 limitations:
 - Seek qualified advice on mixed services.
 proposal: List who establishes positions, who edits records and who certifies each output. Check local scope
@@ -23,5 +24,6 @@ alternatives:
 - Separate record maintenance from field determination in the scope of services.
 jurisdiction_exceptions:
 - Check South Carolina record exclusions and Texas estimate conditions independently.
+- In Texas the term construction estimate here refers to depicting a possible easement route for planning purposes.
 pages:
 - pilots/proposals.md

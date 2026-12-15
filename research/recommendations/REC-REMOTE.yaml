@@ -17,7 +17,8 @@ proposal: Reserve separate checkpoints for testing. Report horizontal and vertic
   counts, distribution, survey uncertainty and vegetation conditions.
 classification: recommendation
 rationale: Checkpoint survey accuracy affects the result. A pooled value can hide differences between terrain
-  classes.
+  classes. The proposal for independence from calibration and checkpoint distribution draws on supplemental
+  commentary in EV-AS-OVERVIEW-03, discussed in CMP-REMOTE. Confirm the normative basis before approval.
 applicability: Preliminary planning for aerial imagery, UAS and lidar.
 alternatives:
 - Document a reduced assessment with its limitations or collect additional checkpoints before claiming conformance.

@@ -32,11 +32,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Review digest
 
-    bb0f98cdac3b4f5cdcc69b45adc1953036536d16d91dfe8171d273afec79b865
+    ae017d5ac54a6ceb3fec85233629438117e908e9bdd5b9ccc041029b2916e8ea
 
 ## Notes
 
-    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition. Claude confirmed the fixed-work qualification at 7754ac5.
 
 ## Limitations
 
@@ -78,7 +78,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    Fixed-work alignment or elevation layout can fall within land surveying.
+    The layout provision includes alignment or elevation of fixed works within the practice of land surveying.
 
 ## Classification
 
@@ -100,7 +100,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "actors": [
         "Providers of the specified mapping or layout work"
       ],
-      "trigger": "Fixed-work alignment or elevation layout can fall within land surveying.",
+      "trigger": "The layout provision includes alignment or elevation of fixed works within the practice of land surveying.",
       "exemptions": [],
       "effective": "2016-06-03",
       "incorporated": [],

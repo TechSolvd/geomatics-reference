@@ -44,7 +44,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "EV-NC-LAW-04",
       "EV-NC-RULE-14",
       "EV-TX-LAW-02",
-      "EV-TX-LAW-06"
+      "EV-TX-LAW-06",
+      "EV-TX-RULE-07"
     ]
 
 ## Status
@@ -80,7 +81,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Jurisdiction exceptions
 
     [
-      "Check South Carolina record exclusions and Texas estimate conditions independently."
+      "Check South Carolina record exclusions and Texas estimate conditions independently.",
+      "In Texas the term construction estimate here refers to depicting a possible easement route for planning purposes."
     ]
 
 ## Comparisons

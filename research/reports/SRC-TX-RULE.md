@@ -32,11 +32,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Review digest
 
-    d130a45df886926682d0d5ea83553d624fc17cd69f6f89964ed14b7ac72f724c
+    79e38d1f5e177646b37abe1e9be20183197e977205431155a9ea2fbb9cdfc62c
 
 ## Notes
 
-    Read the board compilation on printed pages 99–100. Dates from individual rule source notes. Check the Secretary of State for subsequent amendments. No local subdivision ordinances reviewed. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
+    Read the board compilation on printed pages 99–101. Dates from individual rule source notes. Check the Secretary of State for subsequent amendments. No local subdivision ordinances reviewed. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately. Page 101 checked separately by Claude at 7754ac5.
 
 ## Limitations
 

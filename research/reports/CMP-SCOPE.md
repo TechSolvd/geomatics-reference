@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Method
 
-    Compare a private boundary retracement, then change the actor from individual to firm or state land surveyor. Read each section at its cited version date.
+    Compare a private boundary retracement, then change the actor from individual to firm or state land surveyor. Read each section at its cited version date. Reproduce with the listed IDs across SUB-LICENSE, SUB-SCOPE.
 
 ## Analysis
 

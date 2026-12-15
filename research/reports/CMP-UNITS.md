@@ -59,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Method
 
-    Calculate a ten-chain course under both conventions and compare the physical instrument with the recorded unit.
+    Calculate a ten-chain course under both conventions and compare the physical instrument with the recorded unit. Reproduce with the listed IDs across SUB-HISTORY, SUB-UNITS.
 
 ## Analysis
 

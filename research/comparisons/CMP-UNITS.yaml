@@ -17,7 +17,7 @@ evidence:
 limitations:
 - Select the appropriate foot definition before conversion to SI. Keep the recorded precision.
 method: Calculate a ten-chain course under both conventions and compare the physical instrument with the recorded
-  unit.
+  unit. Reproduce with the listed IDs across SUB-HISTORY, SUB-UNITS.
 analysis: Ten Gunter chains give 660 feet or 40 rods. Ten 100-foot lengths give 1,000 feet. The 1855 example
   even distinguishes a half-chain tool from a full chain in the notes. A link count without an instrument convention
   leaves the distance ambiguous.

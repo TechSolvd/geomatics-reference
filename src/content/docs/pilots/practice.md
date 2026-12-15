@@ -9,6 +9,7 @@ citations:
   - EV-SC-LAW-02
   - EV-SC-LAW-03
   - EV-SC-LAW-05
+  - EV-SC-LAW-06
   - EV-SC-LAW-07
   - EV-SC-LAW-08
   - EV-NC-LAW-01
@@ -21,6 +22,7 @@ citations:
   - EV-TX-LAW-01
   - EV-TX-LAW-03
   - EV-TX-LAW-04
+  - EV-TX-RULE-07
   - EV-TX-LAW-06
   - EV-TX-LAW-02
 ---
@@ -34,6 +36,8 @@ citations:
 **Observation** The Tier A route combines degree and discipline coursework, at least four years of supervised experience and examinations. (EV-SC-LAW-03)
 
 **Observation** The federal employee exception turns on employment status, official duties and federal authority for the work. (EV-SC-LAW-05)
+
+**Observation** The alignment and elevation language refers to fixed works within the practice of land surveying. (EV-SC-LAW-06)
 
 **Observation** The statute distinguishes photogrammetric determination of positions from GIS data work connected to survey activities. (EV-SC-LAW-07)
 
@@ -62,6 +66,8 @@ citations:
 **Observation** Texas distinguishes the available credentials for practice from those for an offer of professional surveying. (EV-TX-LAW-03)
 
 **Observation** The ordinary registration route includes trainee status, qualifying experience, college coursework and examinations. Waivers and other pathways deserve a separate check. (EV-TX-LAW-04)
+
+**Observation** In the Texas board rule, a construction estimate for this exception depicts a possible easement route for planning purposes. (EV-TX-RULE-07)
 
 **Observation** The construction estimate example depends on the absence of monumentation, delineation and metes-and-bounds preparation. Field staking presents a separate question. (EV-TX-LAW-06)
 

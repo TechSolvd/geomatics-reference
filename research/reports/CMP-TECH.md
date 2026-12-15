@@ -50,7 +50,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "EV-NC-RULE-14",
       "EV-NC-RULE-15",
       "EV-TX-LAW-02",
-      "EV-TX-LAW-06"
+      "EV-TX-LAW-06",
+      "EV-TX-RULE-07"
     ]
 
 ## Status
@@ -63,14 +64,15 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Method
 
-    Test fixed-work layout, parcel data entry and airborne mapping independently. Separate acquisition, interpretation and certification.
+    Test fixed-work layout, parcel data entry and airborne mapping independently. Separate acquisition, interpretation and certification. Reproduce with the listed IDs across SUB-EXEMPT, SUB-TECH.
 
 ## Analysis
 
-    Both Carolinas mention fixed-work layout. South Carolina names photogrammetric and GIS disciplines with specific exclusions. North Carolina connects GIS data to enumerated survey activities and names LiDAR in mapping rules. Texas links acquisition and mapping to covered acts. A construction estimate is a narrower inquiry than locating an easement in the field.
+    Both Carolinas mention fixed-work layout. South Carolina names photogrammetric and GIS disciplines with specific exclusions. North Carolina connects GIS data to enumerated survey activities and names LiDAR in mapping rules. Texas links acquisition and mapping to covered acts. A construction estimate is a narrower inquiry than locating an easement in the field. In Texas the term construction estimate here refers to depicting a possible easement route for planning purposes.
 
 ## Disagreements
 
     [
-      "Transcribing public records, establishing a property line from imagery and preparing engineering contours are separate services."
+      "Transcribing public records, establishing a property line from imagery and preparing engineering contours are separate services.",
+      "South Carolina refers to fixed works within land surveying. North Carolina refers to fixed works within professional engineering. Confirm legal scope locally before treating either provision as equivalent."
     ]

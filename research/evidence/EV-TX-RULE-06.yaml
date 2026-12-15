@@ -32,5 +32,6 @@ provision:
 reviewer: claude-stage01
 reviewer_kind: agent
 reviewed_on: 2026-12-15
-review_digest: 2dd2d8fd9e5505ad0af338fe0169739ac69ce4901cbfc5754c7d2637c2de856a
-notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+review_digest: cab777cb329de69a513cef5dd20e795e72cb84c5a6fd2d13bf5df98c75c96441
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition. Source
+  coverage extended to p. 101 at 7754ac5. Cited text unchanged.

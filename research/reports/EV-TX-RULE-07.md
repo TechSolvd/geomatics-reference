@@ -1,6 +1,6 @@
 # Research record EV-TX-RULE-07
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    260e4c5e496ccc835cc48c32734f347fdd048a3bb02efda87d167c328073b235
+
+## Notes
+
+    Claude checked §138.97(c), its 2021 effective date and the cross-reference to §1071.004 at 7754ac5.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

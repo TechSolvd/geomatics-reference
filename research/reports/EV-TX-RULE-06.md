@@ -32,11 +32,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Review digest
 
-    2dd2d8fd9e5505ad0af338fe0169739ac69ce4901cbfc5754c7d2637c2de856a
+    cab777cb329de69a513cef5dd20e795e72cb84c5a6fd2d13bf5df98c75c96441
 
 ## Notes
 
-    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition. Source coverage extended to p. 101 at 7754ac5. Cited text unchanged.
 
 ## Limitations
 
