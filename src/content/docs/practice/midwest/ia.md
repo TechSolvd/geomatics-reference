@@ -6,4 +6,4 @@ citations:
   - EV-IA-542B-04
 ---
 
-**Observation** Iowa’s 2026 text connects creating, preparing or changing electronic data, including geographic and land information systems, to activities in items (1) through (5). Commencement remains open. (EV-IA-542B-04)
+**Observation** The Iowa Code 2026 edition connects creating, preparing or changing electronic data, including geographic and land information systems, to activities in items (1) through (5). The copy dates from December 2025. Check commencement and subsequent session laws. (EV-IA-542B-04)

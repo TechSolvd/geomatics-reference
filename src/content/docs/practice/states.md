@@ -1,6 +1,6 @@
 ---
 title: State reference index
-description: Northeast research, limits and links to selected state provisions.
+description: Regional research, limits and links to selected state provisions.
 kind: educational-draft
 citations: []
 ---
