@@ -1,6 +1,6 @@
 # Research record EV-WV-SURV-08
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-ridge
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    c238291c1b11067296217cf1acd8c5824d15a6b3cf2c951d12f25db3f7593e10
+
+## Notes
+
+    Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

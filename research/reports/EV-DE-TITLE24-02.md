@@ -1,6 +1,6 @@
 # Research record EV-DE-TITLE24-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-supp
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b0f2b833c5d41fec45738ea9ed71d9d28a83c3ff439b1304bd63197cbdef193b
+
+## Notes
+
+    Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

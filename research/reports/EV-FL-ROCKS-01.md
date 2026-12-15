@@ -1,6 +1,6 @@
 # Research record EV-FL-ROCKS-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-cases
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    4b863a845555bfa2e3bddc36eed14346edd4b5601a5bf81ab6c653128cb423e3
+
 ## Notes
 
-    Historical account of litigation only.
+    Historical account of litigation only. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

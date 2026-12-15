@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-VA-RULE-09
 author: codex-ridge
 source: SRC-VA-RULE
@@ -42,3 +42,8 @@ measurement:
   confidence: 95%
   dimensionality: 2D
   procedure: Network adjustment
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 5629416f288d69a8e5069d4cf9955318a840f29e117a1f5ad69464e05a940242

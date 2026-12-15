@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-SC-A259-03
 author: codex-south
 source: SRC-SC-A259
@@ -33,3 +33,8 @@ provision:
   effective: 2016-06-03
   expires: null
   binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: f9708d65261d287be03d872554c4a937204ed23e90a5a4b598e9f00fa384d452

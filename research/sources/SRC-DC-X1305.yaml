@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-DC-X1305
 author: codex-capital
-status: pending
+status: verified
 title: D.C. Code § 1-1305
 publisher: Council of the District of Columbia
 source_type: statute
@@ -17,6 +17,11 @@ rights: Council of the District of Columbia identifies its codes and laws as pub
 sharing: public
 digest: b41ea7b8aeae7ef7bc067bffc84e860cb2b096acc9071e397f7d608f845fe924
 notes: Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261
-  for commencement where relevant.
+  for commencement where relevant. Claude checked selected original passages at 3db3d3dd. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 5730a0b722d67680d76f18da543c69aca4c43ae914ea6022ff37c63a3e2c65ff

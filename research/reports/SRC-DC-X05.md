@@ -1,6 +1,6 @@
 # Research record SRC-DC-X05
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-capital
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    1f9a7a402e2293220bcff7ca2e65445ff3b557ffb7dd5ecae6f00892cc864f92
+
 ## Notes
 
-    Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261 for commencement where relevant.
+    Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261 for commencement where relevant. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

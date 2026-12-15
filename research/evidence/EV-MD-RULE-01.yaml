@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MD-RULE-01
 author: codex-capital
 source: SRC-MD-RULE
@@ -28,3 +28,8 @@ provision:
   effective: 2015-01-05
   expires: null
   binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: b1996020d2767f729e8ea8fc9a5f9c79115c2e6b5ffbed56b9a1b0445de1108f

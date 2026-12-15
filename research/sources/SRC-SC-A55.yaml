@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-SC-A55
 author: codex-south
-status: pending
+status: verified
 title: Act 55, Bill 4038 (2013-2014)
 publisher: South Carolina General Assembly
 source_type: statute
@@ -16,6 +16,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
   material.
 sharing: public
 digest: e0298bc74ff583f7bdc0597b6b41ed16f30a1628419e1d48b61de7aa0dfbc308
-notes: Date applies to the selected version. Publication date not independently established.
+notes: Date applies to the selected version. Publication date not independently established. Claude checked
+  selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: edb9ce8ec5369a60b7e669d184976c1a2507cf234b2e98c6e6c058c75a1827c3

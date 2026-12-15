@@ -1,6 +1,6 @@
 # Research record EV-GA-RULE7-08
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-south
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e77aacf6d51c40d8051d02768b6aca8cbb9528ca3b250e1881503400ea103b63
+
+## Notes
+
+    Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

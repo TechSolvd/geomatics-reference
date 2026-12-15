@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-supp
-status: pending
+status: verified
 id: EV-DE-TITLE24-01
 source: SRC-DE-TITLE24
 section: 24 Del. C. § 2702(5)(a)
@@ -29,3 +29,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 52365eff895dcf13ed04ccd1e877208caacd6204729d4cfb50d454449f4fa11b

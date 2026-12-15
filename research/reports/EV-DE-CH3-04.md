@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Rechecked against consolidated Title 24 after intermittent access to the individual chapter. Printed page number. Confirm commencement separately.
+    Rechecked against consolidated Title 24 after intermittent access to the individual chapter. Printed page number. Confirm commencement separately. Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.
 
 ## Limitations
 

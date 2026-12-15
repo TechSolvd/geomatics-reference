@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-GA-RULE7-11
 author: codex-south
 source: SRC-GA-RULE7
@@ -27,3 +27,8 @@ provision:
   effective: 2023-12-18
   expires: null
   binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: a274ce5389dccaee16a9a11b5e89b1443def3dacf3ecb3b9c48bb97f7bf222b6

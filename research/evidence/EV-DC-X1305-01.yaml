@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-DC-X1305-01
 author: codex-capital
 source: SRC-DC-X1305
@@ -27,3 +27,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 13f9f7925dbba9518350513d3e73a17a7d39acf258e53f54005f34dff930cac8

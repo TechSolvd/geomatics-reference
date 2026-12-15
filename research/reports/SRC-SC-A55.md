@@ -1,6 +1,6 @@
 # Research record SRC-SC-A55
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-south
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    edb9ce8ec5369a60b7e669d184976c1a2507cf234b2e98c6e6c058c75a1827c3
+
 ## Notes
 
-    Date applies to the selected version. Publication date not independently established.
+    Date applies to the selected version. Publication date not independently established. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

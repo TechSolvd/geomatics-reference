@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-VA-RULE-04
 author: codex-ridge
 source: SRC-VA-RULE
@@ -36,3 +36,8 @@ measurement:
     count.
   survey_class: Rural
   relation: <=
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 23402e6510f2a0e7b281cfc73db241e068e9ec0a781c40b06e653af9e9eea529

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-VA-RULE-05
 author: codex-ridge
 source: SRC-VA-RULE
@@ -37,3 +37,8 @@ measurement:
     of closed loop control traverse perimeter.
   survey_class: Rural
   relation: '>='
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: a44a6365546efa39b0116466cd1f924e52e9d59287d713f423c1974ccf00c2de

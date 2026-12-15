@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-SC-A157-01
 author: codex-south
 source: SRC-SC-A157
@@ -26,3 +26,8 @@ provision:
   effective: 2014-04-14
   expires: null
   binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 22c20f8eb0f873f473111bb072b3dde9887feeda4845fe8a3a464319faa9e684

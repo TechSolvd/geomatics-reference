@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NC-2013-01
 author: codex-ridge
 source: SRC-NC-2013
@@ -27,3 +27,8 @@ provision:
   effective: 2013-06-12
   expires: null
   binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 27f2670e2866836773f4c26e02caf426ad68da2bf9c3450fc36a598b6dc4cba3

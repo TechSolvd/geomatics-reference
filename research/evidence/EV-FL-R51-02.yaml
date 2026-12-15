@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-FL-R51-02
 author: codex-south
 source: SRC-FL-R51
@@ -31,3 +31,8 @@ provision:
   effective: 2017-11-13
   expires: null
   binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 11fb2efe72ed89fdc6fe538d60932a04c047bdb0cfc3ce4d580f79acde197132

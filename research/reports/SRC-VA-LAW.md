@@ -1,6 +1,6 @@
 # Research record SRC-VA-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-ridge
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    817cf0d14b5d5484db2a26ccf7fda988063c2960e09ef5df764b35dc14d67a09
+
 ## Notes
 
-    No single publication or commencement date established for the complete text. Consult official amendments. Refreshed original includes additional Virginia Law Library navigation in the footer. No cited lines changed.
+    No single publication or commencement date established for the complete text. Consult official amendments. Refreshed original includes additional Virginia Law Library navigation in the footer. No cited lines changed. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

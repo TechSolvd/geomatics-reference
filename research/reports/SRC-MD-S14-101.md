@@ -1,6 +1,6 @@
 # Research record SRC-MD-S14-101
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-capital
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    1af836ac8dca722b13c048b1524b5ca78755305d9cfba4f855285c4aa8cd349a
+
 ## Notes
 
-    Publication date unconfirmed. Dates for §§ 15-101(k) and 15-301 refer to the version in SRC-MD-ACT § 1, effective under § 2. Other dates unresolved.
+    Publication date unconfirmed. Dates for §§ 15-101(k) and 15-301 refer to the version in SRC-MD-ACT § 1, effective under § 2. Other dates unresolved. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

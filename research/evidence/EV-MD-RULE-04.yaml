@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MD-RULE-04
 author: codex-capital
 source: SRC-MD-RULE
@@ -40,3 +40,8 @@ measurement:
   conditions: More than 1/2 the contour interval, all scales
   procedure: Check elevations from contour maps with permitted horizontal displacement
   survey_class: Topographic
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 95d614fdd0cefa961129fd103499dbf3137f2e1a20c8d0c6439dd51e8803eb73

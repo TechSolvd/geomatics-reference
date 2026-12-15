@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-DC-S114-01
 author: codex-capital
 source: SRC-DC-S114
@@ -29,3 +29,8 @@ provision:
   effective: 1999-04-20
   expires: null
   binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 4c0e04223d79c4b08c78971e93dddbf9ee548312a05ba4ef12c9baf0a7f102f2

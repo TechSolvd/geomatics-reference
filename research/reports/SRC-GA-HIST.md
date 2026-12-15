@@ -1,6 +1,6 @@
 # Research record SRC-GA-HIST
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-south
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    9f5df147a174318f43da52ce88ed474049231101695ae09a548bbc1d28c06787
+
 ## Notes
 
-    No single publication or effective date established for the compilation. Check each provision separately.
+    No single publication or effective date established for the compilation. Check each provision separately. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

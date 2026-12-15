@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-DC-S112
 author: codex-capital
-status: pending
+status: verified
 title: D.C. Code § 47-2853.112
 publisher: Council of the District of Columbia
 source_type: statute
@@ -17,6 +17,11 @@ rights: Council of the District of Columbia identifies its codes and laws as pub
 sharing: public
 digest: bfbb924745c02202e57d17ac65f42e5ae0018d01cdfda561e05a12b5a5a1b2d8
 notes: Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261
-  for commencement where relevant.
+  for commencement where relevant. Claude checked selected original passages at 3db3d3dd. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 1e0eadfabecd4db71f2c73213d6e0f180c91f0b8f23fe2f8ce00737dd67a1cab

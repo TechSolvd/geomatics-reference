@@ -1,5 +1,5 @@
 schema_version: '2'
-status: pending
+status: verified
 id: SRC-FL-ROCKS
 author: codex-cases
 clearance: public
@@ -16,6 +16,11 @@ rights: Official judicial opinion. Attribute court. Paraphrase only and exclude 
 sharing: public
 digest: ddb57f460643708c609da53dd0a9e65d361b77ca67a6abb197425781010c9c1f
 url: https://flcourts-media.flcourts.gov/content/download/170444/opinion/Opinion_09-728.pdf
-notes: Judicial opinion. No statutory commencement assigned.
+notes: Judicial opinion. No statutory commencement assigned. Claude checked selected original passages
+  at 3db3d3dd. Limited to the cited edition and scope.
 limitations:
 - Case-specific appellate decision. No subsequent history or present reliance established.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 6ee2a67f8decc42ec60bd054e96e688df7184b2f68b246ec78e8add241273b21

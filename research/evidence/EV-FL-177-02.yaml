@@ -38,3 +38,4 @@ measurement:
   relation: <=
   measurement_type: Permanent reference monument spacing
   conditions: Boundary of subdivision being platted. Not an accuracy tolerance.
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

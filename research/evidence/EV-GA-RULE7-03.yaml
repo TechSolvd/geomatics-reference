@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-GA-RULE7-03
 author: codex-south
 source: SRC-GA-RULE7
@@ -40,3 +40,8 @@ measurement:
   survey_class: rural
   conditions: Opening rule subject to paragraph (a). No unadjusted or statistical specification inferred.
   dimensionality: horizontal
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 50b51aac5767e3f303f5e1492289728bb22c29a5cbcf648629f2363939e1a7f1

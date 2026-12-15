@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-GA-LAW
 author: codex-south
-status: pending
+status: verified
 title: Official Code of Georgia Annotated, Title 43, chapter 15, 2025 supplement
 publisher: Georgia General Assembly, Code Revision Commission
 source_type: statute
@@ -17,5 +17,10 @@ rights: State of Georgia. Public legal text. Attribute the state. Public Georgia
 sharing: public
 digest: 2878b50660adc1cd3e7ef17b611aa07aa3b9ad8fed0a872b2f3f876c683d3aa0
 notes: No single publication or effective date established for the compilation. Check each provision separately.
+  Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: a73a198ef04466a891f989a3fbf96f2affb9fb6135ca05f5597b36c75b5b872e

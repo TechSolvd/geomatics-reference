@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-VA-RULE-14
 author: codex-ridge
 source: SRC-VA-RULE
@@ -27,3 +27,8 @@ provision:
   effective: 2026-05-01
   expires: null
   binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 6b7c19c32a7c39a69ee918c056d9c2021187979e2c5a49b280f6ce82e0222b72

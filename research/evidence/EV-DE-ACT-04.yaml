@@ -33,3 +33,4 @@ provision:
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

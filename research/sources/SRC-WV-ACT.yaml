@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-WV-ACT
 author: codex-ridge
-status: pending
+status: verified
 title: House Bill 4721, enrolled
 publisher: West Virginia Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: de9848a9434dc90f0a45830f7027522a955c357bc1c31f92c2993131d089cb31
 notes: Enrolled text and commencement clause. Passage dated March 8. No publication date or executed signature
-  established here. Check the codified text in SRC-WV-SURV.
+  established here. Check the codified text in SRC-WV-SURV. Claude checked selected original passages
+  at 3db3d3dd. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 4e80b4d844606eb1bcb942b129d62e2f7ed501cf39413e570f8b665a21ab1845

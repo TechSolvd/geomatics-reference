@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-GA-RULE7-04
 author: codex-south
 source: SRC-GA-RULE7
@@ -39,3 +39,8 @@ measurement:
   survey_class: Suburban
   conditions: Within one survey. No conversion to a precision ratio.
   dimensionality: horizontal
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 4664fcab87c20591cf9306c388d5564e731891a30a7ce7d365a81db75fe590e8

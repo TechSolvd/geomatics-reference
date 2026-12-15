@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MD-S15-301-02
 author: codex-capital
 source: SRC-MD-S15-301
@@ -29,3 +29,8 @@ provision:
   effective: 2021-10-01
   expires: null
   binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 125c21192abab950e40d70cc910b7d5e557141dd7a17bd760ec3934e8d442abd

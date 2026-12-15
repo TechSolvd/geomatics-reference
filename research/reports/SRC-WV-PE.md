@@ -1,6 +1,6 @@
 # Research record SRC-WV-PE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-ridge
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    6f1409fd93392ed7b162cba0f8141238bfc7275fac597db77f6cf67daa1e973c
+
 ## Notes
 
-    No single publication or commencement date established for the complete text. Consult official amendments.
+    No single publication or commencement date established for the complete text. Consult official amendments. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

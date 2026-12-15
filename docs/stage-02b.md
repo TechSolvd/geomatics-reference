@@ -4,6 +4,22 @@ Use the [Stage 02 questions](stage-02.md) with the [canonical reports](../resear
 
 The capital, ridge and south investigators returned separate records. The coordinator checked the pilot exceptions, the North Carolina licensing discrepancy and the Florida appellate opinion. A text extraction can lose strikeouts, formatting and table structure. Do not apply an apparent threshold without checking the original.
 
+## Batch register
+
+Counts include three revisited pilot findings. Source counts exclude previously registered editions. Verification covers selected original passages only.
+
+| Jurisdiction         | New sources | Verified findings | Pending findings |
+| -------------------- | ----------: | ----------------: | ---------------: |
+| Delaware             |           2 |                 7 |                9 |
+| District of Columbia |          14 |                11 |                3 |
+| Florida              |           8 |                16 |                8 |
+| Georgia              |           6 |                19 |                5 |
+| Maryland             |           7 |                15 |                2 |
+| North Carolina       |           4 |                11 |                4 |
+| South Carolina       |           6 |                11 |                0 |
+| Virginia             |           2 |                19 |                5 |
+| West Virginia        |           3 |                10 |                5 |
+
 ## Delaware, Maryland and the District of Columbia
 
 Discovery used the [NCEES directory](https://ncees.org/about/member-licensing-board-directory/) and official board and legislative sites. Searches for attorney general guidance and court decisions combined land surveying with exemptions, engineering, GIS, licensure, registration or subdivision on delaware.gov, courts.delaware.gov, marylandattorneygeneral.gov, mdcourts.gov, dc.gov and dccourts.gov. No controlling interpretation established. Direct archive searches, intervening amendments and subsequent treatment remain incomplete.
@@ -31,7 +47,7 @@ The [consolidated rule](https://regulations.delaware.gov/api/AdminCode/title24/2
 
 ### Maryland
 
-Compare SRC-MD-ACT with the 2026 session statutory copies. Use the [Board site](https://labor.maryland.gov/LICENSE/ls/) to check currently accepted credentials. COMAR 09.13.06 administrative history flags a challenge to the 1994 rules. The packet relies on later revisions and omits editorial annotations. Recheck chronology and any subsequent judicial action. Section 15-101(l)(2) points to (k)(1)(vi) while the listed design services appear at (k)(2)(vi). Seek clarification before describing the property line surveyor's design scope.
+Compare SRC-MD-ACT with the 2026 session statutory copies. Use the [Board site](https://labor.maryland.gov/LICENSE/ls/) to check currently accepted credentials. Investigate the reported challenge to the 1994 COMAR 09.13.06 rules separately from the selected text. The packet relies on later revisions and omits editorial annotations. Recheck chronology and any subsequent judicial action. Section 15-101(l)(2) points to (k)(1)(vi) while the listed design services appear at (k)(2)(vi). Seek clarification before describing the property line surveyor's design scope.
 
 - **7.1 Practice** — EV-MD-ACT-01 dates the amendment. EV-MD-S15-101-01 and EV-MD-S15-301-01 cover authoritative positioning, licensure and exceptions. EV-MD-S15-303-01 and EV-MD-S15-403-01 address subordinate practice and firm permit applications with unresolved dates. Entry pathways, ethics and temporary work incomplete.
 - **7.2 Boundary** — EV-MD-S15-101-02 covers easement and right-of-way work. EV-MD-RULE-01 covers records and potential conflicts. Marker rules, resolution of title disputes and recording incomplete.
@@ -171,3 +187,7 @@ Court and attorney general searches combined land surveying, engineering, practi
 The original stage02b-evidence retrieval stopped three times before provider review. The private receipts and pending rule files remain preserved. The separate Atlantic assignment uses the official consolidated statutory edition and excludes the inaccessible Rule 2700 material. A failed retrieval provides no evidence about whether an activity is regulated. The [pilot decisions](plan.md) remain in the record.
 
 Claude’s review at 1d0c868 identified the full scope of the North Carolina conflict. The coordinator inspected all three routes in the original HTML, separated Georgia’s rural provision from the urban and suburban records and limited the Georgia date claim to the replacement edition. The Georgia history excerpts omit unrelated provisions and editorial notes. The legal texts and the shorter history selection exclude third-party commentary.
+
+At 3db3d3d Claude compared all 160 findings against passages from 57 independently retrieved originals. Florida’s three dynamic chapters matched on full visible text. Verification covers the cited versions and the text of undated factual descriptions. It does not confirm continued force, full-text negative searches or legal conclusions. The District subdivision record was expanded to include the proprietor’s certification and remains pending.
+
+The evidence supports the cited historical versions of EV-SC-LAW-04 and EV-NC-LAW-08. EV-NC-LAW-07 and EV-NC-2022-ROUTE remain pending for all three education routes. The consolidated statutory PDF replaced the unstable individual Delaware chapter endpoints. Revisit the seven deferred Rule 2700 records from the original Mid-Atlantic and Southeast work package at final consolidation. Preserve their pending status until independent review of reproducible originals.

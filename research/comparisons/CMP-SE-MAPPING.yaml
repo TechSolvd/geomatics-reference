@@ -1,0 +1,19 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: CMP-SE-MAPPING
+subject: Which mapping operation affects a boundary
+subject_id: SUB-TECH
+evidence:
+- EV-DE-TITLE24-03
+- EV-GA-LAW-02
+- EV-WV-SURV-11
+method: Compare control, location and claims of parcel accuracy separately.
+analysis: Delaware identifies aerial control. Georgia links several techniques to boundary evaluation.
+  West Virginia addresses specified authoritative parcel products and transformations.
+disagreements:
+- Descriptions of definitions with unresolved commencement cannot establish current obligations. Neither
+  collection technology nor file format alone settles scope.
+limitations:
+- Selected versions only. Confirm current scope, local classifications and intervening rules.

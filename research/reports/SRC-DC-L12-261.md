@@ -1,6 +1,6 @@
 # Research record SRC-DC-L12-261
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-capital
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    22422e10cd922c807abd6e78c8d9c9310e742986ef3d98e54c17e2df8db68696
+
 ## Notes
 
-    Effective date per Council Law Information. Website publication date unresolved. Metadata only in the HTML for the sections at issue. Use separate codified sections for their wording.
+    Effective date per Council Law Information. Website publication date unresolved. Metadata only in the HTML for the sections at issue. Use separate codified sections for their wording. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

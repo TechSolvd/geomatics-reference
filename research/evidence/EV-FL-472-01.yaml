@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-FL-472-01
 author: codex-south
 source: SRC-FL-472
@@ -32,3 +32,8 @@ provision:
   effective: 2017-07-01
   expires: null
   binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 5d40dc954b4b3136e938f932b2ad7e3a4db7bcc15d86c82e56808978ff4eb3f8

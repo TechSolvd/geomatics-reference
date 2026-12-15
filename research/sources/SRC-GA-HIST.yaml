@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-GA-HIST
 author: codex-south
-status: pending
+status: verified
 title: Department 180, rule history
 publisher: Georgia Secretary of State
 source_type: rule
@@ -17,5 +17,10 @@ rights: Georgia Secretary of State, public rules and filing dates. Fastcase © 2
 sharing: excerpt-only
 digest: 218f8555942f2632e9cbbe2cf4b5a90507c309f3562501ec1916d008f5b0dcea
 notes: No single publication or effective date established for the compilation. Check each provision separately.
+  Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 9f5df147a174318f43da52ce88ed474049231101695ae09a548bbc1d28c06787

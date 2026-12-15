@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-SC-A55-01
 author: codex-south
 source: SRC-SC-A55
@@ -26,3 +26,8 @@ provision:
   effective: 2013-06-07
   expires: null
   binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 808a366e055ffe01466fa857453c81efb3d8ba27f2cefc72c86ea4f647982a50

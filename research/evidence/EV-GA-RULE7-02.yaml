@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-GA-RULE7-02
 author: codex-south
 source: SRC-GA-RULE7
@@ -38,3 +38,8 @@ measurement:
   survey_class: urban or suburban
   conditions: Opening rule subject to paragraph (a). No unadjusted or statistical specification inferred.
   dimensionality: horizontal
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: b347922e607868faca540c19021dacdf4fdbc0c5be74018d15f4f9682d203fd2

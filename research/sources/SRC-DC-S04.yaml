@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-DC-S04
 author: codex-capital
-status: pending
+status: verified
 title: D.C. Code § 47-2853.04
 publisher: Council of the District of Columbia
 source_type: statute
@@ -17,6 +17,11 @@ rights: Council of the District of Columbia identifies its codes and laws as pub
 sharing: public
 digest: f7d1f5ed7a9cd15353615398e5c09fcfc20a40faad56b5982066a4c77348d6a2
 notes: Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261
-  for commencement where relevant.
+  for commencement where relevant. Claude checked selected original passages at 3db3d3dd. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 5e7b6ec9dc612ac66dcb81a7fcf269fba6911fb8a837e7d15e808185697171f1

@@ -1,6 +1,6 @@
 # Research record SRC-DE-ACT
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-capital
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    95dd6ed9f794e8afb0118331018feabf942482b57515fa79f3a9a79bc60d1ee4
+
 ## Notes
 
-    Historical enactment only. Approval does not establish commencement or publication. PDF scan OCR loses paragraph labels. Printed pages 468–469 checked visually. Later amendments unresolved.
+    Historical enactment only. Approval does not establish commencement or publication. PDF scan OCR loses paragraph labels. Printed pages 468–469 checked visually. Later amendments unresolved. Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

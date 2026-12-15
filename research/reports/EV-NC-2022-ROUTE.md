@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Coordinator inspected the HTML strikeouts and insertions. The bachelor route retains two years but changes supervision and cohort language. The associate and secondary edits insert five and nine respectively and remove the earlier splits. Flattened text loses deletion boundaries. Obtain Board confirmation before use.
+    Coordinator inspected the HTML strikeouts and insertions. The bachelor route retains two years but changes supervision and cohort language. The associate and secondary edits insert five and nine respectively and remove the earlier splits. Flattened text loses deletion boundaries. Obtain Board confirmation before use. Claude checked selected original passages at 3db3d3dd. Applicability unresolved. Excluded from synthesis.
 
 ## Limitations
 

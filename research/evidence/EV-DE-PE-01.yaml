@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-DE-PE-01
 author: codex-capital
 source: SRC-DE-TITLE24
@@ -32,4 +32,9 @@ provision:
   expires: null
   binding: unknown
 notes: Rechecked against consolidated Title 24 after intermittent access to the individual chapter. Printed
-  page number. Confirm commencement separately.
+  page number. Confirm commencement separately. Claude checked selected original passages at 3db3d3dd.
+  Limited to the cited edition and scope.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: de4eded006cee65b142605947f99608ae9f60619766d1df2ae1b8f825f29b899

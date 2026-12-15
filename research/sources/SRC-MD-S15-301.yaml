@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MD-S15-301
 author: codex-capital
-status: pending
+status: verified
 title: Business Occupations and Professions § 15-301
 publisher: Maryland General Assembly
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 30b497388dc20466e98ebd4ffd8e471902135374caca8e2a3af5f0340b72f307
 notes: Publication date unconfirmed. Dates for §§ 15-101(k) and 15-301 refer to the version in SRC-MD-ACT
-  § 1, effective under § 2. Other dates unresolved.
+  § 1, effective under § 2. Other dates unresolved. Claude checked selected original passages at 3db3d3dd.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 7cf9ee807657c368f8ce841b0cf1a553c08b53211c5a41501bb65a63c672fd08

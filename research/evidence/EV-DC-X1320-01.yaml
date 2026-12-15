@@ -10,7 +10,7 @@ discipline: Land surveying
 subject_id: SUB-PLAT
 subject: Subdivision plat preparation
 finding: For the specified square or lot subdivision, the text permits a plat made by the Surveyor or
-  a registered land surveyor showing dimensions and line lengths needed for ground layout.
+  a registered land surveyor showing dimensions and line lengths needed for ground layout. The proprietor may certify on the plat or an attachment under hand and seal in the presence of at least two credible witnesses.
 classification: legal
 applicability: District of Columbia · Building lots or portions for sale and occupancy and associated
   alleys
@@ -29,3 +29,5 @@ provision:
   effective: 1999-04-20
   expires: null
   binding: conditional
+notes: Claude checked selected original passages at 3db3d3dd. Applicability unresolved. Excluded from
+  synthesis.
