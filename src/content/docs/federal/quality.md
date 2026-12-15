@@ -21,7 +21,7 @@ citations:
 
 **Observation** The Wisconsin overview describes quality level 2 or better and specifies compliance with the 2025 revision A specification or newer criteria. Identify the actual project edition independently. (EV-US-3DEP-FSWI-01)
 
-**Observation** The North Dakota summary names 10 centimeters of root mean square error in elevation. That statistic alone cannot define a project acceptance test. (EV-US-3DEP-FSND-01)
+**Observation** The North Dakota summary sets an upper limit of 10 centimeters for root mean square error in elevation. That statistic alone cannot define a project acceptance test. (EV-US-3DEP-FSND-01)
 
 **Observation** For conventional lidar, the historical version 1.3 specified derivation and delivery of multiple discrete returns and acquisition capacity for at least three returns per pulse. Waveform information was supplementary. (EV-US-3DEP-LBS13-01)
 

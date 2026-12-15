@@ -31,3 +31,5 @@ The USGS Publications Warehouse supplied three distinct originals. EV-US-3DEP-FS
 ## Independent evidence review
 
 Claude compared 23 observations with 12 original selections at 201f0fd, 9e01012, c50d89d and eee25b6. Review clarified procurement exclusions and prior approval, aircraft and pilot exceptions, timing and visibility, metadata standards, horizontal test points, the Corps survey condition and the distinction between return capability and delivery. The final evidence review found no material defects. Full visible text matched where HTML markup varied. Receipt history, discovery leads, state adoption and report rendering lie outside the automated comparison of federal passages. This is neither professional approval nor a decision about current law.
+
+The integrated review of 23c88bd prompted a clearer upper limit in the North Dakota example. For EV-US-CORPS-01, read the exceptions field for the conditional general permit form exception and possible notification. An empty structured exemptions list cannot establish that a form applies in every case.
