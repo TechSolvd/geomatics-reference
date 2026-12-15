@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The 2006 BLM program policy references the current edition of the survey instructions together with BLM amendments and supplements.
+    The 2006 BLM program policy directs personnel to follow the current edition of the survey instructions together with BLM amendments and supplements.
 
 ## Classification
 

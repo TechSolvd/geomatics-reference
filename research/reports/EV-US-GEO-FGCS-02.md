@@ -70,7 +70,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    United States · New geodetic leveling lines under FGCSVERT 4.1.
+    United States · New electronic digital/bar-code geodetic leveling lines under FGCSVERT 4.1.
 
 ## Exceptions
 

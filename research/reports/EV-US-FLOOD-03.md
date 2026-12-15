@@ -21,6 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
+      "The form prints June 30, 2026 as its expiration. The printed date does not apply to completed certificates. Check physical changes and current form acceptance separately.",
       "Distinguish use of existing documentation from personal survey work.",
       "Edition-specific observation. Confirm current instructions, map, local requirements and state authority separately."
     ]

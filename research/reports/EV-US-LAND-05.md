@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Writing order alone cannot determine field sequence, priority of evidence or authority to resurvey. The underlying manual exceeded the broker size limit."
+      "Writing order alone cannot determine field sequence, priority of evidence or authority to resurvey. Only the errata entry was examined. The underlying Manual passage exceeded the retrieval limit as part of the full volume and was not checked."
     ]
 
 ## Replaces

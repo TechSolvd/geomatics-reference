@@ -58,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    Section 772 describes discretionary resurveys or retracements under the specified rectangular system following full investigation where the Interior Secretary considers them essential to mark boundaries of undisposed public lands. Its proviso protects bona fide rights and claims of affected claimants, entrymen and owners.
+    Section 772 describes discretionary resurveys or retracements under the rectangular system provided by law on March 3, 1909, following full investigation where the Interior Secretary considers them essential to mark boundaries of undisposed public lands. Its proviso protects bona fide rights and claims of affected claimants, entrymen and owners.
 
 ## Classification
 
