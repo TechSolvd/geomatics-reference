@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MA-81D
 author: codex-north
-status: verified
+status: pending
 title: General Laws, c. 112, § 81D
 publisher: General Court of the Commonwealth of Massachusetts
 source_type: statute
@@ -15,13 +15,9 @@ url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112/Sectio
 rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
   material.
 sharing: public
-digest: 91149654d62c9d6d99b17ac194169d0a878fef7fb3e045f0d7adef5cc4ff687a
+digest: a8388f5f8900e9430c4e9d71e911e023bf6e66f877b6a174c6f2ea67d69d54f4
 notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
-  Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 95857aa57c97b0b8cbe2978c49874621f15ca725288f01eb66bcb409211278f6.
-  Claude checked selected original passages at 3d59026. Edition and passage check only.
+  Reopened after only the weather display changed on line 5. Full refreshed visible text SHA-256 ffdcda0c9447fd6234edff26d415dcafcc51c3e15df86e452ca98eb0b52a20bb.
+  Earlier passage review at 3d59026.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
-reviewer: claude-stage02a
-reviewed_on: 2026-12-15
-reviewer_kind: agent
-review_digest: 05c0882032fe7d68bb6ecccf23e7f67d04f3a0a22a70d0199cca8ba219276dd8
