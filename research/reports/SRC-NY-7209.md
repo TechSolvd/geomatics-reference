@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete extracted text.
+    Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 2956ebad8b7011c10947f29977bdaf25992ada6c08973dac7ac3af9847f44925.
 
 ## Limitations
 

@@ -27,7 +27,7 @@ provision:
   exemptions: []
   effective: 2016-11-01
   expires: null
-  binding: conditional
+  binding: unknown
 measurement:
   value: '10000'
   original: 1:10,000

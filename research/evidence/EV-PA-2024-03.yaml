@@ -9,20 +9,23 @@ page: 4 (PDF)
 discipline: Land surveying
 subject_id: SUB-LICENSE
 subject: Licensure and entry
-finding: Survey applicant experience includes at least twenty-five percent each in field and office work.
+finding: The amendment to subsection (b)(3) specifies at least twenty-five percent each in field and office
+  experience.
 classification: legal
-applicability: Pennsylvania · Survey applicants · Showing diversified experience
+applicability: Pennsylvania · Section 4.3(b)(3) only. Applicant stage unresolved.
 exceptions: []
 locator: Act 32 of 2024 § 2, Registration Law § 4.3(b)(3) · 4 (PDF)
 limitations:
 - Confirm applicability to individual pathways, especially teaching and examination alternatives.
+- The unchanged opening of (b) is absent. Determine whether this addresses trainee certification, professional
+  licensure or both before relying on it.
 provision:
   jurisdiction: Pennsylvania
   activity: Licensure and entry
   actors:
-  - Survey applicants
+  - Applicants within subsection (b)(3), stage unresolved
   trigger: Showing diversified experience
   exemptions: []
   effective: 2024-08-27
   expires: null
-  binding: conditional
+  binding: unknown

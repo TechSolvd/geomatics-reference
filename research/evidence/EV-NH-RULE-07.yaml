@@ -26,7 +26,7 @@ provision:
   exemptions: []
   effective: 2016-11-01
   expires: null
-  binding: conditional
+  binding: unknown
 measurement:
   value: '0.04'
   original: 0.04' square root of M

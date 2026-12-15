@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Senate revision label only. Provision commencement needs session law evidence. Dynamic markup, compare complete extracted text. For § 7206-a(2-b) see the signed 2019 amendment.
+    Senate revision label only. Provision commencement needs session law evidence. Dynamic markup, compare complete extracted text. For § 7206-a(2-b) see the signed 2019 amendment. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 2a95347410ad19c1ec2867df5d335658a129e0e8f011fa5f588050d184605ef0.
 
 ## Limitations
 

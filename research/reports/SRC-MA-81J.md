@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    No single publication or effective date confirmed for the whole source. Check individual provisions.
+    No single publication or effective date confirmed for the whole source. Check individual provisions. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 1ff9a86f456f39a1156360ca2f225a0f9b44bcf72e5c75b5cd8277516d6f9418.
 
 ## Limitations
 

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-LAW-11
+author: codex-coordinator
+source: SRC-NH-LAW
+section: RSA 310-A:74 V(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The exception conditions drawings on a conspicuous mortgage-only, non-survey legend in type of
+  at least 24 points and the absence of a professional seal.
+classification: legal
+applicability: New Hampshire · Preparing a mortgage plot plan or mortgage inspection report
+exceptions:
+- Substantially equivalent legend language is allowed. No boundary survey exemption inferred.
+locator: RSA 310-A:74 V(a)–(b)
+limitations:
+- Check later amendments before use.
+provision:
+  jurisdiction: New Hampshire
+  activity: Exceptions to licensure
+  actors:
+  - Preparers of mortgage plot plans and inspection reports
+  trigger: Preparing a mortgage plot plan or mortgage inspection report
+  exemptions:
+  - Substantially equivalent legend language is allowed. No boundary survey exemption inferred.
+  effective: 1996-01-01
+  expires: null
+  binding: conditional

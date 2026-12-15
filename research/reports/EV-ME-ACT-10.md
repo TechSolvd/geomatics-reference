@@ -84,7 +84,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "exemptions": [],
       "effective": "2014-01-01",
       "incorporated": [],
-      "binding": "binding"
+      "binding": "unknown"
     }
 
 ## Locator

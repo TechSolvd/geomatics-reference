@@ -27,4 +27,4 @@ provision:
   exemptions: []
   effective: 2014-01-01
   expires: null
-  binding: binding
+  binding: unknown

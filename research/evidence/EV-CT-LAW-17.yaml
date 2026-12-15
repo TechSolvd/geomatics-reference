@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-17
+author: codex-coordinator
+source: SRC-CT-LAW
+section: § 20-309(5)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The exception addresses licensed architects doing incidental professional work.
+classification: legal
+applicability: Connecticut · Work incidental to architecture
+exceptions:
+- No general right to determine boundaries inferred.
+locator: § 20-309(5)
+limitations:
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: Connecticut
+  activity: Exceptions to licensure
+  actors:
+  - Chapter 390 licensees
+  trigger: Work incidental to architecture
+  exemptions:
+  - No general right to determine boundaries inferred.
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-EX-04
+author: codex-coordinator
+source: SRC-RI-EX
+section: 2016 Public Law 363 § 2, § 5-8.1-13(a)(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The exemption identifies engineering, architecture and landscape architecture as other professional
+  practices.
+classification: legal
+applicability: Rhode Island · Practice within one of the named professions
+exceptions:
+- The clause alone does not classify a disputed service or grant a survey credential.
+locator: 2016 Public Law 363 § 2, § 5-8.1-13(a)(3)
+limitations:
+- Check later amendments before use.
+provision:
+  jurisdiction: Rhode Island
+  activity: Exceptions to licensure
+  actors:
+  - Engineering, architecture and landscape architecture practitioners
+  trigger: Practice within one of the named professions
+  exemptions:
+  - The clause alone does not classify a disputed service or grant a survey credential.
+  effective: 2016-07-06
+  expires: null
+  binding: conditional

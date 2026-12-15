@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Signed A print only. Section 2 gives eighteen months for substantive provisions and immediate authority for implementing rules. Dynamic markup, compare complete extracted text.
+    Signed A print only. Section 2 gives eighteen months for substantive provisions and immediate authority for implementing rules. Dynamic markup, compare complete extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 a085c4140ec18ced584b74d6384c9d71bb082203f6029389ea3529f1f0095f96.
 
 ## Limitations
 
