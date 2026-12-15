@@ -8,7 +8,7 @@ citations:
   - EV-VT-PLAT-01
 ---
 
-**Observation** The Vermont survey definition addresses electronic data used or referenced in conveyance instruments or defining real property rights. That wording concerns the role of the data. (EV-VT-LAW45-02)
+**Observation** The Vermont survey definition addresses electronic data used or referenced in conveyance instruments or defining real property rights. The definition’s effective date remains unresolved. (EV-VT-LAW45-02)
 
 **Observation** The employee or subordinate exception pairs supervision with verification of the work by a licensee. (EV-VT-LAW45-07)
 

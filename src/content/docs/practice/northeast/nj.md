@@ -12,4 +12,4 @@ citations:
 
 **Observation** The allowance for board-licensed engineers concerns measurements needed for the project. It excludes measurements related to property, lot, easement and right-of-way lines. (EV-NJ-LAW-04)
 
-**Observation** The surveyor responsible-charge language describes ongoing supervision and identifies regular, continuous absence from the principal service office as a problem. (EV-NJ-LAW-08)
+**Observation** The surveyor responsible-charge language describes ongoing supervision and identifies regular, continuous absence from the principal service office as a problem. The absence provision excepts fieldwork and time in a field office maintained exclusively for a specific project. (EV-NJ-LAW-08)

@@ -21,6 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
+      "The Massachusetts integration rule and Vermont electronic data definition have unresolved commencement dates.",
       "Regional reading of the cited versions. Confirm intervening changes and seek local interpretation before reliance."
     ]
 

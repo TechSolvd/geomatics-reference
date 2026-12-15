@@ -23,6 +23,7 @@ alternatives:
 jurisdiction_exceptions:
 - Check the Rhode Island compilation disclaimer and Vermont rights language separately.
 limitations:
+- The Massachusetts integration rule and Vermont electronic data definition have unresolved commencement dates.
 - Voluntary discussion draft. Verify the governing local text and document professional judgment.
 pages:
 - practice/checks.md
