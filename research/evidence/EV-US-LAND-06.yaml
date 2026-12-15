@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: verified
+id: EV-US-LAND-06
+source: SRC-US-LAND-HANDBOOK
+section: H-9600-1, Chain of Surveys, item 2(a)–(e) and closing paragraph
+page: I-13
+discipline: Land surveying
+subject_id: SUB-BOUND
+subject: Chain of surveys
+finding: The handbook describes a search across recorded and unrecorded survey sources. Depending on office
+  needs, a chain of surveys can trace work back to the original survey, corner recoveries and recorded
+  or computed measurements between corners.
+classification: fact
+applicability: United States · BLM land boundary management services described in release 9-404.
+exceptions:
+- The handbook identifies a cadastral surveyor or a CFedS under direction and control of the State Office
+  Chief Cadastral Surveyor.
+locator: H-9600-1, Chain of Surveys, item 2(a)–(e) and closing paragraph
+limitations:
+- Confirm the assignment and current guidance. A chain of surveys alone cannot settle title or substitute
+  for field investigation.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 3e10b03c47a0ec1f9a6ba232c49fb964297fe306ce0a5863105733f743d6e2b4

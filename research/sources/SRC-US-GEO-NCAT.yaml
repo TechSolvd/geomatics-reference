@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-GEO-NCAT
+author: codex-west
+status: verified
+title: API for NGS’s Coordinate Conversion and Transformation Tool (NCAT)
+publisher: NOAA National Geodetic Survey
+source_type: agency
+jurisdiction: United States
+edition: API guidance marked last modified January 29, 2020, accessed December 15, 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://geodesy.noaa.gov/web_services/ncat/index.shtml
+rights: Federal agency text. Credit NOAA NGS. Use original paraphrases only. Exclude images, logos and
+  third-party material.
+sharing: excerpt-only
+digest: cff6e347e03bb21ec0610d58de5d88e8a4430bd689c185f5be96d918bd265aca
+limitations:
+- Limited to the agency description and cited version.
+notes: No exact publication or legal commencement date established. Verify subsequent versions before
+  reliance. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition.
+  Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+review_digest: ff2f311ddcc161d0082d5b40edfd7146774aa620dd6c4d3d893a5cc87b1e6924

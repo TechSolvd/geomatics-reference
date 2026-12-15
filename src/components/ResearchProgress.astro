@@ -1,0 +1,32 @@
+---
+import { catalog } from "../catalog";
+
+const registers = {
+  SRC: "Sources",
+  EV: "Evidence",
+  CMP: "Comparisons",
+  REC: "Recommendations",
+};
+const entries = Object.values(catalog.entries);
+const statuses = [...new Set(entries.map((row) => row.status))].sort();
+---
+<table>
+  <caption>Research records by status at build time</caption>
+  <thead>
+    <tr>
+      <th scope="col">Register</th>
+      {statuses.map((status) => <th scope="col">{status}</th>)}
+    </tr>
+  </thead>
+  <tbody>
+    {Object.entries(registers).map(([prefix, label]) => {
+      const records = entries.filter((row) => row.id.startsWith(prefix + "-"));
+      return (
+        <tr>
+          <th scope="row">{label}</th>
+          {statuses.map((status) => <td>{records.filter((row) => row.status === status).length}</td>)}
+        </tr>
+      );
+    })}
+  </tbody>
+</table>

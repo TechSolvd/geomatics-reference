@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: REC-FED-DECISION
+author: codex-coordinator
+status: draft
+subject_id: SUB-BOUNDARY
+subject: Make the conclusion reproducible
+evidence:
+- EV-GA-RULE7-01
+- EV-AR-MIN-06
+classification: recommendation
+proposal: On the working drawing, show the competing lines and the overlap or gap each would create. Write
+  down the evidence that supports the chosen line and the strongest reason to question it. Give a reviewer
+  enough information to reconstruct the choice without adjusting observations to fit the drawing. If the
+  remaining disagreement could change ownership or the professional conclusion, identify the unresolved
+  issue and obtain the appropriate professional or legal determination before relying on the position.
+rationale: A reviewer needs the grounds for accepting or rejecting each candidate.
+applicability: Reporting a boundary conclusion.
+alternatives:
+- Use an annotated plat with a separate evidence memorandum.
+jurisdiction_exceptions:
+- Check state-specific plat contents and dispute procedures.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/retracement.md
