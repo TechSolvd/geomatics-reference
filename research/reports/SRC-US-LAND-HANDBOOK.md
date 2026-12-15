@@ -1,6 +1,6 @@
 # Research record SRC-US-LAND-HANDBOOK
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e12582baa8083a16cc23187e957b3878289ada32bb9f7cbf6902203acd4bcb05
+
 ## Notes
 
-    Transmittal date. No separate commencement established. Check for subsequent guidance.
+    Transmittal date. No separate commencement established. Check for subsequent guidance. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

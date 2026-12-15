@@ -1,6 +1,6 @@
 # Research record SRC-US-FLOOD-NOTICE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    c9983eefc199b5675f75eb6446cee4102c3d3d80b168159c66a575c253520522
+
 ## Notes
 
-    No separate commencement established. Check OMB control 1660-0008 and the applicable community instructions before reliance.
+    No separate commencement established. Check OMB control 1660-0008 and the applicable community instructions before reliance. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

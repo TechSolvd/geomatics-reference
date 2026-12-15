@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+id: REC-FED-POINT
+author: codex-coordinator
+status: draft
+subject_id: SUB-RECORDS
+subject: Start with the physical point
+evidence:
+- EV-US-FEMA60-01
+- EV-US-FEMA60-02
+classification: recommendation
+proposal: A building file contains a floor elevation and a photograph of an elevated structure. Before
+  comparing that number with a new observation, draw a section through the building. Mark the floor surface,
+  the underside of its lowest structural member, the supports and any basement. Find the field definition
+  on the governing record. For a coastal comparison, a shot on a pile could answer a different question
+  from a shot on the member supporting the floor. If the earlier point cannot be identified, flag that
+  ambiguity before calculating movement.
+rationale: Two fields called elevation can describe different features.
+applicability: Comparing community elevation records for an improved structure.
+alternatives:
+- Use a marked section drawing or separate photographs with point identifiers.
+jurisdiction_exceptions:
+- Confirm the effective map, zone, local implementation and applicable instructions.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/height-transfer.md

@@ -1,6 +1,6 @@
 # Research record EV-US-LAND-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    09dd1a8dd901db8220846960b03e65f136ef7ef9b8c9d22a39fe0916f0d9bbdf
+
+## Notes
+
+    Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

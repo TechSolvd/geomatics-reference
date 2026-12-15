@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-US-FLOOD-NOTICE
 author: codex-atlantic
-status: pending
+status: verified
 title: FEMA information collection notice for elevation and floodproofing certificates
 publisher: Federal Emergency Management Agency
 source_type: agency
@@ -20,4 +20,9 @@ limitations:
 - No determination of currently authorized form, provision commencement or applicability to a particular
   property.
 notes: No separate commencement established. Check OMB control 1660-0008 and the applicable community
-  instructions before reliance.
+  instructions before reliance. Claude checked the selected original at f761cad6d8. Limited to the cited
+  text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+review_digest: c9983eefc199b5675f75eb6446cee4102c3d3d80b168159c66a575c253520522

@@ -1,6 +1,6 @@
 # Research record EV-US-GEO-FAQ-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-west
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    1388fbd4920f62d18ce3a81e8d3a0010f4c2391532917b9274154d38a6d696f7
+
+## Notes
+
+    Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

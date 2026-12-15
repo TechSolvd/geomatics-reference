@@ -1,6 +1,6 @@
 # Research record EV-US-GEO-SPCAPI-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-west
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    c15c03a565cbacc9635b8f4cd1ad990d631c29fe0e0ea8dc087d971ea6cf56fb
+
+## Notes
+
+    Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

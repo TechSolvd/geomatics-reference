@@ -1,0 +1,31 @@
+---
+title: Research progress
+description: Completed studies, current assignments and limits on use.
+kind: educational-draft
+citations: []
+---
+
+Start with the [publication outline](/outline/) for practical chapters. Use the [research index](/research/) to check the source, edition, review history and limitations behind a claim.
+
+## Completed investigations
+
+| Stage           | Coverage                                                                                                             | What remains open                                                                                                                                                                 |
+| --------------- | -------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01 · Pilot      | [Three states](/pilots/practice/), [historical measurement](/pilots/chains/) and [aerial accuracy](/pilots/mapping/) | Historical accuracy depends on the evidence. The pilot did not audit an entire commercial standard.                                                                               |
+| 02 · Nationwide | [Six regions](/practice/states/), all 50 states and DC, ten questions per jurisdiction                               | At consolidation 618 findings had support for the cited versions and 273 were pending. Check the [current table](/research/#interstate) for changes and additional pilot entries. |
+
+The [interstate study](/practice/interstate/) excludes unresolved conflicts. North Carolina licensing routes, North Dakota monument units, Nebraska precision criteria and New Mexico filing triggers still need reconciliation. Delaware rule dates and two Kansas retrievals also need follow-up. Completion describes the research scope. It cannot establish current law or professional approval.
+
+## Current work · Stage 03
+
+- [Elevation records, control and units](/federal/) opened the federal review. The annual regulatory text leaves provision dates and local applicability open.
+- [Public lands and geodetic services](/federal/land-control/) covers survey authority, datum handling, leveling checks and [certificate roles](/federal/certificates/). Verify the applicable form edition and project instructions.
+- Program specifications, procurement, flight rules and metadata are the next comparison subjects. Agency acceptance criteria and contract terms need separate checks.
+
+## Next · Stage 04
+
+Reconstruct instruments, units and field procedures by period. Distinguish field observations from later reductions and transcription. The historical pilot remains the starting point.
+
+## Reading the counts
+
+The live register below includes all stages. A pending item is a research question. A verified observation is limited to its cited version. Draft guidance still needs professional and editorial review. See the [verification policy](/research/review/) and [disclaimer](/disclaimer/).

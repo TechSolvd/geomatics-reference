@@ -1,6 +1,6 @@
 # Research record SRC-US-LAND-43
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    dffe5b75bc3c56684f69957ebf30b99ff25d6d24a5169da49985b0869c31eda0
+
 ## Notes
 
-    Edition year only. No common commencement across provisions. Check enactments, later amendments and applicable instructions.
+    Edition year only. No common commencement across provisions. Check enactments, later amendments and applicable instructions. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

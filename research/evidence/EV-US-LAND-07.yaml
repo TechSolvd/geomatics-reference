@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: EV-US-LAND-07
 source: SRC-US-LAND-BLM
 section: Cadastral Tools, 2009 Manual and Errata entries
@@ -19,3 +19,9 @@ locator: Cadastral Tools, 2009 Manual and Errata entries
 limitations:
 - Verify the controlling edition and corrections for each job. The inventory cannot establish the text
   of an individual instruction.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: a81164b4210b6a96566b731f526a8b35f3683258654d6d891ae2cc5da1cea12a

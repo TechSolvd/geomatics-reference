@@ -2,16 +2,16 @@ schema_version: '2'
 clearance: public
 id: EV-US-GEO-FAQ-01
 author: codex-west
-status: pending
+status: verified
 source: SRC-US-GEO-FAQ
 section: New Datums FAQ, deadline and software availability questions
 page: null
 discipline: Land surveying
 subject_id: SUB-CONTROL
 subject: Software access during the submission transition
-finding: NGS plans to retain access to OPUS Projects 5, WinDesc and Translev after January 13, 2027
-  until the modernized NSRS is fully implemented. The FAQ closes new submissions to the current NSRS
-  after that date.
+finding: NGS plans to retain access to OPUS Projects 5, WinDesc and Translev after January 13, 2027 until
+  the modernized NSRS is fully implemented. The FAQ closes new submissions to the current NSRS after that
+  date.
 classification: fact
 applicability: United States · Geodetic survey projects creating or updating control on NGS datasheets
   in the current National Spatial Reference System (NSRS).
@@ -20,3 +20,9 @@ locator: New Datums FAQ, deadline and software availability questions
 limitations:
 - Recheck the transition schedule. Availability is a plan, with no service uptime guarantee or inferred
   date for full implementation.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 1388fbd4920f62d18ce3a81e8d3a0010f4c2391532917b9274154d38a6d696f7

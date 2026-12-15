@@ -2,23 +2,24 @@ schema_version: '2'
 clearance: public
 id: EV-US-GEO-FGCS-02
 author: codex-west
-status: pending
+status: verified
 source: SRC-US-GEO-FGCS
 section: § 3.5 Geodetic Leveling, Network Geometry, first three paragraphs after the spacing table
 page: '1'
 discipline: Land surveying
 subject_id: SUB-CONTROL
 subject: Check connections for other orders
-finding: For orders other than first the specification calls for at least 4 valid checks on existing
-  network benchmarks, with 2 at each end. The marks need equal or better order and class.
+finding: For orders other than first the specification calls for at least 4 valid checks on existing network
+  benchmarks, with 2 at each end. The marks need equal or better order and class.
 classification: standard
-applicability: United States · New electronic digital/bar-code geodetic leveling lines under FGCSVERT 4.1.
+applicability: United States · New electronic digital/bar-code geodetic leveling lines under FGCSVERT
+  4.1.
 exceptions: []
 locator: § 3.5 Geodetic Leveling, Network Geometry, first three paragraphs after the spacing table
 limitations:
 - Compare observed and published adjusted differences within the new survey tolerance. Exclude checks
-  between marks on one structure or vulnerable to the same local disturbance. Additional connections
-  and NGS conditions can apply.
+  between marks on one structure or vulnerable to the same local disturbance. Additional connections and
+  NGS conditions can apply.
 measurement:
   value: '4'
   original: four
@@ -29,3 +30,9 @@ measurement:
   survey_class: Orders other than first
   procedure: Compare elevation differences within tolerance using eligible benchmarks.
   methodology: Geodetic leveling
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 94867d87805d1a55d3b66a4a22e3d3d0cef743bf59596cf7a4ccd42519947e54

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-GEO-SPCAPI-01
 author: codex-west
-status: pending
+status: verified
 source: SRC-US-GEO-SPCAPI
 section: SPC Service, query parameters northing through spcZone and required field key
 page: null
@@ -10,13 +10,19 @@ discipline: Land surveying
 subject_id: SUB-UNITS
 subject: State Plane coordinate input units
 finding: The documented State Plane service expects the same unit on both axes. It defaults to meters
-  and offers separate usft and ift inputs for U.S. survey feet and international feet. Input and
-  output datums and a four-digit zone are required.
+  and offers separate usft and ift inputs for U.S. survey feet and international feet. Input and output
+  datums and a four-digit zone are required.
 classification: fact
-applicability: United States · NGS State Plane Coordinates (SPC) Service API input parameters in
-  the cited edition.
+applicability: United States · NGS State Plane Coordinates (SPC) Service API input parameters in the cited
+  edition.
 exceptions: []
 locator: SPC Service, query parameters northing through spcZone and required field key
 limitations:
-- Documentation only. No live conversion, zone coverage, dataset unit, state adoption or continued
-  service availability established.
+- Documentation only. No live conversion, zone coverage, dataset unit, state adoption or continued service
+  availability established.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: c15c03a565cbacc9635b8f4cd1ad990d631c29fe0e0ea8dc087d971ea6cf56fb

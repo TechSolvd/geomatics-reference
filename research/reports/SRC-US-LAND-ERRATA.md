@@ -1,6 +1,6 @@
 # Research record SRC-US-LAND-ERRATA
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    3e6c72112128224ff9da12db53dfedf784f109ccf8b315035f1769fd8a5f91bf
+
 ## Notes
 
-    Entry date only. No compilation publication or common effective date established. Read with the Manual and later corrections.
+    Entry date only. No compilation publication or common effective date established. Read with the Manual and later corrections. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

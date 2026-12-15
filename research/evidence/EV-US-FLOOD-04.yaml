@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FLOOD-04
 author: codex-atlantic
-status: pending
+status: verified
 source: SRC-US-FLOOD-NOTICE
 section: 91 FR 64160, summary and supplementary information, and 64161, Collection of Information
 page: 64160–64161
@@ -14,9 +14,14 @@ finding: FEMA sought comments on extending collection 1660-0008 and announced it
 classification: fact
 applicability: United States · October 7, 2026 notice concerning elevation and floodproofing certificates.
 exceptions: []
-locator: 91 FR 64160, summary and supplementary information, and 64161, Collection of Information ·
-  64160–64161
+locator: 91 FR 64160, summary and supplementary information, and 64161, Collection of Information · 64160–64161
 limitations:
 - No inference of OMB approval, acceptance of a specific form edition or amendment to 44 CFR.
 - Edition-specific observation. Confirm current instructions, map, local requirements and state authority
   separately.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: d5c5abac0d7ca72c162aee1d5df1d39341fad576825e4a86e6a124d318783a4c

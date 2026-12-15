@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: SRC-US-LAND-BLM
 title: Cadastral Tools
 publisher: Bureau of Land Management
@@ -17,5 +17,11 @@ rights: Federal text. Attribute the issuing agency. Exclude linked materials and
 sharing: excerpt-only
 digest: 4d7d7b821eb3aa93dc418fd2fb292d754ec9169a09af7be5dd5f3c8643aa2206
 notes: Undated agency listing. No common commencement. Check updated editions and corrections separately.
+  Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current
+  applicability.
 limitations:
 - Federal text or inventory as cited. Confirm currency and project applicability before reliance.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+review_digest: ff555392bc480fd4bd0dee118e86963c14590f2d867a8240b6e37ace4d9203d2

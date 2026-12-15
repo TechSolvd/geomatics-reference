@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+id: REC-FED-OBSERVE
+author: codex-coordinator
+status: draft
+subject_id: SUB-CONTROL
+subject: Design the check before observing
+evidence:
+- EV-US-NGS-LEVEL-01
+- EV-US-NGS-LEVEL-02
+classification: recommendation
+proposal: Sketch both ends of the leveling line. For each candidate benchmark, collect the published height,
+  adjustment information and recovery evidence. Mark the ties that can independently test the connection.
+  Record why each mark is suitable for the intended order and class. For an NGS submission, document which
+  tie-selection condition the marks satisfy. Keep that test separate from the check on the measured height
+  difference. A pair of well-separated marks can still yield a poor observation.
+rationale: Recovery and independent checks serve different purposes.
+applicability: A proposed extension of geodetic vertical control.
+alternatives:
+- Select a different route if adequate endpoint checks are unavailable.
+jurisdiction_exceptions:
+- Apply NGS submission conditions only when relevant. Check the operating window and applicable order
+  and class.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/height-transfer.md

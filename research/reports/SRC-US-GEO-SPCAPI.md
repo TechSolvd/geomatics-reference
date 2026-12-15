@@ -1,6 +1,6 @@
 # Research record SRC-US-GEO-SPCAPI
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-west
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    45acba5d54c4b394edc0ee7caea94a800565be5ba7ca3b058bb5591da4f9318d
+
 ## Notes
 
-    No exact publication or legal commencement date established. Verify subsequent versions before reliance.
+    No exact publication or legal commencement date established. Verify subsequent versions before reliance. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

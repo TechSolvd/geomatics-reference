@@ -1,6 +1,6 @@
 # Research record SRC-US-GEO-FGCS
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-west
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    33a62642fcd68a49c7b3c3d4c0418f265073828f29d0243c6fbac69555902202
+
 ## Notes
 
-    Header identifies the version date. First publication and any legal adoption are separate questions.
+    Header identifies the version date. First publication and any legal adoption are separate questions. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

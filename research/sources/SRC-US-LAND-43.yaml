@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: SRC-US-LAND-43
 title: United States Code, Title 43, Chapter 18, Survey of Public Lands
 publisher: Office of the Law Revision Counsel, U.S. House of Representatives
@@ -17,6 +17,11 @@ rights: Federal text. Attribute the issuing agency. Exclude linked materials and
 sharing: public
 digest: c1df797db2d05447070896c2aede86d1d5af12f3aca59d54afb485a67eea2083
 notes: Edition year only. No common commencement across provisions. Check enactments, later amendments
-  and applicable instructions.
+  and applicable instructions. Claude checked the selected original at f761cad6d8. Limited to the cited
+  text and edition. Confirm current applicability.
 limitations:
 - Federal text or inventory as cited. Confirm currency and project applicability before reliance.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+review_digest: dffe5b75bc3c56684f69957ebf30b99ff25d6d24a5169da49985b0869c31eda0

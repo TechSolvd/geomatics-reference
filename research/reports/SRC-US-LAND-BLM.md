@@ -1,6 +1,6 @@
 # Research record SRC-US-LAND-BLM
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    ff555392bc480fd4bd0dee118e86963c14590f2d867a8240b6e37ace4d9203d2
+
 ## Notes
 
-    Undated agency listing. No common commencement. Check updated editions and corrections separately.
+    Undated agency listing. No common commencement. Check updated editions and corrections separately. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

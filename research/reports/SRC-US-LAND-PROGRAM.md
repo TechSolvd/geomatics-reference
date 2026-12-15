@@ -1,6 +1,6 @@
 # Research record SRC-US-LAND-PROGRAM
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    600b969f92f598f2db5659e7208d3e80badd3b383386caa6b5d32a67b9c79077
+
 ## Notes
 
-    Transmittal date. No separate commencement established. Check for subsequent directives.
+    Transmittal date. No separate commencement established. Check for subsequent directives. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

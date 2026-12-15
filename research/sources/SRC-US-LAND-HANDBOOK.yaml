@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: SRC-US-LAND-HANDBOOK
 title: Cadastral Survey Handbook
 publisher: Bureau of Land Management
@@ -16,6 +16,11 @@ rights: Federal text. Attribute the issuing agency. Exclude linked materials and
   Paraphrase only.
 sharing: excerpt-only
 digest: 6ca3330cab8ba54cddd270009e6d51cb0fe0ab715b1810848a5648515329e456
-notes: Transmittal date. No separate commencement established. Check for subsequent guidance.
+notes: Transmittal date. No separate commencement established. Check for subsequent guidance. Claude checked
+  the selected original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
 limitations:
 - Federal text or inventory as cited. Confirm currency and project applicability before reliance.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+review_digest: e12582baa8083a16cc23187e957b3878289ada32bb9f7cbf6902203acd4bcb05

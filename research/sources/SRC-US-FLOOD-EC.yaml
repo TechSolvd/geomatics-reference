@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-US-FLOOD-EC
 author: codex-atlantic
-status: pending
+status: verified
 title: National Flood Insurance Program · Elevation Certificate and Instructions
 publisher: Federal Emergency Management Agency
 source_type: agency
@@ -19,5 +19,10 @@ digest: c720ef42a157eb92fcf1c95f435cc3759d7e2b051520e76c65a73b03b3648daa
 limitations:
 - No determination of currently authorized form, provision commencement or applicability to a particular
   property.
-notes: Edition mark only. Publication day and commencement unconfirmed. Printed expiration predates
-  access. Check form acceptance separately from the validity of completed certificates.
+notes: Edition mark only. Publication day and commencement unconfirmed. Printed expiration predates access.
+  Check form acceptance separately from the validity of completed certificates. Claude checked the selected
+  original at f761cad6d8. Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+review_digest: bb8f6769e6520702b9b31d32ceaad4749eeda66213c09f81d779c2f2ae21ff70

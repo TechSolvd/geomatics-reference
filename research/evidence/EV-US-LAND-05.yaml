@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: EV-US-LAND-05
 source: SRC-US-LAND-ERRATA
 section: Errata, entry 46 dated May 27, 2014, § 9-22, page 292, last paragraph, first sentence
@@ -19,3 +19,9 @@ locator: Errata, entry 46 dated May 27, 2014, § 9-22, page 292, last paragraph,
 limitations:
 - Writing order alone cannot determine field sequence, priority of evidence or authority to resurvey.
   Only the errata entry was examined. The underlying Manual passage was not checked.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 56c3e3d844c210a4ee03dfaa25bc21d3f2abca75a6dd7353c4e0a1e579f71274
