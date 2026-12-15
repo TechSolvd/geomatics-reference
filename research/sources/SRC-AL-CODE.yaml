@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-AL-CODE
+author: codex-gulf
+status: pending
+title: Title 34, Chapter 11 and Administrative Code 330-X
+publisher: Alabama Board of Licensure for Professional Engineers and Professional Land Surveyors
+source_type: statute
+jurisdiction: Alabama
+edition: 2025 board compilation, statutory portion labelled last amended July 1, 2018
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://bels.alabama.gov/wp-content/uploads/2025/02/2025-LawandCode.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: a0114d6a48b3d5e2d230f21625c06b95546e880d760234b7198e17525fb5c911
+notes: The title page identifies the chapter version only. The February 14, 2025 date applies to the separate
+  administrative code. Section dates and publication date unconfirmed.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

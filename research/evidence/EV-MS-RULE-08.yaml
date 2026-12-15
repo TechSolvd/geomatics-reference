@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-RULE-08
+author: codex-gulf
+source: SRC-MS-RULE
+section: Part 901, Rule 7.4 and Rule 7.5(1), Unadjusted Closure, Class C
+page: 36–37
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Minimum unadjusted closure, Class C
+finding: Class C minimum unadjusted closure is 1:5,000 for the specified traverse.
+classification: legal
+applicability: Mississippi · Property outside Classes A and B. Conventional traverse loop or traverse
+  between known control monuments
+exceptions: []
+locator: Part 901, Rule 7.4 and Rule 7.5(1), Unadjusted Closure, Class C
+limitations:
+- Temporary version only. Check expiration, supersession and permanent adoption before reliance.
+provision:
+  jurisdiction: Mississippi
+  activity: Minimum unadjusted closure, Class C
+  actors:
+  - Surveyors
+  trigger: Property outside Classes A and B. Conventional traverse loop or traverse between known control
+    monuments
+  exemptions: []
+  effective: 2026-10-16
+  expires: null
+  binding: conditional
+measurement:
+  value: '5000'
+  original: 1:5,000
+  unit: ratio denominator
+  relation: '>='
+  measurement_type: Unadjusted closure
+  survey_class: C
+  conditions: Property outside Classes A and B
+  statistic: Unadjusted closure ratio
+  procedure: Conventional traverse loop or traverse between known control monuments

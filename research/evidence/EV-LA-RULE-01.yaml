@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-RULE-01
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.105, Practice of Land Surveying (a)–(d)
+page: '3'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Survey and engineering overlap
+finding: Functions establishing ownership boundary relationships require professional surveyor charge,
+  including servitude, right-of-way, subdivision, layout, record drawing and topographic work. Without
+  those relationships, listed services including layout, control, geodesy and quantity surveying allow
+  surveyor or engineer charge.
+classification: legal
+applicability: Louisiana · Surveying and mapping services governed by the definition
+exceptions:
+- Services requiring engineering principles and engineering data interpretation require professional engineer
+  charge. Examine statutory exclusions separately.
+locator: LAC 46:LXI.105, Practice of Land Surveying (a)–(d)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Louisiana
+  activity: Survey and engineering overlap
+  actors:
+  - Professional engineers and land surveyors
+  trigger: Surveying and mapping services governed by the definition
+  exemptions:
+  - Services requiring engineering principles and engineering data interpretation require professional
+    engineer charge. Examine statutory exclusions separately.
+  effective: 2026-10-20
+  expires: null
+  binding: conditional

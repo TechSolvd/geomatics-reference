@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KY-KAR150-02
+author: codex-delta
+source: SRC-KY-KAR150
+section: 201 KAR 18:150 §§ 5–6
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Research and field work
+finding: The investigation includes relevant historical and adjoining descriptions and agency records
+  such as GIS maps. Field work compares records with monument, occupation and other relevant evidence,
+  including oral evidence.
+classification: legal
+applicability: Kentucky · Boundary survey within § 2(1)
+exceptions: []
+locator: 201 KAR 18:150 §§ 5–6
+limitations:
+- A research input does not settle ownership. Confirm renewal or supersession.
+provision:
+  jurisdiction: Kentucky
+  activity: Research and field work
+  actors:
+  - Professional land surveyors
+  trigger: Boundary survey within § 2(1)
+  exemptions: []
+  effective: 2010-12-03
+  expires: 2027-02-14
+  binding: conditional

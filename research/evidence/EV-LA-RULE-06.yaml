@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-RULE-06
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.2907.C–E, F.5–6
+page: 39–40
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Monuments and servitudes
+finding: Search for monuments and evaluate deed and plat correspondence. Set corners unless existing or
+  obstructed. Locate discrepancies and readily visible servitude evidence. Nonvisible servitudes call
+  for specific client request and necessary documents.
+classification: legal
+applicability: Louisiana · Property boundary surveys
+exceptions:
+- Where the purpose neither requires nor includes servitude research and investigation, note that on the
+  map or plat. Check reference monument provisions separately.
+locator: LAC 46:LXI.2907.C–E, F.5–6
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Louisiana
+  activity: Monuments and servitudes
+  actors:
+  - Professional land surveyors
+  trigger: Property boundary surveys
+  exemptions:
+  - Where the purpose neither requires nor includes servitude research and investigation, note that on
+    the map or plat. Check reference monument provisions separately.
+  effective: 2025-04-20
+  expires: null
+  binding: conditional

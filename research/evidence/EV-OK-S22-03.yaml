@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-S22-03
+author: codex-plains
+source: SRC-OK-S22
+section: 59 O.S. § 475.22a
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Filing controls
+finding: The filing official is barred from filing surveying documents without the personal signature
+  and seal of the professional surveyor who prepared or directly supervised the work.
+classification: legal
+applicability: Oklahoma · Filing a map, plat, survey or other document within the surveying definition
+exceptions: []
+locator: 59 O.S. § 475.22a
+limitations:
+- Provision date unresolved.
+- Board reading copy. Verify current session amendments before use.
+provision:
+  jurisdiction: Oklahoma
+  activity: Filing controls
+  actors:
+  - Registrars of deeds, county clerks and other proper public authorities
+  trigger: Filing a map, plat, survey or other document within the surveying definition
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

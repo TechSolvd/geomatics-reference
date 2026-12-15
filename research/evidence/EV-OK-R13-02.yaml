@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-R13-02
+author: codex-plains
+source: SRC-OK-R13
+section: OAC 245:15-13-2(d)(7)(A)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Public land evidence
+finding: PLSS surveys reference original or properly restored corners on the plat. The appropriate BLM
+  Manual of Surveying Instructions serves as a guide for restoring lost or obliterated corners and subdividing
+  sections into aliquot parts.
+classification: legal
+applicability: Oklahoma · Surveys based on the Public Land Survey System
+exceptions: []
+locator: OAC 245:15-13-2(d)(7)(A)
+limitations:
+- No specific manual edition identified in this clause.
+provision:
+  jurisdiction: Oklahoma
+  activity: Public land evidence
+  actors:
+  - Professional surveyors
+  trigger: Surveys based on the Public Land Survey System
+  exemptions: []
+  effective: 2026-09-01
+  expires: null
+  binding: conditional

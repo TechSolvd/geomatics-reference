@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-R13-07
+author: codex-plains
+source: SRC-OK-R13
+section: OAC 245:15-13-2(f), especially (9)–(11)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Control reporting
+finding: The licensee determines appropriate project accuracy and reports horizontal and vertical spatial
+  accuracy. The report goes to the prime client and others making written submissions.
+classification: legal
+applicability: Oklahoma · Control coordinates and elevations for later reliance by professionals other
+  than the original surveyor
+exceptions:
+- Complete report on the work product face suffices.
+locator: OAC 245:15-13-2(f), especially (9)–(11)
+limitations:
+- No project-wide numerical tolerance inferred.
+provision:
+  jurisdiction: Oklahoma
+  activity: Control reporting
+  actors:
+  - Professional surveyors
+  trigger: Control coordinates and elevations for later reliance by professionals other than the original
+    surveyor
+  exemptions:
+  - Complete report on the work product face suffices.
+  effective: 2026-09-01
+  expires: null
+  binding: conditional

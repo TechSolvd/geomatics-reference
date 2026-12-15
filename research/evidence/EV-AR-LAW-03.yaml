@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AR-LAW-03
+author: codex-delta
+source: SRC-AR-LAW
+section: A.C.A. § 17-48-201(a)(1), (b)(1)
+page: PDF 64
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Personal qualification
+finding: The chapter restricts representations as a professional surveyor without licensure. The right
+  to survey and certify surveying measurements rests on individual qualifications and is nontransferable.
+classification: legal
+applicability: Arkansas · Practice and offers within the chapter
+exceptions:
+- Check § 201(f)–(g) and the scope of each regulated service.
+locator: A.C.A. § 17-48-201(a)(1), (b)(1)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Arkansas
+  activity: Personal qualification
+  actors:
+  - Practitioners and firms
+  trigger: Practice and offers within the chapter
+  exemptions:
+  - Check § 201(f)–(g) and the scope of each regulated service.
+  effective: null
+  expires: null
+  binding: unknown

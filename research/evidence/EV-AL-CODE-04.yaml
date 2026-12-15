@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-04
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-1(14)b.1–2, 7, d
+page: 6–7
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Photogrammetry and geodesy
+finding: Surveying includes terrain and fixed-object determinations by measurement applying mathematics
+  or photogrammetry, as well as geodetic positioning.
+classification: fact
+applicability: Alabama · Measurements for enumerated surveying functions
+exceptions:
+- Check paragraph d for engineering functions and specified certified professionals.
+locator: § 34-11-1(14)b.1–2, 7, d
+limitations:
+- Textual scope only. Commencement unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Photogrammetry and geodesy
+  actors:
+  - Mapping professionals
+  trigger: Measurements for enumerated surveying functions
+  exemptions:
+  - Check paragraph d for engineering functions and specified certified professionals.
+  effective: null
+  expires: null
+  binding: unknown

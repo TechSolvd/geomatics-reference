@@ -1,0 +1,41 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AR-MIN-02
+author: codex-delta
+source: SRC-AR-MIN
+section: §§ 1.2–1.3, 2.1 Table 1, Class B
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Relative positional tolerance
+finding: The table gives a horizontal tolerance of ±0.50 feet for Class B.
+classification: legal
+applicability: Arkansas · Class B (Suburban) property, relative positions of corners within the same survey
+exceptions: []
+locator: §§ 1.2–1.3, 2.1 Table 1, Class B
+limitations:
+- 2020 edition only. Check current codification, more stringent requirements and any necessary deviations
+  explained on the plat.
+provision:
+  jurisdiction: Arkansas
+  activity: Relative positional tolerance
+  actors:
+  - Licensed surveyors
+  trigger: Class B (Suburban) property, relative positions of corners within the same survey
+  exemptions: []
+  effective: 2020-08-07
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.50'
+  original: ±(0.50)
+  unit: ft
+  measurement_type: Horizontal positional tolerance
+  relation: ±
+  conditions: Class B (Suburban) property, relative positions of corners within the same survey. Distance
+    without direction between measured marker and computed position. No confidence or adjustment method
+    inferred.
+  survey_class: B
+  statistic: Maximum allowable positional tolerance
+  dimensionality: 2D

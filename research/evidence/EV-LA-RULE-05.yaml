@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-RULE-05
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.2905.A–B
+page: '38'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary survey classes
+finding: Property, route, DOTD right-of-way and mineral unitization surveys are listed. Class assignment
+  considers present use and client-disclosed development. A includes urban business districts, B other
+  high-accuracy commercial or higher priced residential areas, C other residential and suburban, D residual
+  properties.
+classification: legal
+applicability: Louisiana · Boundary surveys under chapter 29
+exceptions: []
+locator: LAC 46:LXI.2905.A–B
+limitations:
+- Use the full class definitions. Geographic labels alone may mislead.
+provision:
+  jurisdiction: Louisiana
+  activity: Boundary survey classes
+  actors:
+  - Professional land surveyors
+  trigger: Boundary surveys under chapter 29
+  exemptions: []
+  effective: 2024-08-20
+  expires: null
+  binding: conditional

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-RULE-07
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.2907.F.2–3
+page: 39–40
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Public land surveys
+finding: Retrace original public survey lines as nearly as possible. Applicable section division follows
+  Interior BLM public lands manual subdivision instructions and applicable federal law.
+classification: legal
+applicability: Louisiana · Resurveys defined by public land survey lines and applicable section subdivisions
+exceptions: []
+locator: LAC 46:LXI.2907.F.2–3
+limitations:
+- Cited as Manual of Instruction for Survey of the Public Lands of the United States. Edition and update
+  mechanism unresolved. No federal audit.
+provision:
+  jurisdiction: Louisiana
+  activity: Public land surveys
+  actors:
+  - Professional land surveyors
+  trigger: Resurveys defined by public land survey lines and applicable section subdivisions
+  exemptions: []
+  effective: 2025-04-20
+  expires: null
+  binding: conditional

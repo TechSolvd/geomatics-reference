@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AR-LAW-08
+author: codex-delta
+source: SRC-AR-LAW
+section: A.C.A. § 17-48-201(f)
+page: PDF 65
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Cartographic and government exclusions
+finding: Chapter exclusions include ordinary scale and direction notation, metadata preparation and attachment,
+  specified research analysis and government performance of statutory or constitutional spatial data certification
+  duties.
+classification: legal
+applicability: Arkansas · Only listed activities
+exceptions:
+- The research provision specifies persons other than professional surveyors or engineers. No general
+  exemption for GIS or government employees inferred.
+locator: A.C.A. § 17-48-201(f)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Arkansas
+  activity: Cartographic and government exclusions
+  actors:
+  - Practitioners and firms
+  trigger: Only listed activities
+  exemptions:
+  - The research provision specifies persons other than professional surveyors or engineers. No general
+    exemption for GIS or government employees inferred.
+  effective: null
+  expires: null
+  binding: unknown

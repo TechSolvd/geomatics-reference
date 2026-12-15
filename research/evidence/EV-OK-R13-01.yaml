@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-R13-01
+author: codex-plains
+source: SRC-OK-R13
+section: OAC 245:15-13-2(c), (d)(8)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary disagreements
+finding: The surveyor researches relevant records and investigates controlling corners and field evidence.
+  The drawing shows and describes inconsistencies with supporting documentation. Reasonable outreach to
+  the other surveyor is encouraged for material disagreements.
+classification: legal
+applicability: Oklahoma · Boundary survey
+exceptions: []
+locator: OAC 245:15-13-2(c), (d)(8)
+limitations:
+- Distinguish recommended contact from record and drawing obligations. No legal resolution of conflicting
+  title inferred.
+provision:
+  jurisdiction: Oklahoma
+  activity: Boundary disagreements
+  actors:
+  - Professional surveyors
+  trigger: Boundary survey
+  exemptions: []
+  effective: 2026-09-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-PE-05
+author: codex-plains
+source: SRC-TX-PE
+section: Occupations Code §§ 1001.051 and 1001.054
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Federal engineering
+finding: A federal officer or employee practicing engineering in Texas for the United States receives
+  a licensing exemption during that work, subject to the public-offer limit.
+classification: legal
+applicability: Texas · Federal engineering duties without a public engineering offer
+exceptions:
+- Only during the stated work.
+locator: Occupations Code §§ 1001.051 and 1001.054
+limitations:
+- Date for § 1001.054. Selected § 1001.051 version dated September 1, 2003. Subject to the separate no-public-offer
+  condition in § 1001.051. Chapter 1071 scope remains a separate question.
+provision:
+  jurisdiction: Texas
+  activity: Federal engineering
+  actors:
+  - United States officers and employees
+  trigger: Federal engineering duties without a public engineering offer
+  exemptions:
+  - Only during the stated work.
+  effective: 2003-06-01
+  expires: null
+  binding: conditional

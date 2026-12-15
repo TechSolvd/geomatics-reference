@@ -1,0 +1,100 @@
+# Research record EV-TX-RULE-11
+
+Disposition **pending**
+
+This report documents a research decision. Only reviewed manual pages provide guidance.
+
+[Canonical YAML](../evidence/EV-TX-RULE-11.yaml)
+
+## Schema version
+
+    2
+
+## Clearance
+
+    public
+
+## Author
+
+    codex-plains
+
+## Limitations
+
+    [
+      "Traceable marking of set boundary or witness monuments is qualified by practicality. Distinguish easements without metes and bounds."
+    ]
+
+## Replaces
+
+    []
+
+## Status
+
+    pending
+
+## Id
+
+    EV-TX-RULE-11
+
+## Source
+
+    SRC-TX-RULE
+
+## Section
+
+    22 TAC § 138.87(a)–(d)
+
+## Page
+
+    99–100
+
+## Discipline
+
+    Land surveying
+
+## Subject id
+
+    SUB-MONUMENT
+
+## Subject
+
+    Monumentation
+
+## Finding
+
+    Integral property or boundary delineation calls for sufficient stable, reasonably permanent monuments set or left in place to represent or reference corners, with survey markers documented. Easement metes-and-bounds exhibits tie to record corners related to the affected tract.
+
+## Classification
+
+    legal
+
+## Applicability
+
+    Texas · Boundary delineation and easement exhibits
+
+## Exceptions
+
+    []
+
+## Provision
+
+    {
+      "jurisdiction": "Texas",
+      "activity": "Monumentation",
+      "actors": [
+        "Land surveyors"
+      ],
+      "trigger": "Boundary delineation and easement exhibits",
+      "exemptions": [],
+      "effective": "2021-04-01",
+      "incorporated": [],
+      "binding": "conditional"
+    }
+
+## Locator
+
+    22 TAC § 138.87(a)–(d)
+
+## Conflicts
+
+    []

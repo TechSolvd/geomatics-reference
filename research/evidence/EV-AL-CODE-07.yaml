@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-07
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-2(a)
+page: '7'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure of practitioners
+finding: The provision conditions public and private practice or offers on showing qualifications and
+  obtaining board licensure.
+classification: legal
+applicability: Alabama · Practice or offer
+exceptions:
+- Specific chapter exemptions apply.
+locator: § 34-11-2(a)
+limitations:
+- Provision date unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Licensure of practitioners
+  actors:
+  - Engineering and survey practitioners
+  trigger: Practice or offer
+  exemptions:
+  - Specific chapter exemptions apply.
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KY-KAR150-01
+author: codex-delta
+source: SRC-KY-KAR150
+section: 201 KAR 18:150 §§ 2(1), 3(2) and 4
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary evidence
+finding: The survey locates a boundary and supplies evidence of rights. The professional cannot present
+  a survey as establishing ownership.
+classification: legal
+applicability: Kentucky · Covered boundary work including partial and lease surveys
+exceptions:
+- Section 2(1)(d) excludes specified political-area work. Stronger standards can apply.
+locator: 201 KAR 18:150 §§ 2(1), 3(2) and 4
+limitations:
+- 2010 rule text, later certified. The site flags a separate proposal. Check replacement or renewal before
+  use.
+provision:
+  jurisdiction: Kentucky
+  activity: Boundary evidence
+  actors:
+  - Professional land surveyors
+  trigger: Covered boundary work including partial and lease surveys
+  exemptions:
+  - Section 2(1)(d) excludes specified political-area work. Stronger standards can apply.
+  effective: 2010-12-03
+  expires: 2027-02-14
+  binding: conditional

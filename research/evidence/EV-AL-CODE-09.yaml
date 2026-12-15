@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-09
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-4(3)b
+page: 10–11
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Comity
+finding: The board may admit a valid US or foreign survey certificate holder to its Alabama exam if it
+  judges education, experience and exam qualifications at least equivalent to Alabama requirements at
+  original issuance. Other qualifications still apply.
+classification: legal
+applicability: Alabama · Application by comity
+exceptions: []
+locator: § 34-11-4(3)b
+limitations:
+- Provision date unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Comity
+  actors:
+  - Survey certificate holders
+  trigger: Application by comity
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

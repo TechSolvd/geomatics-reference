@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-LAW-07
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 12, § 73-13-23(1)(c)
+page: '19'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Construction execution
+finding: Contractor execution alone of engineer-designed work and its supervision as foreman or superintendent
+  are excluded from engineering practice.
+classification: fact
+applicability: Mississippi · Execution of professional engineer designs
+exceptions: []
+locator: HB 1150 § 12, § 73-13-23(1)(c)
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Construction execution
+  actors:
+  - Contractors and site supervisors
+  trigger: Execution of professional engineer designs
+  exemptions: []
+  effective: 2026-07-01
+  expires: null
+  binding: unknown

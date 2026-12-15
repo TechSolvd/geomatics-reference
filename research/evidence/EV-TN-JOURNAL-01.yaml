@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TN-JOURNAL-01
+author: codex-gulf
+source: SRC-TN-JOURNAL
+section: HB 2530, Commerce Committee Amendment 1, §§ 5, 48–51, 63 and vote
+page: 4010–4011, 4025–4026, 4028
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: House adoption history
+finding: On April 7, 2026 the House adopted a substitute and passed HB 2530. The substitute included registration
+  subject to exceptions, a joint examining board, minimum standards rulemaking and a surveyor-member application
+  review process.
+classification: fact
+applicability: Tennessee · Tracing HB 2530 to PC 1039
+exceptions: []
+locator: HB 2530, Commerce Committee Amendment 1, §§ 5, 48–51, 63 and vote
+limitations:
+- Textual scope only. Commencement unresolved.
+- House action only. Not evidence that the substitute survived intact. The chapter list independently
+  confirms enactment and dates only.
+provision:
+  jurisdiction: Tennessee
+  activity: House adoption history
+  actors:
+  - House of Representatives
+  trigger: Tracing HB 2530 to PC 1039
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

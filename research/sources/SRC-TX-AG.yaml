@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-TX-AG
+author: codex-plains
+status: pending
+title: Attorney General Opinion KP-0409, engineer certification of subdivision plats
+publisher: Office of the Attorney General of Texas
+source_type: agency
+jurisdiction: Texas
+edition: Signed opinion KP-0409
+published: 2022-06-06
+effective: null
+accessed: 2026-12-15
+url: https://www.texasattorneygeneral.gov/sites/default/files/opinion-files/opinion/2022/kp-0409.pdf
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: 603a34a1704754e9786dd5aa9286fa3ca49b3531dd1866f559d9689afa249588
+notes: Issue date. An advisory interpretation has no statutory effective date. Check subsequent amendments
+  and case law.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

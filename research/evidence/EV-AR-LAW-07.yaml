@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AR-LAW-07
+author: codex-delta
+source: SRC-AR-LAW
+section: A.C.A. §§ 17-48-101(6), -201(b)(2), (e)–(g)
+page: PDF 61, 64–65
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Authoritative measurement certification
+finding: For covered representations of measurement accuracy or precision or authoritative determinations,
+  the statute calls for a surveyor or engineer seal within the respective discipline. Categories include
+  terrain, fixed works and control points.
+classification: legal
+applicability: Arkansas · Covered maps, documents, digital files and data
+exceptions:
+- Check § 201(f) exceptions. Certification alone does not authorize design or quantity estimate payment
+  documents.
+locator: A.C.A. §§ 17-48-101(6), -201(b)(2), (e)–(g)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Arkansas
+  activity: Authoritative measurement certification
+  actors:
+  - Practitioners and firms
+  trigger: Covered maps, documents, digital files and data
+  exemptions:
+  - Check § 201(f) exceptions. Certification alone does not authorize design or quantity estimate payment
+    documents.
+  effective: null
+  expires: null
+  binding: unknown

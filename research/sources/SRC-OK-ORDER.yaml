@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-OK-ORDER
+author: codex-plains
+status: pending
+title: Published Chapter 15 amendments
+publisher: Oklahoma State Board of Licensure for Professional Engineers and Surveyors
+source_type: rule
+jurisdiction: Oklahoma
+edition: Chapter 15 revised sections linked from the September 1, 2026 Board index
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://oklahoma.gov/content/dam/ok/en/pes/documents/publications/Published6-26chap15.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: f42a77c5e14870e4a6f16c967e9dda1bffc873bb9e4f20db12b8357087ba7b9e
+notes: Amendment markup lost in extraction. Page 19 visually checked against SRC-OK-R13. Dates refer to
+  changes listed in SRC-OK-INDEX, not earlier versions. PDF footer is not a publication date.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

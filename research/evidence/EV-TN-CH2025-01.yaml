@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TN-CH2025-01
+author: codex-gulf
+source: SRC-TN-CH2025
+section: SB 0112, PC 16
+page: '31'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Annual codification record
+finding: The 2025 chapter list reports codification of the 2024 regular session acts, effective March
+  12, 2025.
+classification: fact
+applicability: Tennessee · Annual code version history
+exceptions: []
+locator: SB 0112, PC 16
+limitations:
+- Official legislative history only. Confirm individual chapter language, commencement and amendments
+  before applying.
+provision:
+  jurisdiction: Tennessee
+  activity: Annual codification record
+  actors:
+  - Code users
+  trigger: Annual code version history
+  exemptions: []
+  effective: 2025-03-12
+  expires: null
+  binding: unknown

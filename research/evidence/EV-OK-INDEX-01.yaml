@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-INDEX-01
+author: codex-plains
+source: SRC-OK-INDEX
+section: Title 245, New Changes Effective September 1, 2026
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Chapter 15 revision date
+finding: The Board dates the listed Chapter 15 changes September 1, 2026.
+classification: fact
+applicability: Oklahoma · Dating the revised sections
+exceptions: []
+locator: Title 245, New Changes Effective September 1, 2026
+limitations:
+- Board index only. Confirm individual changes in SRC-OK-ORDER. No inference that all underlying wording
+  is new.
+provision:
+  jurisdiction: Oklahoma
+  activity: Chapter 15 revision date
+  actors:
+  - Board and users of its rules
+  trigger: Dating the revised sections
+  exemptions: []
+  effective: 2026-09-01
+  expires: null
+  binding: unknown

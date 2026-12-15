@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-LAW-13
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 25, § 73-13-49(1)(i)
+page: 50–51
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Railroad facilities
+finding: Regular employee surveys exclusively within employment for railroad facilities have a conditional
+  exception. For new class one rail construction right-of-way acquisitions, a Mississippi professional
+  surveyor must survey and plat under Mississippi Standards of Practice for Surveying.
+classification: legal
+applicability: Mississippi · Railroad facilities surveying
+exceptions:
+- On track removal and disposition of an abandoned line the railroad must retain valuation surveys and
+  make them available on reasonable request by Mississippi licensed surveyors.
+locator: HB 1150 § 25, § 73-13-49(1)(i)
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Railroad facilities
+  actors:
+  - Railroads and regular employees
+  trigger: Railroad facilities surveying
+  exemptions:
+  - On track removal and disposition of an abandoned line the railroad must retain valuation surveys and
+    make them available on reasonable request by Mississippi licensed surveyors.
+  effective: 2026-07-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KY-KAR150-05
+author: codex-delta
+source: SRC-KY-KAR150
+section: 201 KAR 18:150 § 8(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: GPS documentation
+finding: The plat identifies work performed with GPS, receiver particulars, method, precision, datums
+  and geoid model. Supporting data and calculations remain documented.
+classification: legal
+applicability: Kentucky · Survey-grade GPS in a covered boundary survey
+exceptions: []
+locator: 201 KAR 18:150 § 8(1)–(2)
+limitations:
+- 2010 rule text, later certified. The site flags a separate proposal. Check replacement or renewal before
+  use.
+provision:
+  jurisdiction: Kentucky
+  activity: GPS documentation
+  actors:
+  - Professional land surveyors
+  trigger: Survey-grade GPS in a covered boundary survey
+  exemptions: []
+  effective: 2010-12-03
+  expires: 2027-02-14
+  binding: conditional

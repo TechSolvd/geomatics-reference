@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-06
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-1(15)
+page: '7'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: The definition pairs direct control with personal supervision for engineering and surveying work.
+classification: fact
+applicability: Alabama · Engineering or surveying services
+exceptions: []
+locator: § 34-11-1(15)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Responsible charge
+  actors:
+  - Supervisors
+  trigger: Engineering or surveying services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-RULE-04
+author: codex-gulf
+source: SRC-MS-RULE
+section: Part 901, Rule 7.2, topographic, hydrographic and control surveys
+page: 33–34
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Final product certification
+finding: Client-requested final plats, maps or reports call for signature, seal and sealing date by the
+  professional surveyor or engineer in responsible charge. Where data feed the licensee’s calculations
+  or project deliverable the final product carries the certification.
+classification: legal
+applicability: Mississippi · Topographic, hydrographic or control surveys
+exceptions: []
+locator: Part 901, Rule 7.2, topographic, hydrographic and control surveys
+limitations:
+- Temporary version only. Check expiration, supersession and permanent adoption before reliance.
+provision:
+  jurisdiction: Mississippi
+  activity: Final product certification
+  actors:
+  - Professionals in responsible charge
+  trigger: Topographic, hydrographic or control surveys
+  exemptions: []
+  effective: 2026-10-16
+  expires: null
+  binding: conditional

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KY-ACT-02
+author: codex-delta
+source: SRC-KY-ACT
+section: 2008 Ky. Acts ch. 149 § 1, KRS 322.010(10)(a)1.a–c, (10)(b)1 and (11)
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Survey scope
+finding: The act addresses professional measurements for topography and land divisions and published photogrammetric
+  or geodetic control used for boundary purposes. It excludes qualifying crop or acreage measurements
+  under federal or Kentucky agricultural programs.
+classification: fact
+applicability: Kentucky · Historical statutory wording
+exceptions: []
+locator: 2008 Ky. Acts ch. 149 § 1, KRS 322.010(10)(a)1.a–c, (10)(b)1 and (11)
+limitations:
+- Textual scope only. Commencement unresolved.
+- 2008 enactment only. Confirm later amendments and current statute independently.
+provision:
+  jurisdiction: Kentucky
+  activity: Survey scope
+  actors:
+  - Professional service providers
+  trigger: Historical statutory wording
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

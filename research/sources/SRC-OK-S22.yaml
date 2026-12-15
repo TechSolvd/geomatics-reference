@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-OK-S22
+author: codex-plains
+status: pending
+title: 59 O.S. §§ 475.22 and 475.22a
+publisher: Oklahoma State Board of Licensure for Professional Engineers and Surveyors
+source_type: statute
+jurisdiction: Oklahoma
+edition: Board reading text at access
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-22.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 3e359fbc2e560232eb01c35bdb5ff617be5c2277f2e924c442dc9bb5c233cb07
+notes: Section page modification and the July 2026 compilation label do not date individual provisions.
+  Publication date unknown. Recheck subsequent acts.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

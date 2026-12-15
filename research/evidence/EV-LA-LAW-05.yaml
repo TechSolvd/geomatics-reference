@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-LAW-05
+author: codex-delta
+source: SRC-LA-LAW
+section: R.S. 37:701(C), (E)–(F)
+page: '20'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Industrial and property exclusions
+finding: The industrial employee exception excludes civil engineering and surveying. Separate exclusions
+  cover specified uncompensated irrigation or erosion-control lines and elevations and limited employee
+  line and improvement location work.
+classification: legal
+applicability: Louisiana · Canals or levees on owned, rented or leased land under E. Under F, employer
+  business on employer-owned, leased or controlled property within established boundaries and between
+  established corners.
+exceptions: []
+locator: R.S. 37:701(C), (E)–(F)
+limitations:
+- Provision date unresolved.
+- Consult E and F separately for exact location and purpose tests. No general construction exception inferred.
+provision:
+  jurisdiction: Louisiana
+  activity: Industrial and property exclusions
+  actors:
+  - Covered landholders or employees
+  trigger: Canals or levees on owned, rented or leased land under E. Under F, employer business on employer-owned,
+    leased or controlled property within established boundaries and between established corners.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

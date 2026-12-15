@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-RULE-13
+author: codex-plains
+source: SRC-TX-RULE
+section: 22 TAC § 138.97(a)–(b)
+page: 100–101
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Easement depictions
+finding: The rule distinguishes clearly ascertainable easements needing no metes and bounds that do not
+  bisect or protrude as described. It identifies blanket easements and qualifying recorded-subdivision
+  cases.
+classification: legal
+applicability: Texas · Preparing an easement depiction
+exceptions:
+- The subdivision route requires location within a depicted tract or lot, clear definition and location
+  without metes and bounds and adjacency to a platted boundary.
+locator: 22 TAC § 138.97(a)–(b)
+limitations:
+- Check interaction of (a) and (b) before relying. Separate from the planning estimate in (c) and not
+  a general layout exemption.
+provision:
+  jurisdiction: Texas
+  activity: Easement depictions
+  actors:
+  - Persons registered or licensed under the Surveying Act
+  trigger: Preparing an easement depiction
+  exemptions:
+  - The subdivision route requires location within a depicted tract or lot, clear definition and location
+    without metes and bounds and adjacency to a platted boundary.
+  effective: 2021-04-01
+  expires: null
+  binding: conditional

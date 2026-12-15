@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-LAW-06
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 2, § 73-13-3(8)
+page: '6'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: Direct control and personal supervision involve actually exercising review and decision authority
+  during development and at completion, knowing project constraints, demonstrating proficiency through
+  answers and taking full responsibility.
+classification: fact
+applicability: Mississippi · Engineering or surveying supervision
+exceptions: []
+locator: HB 1150 § 2, § 73-13-3(8)
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Responsible charge
+  actors:
+  - Licensees
+  trigger: Engineering or surveying supervision
+  exemptions: []
+  effective: 2026-07-01
+  expires: null
+  binding: unknown

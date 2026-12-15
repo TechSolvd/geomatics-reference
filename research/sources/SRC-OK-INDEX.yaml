@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-OK-INDEX
+author: codex-plains
+status: pending
+title: Oklahoma Administrative Rules, Title 245
+publisher: Oklahoma State Board of Licensure for Professional Engineers and Surveyors
+source_type: agency
+jurisdiction: Oklahoma
+edition: Board rule index, September 1, 2026 changes
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://oklahoma.gov/pes/resources/regulatory-documents/administrative-rules.html
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: e61f04f331cf1488ad4e20c24822700157e368cffaf52579d4a93865d8aa4225
+notes: Index date only. Check revised sections separately against SRC-OK-ORDER. No independent publication
+  or commencement for this index.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-COUNTY-02
+author: codex-plains
+source: SRC-TX-COUNTY
+section: Local Government Code §§ 232.022 and 232.023(f)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Digital subdivision map
+finding: For covered plat applications the commissioners court can require a compatible map georeferencing
+  the plat and public infrastructure in Texas Coordinate Systems, in a format widely used by common GIS
+  software.
+classification: legal
+applicability: Texas · Subchapter B plat application within § 232.022 geographic, jurisdictional, residential
+  and lot-size limits
+exceptions:
+- Exemption for an acknowledged statement submitted with the application showing necessary technology
+  was not reasonably accessible. Check § 232.022 exclusions.
+locator: Local Government Code §§ 232.022 and 232.023(f)
+limitations:
+- Date for § 232.023. Use § 232.022 applicability version dated September 1, 2025. Check the local order.
+provision:
+  jurisdiction: Texas
+  activity: Digital subdivision map
+  actors:
+  - Commissioners court and subdividers
+  trigger: Subchapter B plat application within § 232.022 geographic, jurisdictional, residential and
+    lot-size limits
+  exemptions:
+  - Exemption for an acknowledged statement submitted with the application showing necessary technology
+    was not reasonably accessible. Check § 232.022 exclusions.
+  effective: 2015-09-01
+  expires: null
+  binding: conditional

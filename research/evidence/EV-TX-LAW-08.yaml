@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-LAW-08
+author: codex-plains
+source: SRC-TX-LAW
+section: Occupations Code § 1071.259
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Other-state surveyors
+finding: The Board may waive registration requirements for substantially equivalent other-state licensees.
+  Issuance remains discretionary under the section’s requirements for application, fee and passage of
+  the Texas surveying examination.
+classification: legal
+applicability: Texas · Registration through § 1071.259
+exceptions: []
+locator: Occupations Code § 1071.259
+limitations:
+- Verify Board treatment of waived and unwaived requirements. No automatic temporary practice inferred.
+provision:
+  jurisdiction: Texas
+  activity: Other-state surveyors
+  actors:
+  - Applicants holding another state’s license
+  trigger: Registration through § 1071.259
+  exemptions: []
+  effective: 2003-09-01
+  expires: null
+  binding: conditional

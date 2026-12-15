@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TN-CH-02
+author: codex-gulf
+source: SRC-TN-CH
+section: HB 2530, PC 1039
+page: '26'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Board transition dates
+finding: The public chapter register lists two effective dates for HB 2530, May 21 and July 1, 2026.
+classification: fact
+applicability: Tennessee · Tracking the 2026 board change
+exceptions: []
+locator: HB 2530, PC 1039
+limitations:
+- Textual scope only. Commencement unresolved.
+- Register dates alone do not allocate provisions. Do not rely on the as-introduced description.
+provision:
+  jurisdiction: Tennessee
+  activity: Board transition dates
+  actors:
+  - Board and licensees
+  trigger: Tracking the 2026 board change
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-RULE-08
+author: codex-plains
+source: SRC-TX-RULE
+section: 22 TAC §§ 138.33(i)–(l), 138.35
+page: '95'
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Final electronic delivery
+finding: Secure transmission of final work under § 138.33(k) calls for a seal, an authorized electronic
+  method and reasonable protection against alteration. The methods include secure copies of signed, sealed
+  and dated originals or electronic seals and signatures.
+classification: legal
+applicability: Texas · Final electronic release under § 138.33(k)
+exceptions:
+- Check local original requirements and the no-registration exception in (l). State land surveying has
+  distinct seal provisions.
+locator: 22 TAC §§ 138.33(i)–(l), 138.35
+limitations:
+- Date for § 138.33. Section 138.35 effective April 1, 2021.
+provision:
+  jurisdiction: Texas
+  activity: Final electronic delivery
+  actors:
+  - Surveyors
+  trigger: Final electronic release under § 138.33(k)
+  exemptions:
+  - Check local original requirements and the no-registration exception in (l). State land surveying has
+    distinct seal provisions.
+  effective: 2022-09-19
+  expires: null
+  binding: conditional

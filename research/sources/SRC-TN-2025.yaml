@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-TN-2025
+author: codex-gulf
+status: pending
+title: Tennessee Code Bill 2025, volume 2
+publisher: Tennessee General Assembly
+source_type: statute
+jurisdiction: Tennessee
+edition: 2025 Tennessee Code Bill, volume 2
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2025/TNCodeBill_Volume2_2025.pdf
+rights: Tennessee public statutory text enacted through annual codification. Exclude publisher material
+  and editorial notes. Cite and paraphrase only.
+sharing: public
+digest: 092ea73d7ceced02ea1df5ed5a77c1e5e588e87beb88578113d424498ccc733a
+notes: Annual codification text. See SRC-TN-CH2025 for reenactment. Publication and initial provision
+  dates unresolved. Check 2026 board reorganization.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

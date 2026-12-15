@@ -1,0 +1,42 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-R13-04
+author: codex-plains
+source: SRC-OK-R13
+section: OAC 245:15-13-2(d)(12)(A), (F), (13)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Urban positional error
+finding: The zero lot line clause lists positional error of plus or minus 0.10 feet. Traverse adjustment
+  cannot shift a point beyond the applicable positional maximum.
+classification: legal
+applicability: Oklahoma · Small high-density urban tracts with existing or planned zero lot line construction
+exceptions:
+- Clause (A) separately lists a closure option.
+locator: OAC 245:15-13-2(d)(12)(A), (F), (13)
+limitations:
+- Clause (A) uses alternatives. Check (F) separately for correction and traverse adjustment constraints.
+  Special conditions and necessary deviations belong on the drawing and cannot circumvent the standards.
+  Do not infer a confidence level.
+provision:
+  jurisdiction: Oklahoma
+  activity: Urban positional error
+  actors:
+  - Professional surveyors
+  trigger: Small high-density urban tracts with existing or planned zero lot line construction
+  exemptions:
+  - Clause (A) separately lists a closure option.
+  effective: 2026-09-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.10'
+  original: plus or minus 0.10 feet
+  measurement_type: Positional error
+  relation: ±
+  unit: feet
+  conditions: Small high-density urban tracts with existing or planned zero lot line construction
+  survey_class: Land or boundary
+  procedure: See SRC-OK-R1 for measured versus adjusted position or a precise three-monument check.

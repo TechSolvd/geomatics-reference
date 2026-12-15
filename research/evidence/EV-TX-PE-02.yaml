@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-PE-02
+author: codex-plains
+source: SRC-TX-PE
+section: Occupations Code § 1001.003(b), (c)(1), (9)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering mapping
+finding: The definition covers public or private work, including offers and attempts, needing engineering
+  training, education and experience in applying scientific knowledge or judgment. It lists mapping and
+  engineering review of construction against drawings or specifications.
+classification: fact
+applicability: Texas · Engineering work under Chapter 1001
+exceptions: []
+locator: Occupations Code § 1001.003(b), (c)(1), (9)
+limitations:
+- No conclusion that every map requires engineering licensure.
+provision:
+  jurisdiction: Texas
+  activity: Engineering mapping
+  actors:
+  - Persons providing engineering services
+  trigger: Engineering work under Chapter 1001
+  exemptions: []
+  effective: 2005-09-01
+  expires: null
+  binding: unknown

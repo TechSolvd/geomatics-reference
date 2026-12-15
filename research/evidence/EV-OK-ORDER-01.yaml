@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-ORDER-01
+author: codex-plains
+source: SRC-OK-ORDER
+section: OAC 245:15-13-2(d)(12)(A), amended numbering
+page: PDF 19
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Accuracy paragraph numbering
+finding: The revision moves the accuracy paragraph from (13) to (12). The zero lot line case appears in
+  (A).
+classification: fact
+applicability: Oklahoma · Reading amended minimum standards
+exceptions: []
+locator: OAC 245:15-13-2(d)(12)(A), amended numbering
+limitations:
+- The text extractor concatenates the deleted 13 and inserted 12. Visually checked against the marked
+  page and clean text in SRC-OK-R13.
+provision:
+  jurisdiction: Oklahoma
+  activity: Accuracy paragraph numbering
+  actors:
+  - Professional surveyors
+  trigger: Reading amended minimum standards
+  exemptions: []
+  effective: 2026-09-01
+  expires: null
+  binding: unknown

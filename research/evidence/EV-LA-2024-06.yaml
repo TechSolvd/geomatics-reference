@@ -1,0 +1,41 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-2024-06
+author: codex-delta
+source: SRC-LA-2024
+section: LAC 46:LXI.2913, table, Adjusted Mathematical Closure and note **
+page: '1162'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Adjusted mathematical closure
+finding: The common minimum adjusted mathematical closure is 1:50,000.
+classification: legal
+applicability: Louisiana · Classes A–D, closed traverse, radial or GPS
+exceptions:
+- Smaller tracts may yield less. Minimize closure within the bearing and distance precision constraints
+  of nearest second and hundredth foot.
+locator: LAC 46:LXI.2913, table, Adjusted Mathematical Closure and note **
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Louisiana
+  activity: Adjusted mathematical closure
+  actors:
+  - Professional land surveyors
+  trigger: Classes A–D, closed traverse, radial or GPS
+  exemptions:
+  - Smaller tracts may yield less. Minimize closure within the bearing and distance precision constraints
+    of nearest second and hundredth foot.
+  effective: 2024-08-20
+  expires: null
+  binding: conditional
+measurement:
+  value: '50000'
+  original: 1:50,000
+  unit: ratio denominator
+  measurement_type: Adjusted mathematical closure
+  relation: '>='
+  conditions: Closed traverse, radial or GPS. Smaller tract qualification in note **.
+  survey_class: A–D
+  statistic: Adjusted mathematical closure ratio

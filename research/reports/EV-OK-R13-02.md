@@ -1,0 +1,96 @@
+# Research record EV-OK-R13-02
+
+Disposition **pending**
+
+This report documents a research decision. Only reviewed manual pages provide guidance.
+
+[Canonical YAML](../evidence/EV-OK-R13-02.yaml)
+
+## Schema version
+
+    2
+
+## Clearance
+
+    public
+
+## Author
+
+    codex-plains
+
+## Limitations
+
+    [
+      "No specific manual edition identified in this clause."
+    ]
+
+## Replaces
+
+    []
+
+## Status
+
+    pending
+
+## Id
+
+    EV-OK-R13-02
+
+## Source
+
+    SRC-OK-R13
+
+## Section
+
+    OAC 245:15-13-2(d)(7)(A)
+
+## Discipline
+
+    Land surveying
+
+## Subject id
+
+    SUB-BOUNDARY
+
+## Subject
+
+    Public land evidence
+
+## Finding
+
+    PLSS surveys reference original or properly restored corners on the plat. The appropriate BLM Manual of Surveying Instructions serves as a guide for restoring lost or obliterated corners and subdividing sections into aliquot parts.
+
+## Classification
+
+    legal
+
+## Applicability
+
+    Oklahoma · Surveys based on the Public Land Survey System
+
+## Exceptions
+
+    []
+
+## Provision
+
+    {
+      "jurisdiction": "Oklahoma",
+      "activity": "Public land evidence",
+      "actors": [
+        "Professional surveyors"
+      ],
+      "trigger": "Surveys based on the Public Land Survey System",
+      "exemptions": [],
+      "effective": "2026-09-01",
+      "incorporated": [],
+      "binding": "conditional"
+    }
+
+## Locator
+
+    OAC 245:15-13-2(d)(7)(A)
+
+## Conflicts
+
+    []

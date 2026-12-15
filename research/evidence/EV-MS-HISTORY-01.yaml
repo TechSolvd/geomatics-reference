@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-HISTORY-01
+author: codex-gulf
+source: SRC-MS-HISTORY
+section: HB 1150, signature and commencement entry
+page: 81–82
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: 2026 enactment chronology
+finding: The Senate summary records signature on April 6 and effect on July 1, 2026 for the overhaul bringing
+  surveying into the licensing provisions for engineers.
+classification: fact
+applicability: Mississippi · 2026 legislative history
+exceptions: []
+locator: HB 1150, signature and commencement entry
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: 2026 enactment chronology
+  actors:
+  - Board and practitioners
+  trigger: 2026 legislative history
+  exemptions: []
+  effective: 2026-07-01
+  expires: null
+  binding: unknown

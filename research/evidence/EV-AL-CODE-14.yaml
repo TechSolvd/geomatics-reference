@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-14
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-14(3), (5)
+page: 22–23
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Government practice
+finding: The chapter protects federal officers and employees practicing here for the US government and
+  separately identifies specified pre-1997 Alabama transportation engineering merit-system employees.
+classification: legal
+applicability: Alabama · Qualifying government employment
+exceptions:
+- The federal exception excludes compensation based even partly on a fee.
+locator: § 34-11-14(3), (5)
+limitations:
+- Provision date unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Government practice
+  actors:
+  - Government staff
+  trigger: Qualifying government employment
+  exemptions:
+  - The federal exception excludes compensation based even partly on a fee.
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-TN-CH2025
+author: codex-gulf
+status: pending
+title: Tennessee public chapters 2025
+publisher: Tennessee General Assembly
+source_type: agency
+jurisdiction: Tennessee
+edition: 2025 effective dates list
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://capitol.tn.gov/Archives/Joint/publications/PublicChapters/2025/PublicChapters_202501.pdf
+rights: Tennessee General Assembly. Cite and paraphrase the official legislative action, dates and identifiers.
+  Restrict review to these public legislative entries.
+sharing: excerpt-only
+digest: 8a81a340266570e00748d66ffcbd23eb5576e824515abe9b7362df7e93fceb97
+notes: Public chapter abstracts only. Publication date not established. Track changes in 2026 separately.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

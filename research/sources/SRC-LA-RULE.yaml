@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-LA-RULE
+author: codex-delta
+status: pending
+title: Louisiana Administrative Code, Title 46, Part LXI
+publisher: Louisiana Professional Engineering and Land Surveying Board
+source_type: rule
+jurisdiction: Louisiana
+edition: Louisiana Administrative Code, October 2026, board PDF
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.lapels.com/docs/Laws_and_Rules/Board_Rules.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: abc205659d14899c283adcf60247ca7d1d96ff53a0f9573f67476421bd824f8b
+notes: No common exact date. Section dates refer to amendment histories and SRC-LA-DATE. Check later register
+  issues and distinguish technical repromulgation from changes in effect.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

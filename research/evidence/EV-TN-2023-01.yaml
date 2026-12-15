@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TN-2023-01
+author: codex-gulf
+source: SRC-TN-2023
+section: § 39-13-902(a)(4)
+page: 839–840
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Unmanned mapping imagery
+finding: The codification lists mapping as a lawful purpose for unmanned image capture.
+classification: fact
+applicability: Tennessee · Unmanned aircraft image capture in the 2023 text
+exceptions:
+- Images of persons or things on private property are subject to § 39-13-905 as incidental captures.
+locator: § 39-13-902(a)(4)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical code text. Confirm subsequent changes and § 39-13-905. Image permission alone does not establish
+  authority to practice.
+provision:
+  jurisdiction: Tennessee
+  activity: Unmanned mapping imagery
+  actors:
+  - Mapping operators
+  trigger: Unmanned aircraft image capture in the 2023 text
+  exemptions:
+  - Images of persons or things on private property are subject to § 39-13-905 as incidental captures.
+  effective: null
+  expires: null
+  binding: unknown

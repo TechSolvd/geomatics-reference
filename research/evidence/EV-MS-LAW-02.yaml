@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-LAW-02
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 1, § 73-13-1, lines 40–48
+page: '2'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure
+finding: The chapter restricts practice, offers and representations implying professional engineering
+  or surveying credentials without licensure.
+classification: legal
+applicability: Mississippi · Practice and offers in Mississippi
+exceptions:
+- Check the graduate designation proviso and § 73-13-49 exceptions.
+locator: HB 1150 § 1, § 73-13-1, lines 40–48
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Licensure
+  actors:
+  - Individuals and firms
+  trigger: Practice and offers in Mississippi
+  exemptions:
+  - Check the graduate designation proviso and § 73-13-49 exceptions.
+  effective: 2026-07-01
+  expires: null
+  binding: conditional

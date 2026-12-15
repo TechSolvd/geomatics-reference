@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AR-LAW-06
+author: codex-delta
+source: SRC-AR-LAW
+section: 17 CAR § 285-902(b) and A.C.A. § 17-48-201(d)
+page: PDF 37, 65
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Subordinate work
+finding: The rule describes an employee or subordinate exception excluding final decisions and conditioned
+  on direct supervision and verification. The statute separately addresses surveyor interns as employees
+  of or under a professional surveyor.
+classification: fact
+applicability: Arkansas · Personnel within each provision
+exceptions: []
+locator: 17 CAR § 285-902(b) and A.C.A. § 17-48-201(d)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Check eligibility and the distinct cross-references to 285-103 et seq. and 285-301. The handbook combines
+  rules and statutes.
+provision:
+  jurisdiction: Arkansas
+  activity: Subordinate work
+  actors:
+  - Practitioners and firms
+  trigger: Personnel within each provision
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

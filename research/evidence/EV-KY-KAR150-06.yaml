@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KY-KAR150-06
+author: codex-delta
+source: SRC-KY-KAR150
+section: 201 KAR 18:150 § 9(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Corner monumentation
+finding: The baseline calls for a monument or reference monument at each boundary corner unless adequate
+  monuments already exist.
+classification: legal
+applicability: Kentucky · Boundary work within § 2(1)
+exceptions: []
+locator: 201 KAR 18:150 § 9(1)–(2)
+limitations:
+- Consult the full section for materials, practical exceptions and placement details.
+provision:
+  jurisdiction: Kentucky
+  activity: Corner monumentation
+  actors:
+  - Professional land surveyors
+  trigger: Boundary work within § 2(1)
+  exemptions: []
+  effective: 2010-12-03
+  expires: 2027-02-14
+  binding: conditional

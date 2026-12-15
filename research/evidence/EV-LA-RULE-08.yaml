@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-RULE-08
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.2907.C, G.14(g) and G.15
+page: 39, 41
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Property survey records and certification
+finding: The responsible surveyor signs and seals the plat or map. Final client issues include authenticity
+  and applicable class conformity certification. Where no plat or map is required, maintain records supporting
+  the boundary reestablishment opinion.
+classification: legal
+applicability: Louisiana · Property boundary survey products
+exceptions: []
+locator: LAC 46:LXI.2907.C, G.14(g) and G.15
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Louisiana
+  activity: Property survey records and certification
+  actors:
+  - Professional land surveyors
+  trigger: Property boundary survey products
+  exemptions: []
+  effective: 2025-04-20
+  expires: null
+  binding: conditional

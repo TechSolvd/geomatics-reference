@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-15
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-14(6)
+page: '23'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Contractor execution
+finding: The exception concerns mere execution of work designed by a professional engineer or construction
+  supervision of that work as foreman or superintendent.
+classification: fact
+applicability: Alabama · Execution of engineer-designed work
+exceptions: []
+locator: § 34-11-14(6)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Contractor execution
+  actors:
+  - Contractors and construction supervisors
+  trigger: Execution of engineer-designed work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

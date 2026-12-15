@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-R17-01
+author: codex-plains
+source: SRC-OK-R17
+section: OAC 245:15-17-2(g)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Electronic authentication
+finding: Electronic signatures are unique, verifiable and under sole licensee responsibility and control.
+  The linked authentication route permits a dated signature without a handwritten date when the file can
+  be checked for alterations.
+classification: legal
+applicability: Oklahoma · Signing required documents electronically
+exceptions:
+- Reproduced signature images have a separate original handwritten date condition.
+locator: OAC 245:15-17-2(g)
+limitations:
+- Check sealing and responsible-charge conditions separately.
+provision:
+  jurisdiction: Oklahoma
+  activity: Electronic authentication
+  actors:
+  - Licensees
+  trigger: Signing required documents electronically
+  exemptions:
+  - Reproduced signature images have a separate original handwritten date condition.
+  effective: 2026-09-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KY-KAR150-08
+author: codex-delta
+source: SRC-KY-KAR150
+section: 201 KAR 18:150 § 11 and § 13(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Document status
+finding: The supervising surveyor signs, seals and dates the survey plat. Unfinished boundary documents
+  require prominent preliminary marking. Non-boundary graphics have separate intended-use and transfer
+  disclaimers.
+classification: legal
+applicability: Kentucky · Plats and graphics within §§ 2, 11 and 13
+exceptions: []
+locator: 201 KAR 18:150 § 11 and § 13(1)
+limitations:
+- Review exact typography and wording. Section 13 permits signing and sealing qualifying non-boundary
+  graphics.
+provision:
+  jurisdiction: Kentucky
+  activity: Document status
+  actors:
+  - Professional land surveyors
+  trigger: Plats and graphics within §§ 2, 11 and 13
+  exemptions: []
+  effective: 2010-12-03
+  expires: 2027-02-14
+  binding: conditional

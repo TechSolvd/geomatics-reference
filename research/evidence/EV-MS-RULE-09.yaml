@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-RULE-09
+author: codex-gulf
+source: SRC-MS-RULE
+section: Part 901, Rule 7.5(2)
+page: '37'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Radial method controls
+finding: Acceptable procedures and adequate quality control must keep boundary point results within applicable
+  positional accuracy or tolerance. This paragraph gives no traverse-to-positional conversion.
+classification: legal
+applicability: Mississippi · Locating or establishing boundary points by radial methods such as GPS
+exceptions: []
+locator: Part 901, Rule 7.5(2)
+limitations:
+- Temporary version only. Check expiration, supersession and permanent adoption before reliance.
+provision:
+  jurisdiction: Mississippi
+  activity: Radial method controls
+  actors:
+  - Professional surveyors
+  trigger: Locating or establishing boundary points by radial methods such as GPS
+  exemptions: []
+  effective: 2026-10-16
+  expires: null
+  binding: conditional

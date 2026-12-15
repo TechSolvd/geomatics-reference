@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-LAW-10
+author: codex-plains
+source: SRC-TX-LAW
+section: Occupations Code § 1071.359(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Official field notes
+finding: The licensed state land surveyor signs official field notes with the statutory designation. Field
+  notes and plats follow Natural Resources Code §§ 21.041 and 21.042.
+classification: legal
+applicability: Texas · Official notes and associated survey documents
+exceptions: []
+locator: Occupations Code § 1071.359(a)–(b)
+limitations:
+- Separate state role. Does not establish retention rules for all private records.
+provision:
+  jurisdiction: Texas
+  activity: Official field notes
+  actors:
+  - Licensed state land surveyors
+  trigger: Official notes and associated survey documents
+  exemptions: []
+  effective: 2003-06-01
+  expires: null
+  binding: conditional

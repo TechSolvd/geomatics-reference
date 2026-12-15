@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-RULE-04
+author: codex-delta
+source: SRC-LA-RULE
+section: LAC 46:LXI.911.A–B
+page: 19–20
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Temporary permit
+finding: Temporary practice under A requires permit application, fee, Louisiana survey law exam passage
+  and receipt of the permit before practice. The period ends on licensure or issuance of denial notice.
+classification: legal
+applicability: Louisiana · Applicants under § 909.B, C or D only
+exceptions:
+- Dishonorable discharge exclusion also addresses military spouses. Check the remainder of § 911 before
+  reliance.
+locator: LAC 46:LXI.911.A–B
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Louisiana
+  activity: Temporary permit
+  actors:
+  - Eligible applicants
+  trigger: Applicants under § 909.B, C or D only
+  exemptions:
+  - Dishonorable discharge exclusion also addresses military spouses. Check the remainder of § 911 before
+    reliance.
+  effective: 2026-07-01
+  expires: null
+  binding: conditional

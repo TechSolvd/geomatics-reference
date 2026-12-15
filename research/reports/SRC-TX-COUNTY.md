@@ -1,0 +1,81 @@
+# Research record SRC-TX-COUNTY
+
+Disposition **pending**
+
+This report documents a research decision. Only reviewed manual pages provide guidance.
+
+[Canonical YAML](../sources/SRC-TX-COUNTY.yaml)
+
+## Schema version
+
+    2
+
+## Clearance
+
+    public
+
+## Author
+
+    codex-plains
+
+## Notes
+
+    No single publication or effective date confirmed for the whole source. Check individual provisions.
+
+## Limitations
+
+    [
+      "Reading copy only. Confirm intervening amendments before reliance."
+    ]
+
+## Replaces
+
+    []
+
+## Status
+
+    pending
+
+## Id
+
+    SRC-TX-COUNTY
+
+## Title
+
+    Local Government Code Chapter 232, County Regulation of Subdivisions
+
+## Publisher
+
+    Texas Legislature
+
+## Source type
+
+    statute
+
+## Jurisdiction
+
+    Texas
+
+## Edition
+
+    Online reading text accessed 2026-12-15
+
+## Accessed
+
+    2026-12-15
+
+## Url
+
+    https://tcss.legis.texas.gov/resources/LG/htm/LG.232.htm
+
+## Rights
+
+    Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party material.
+
+## Sharing
+
+    public
+
+## Digest
+
+    0708ec2aae2283f5ec800492547f5f3c875c10275165263183dd515a4bda404e

@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MS-LAW
+author: codex-gulf
+status: pending
+title: Mississippi HB 1150, surveying licensure amendments
+publisher: Mississippi Legislature
+source_type: statute
+jurisdiction: Mississippi
+edition: HB 1150, 2026 regular session, as sent to Governor
+published: null
+effective: 2026-07-01
+accessed: 2026-12-15
+url: https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/1100-1199/HB1150SG.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 4c1ee942b361f62eb96b855f955aaafe1a9d5dfad3bb31667a7822edc1063ecc
+notes: Original transmitted text. Senate summary SRC-MS-HISTORY records signature on April 6, 2026 and
+  the date in § 33. Publication date unconfirmed. Asterisks mark removed language.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

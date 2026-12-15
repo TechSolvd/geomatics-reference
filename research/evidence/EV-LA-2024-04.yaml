@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-2024-04
+author: codex-delta
+source: SRC-LA-2024
+section: LAC 46:LXI.2913, table, Unadjusted Closure, Class C
+page: '1162'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Unadjusted boundary closure
+finding: The maximum unadjusted closure entry is 1:7,500.
+classification: legal
+applicability: Louisiana · Class C boundary survey, closed traverse loop or between control monuments
+exceptions: []
+locator: LAC 46:LXI.2913, table, Unadjusted Closure, Class C
+limitations:
+- Value stores the denominator for a normalized 1:n ratio. Apply § 2905.B before selecting a column.
+provision:
+  jurisdiction: Louisiana
+  activity: Unadjusted boundary closure
+  actors:
+  - Professional land surveyors
+  trigger: Class C boundary survey, closed traverse loop or between control monuments
+  exemptions: []
+  effective: 2024-08-20
+  expires: null
+  binding: conditional
+measurement:
+  value: '7500'
+  original: 1:7,500
+  unit: ratio denominator
+  measurement_type: Unadjusted closure
+  relation: '>='
+  conditions: Class C boundary survey, closed traverse loop or between control monuments
+  survey_class: C
+  statistic: Unadjusted closure ratio

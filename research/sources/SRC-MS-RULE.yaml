@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MS-RULE
+author: codex-gulf
+status: pending
+title: Temporary Rules, Title 30, Part 901
+publisher: Mississippi Board of Licensure for Professional Engineers and Surveyors
+source_type: rule
+jurisdiction: Mississippi
+edition: October 7, 2026 temporary revision, effective October 16, 2026
+published: null
+effective: 2026-10-16
+accessed: 2026-12-15
+url: https://www.pepls.ms.gov/sites/pepls/files/PEPLS%202020/Rules%20%26%20Regulation/2026%20Rule%20Revisions%2010-16-26%20as%20submitted%20to%20SOS.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: d1f961a05f9797d7f89ef40e46e7324dc5d7f3260e93933713d725c9d8150725
+notes: Effective date on cover, concatenated with next page number in raw extraction. No separate publication
+  date established. Check the permanent rules before reliance.
+limitations:
+- Temporary rule text. Expiry, replacement and permanent adoption unresolved. Do not infer continued force.

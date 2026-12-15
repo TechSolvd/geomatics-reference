@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-RULE-02
+author: codex-gulf
+source: SRC-MS-RULE
+section: Part 901, Rule 7.1, Topographic Survey and Control Survey
+page: '33'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Remote terrain measurement and control
+finding: The topographic definition includes ground or remote methods for horizontal and vertical feature
+  relations. Control can provide horizontal or vertical positions for subordinate work including construction
+  layout.
+classification: fact
+applicability: Mississippi · Survey classification by purpose
+exceptions: []
+locator: Part 901, Rule 7.1, Topographic Survey and Control Survey
+limitations:
+- Temporary version only. Check expiration, supersession and permanent adoption before reliance.
+provision:
+  jurisdiction: Mississippi
+  activity: Remote terrain measurement and control
+  actors:
+  - Survey providers
+  trigger: Survey classification by purpose
+  exemptions: []
+  effective: 2026-10-16
+  expires: null
+  binding: unknown

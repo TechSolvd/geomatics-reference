@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-PE-07
+author: codex-plains
+source: SRC-TX-PE
+section: Occupations Code §§ 1001.051 and 1001.064
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: State land surveyors
+finding: The exemption addresses a licensed state land surveyor performing that office’s duties, subject
+  to the public-offer limit.
+classification: legal
+applicability: Texas · State land surveyor duties without public engineering offers
+exceptions:
+- Limited to that capacity.
+locator: Occupations Code §§ 1001.051 and 1001.064
+limitations:
+- Date for § 1001.064. Subject to the separate no-public-offer condition in § 1001.051. Chapter 1071 scope
+  remains a separate question. No extension to all registered professional land surveyors.
+provision:
+  jurisdiction: Texas
+  activity: State land surveyors
+  actors:
+  - Licensed state land surveyors
+  trigger: State land surveyor duties without public engineering offers
+  exemptions:
+  - Limited to that capacity.
+  effective: 2019-09-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AR-MIN-05
+author: codex-delta
+source: SRC-AR-MIN
+section: § 3.1 introductory text and (A)–(B)
+page: '4'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Public land controls
+finding: The standard directs ties to controlling section or quarter-section corners under the current
+  BLM Manual of Surveying Instructions and uses that manual and applicable references as guidance for
+  restoration and subdivision.
+classification: legal
+applicability: Arkansas · Public Land Survey System work
+exceptions:
+- Well-defined corners within a previously subdivided section can be relied on without removing liability.
+  No numbered edition inferred.
+locator: § 3.1 introductory text and (A)–(B)
+limitations:
+- 2020 edition only. Check current codification, more stringent requirements and any necessary deviations
+  explained on the plat.
+provision:
+  jurisdiction: Arkansas
+  activity: Public land controls
+  actors:
+  - Licensed surveyors
+  trigger: Public Land Survey System work
+  exemptions:
+  - Well-defined corners within a previously subdivided section can be relied on without removing liability.
+    No numbered edition inferred.
+  effective: 2020-08-07
+  expires: null
+  binding: conditional

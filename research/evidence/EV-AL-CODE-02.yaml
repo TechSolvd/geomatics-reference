@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-02
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-1(6), (14)c
+page: 4, 6
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering surveys
+finding: Engineering project surveys can cover centerline-relative rights of way and easements, volumes,
+  terrain and fixed objects. Land surveying may include engineering surveys.
+classification: fact
+applicability: Alabama · Support for engineered projects
+exceptions:
+- Excludes property-line or boundary establishment, setting corners or monuments and dependent or independent
+  public land system surveys and resurveys.
+locator: § 34-11-1(6), (14)c
+limitations:
+- Textual scope only. Commencement unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Engineering surveys
+  actors:
+  - Survey and engineering professionals
+  trigger: Support for engineered projects
+  exemptions:
+  - Excludes property-line or boundary establishment, setting corners or monuments and dependent or independent
+    public land system surveys and resurveys.
+  effective: null
+  expires: null
+  binding: unknown

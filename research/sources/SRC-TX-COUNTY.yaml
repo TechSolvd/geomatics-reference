@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-TX-COUNTY
+author: codex-plains
+status: pending
+title: Local Government Code Chapter 232, County Regulation of Subdivisions
+publisher: Texas Legislature
+source_type: statute
+jurisdiction: Texas
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://tcss.legis.texas.gov/resources/LG/htm/LG.232.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 0708ec2aae2283f5ec800492547f5f3c875c10275165263183dd515a4bda404e
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

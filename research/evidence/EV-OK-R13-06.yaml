@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-R13-06
+author: codex-plains
+source: SRC-OK-R13
+section: OAC 245:15-13-2(e)(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Mapping certification
+finding: The control surveyor certifies actual ground survey and responsibility with dated signature and
+  seal on topographic and planimetric mapping surveys.
+classification: legal
+applicability: Oklahoma · Ground, airborne and spaceborne mapping surveys
+exceptions: []
+locator: OAC 245:15-13-2(e)(2)
+limitations:
+- The model certificate is an example. Its percentage wording alone does not establish a universal sensor
+  tolerance.
+provision:
+  jurisdiction: Oklahoma
+  activity: Mapping certification
+  actors:
+  - Professional surveyors
+  trigger: Ground, airborne and spaceborne mapping surveys
+  exemptions: []
+  effective: 2026-09-01
+  expires: null
+  binding: conditional

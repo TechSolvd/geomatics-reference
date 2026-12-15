@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KY-KAR104-02
+author: codex-delta
+source: SRC-KY-KAR104
+section: 201 KAR 18:104 §§ 5–6
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Seal design reference
+finding: The rule names Approved Stamps and Seals, 1999, for design similarity and size restrictions,
+  expressly incorporating that edition.
+classification: fact
+applicability: Kentucky · Licensee stamps and seals
+exceptions: []
+locator: 201 KAR 18:104 §§ 5–6
+limitations:
+- Fixed wording only. Publisher of the separate exhibit and the underlying designs remain unchecked.
+provision:
+  jurisdiction: Kentucky
+  activity: Seal design reference
+  actors:
+  - Engineering and land surveying licensees
+  trigger: Licensee stamps and seals
+  exemptions: []
+  effective: 2015-12-04
+  expires: 2033-11-30
+  binding: unknown

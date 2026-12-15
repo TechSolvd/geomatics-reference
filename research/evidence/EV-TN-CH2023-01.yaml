@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TN-CH2023-01
+author: codex-gulf
+source: SRC-TN-CH2023
+section: SB 0094, PC 49
+page: '22'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Annual codification record
+finding: The 2023 chapter list reports codification of the 2022 regular session acts, effective March
+  21, 2023.
+classification: fact
+applicability: Tennessee · Annual code version history
+exceptions: []
+locator: SB 0094, PC 49
+limitations:
+- Official legislative history only. Confirm individual chapter language, commencement and amendments
+  before applying.
+provision:
+  jurisdiction: Tennessee
+  activity: Annual codification record
+  actors:
+  - Code users
+  trigger: Annual code version history
+  exemptions: []
+  effective: 2023-03-21
+  expires: null
+  binding: unknown

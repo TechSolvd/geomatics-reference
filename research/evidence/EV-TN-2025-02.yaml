@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TN-2025-02
+author: codex-gulf
+source: SRC-TN-2025
+section: § 62-18-109(b)(1)(A)–(F)
+page: '528'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor in training
+finding: The text lists a complete application, good character and reputation, three character references
+  including a professional land surveyor, compliance with this part, the fundamentals exam and one listed
+  education and experience path.
+classification: fact
+applicability: Tennessee · 2025 codification of registration pathways
+exceptions: []
+locator: § 62-18-109(b)(1)(A)–(F)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical code text. Confirm subsequent amendments and board transition before use.
+provision:
+  jurisdiction: Tennessee
+  activity: Surveyor in training
+  actors:
+  - Survey registration applicants
+  trigger: 2025 codification of registration pathways
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

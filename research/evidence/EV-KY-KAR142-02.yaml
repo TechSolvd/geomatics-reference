@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KY-KAR142-02
+author: codex-delta
+source: SRC-KY-KAR142
+section: 201 KAR 18:142 § 3(6)–(8)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: General retention
+finding: Supporting documents and calculations carry a minimum five-year period. Separate boundary record
+  duties remain applicable.
+classification: legal
+applicability: Kentucky · Records supporting professional work products
+exceptions:
+- A permitted employer’s compliance can satisfy the corresponding individual duties. See 201 KAR 18:150
+  § 10 for permanent records.
+locator: 201 KAR 18:142 § 3(6)–(8)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kentucky
+  activity: General retention
+  actors:
+  - Licensees
+  trigger: Records supporting professional work products
+  exemptions:
+  - A permitted employer’s compliance can satisfy the corresponding individual duties. See 201 KAR 18:150
+    § 10 for permanent records.
+  effective: 2015-12-04
+  expires: 2033-11-30
+  binding: conditional

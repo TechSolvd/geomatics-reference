@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-LAW-10
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 18, § 73-13-35
+page: 27–28
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Reciprocity
+finding: For US or foreign license holders the board may issue a license on application and payment if
+  qualifications meet the chapter and board rules.
+classification: legal
+applicability: Mississippi · Reciprocal application
+exceptions:
+- Military-trained applicants, military spouses and those establishing residency are subject to separate
+  cross-references.
+locator: HB 1150 § 18, § 73-13-35
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Reciprocity
+  actors:
+  - Out-of-jurisdiction licensees
+  trigger: Reciprocal application
+  exemptions:
+  - Military-trained applicants, military spouses and those establishing residency are subject to separate
+    cross-references.
+  effective: 2026-07-01
+  expires: null
+  binding: conditional

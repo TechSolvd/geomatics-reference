@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-S22-01
+author: codex-plains
+source: SRC-OK-S22
+section: 59 O.S. § 475.22(2)(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Temporary practice
+finding: The text withholds temporary surveying permits for other-state professional surveyors outside
+  the military credentialing route.
+classification: legal
+applicability: Oklahoma · Temporary permit request
+exceptions:
+- Applications under the Military Service Occupation, Education and Credentialing Act.
+locator: 59 O.S. § 475.22(2)(b)
+limitations:
+- Provision date unresolved.
+- No entitlement inferred. Confirm current Board procedure and military eligibility.
+provision:
+  jurisdiction: Oklahoma
+  activity: Temporary practice
+  actors:
+  - Other-state surveyors
+  trigger: Temporary permit request
+  exemptions:
+  - Applications under the Military Service Occupation, Education and Credentialing Act.
+  effective: null
+  expires: null
+  binding: unknown

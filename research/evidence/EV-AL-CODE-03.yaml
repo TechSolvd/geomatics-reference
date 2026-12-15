@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-03
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-1(14)a, b.3–6
+page: '6'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Land surveying scope
+finding: The definition links geometric measurement and related information to work including boundary
+  retracement, rights of way, easements, subdivisions, monument replacement and layout of fixed works.
+classification: fact
+applicability: Alabama · Professional services involving the specified determinations
+exceptions: []
+locator: § 34-11-1(14)a, b.3–6
+limitations:
+- Textual scope only. Commencement unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Land surveying scope
+  actors:
+  - Survey practitioners
+  trigger: Professional services involving the specified determinations
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

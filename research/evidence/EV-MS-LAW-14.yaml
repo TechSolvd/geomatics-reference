@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MS-LAW-14
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 25, § 73-13-49(1)(k)
+page: '51'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Public mapping
+finding: Municipalities and counties can make specified maps including for planning, taxing and public
+  works. Without professional surveyor seal and signature these are neither official surveys nor certifiably
+  accurate for location or position.
+classification: legal
+applicability: Mississippi · Specified or related public mapping purposes
+exceptions: []
+locator: HB 1150 § 25, § 73-13-49(1)(k)
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Public mapping
+  actors:
+  - Municipalities and counties
+  trigger: Specified or related public mapping purposes
+  exemptions: []
+  effective: 2026-07-01
+  expires: null
+  binding: conditional

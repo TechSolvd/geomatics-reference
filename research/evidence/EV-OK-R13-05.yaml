@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-R13-05
+author: codex-plains
+source: SRC-OK-R13
+section: OAC 245:15-13-2(e)(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-REMOTE
+subject: Mapping standards
+finding: The production clause references the Board-adopted Instruction Manual for Topographic and Planimetric
+  Mapping and FGDC Geospatial Positioning Accuracy Standard Part 3, with applicable extensions and revisions
+  and language covering subsequent amendments and editions.
+classification: fact
+applicability: Oklahoma · Ground, airborne and spaceborne topographic and planimetric mapping
+exceptions: []
+locator: OAC 245:15-13-2(e)(1)
+limitations:
+- Incorporation wording only. Confirm manual publisher and operative editions independently. No technical
+  contents or ASPRS adoption inferred.
+provision:
+  jurisdiction: Oklahoma
+  activity: Mapping standards
+  actors:
+  - Professional surveyors
+  trigger: Ground, airborne and spaceborne topographic and planimetric mapping
+  exemptions: []
+  effective: 2026-09-01
+  expires: null
+  binding: unknown

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-LA-LAW-02
+author: codex-delta
+source: SRC-LA-LAW
+section: R.S. 37:682(13)
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: Engineering can include construction inspection implicating public welfare or safety that requires
+  engineering principles and engineering data interpretation. Ordinary operation or maintenance of machinery
+  or equipment is excluded.
+classification: fact
+applicability: Louisiana · Definitions in the August 2024 compilation
+exceptions: []
+locator: R.S. 37:682(13)
+limitations:
+- Latest section amendment date in the compilation. Check the full statutory definition.
+provision:
+  jurisdiction: Louisiana
+  activity: Engineering scope
+  actors:
+  - Individuals and firms
+  trigger: Definitions in the August 2024 compilation
+  exemptions: []
+  effective: 2021-01-01
+  expires: null
+  binding: unknown
