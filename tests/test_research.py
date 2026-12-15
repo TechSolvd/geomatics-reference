@@ -338,6 +338,22 @@ class Publication(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "unreviewed"):
                 self.check()
 
+    def test_unreviewed_raw_html(self):
+        path = self.docs / "draft.md"
+        for kind in ("proposal", "educational-draft", "example"):
+            header = f"---\ntitle: Draft\ndescription: Draft\nkind: {kind}\ncitations: []\n---\n"
+            for html in (
+                "A Verified <span>fact</span>",
+                "<div>Reviewed <b>recommendation</b></div>",
+                "<p>Plain text</p>",
+            ):
+                with self.subTest(kind=kind, html=html):
+                    path.write_text(header + html)
+                    with self.assertRaisesRegex(ValueError, "raw HTML"):
+                        self.check()
+            path.write_text(header + "An escaped tag example: `<span>`.")
+            self.check()
+
     def test_pilot_publication(self):
         # Exercise publication with fictional inputs only.
         shutil.copytree(

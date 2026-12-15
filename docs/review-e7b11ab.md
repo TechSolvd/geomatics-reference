@@ -18,3 +18,7 @@ Claude examined selected text from commit `e7b11abab4ed73aa2f8aa24670f99ca8dfc1f
 ## Re-review of b90201b
 
 Claude confirmed the earlier changes and identified six additional gaps. Delivery now includes removed paths, rename sources, lockfiles and marker files. The reviewer receives removal lists and the gate rejects deletion of canonical records (N1, N3). Synthetic Git tests cover these paths. Stage integration checks explicit expected dispositions and assignment coverage so pending and documented negative findings can remain in scope (N2). Stage tests include those outcomes. Compose checks now pin the verification command (N4). Draft checks cover every reserved label (N5). A malformed source YAML attempt produces a failed private receipt (N6). Mutation, page and mock provider tests exercise those cases.
+
+## Re-review of 242c496
+
+Claude confirmed the six changes with no blocking findings. Follow-up tests cover the trusted absolute hooks directory during delivery (P1), bounded retries for the same PR's previous head (P2), a pending description before monitoring an update (P3), explicit ownership of synthesis changes (P4) and rejection of raw draft HTML (P5). Hosting support for SHA-256 (P6) requires a real push and workflow run. The GitHub main ref and local remote tracking ref matched before delivery.

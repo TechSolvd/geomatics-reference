@@ -218,3 +218,54 @@ class Assignments(unittest.TestCase):
                 plan(expected).check_integration(
                     root, docs, changed=["research/evidence/EV-DEMO.yaml"]
                 )
+
+    def test_coordinator_ownership(self):
+        package = PACKAGE | {"status": "integrated"}
+        for ids in (["SRC-FREE"], ["EV-FREE"], ["REC-DEMO", "REC-DEMO"], ["CMP-DEMO"]):
+            with self.subTest(ids=ids), self.assertRaises(ValueError):
+                plan(package, comparisons=["CMP-DEMO"], coordinator_records=ids)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = shutil.copytree(FIX / "valid", Path(tmp) / "research")
+            docs = FIX / "pages"
+            reports(root, records(root), True)
+            changes = [
+                "research/comparisons/CMP-DEMO.yaml",
+                "research/recommendations/REC-DEMO.yaml",
+                "research/publications/PUB-DEMO.yaml",
+            ]
+            for path in changes:
+                with (
+                    self.subTest(path=path),
+                    self.assertRaisesRegex(ValueError, "unassigned"),
+                ):
+                    plan(package).check_integration(root, docs, changed=[path])
+            plan(
+                package,
+                comparisons=["CMP-DEMO"],
+                coordinator_records=["REC-DEMO", "PUB-DEMO"],
+            ).check_integration(root, docs, changed=changes)
+            with self.assertRaisesRegex(ValueError, "missing coordinator record"):
+                plan(package, coordinator_records=["REC-MISSING"]).check_integration(
+                    root, docs
+                )
+
+            path = root / "comparisons/CMP-DRAFT.yaml"
+            entry = read_yaml(
+                (path.parent / "CMP-DEMO.yaml").read_text(encoding="utf-8")
+            )
+            for key in (
+                "reviewer",
+                "reviewer_kind",
+                "reviewed_on",
+                "review_digest",
+                "notes",
+            ):
+                del entry[key]
+            entry.update(id="CMP-DRAFT", status="draft")
+            path.write_text(yaml.safe_dump(entry), encoding="utf-8")
+            reports(root, records(root), True)
+            plan(package, coordinator_records=["CMP-DRAFT"]).check_integration(
+                root, docs, changed=["research/comparisons/CMP-DRAFT.yaml"]
+            )
+            with self.assertRaisesRegex(ValueError, "missing reviewed comparison"):
+                plan(package, comparisons=["CMP-DRAFT"]).check_integration(root, docs)

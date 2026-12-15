@@ -572,8 +572,18 @@ def claims(name, body, page, data):
         raise ValueError(f"{name}: citation IDs disagree with claims")
 
 
-def uses_reviewed_label(page, body):
+def invalid_draft(page, body):
     from markdown_it import MarkdownIt
+
+    tokens = MarkdownIt().parse(body)
+
+    def has_html(token):
+        return token.type in ("html_inline", "html_block") or any(
+            has_html(child) for child in token.children or []
+        )
+
+    if any(has_html(token) for token in tokens):
+        return True
 
     # Check visible text too, including labels split by inline formatting.
     visible = [
@@ -581,7 +591,7 @@ def uses_reviewed_label(page, body):
             " " if child.type in ("softbreak", "hardbreak") else child.content
             for child in token.children
         )
-        for token in MarkdownIt().parse(body)
+        for token in tokens
         if token.children
     ]
     text = " ".join(
@@ -606,9 +616,11 @@ def validate(root=Path("research"), docs=Path("src/content/docs")):
             raise ValueError(f"{name}: unsupported content extension or hidden page")
         page, body = read_page(path)
         if page.kind in ("proposal", "educational-draft", "example") and (
-            path.suffix != ".md" or uses_reviewed_label(page, body)
+            path.suffix != ".md" or invalid_draft(page, body)
         ):
-            raise ValueError(f"{name}: unreviewed content must remain clearly labelled")
+            raise ValueError(
+                f"{name}: unreviewed content requires Markdown without raw HTML or reviewed labels"
+            )
         pages[name] = page
         if page.kind == "reviewed":
             if path.suffix != ".md":

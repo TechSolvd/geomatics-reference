@@ -1,6 +1,7 @@
 """Exercise the delivery boundary with disposable Git history and no network."""
 
 import re
+import subprocess
 import tempfile
 import unittest
 from contextlib import chdir
@@ -51,6 +52,10 @@ GOOD_RUN = {
 }
 
 
+def fixture_ref(*args):
+    return subprocess.check_output(["git", *args], text=True).strip()
+
+
 def checks(*runs):
     return {"total_count": len(runs), "check_runs": list(runs)}
 
@@ -65,7 +70,7 @@ class Delivery(unittest.TestCase):
         from scripts.review import removals
 
         with tempfile.TemporaryDirectory() as tmp, chdir(tmp):
-            git = delivery.ref
+            git = fixture_ref
             git("init", "--quiet", "-b", "main")
             git("config", "user.name", "Fixture")
             git("config", "user.email", "test@example.invalid")
@@ -163,7 +168,7 @@ class Delivery(unittest.TestCase):
                 tempfile.TemporaryDirectory() as tmp,
                 chdir(tmp),
             ):
-                git = delivery.ref
+                git = fixture_ref
                 git("init", "--quiet", "-b", "main", "--object-format=sha256")
                 git("config", "user.name", "Fixture")
                 git("config", "user.email", "test@example.invalid")
@@ -187,7 +192,7 @@ class Delivery(unittest.TestCase):
 
     def test_ci_history_is_complete_and_immutable(self):
         with tempfile.TemporaryDirectory() as tmp, chdir(tmp):
-            git = delivery.ref
+            git = fixture_ref
             git("init", "--quiet", "-b", "main")
             git("config", "user.name", "Fixture")
             git("config", "user.email", "test@example.invalid")
@@ -255,6 +260,27 @@ class Delivery(unittest.TestCase):
             with self.assertRaises(ValueError):
                 delivery.check_pr(PR | change, 3, BRANCH, SHA, 5)
 
+    def test_hook_origin(self):
+        with patch("scripts.delivery.subprocess.check_output") as command:
+            delivery.git("push")
+            self.assertTrue(delivery.HOOKS.is_absolute())
+            self.assertIn(f"core.hooksPath={delivery.HOOKS}", command.call_args.args[0])
+
+    def test_stale_pr_head(self):
+        stale = PR | {"head": PR["head"] | {"sha": BASE}}
+        with (
+            patch("scripts.delivery.api", side_effect=[stale, PR, PR]) as api,
+            patch("scripts.delivery.time.sleep") as sleep,
+        ):
+            delivery.refresh_description(3, BRANCH, BASE, SHA, 5, NOTE)
+            sleep.assert_called_once()
+            self.assertIn("yet to be confirmed", api.call_args.kwargs["body"])
+        with (
+            patch("scripts.delivery.api", return_value=stale),
+            self.assertRaises(ValueError),
+        ):
+            delivery.refresh_description(3, BRANCH, "c" * 64, SHA, 5, NOTE)
+
     def test_scoped_operations(self):
         for existing in (False, True):
             outputs = {
@@ -277,6 +303,7 @@ class Delivery(unittest.TestCase):
                 {"commit": {"sha": BASE}},
                 {"id": 5},
                 current,
+                *([PR, PR] if existing else []),
                 PR,
                 checks(GOOD_RUN),
                 PR,
@@ -323,6 +350,10 @@ class Delivery(unittest.TestCase):
                             body=NOTE,
                         ),
                     )
+                else:
+                    early = writes.pop(0)
+                    self.assertEqual(early.args, (f"{delivery.REPO}/pulls/3", "PATCH"))
+                    self.assertIn("yet to be confirmed", early.kwargs["body"])
                 self.assertEqual(len(writes), 1)
                 self.assertEqual(writes[0].args, (f"{delivery.REPO}/pulls/3", "PATCH"))
                 self.assertEqual(list(writes[0].kwargs), ["body"])

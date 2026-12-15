@@ -8,12 +8,13 @@ from typing import Annotated, Literal, Self
 
 from pydantic import Field, model_validator
 
-from scripts.publication import reports
+from scripts.publication import directory, reports
 from scripts.research import (
     Evidence,
     EvidenceID,
     Identity,
     Model,
+    RecommendationID,
     ReviewDate,
     Source,
     SourceID,
@@ -26,6 +27,7 @@ from scripts.research import (
 
 PackageID = Annotated[str, Field(pattern=r"^[a-zA-Z0-9]+(-[a-zA-Z0-9]+)*$")]
 ComparisonID = Annotated[str, Field(pattern=r"^CMP-[A-Z0-9]+(-[A-Z0-9]+)*$")]
+PublicationID = Annotated[str, Field(pattern=r"^PUB-[A-Z0-9]+(-[A-Z0-9]+)*$")]
 
 
 class Package(Model):
@@ -135,13 +137,20 @@ class Stage(Model):
     concurrency: int = Field(default=2, strict=True, ge=1)
     packages: list[Package] = Field(min_length=1)
     comparisons: list[ComparisonID] = Field(default_factory=list)
+    coordinator_records: list[ComparisonID | RecommendationID | PublicationID] = Field(
+        default_factory=list
+    )
 
     @model_validator(mode="after")
     def check_assignments(self) -> Self:
         by_id = {p.id: p for p in self.packages}
         if len(by_id) != len(self.packages):
             raise ValueError("duplicate package ID")
-        owned = [key for p in self.packages for key in p.records] + self.comparisons
+        owned = (
+            [key for p in self.packages for key in p.records]
+            + self.comparisons
+            + self.coordinator_records
+        )
         if len(set(owned)) != len(owned):
             raise ValueError("duplicate record ownership")
         scopes = set()
@@ -207,15 +216,6 @@ class Stage(Model):
         """Check research coverage only. Claude review and PR gates are separate."""
         if any(p.status != "integrated" for p in self.packages):
             raise ValueError("unfinished work packages")
-        owned = {path for package in self.packages for path in package.files}
-        for path in changed:
-            name = Path(path).as_posix()
-            if (
-                name.startswith(("research/sources/", "research/evidence/"))
-                and name.endswith(".yaml")
-                and name not in owned
-            ):
-                raise ValueError(f"{name}: unassigned research change")
         data = validate(root, docs)
         reports(root, data)
         subjects = {}
@@ -234,6 +234,19 @@ class Stage(Model):
                 raise ValueError(
                     f"{key}: missing reviewed comparison for assigned evidence"
                 )
+        owned = {path for package in self.packages for path in package.files}
+        for key in self.comparisons + self.coordinator_records:
+            if key not in data:
+                raise ValueError(f"{key}: missing coordinator record")
+            owned.add(f"research/{directory(data[key])}/{key}.yaml")
+        for path in changed:
+            name = Path(path).as_posix()
+            if (
+                name.startswith("research/")
+                and name.endswith(".yaml")
+                and name not in owned
+            ):
+                raise ValueError(f"{name}: unassigned research change")
         return data
 
 

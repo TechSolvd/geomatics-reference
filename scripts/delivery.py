@@ -18,11 +18,15 @@ BRANCH = re.compile(
     r"(?:research|feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)/[a-z0-9]+(?:-[a-z0-9]+)*"
 )
 OID = re.compile(r"[0-9a-f]{40}(?:[0-9a-f]{24})?")
+HOOKS = Path(__file__).resolve().parents[1] / ".githooks"
 TEMPLATE = Path(__file__).resolve().parents[1] / ".github/pull_request_template.md"
 
 
 def git(*args):
-    return subprocess.check_output(["git", "--no-replace-objects", *args])
+    # Worktree-relative hooks would execute candidate code during a push.
+    return subprocess.check_output(
+        ["git", "--no-replace-objects", "-c", f"core.hooksPath={HOOKS}", *args]
+    )
 
 
 def ref(*args):
@@ -142,6 +146,25 @@ def check_pr(pr, number, branch, sha, user_id):
     )
 
 
+def refresh_description(number, branch, previous, revision, user_id, body):
+    path = f"{REPO}/pulls/{number}"
+    for _ in range(10):
+        current = api(path)
+        if current["head"]["sha"] == revision:
+            check_pr(current, number, branch, revision, user_id)
+            updated = api(
+                path,
+                "PATCH",
+                body=body + f"\n\nCI success has yet to be confirmed for `{revision}`.",
+            )
+            check_pr(updated, number, branch, revision, user_id)
+            return
+        # Only tolerate the exact pre-push head of this same owned PR.
+        check_pr(current, number, branch, previous, user_id)
+        time.sleep(2)
+    raise TimeoutError("GitHub has not reflected the pushed revision")
+
+
 def monitor(number, branch, revision, user_id, attempts=180):
     for _ in range(attempts):
         check_pr(api(f"{REPO}/pulls/{number}"), number, branch, revision, user_id)
@@ -251,6 +274,8 @@ def deliver(
         )
         pr = created["number"]
         check_pr(created, pr, branch, revision, user_id)
+    else:
+        refresh_description(pr, branch, remote[0], revision, user_id, body)
     path = f"{REPO}/pulls/{pr}"
     print(f"https://github.com/{REPOSITORY}/pull/{pr}", flush=True)
     monitor(pr, branch, revision, user_id)
