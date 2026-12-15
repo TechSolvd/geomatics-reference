@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NV-RULE-06
+author: codex-desert
+source: SRC-NV-RULE
+section: NAC 625.666(4)(a)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Control documentation
+finding: Document horizontal and vertical control data, coordinate system and reference points. For covered
+  topographic surveys choose methods suited to project certainty in both components and document precision
+  and certainty for any map, plat or survey.
+classification: legal
+applicability: Nevada · Control, topographic and reporting work
+exceptions: []
+locator: NAC 625.666(4)(a)–(c)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Nevada
+  activity: Control documentation
+  actors:
+  - Land surveyors
+  trigger: Control, topographic and reporting work
+  exemptions: []
+  effective: 2025-08-20
+  expires: null
+  binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 68259410885fe35d0529a686110b6451be2c7ca15f514b3a6bc90363ccdc5f9d

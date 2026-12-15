@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WA-WAC130-06
+author: codex-pacific
+source: SRC-WA-WAC130
+section: WAC 332-130-110
+page: '12'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Closure checks
+finding: Use measurement redundancy, procedures and closure checks sufficient to detect errors and blunders
+  and ensure chapter compliance.
+classification: legal
+applicability: Washington · Geodetic and land boundary surveys
+exceptions: []
+locator: WAC 332-130-110
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Washington
+  activity: Closure checks
+  actors:
+  - Surveyors
+  trigger: Geodetic and land boundary surveys
+  exemptions: []
+  effective: 2009-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 49f3bcdb3bddbe99ae82c2ec1c4d4f913bf21a32cdeda4e6fd97376d9ec55c78

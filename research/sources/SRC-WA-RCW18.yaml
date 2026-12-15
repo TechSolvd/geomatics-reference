@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-WA-RCW18
+author: codex-pacific
+status: verified
+title: Revised Code of Washington, Chapter 18.43
+publisher: Washington State Legislature, Office of the Code Reviser
+source_type: statute
+jurisdiction: Washington
+edition: Certified 2026-07-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://lawfilesext.leg.wa.gov/law/rcwpdf/rcw%20%2018%20%20title/RCW%20%2018%20.%2043%20%20CHAPTER/RCW%20%2018%20.%2043%20%20COMBINEDCHAPTER.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 83d5d1a36147689d1c6461d59120e11fc31152b6312448d02317662a0685db07
+notes: Certification of combined chapter. Use rule-specific effective dates where stated. Confirm later
+  amendments. Claude checked selected original passages at 6f474bae. Limited to the cited edition and
+  scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 46d341e6860793876453431baf7faa611fe92182a5e68931ac4d9ae28dab74c7

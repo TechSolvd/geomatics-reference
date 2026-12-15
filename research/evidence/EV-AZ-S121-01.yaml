@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S121-01
+author: codex-desert
+source: SRC-AZ-S121
+section: A.R.S. § 32-121, opening sentence
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Registration
+finding: A person or firm must first secure certification or registration for board-regulated practice
+  and meet chapter conditions.
+classification: legal
+applicability: Arizona · Entering regulated practice
+exceptions:
+- Check chapter exemptions including section 32-144.
+locator: A.R.S. § 32-121, opening sentence
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Arizona
+  activity: Registration
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Entering regulated practice
+  exemptions:
+  - Check chapter exemptions including section 32-144.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

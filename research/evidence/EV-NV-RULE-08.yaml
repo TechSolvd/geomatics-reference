@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NV-RULE-08
+author: codex-desert
+source: SRC-NV-RULE
+section: NAC 625.780
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Construction records
+finding: Supply supporting sketches, cut sheets and other field notes to the owner’s representative on
+  request.
+classification: legal
+applicability: Nevada · Construction survey records request
+exceptions: []
+locator: NAC 625.780
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Nevada
+  activity: Construction records
+  actors:
+  - Land surveyors
+  trigger: Construction survey records request
+  exemptions: []
+  effective: 2025-08-20
+  expires: null
+  binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 1df54be560148970436b92833000d8fdecaee1403b9fb82f2468ac4eab87455b

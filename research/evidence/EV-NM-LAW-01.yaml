@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-LAW-01
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-2
+page: '1'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice and offers
+finding: Private and public practitioners need a license or applicable exemption to practice or offer
+  engineering or surveying.
+classification: legal
+applicability: New Mexico · Entering engineering or surveying practice
+exceptions:
+- Check the Act’s separate engineering and surveying exceptions.
+locator: NMSA 1978 § 61-23-2
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: New Mexico
+  activity: Practice and offers
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Entering engineering or surveying practice
+  exemptions:
+  - Check the Act’s separate engineering and surveying exceptions.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

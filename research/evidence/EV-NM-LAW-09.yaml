@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-LAW-09
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-27.13–27.14
+page: '16'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Public works and officers
+finding: Public works construction involving surveying needs a licensed professional surveyor in responsible
+  charge. Responsible state or subdivision positions requiring surveying or its responsible charge require
+  a licensed professional surveyor.
+classification: legal
+applicability: New Mexico · Public works construction and responsible public positions
+exceptions: []
+locator: NMSA 1978 § 61-23-27.13–27.14
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: New Mexico
+  activity: Public works and officers
+  actors:
+  - Public authorities and project participants
+  trigger: Public works construction and responsible public positions
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

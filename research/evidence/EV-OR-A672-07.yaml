@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OR-A672-07
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.005(2)(h), 672.060(16)
+page: 4, 7
+discipline: Land surveying
+subject_id: SUB-GIS
+subject: GIS data handling
+finding: In the 2023 edition, the survey definition covered work for others manipulating data tied to
+  (2)(a)–(f), except acting as scrivener. GIS or LIS transcription and maintenance of existing georeferenced
+  data were exempt where clearly unintended to show authoritative property boundaries, precise earth shape
+  or contours or precise constructed locations.
+classification: historical
+applicability: Oregon · 2023 archive only · Compiling existing data
+exceptions: []
+locator: ORS 672.005(2)(h), 672.060(16)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: GIS data handling
+  actors:
+  - Geospatial practitioners
+  trigger: 2023 archive only · Compiling existing data
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: c425fcd89d6c903429154f126b33f3d3627be481687ee9c88a7ad9672497e02d

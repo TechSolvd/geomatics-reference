@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WA-RCW18-02
+author: codex-pacific
+source: SRC-WA-RCW18
+section: RCW 18.43.020(6)–(7)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Professional services
+finding: Engineering includes specialized technical services such as design and construction compliance
+  supervision. Survey practice involves responsible charge of technically skilled boundary, subdivision
+  or topographic work, including delineations, maps and accurate records.
+classification: fact
+applicability: Washington · Defining practice
+exceptions:
+- Ordinary machinery or equipment operation or maintenance excluded from engineering.
+locator: RCW 18.43.020(6)–(7)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Washington
+  activity: Professional services
+  actors:
+  - Engineers and surveyors
+  trigger: Defining practice
+  exemptions:
+  - Ordinary machinery or equipment operation or maintenance excluded from engineering.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 115ec484bf67900a81fb1b2fc7b604e4a60c556fd3f2c280176a5d76e09887b6

@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-13
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC §§ 8762(b)–(d), 8765
+page: 16–17, 19–20
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Boundary record triggers
+finding: A field survey revealing a material point, line or dimensional discrepancy with listed records
+  triggers county surveyor filing within 90 days of setting boundary monuments or finishing fieldwork,
+  whichever occurs first.
+classification: legal
+applicability: California · Boundary or property line field survey
+exceptions:
+- Other triggers and § 8765 exceptions apply, including qualifying subdivision maps. Delays beyond control
+  require timely written particulars under § 8762(d).
+locator: BPC §§ 8762(b)–(d), 8765
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: California
+  activity: Boundary record triggers
+  actors:
+  - Authorized survey practitioners
+  trigger: Boundary or property line field survey
+  exemptions:
+  - Other triggers and § 8765 exceptions apply, including qualifying subdivision maps. Delays beyond control
+    require timely written particulars under § 8762(d).
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

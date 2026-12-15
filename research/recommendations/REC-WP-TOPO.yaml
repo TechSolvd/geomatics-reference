@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-WP-TOPO
+subject_id: SUB-TECH
+subject: Record the basis for a map statement
+evidence:
+- EV-NM-MIN-07
+- EV-NV-RULE-06
+classification: recommendation
+proposal: List control, reference system, target criteria, applicable edition, test status and supporting
+  results before selecting an accuracy statement.
+rationale: A statement can depend on which test was performed.
+applicability: Topographic deliverables
+alternatives:
+- Attach a control and testing report when the local format permits.
+jurisdiction_exceptions:
+- Check edition applicability and use any prescribed local statement.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/west-and-pacific/checks.md

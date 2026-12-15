@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-AZ-P103
+author: codex-desert
+status: verified
+title: A.R.S. § 33-103
+publisher: Arizona Legislature
+source_type: statute
+jurisdiction: Arizona
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.azleg.gov/ars/33/00103.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 3bf9b27f83f8b72c8caec993271bf9404fe698bea91f3218fb49d08be2d0568b
+notes: No publication or provision commencement date established from this section. Consult session laws.
+  Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: c9e23f7456a8fafc74889cd5c4aa74ab1d7d37e6b078c0e9ec77bf3739ed76b8

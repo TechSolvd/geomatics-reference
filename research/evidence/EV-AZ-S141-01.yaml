@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S141-01
+author: codex-desert
+source: SRC-AZ-S141
+section: A.R.S. § 32-141(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm and office charge
+finding: The registered firm needs full authority and responsible charge in a registered principal. Each
+  in-state branch needs a registration application naming a registrant with that authority and charge
+  for branch services.
+classification: legal
+applicability: Arizona · Operating a firm and Arizona branches
+exceptions:
+- The designated branch registrant need not be a firm principal.
+locator: A.R.S. § 32-141(A)–(B)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Arizona
+  activity: Firm and office charge
+  actors:
+  - Professional firms
+  trigger: Operating a firm and Arizona branches
+  exemptions:
+  - The designated branch registrant need not be a firm principal.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

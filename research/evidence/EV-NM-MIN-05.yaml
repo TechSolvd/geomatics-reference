@@ -1,0 +1,45 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NM-MIN-05
+author: codex-desert
+source: SRC-NM-MIN
+section: 12.8.2.11 NMAC
+page: '5'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Contour test
+finding: For topography with contours, ninety percent of tested points must fall within one half of the
+  contour interval vertically unless stated otherwise on the survey.
+classification: legal
+applicability: New Mexico · Topographic surveys with contours
+exceptions:
+- Different statement on the survey. Sections 14 and 16 remain applicable to topographic maps.
+locator: 12.8.2.11 NMAC
+limitations:
+- Rule version date. Point fraction is not a confidence level.
+provision:
+  jurisdiction: New Mexico
+  activity: Contour test
+  actors:
+  - Land surveyors
+  trigger: Topographic surveys with contours
+  exemptions:
+  - Different statement on the survey. Sections 14 and 16 remain applicable to topographic maps.
+  effective: 2016-07-24
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.5'
+  original: one half
+  unit: contour interval
+  relation: <=
+  measurement_type: Vertical difference
+  statistic: ninety percent of points tested
+  conditions: Contour survey unless otherwise stated
+  dimensionality: Vertical
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 7ed2073144297affc663e7259409a4b3b5d0e17094422b5abd64dc7e737b222e

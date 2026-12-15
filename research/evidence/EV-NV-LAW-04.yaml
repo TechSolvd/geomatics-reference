@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-LAW-04
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.095(2)(c), (3)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Laser triangulation exception
+finding: The licensure exception addresses use of a laser triangulation device for construction management
+  or monitoring by someone certified for the purpose by the International Conference of Building Officials
+  or its successor.
+classification: legal
+applicability: Nevada · Construction management or monitoring with the defined scanner
+exceptions: []
+locator: NRS 625.095(2)(c), (3)
+limitations:
+- Provision date unresolved.
+- Verify the measurement principle and certification. No general LiDAR, mapping or survey product exemption
+  inferred.
+provision:
+  jurisdiction: Nevada
+  activity: Laser triangulation exception
+  actors:
+  - Certified scanner users
+  trigger: Construction management or monitoring with the defined scanner
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

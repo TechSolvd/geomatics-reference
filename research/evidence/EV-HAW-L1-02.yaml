@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HAW-L1-02
+author: codex-islands
+source: SRC-HAW-L1
+section: HRS § 464-1, land surveying (6)–(7)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Digital work and accuracy representations
+finding: The definition includes statements or certifications of positional accuracy of specified survey
+  products and data and creating or changing electronic data, computerized drawings or maps relative to
+  surveying practice.
+classification: fact
+applicability: Hawaii · Survey product content or positional accuracy statements
+exceptions:
+- Other licensed practice within its scope when the person does not purport to be a land surveyor.
+locator: HRS § 464-1, land surveying (6)–(7)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Application to particular GIS and remotely sensed deliverables needs interpretation.
+provision:
+  jurisdiction: Hawaii
+  activity: Digital work and accuracy representations
+  actors:
+  - Geospatial service providers
+  trigger: Survey product content or positional accuracy statements
+  exemptions:
+  - Other licensed practice within its scope when the person does not purport to be a land surveyor.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 35ead7d2c82b2439b439fa69c7c9f9ff84fc5c8b71f888643c96d2628b8a4cb9

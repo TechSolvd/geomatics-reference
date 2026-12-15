@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CA-PE-01
+author: codex-pacific
+source: SRC-CA-PE
+section: BPC §§ 6701, 6731.1
+page: 1, 8
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering and overlap
+finding: Professional engineering involves specialized engineering training and science applied to services
+  such as design or construction compliance supervision. Civil engineering includes fixed-work alignment
+  and elevation, terrain or fixed-object positioning by trigonometry or photogrammetry, associated electronic
+  data and related accuracy statements.
+classification: fact
+applicability: California · Engineering services or offers
+exceptions: []
+locator: BPC §§ 6701, 6731.1
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: California
+  activity: Engineering and overlap
+  actors:
+  - Civil engineers
+  trigger: Engineering services or offers
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 713dacccf17af002f268d440b12bf1d5c3c4ad5213cc503582291183eb8c56fb

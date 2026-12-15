@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-WA-RCW58
+author: codex-pacific
+status: verified
+title: Revised Code of Washington, Chapter 58.09
+publisher: Washington State Legislature, Office of the Code Reviser
+source_type: statute
+jurisdiction: Washington
+edition: Certified 2024-07-12
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://lawfilesext.leg.wa.gov/law/rcwpdf/rcw%20%2058%20%20title/RCW%20%2058%20.%2009%20%20CHAPTER/RCW%20%2058%20.%2009%20%20COMBINEDCHAPTER.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 021992713fc5af77f92859017e7c8e7a94cf1531a445160490fda58ea88903b7
+notes: Certification of combined chapter. Use rule-specific effective dates where stated. Confirm later
+  amendments. Claude checked selected original passages at 6f474bae. Limited to the cited edition and
+  scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: fd4e0b79bd48cd4df656579f410740ccc08fbf7983aed29911eb1260cf61a058

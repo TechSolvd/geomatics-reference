@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OR-A672-03
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.002(9)(b)–(c)
+page: '3'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: In the 2023 edition, survey charge involved supervision and control for legal and sound-practice
+  compliance. Photogrammetric project charge could encompass control siting, remotely sensed measurements,
+  quality control and presentation.
+classification: historical
+applicability: Oregon · 2023 archive only · Direction of work
+exceptions: []
+locator: ORS 672.002(9)(b)–(c)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Responsible charge
+  actors:
+  - Survey and photogrammetric practitioners
+  trigger: 2023 archive only · Direction of work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 88b07cc2bdc4457beeffa7ee669bd5bca0d5e7c2920014c214d8b653652b41f1

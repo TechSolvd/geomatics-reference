@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HAW-L1-04
+author: codex-islands
+source: SRC-HAW-L1
+section: HRS § 464-1, professional engineer
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering practice
+finding: The definition includes holding out or providing project services such as investigation, design
+  and construction or operation observation involving protection of life, health or property and requiring
+  engineering principles and data.
+classification: fact
+applicability: Hawaii · Projects involving safety or property protection
+exceptions: []
+locator: HRS § 464-1, professional engineer
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Hawaii
+  activity: Engineering practice
+  actors:
+  - Engineering service providers
+  trigger: Projects involving safety or property protection
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 31c29699af1d7cc7f0539cecf8051890a618173321fdf1ea56261c5647457973

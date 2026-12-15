@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WA-WAC130-08
+author: codex-pacific
+source: SRC-WA-WAC130
+section: WAC 332-130-100(1)–(2)
+page: '11'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Equipment and method disclosure
+finding: Filed or recorded land boundary surveys identify equipment type and procedures used. Scanning
+  and photogrammetric survey appear as examples. Maintain measuring equipment in adjustment to manufacturer
+  specifications.
+classification: legal
+applicability: Washington · Boundary survey recording and equipment adjustment
+exceptions: []
+locator: WAC 332-130-100(1)–(2)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Washington
+  activity: Equipment and method disclosure
+  actors:
+  - Surveyors
+  trigger: Boundary survey recording and equipment adjustment
+  exemptions: []
+  effective: 2019-01-13
+  expires: null
+  binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 6ac1de5fb7f9255c326ad92a05416bb80be57322be3e526f6fd376af860c7fb5

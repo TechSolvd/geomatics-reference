@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CA-PLS-01
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC §§ 8703–8705
+page: '1'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge and subordinates
+finding: The Act distinguishes independent direction and judgment over survey observations, measurements
+  and descriptions from directly supervised assistance without responsible charge.
+classification: fact
+applicability: California · Control of surveying work
+exceptions: []
+locator: BPC §§ 8703–8705
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: California
+  activity: Responsible charge and subordinates
+  actors:
+  - Surveyors
+  trigger: Control of surveying work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 4181249e5d02da0a39ca37933721a9bff906ae4a3be2cbafc74199ef31d0a9fd

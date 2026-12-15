@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-NM-LAW
+author: codex-desert
+status: verified
+title: Engineering and Surveying Practice Act
+publisher: New Mexico Board of Licensure for Professional Engineers and Professional Surveyors
+source_type: statute
+jurisdiction: New Mexico
+edition: Board act compilation effective July 1, 2025
+published: null
+effective: 2025-07-01
+accessed: 2026-12-15
+url: https://www.sblpes.state.nm.us/wp-content/uploads/2025/07/2025-NM-Engineering-and-Surveying-Practice-Act-Book.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 479c2b891e68eeba0901a3ff21c56f4a744d4f1d830ac3bfa1256279fa5191d2
+notes: Edition date only. Exact publication and provision dates unresolved. Section 61-23-32 schedules
+  repeal July 1, 2030. Check for later legislation. Claude checked selected original passages at 6f474bae.
+  Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 966ab2057de7e693dfb7e3e4eafdcb98ade912084d991c531e2f19ca714e90ca

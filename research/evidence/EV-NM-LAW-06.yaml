@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-LAW-06
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-27.4(E)(1)
+page: '13'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor comity route
+finding: One route for an otherwise qualified current licensee from a state, territory or DC requires
+  nonconflicting licensure and qualifications and standards at least equivalent at initial licensure,
+  plus board-required exams including a written state practice component.
+classification: legal
+applicability: New Mexico · Using the equivalent-standards interstate path
+exceptions: []
+locator: NMSA 1978 § 61-23-27.4(E)(1)
+limitations:
+- Provision date unresolved.
+- Other domestic and foreign routes require separate review.
+provision:
+  jurisdiction: New Mexico
+  activity: Surveyor comity route
+  actors:
+  - Licensed surveyors
+  trigger: Using the equivalent-standards interstate path
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

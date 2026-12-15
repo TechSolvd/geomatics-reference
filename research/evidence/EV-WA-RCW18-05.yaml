@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-RCW18-05
+author: codex-pacific
+source: SRC-WA-RCW18
+section: RCW 18.43.130(6)(a)(i)–(ii)
+page: '12'
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Corporate practice
+finding: Corporate practice conditions include filing for authorization and submitting a certified directors’
+  resolution delegating final practice decisions to a registrant. Both disciplines need designation when
+  offered together, potentially by one dual licensee.
+classification: legal
+applicability: Washington · Engineering or surveying practice
+exceptions: []
+locator: RCW 18.43.130(6)(a)(i)–(ii)
+limitations:
+- Provision date unresolved.
+- Partial conditions only. Check remaining authorization provisions and entity type.
+provision:
+  jurisdiction: Washington
+  activity: Corporate practice
+  actors:
+  - Corporations
+  trigger: Engineering or surveying practice
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

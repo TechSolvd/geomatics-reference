@@ -45,6 +45,10 @@ These pages cover selected provisions and editions examined in December 2026. St
 
 [Regional comparisons](/practice/south-central/comparisons/) · [Draft project checks](/practice/south-central/checks/)
 
+## West and Pacific
+
+[Browse eight state references, regional comparisons and project checks](/practice/west-and-pacific/).
+
 ## Earlier pilot studies
 
 South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). Interstate synthesis awaits all six regional reviews.

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-P105-01
+author: codex-desert
+source: SRC-AZ-P105
+section: A.R.S. § 33-105(A)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Survey record trigger
+finding: File with the county recorder within ninety days of completion when establishing boundary or
+  property points or lines discloses the specified material discrepancy missing at least partly from prior
+  records, or evidence reasonably supporting alternate positions.
+classification: legal
+applicability: Arizona · Survey disclosing a listed condition
+exceptions: []
+locator: A.R.S. § 33-105(A)
+limitations:
+- Provision date unresolved.
+- Assess material discrepancy under current survey accuracy requirements against the listed agency records.
+provision:
+  jurisdiction: Arizona
+  activity: Survey record trigger
+  actors:
+  - Land surveyors
+  trigger: Survey disclosing a listed condition
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

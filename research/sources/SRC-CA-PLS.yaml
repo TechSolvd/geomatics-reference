@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-CA-PLS
+author: codex-pacific
+status: verified
+title: Professional Land Surveyors’ Act
+publisher: California Board for Professional Engineers, Land Surveyors, and Geologists
+source_type: statute
+jurisdiction: California
+edition: '2026'
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://bpelsg.ca.gov/laws/pls_act_unannotated.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: e157475ff1285088f3f9d488a91fc8d645b4f588135ef62c33d02df83f27a83c
+notes: Board consolidation including 2025 amendments. Default amendment date 2026-01-01 does not date
+  each clause. Check later acts. Claude checked selected original passages at 6f474bae. Limited to the
+  cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 7d988852a7533855fef39a0d4e87bb451349f708c8c35374ef3d07eba45f59f7

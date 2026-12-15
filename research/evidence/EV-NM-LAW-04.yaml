@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NM-LAW-04
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-3(Q)(6)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Authoritative GIS representation
+finding: Depicting and transmitting digital geospatial data as authoritative survey locations for GIS
+  or LIS use enters the definition where the underlying survey is regulated.
+classification: fact
+applicability: New Mexico · Representing survey features or points as authoritative
+exceptions:
+- Excludes solely cadastral uses such as tax mapping and general representations of surveyed or historical
+  data for mapping.
+locator: NMSA 1978 § 61-23-3(Q)(6)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Assess actual purpose and representation, not file format.
+provision:
+  jurisdiction: New Mexico
+  activity: Authoritative GIS representation
+  actors:
+  - Geospatial practitioners
+  trigger: Representing survey features or points as authoritative
+  exemptions:
+  - Excludes solely cadastral uses such as tax mapping and general representations of surveyed or historical
+    data for mapping.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 27f798d7f23ade640b9026c6ca50595b81aa1f32631deca2ca574510861090bb

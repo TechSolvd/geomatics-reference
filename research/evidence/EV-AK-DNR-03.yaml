@@ -1,0 +1,46 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-DNR-03
+author: codex-islands
+source: SRC-AK-DNR
+section: 11 AAC 53.100, .110(3), .160(a)
+page: PDF 2, 6
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Class III survey accuracy
+finding: Rural surveys including subdivisions and metes and bounds fall within Class III, with accuracy
+  at least 1:5,000.
+classification: legal
+applicability: Alaska · State land subject to 11 AAC 53.100. Rural surveys including subdivisions and
+  metes and bounds
+exceptions:
+- Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+  by law when warranted. Division may authorize Class IV metes and bounds work.
+locator: 11 AAC 53.100, .110(3), .160(a)
+limitations:
+- Provision date unresolved.
+- DNR copy undated. Check current AAC and local authority before use.
+provision:
+  jurisdiction: Alaska
+  activity: Class III survey accuracy
+  actors:
+  - Surveyors
+  trigger: State land subject to 11 AAC 53.100. Rural surveys including subdivisions and metes and bounds
+  exemptions:
+  - Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+    by law when warranted. Division may authorize Class IV metes and bounds work.
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '5000'
+  original: 1:5,000
+  relation: '>='
+  unit: ratio denominator
+  measurement_type: Class accuracy
+  survey_class: III
+  conditions: State land subject to 11 AAC 53.100. Rural surveys including subdivisions and metes and
+    bounds
+  statistic: Reciprocal accuracy denominator. No closure or confidence interpretation assumed.
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

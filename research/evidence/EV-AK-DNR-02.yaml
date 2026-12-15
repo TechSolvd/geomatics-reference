@@ -1,0 +1,47 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-DNR-02
+author: codex-islands
+source: SRC-AK-DNR
+section: 11 AAC 53.100, .110(1)
+page: PDF 2
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Class I survey accuracy
+finding: Control surveys including geodetic extensions for cadastral surveys under official protraction
+  diagrams fall within Class I, with accuracy greater than 1:10,000.
+classification: legal
+applicability: Alaska · State land subject to 11 AAC 53.100. Control surveys including geodetic extensions
+  for cadastral surveys under official protraction diagrams
+exceptions:
+- Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+  by law when warranted.
+locator: 11 AAC 53.100, .110(1)
+limitations:
+- Provision date unresolved.
+- DNR copy undated. Check current AAC and local authority before use.
+provision:
+  jurisdiction: Alaska
+  activity: Class I survey accuracy
+  actors:
+  - Surveyors
+  trigger: State land subject to 11 AAC 53.100. Control surveys including geodetic extensions for cadastral
+    surveys under official protraction diagrams
+  exemptions:
+  - Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+    by law when warranted.
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '10000'
+  original: 1:10,000
+  relation: '>'
+  unit: ratio denominator
+  measurement_type: Class accuracy
+  survey_class: I
+  conditions: State land subject to 11 AAC 53.100. Control surveys including geodetic extensions for cadastral
+    surveys under official protraction diagrams
+  statistic: Reciprocal accuracy denominator. No closure or confidence interpretation assumed.
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
