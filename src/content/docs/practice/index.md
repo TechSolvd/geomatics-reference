@@ -31,6 +31,8 @@ Read a number with its test. Is it a closure ratio, an uncertainty estimate or a
 
 ## Reading the record
 
+Compare [interstate practice and measurement decisions](/practice/interstate/), inspect the [jurisdiction table](/research/#interstate) and try the [draft project checklist](/practice/interstate-checks/).
+
 Explore [measurement and exemption comparisons](/practice/comparisons/) and [two draft project checks](/practice/checks/).
 
 Open the [state reference index](/practice/states/) or browse the [West and Pacific state references](/practice/west-and-pacific/). Follow each observation to its cited passage, edition and review notes. The [research archive](/research/) includes unresolved records. A missing topic is an open question. An automated check cannot establish current law or confer professional approval.

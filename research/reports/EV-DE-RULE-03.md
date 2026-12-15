@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm amendment dates, Attachment A and intervening orders before reliance.
+    Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry different dates. Verify commencement and subsequent orders separately.
 
 ## Limitations
 
@@ -67,7 +67,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The geodetic survey provision calls for direct control and personal supervision by a licensed professional land surveyor. It points to current NGS-accepted coordinate and measurement standards.
+    The supervision clause concerns geodetic work. The NGS coordinate and measurement standards clause extends to all surveys subject to the client alternative.
 
 ## Classification
 
@@ -75,7 +75,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    Delaware · Geodetic surveys including publication of horizontal and vertical values
+    Delaware · Geodetic supervision and separate standards clause for all surveys
 
 ## Exceptions
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WA-RCW18-04
 author: codex-pacific
 source: SRC-WA-RCW18
@@ -27,4 +27,9 @@ provision:
   effective: 2026-06-11
   expires: null
   binding: conditional
-notes: Previously open commencement. Recheck RCW text against the enrolled chapter.
+notes: Claude independently compared the cited version at 6ed9177. Limited to the identified passages.
+  Recheck current applicability.
+reviewer: claude-final02-evidence
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 2c2d3d27689d69bf1095ae518a234bfd53a6d7fa2509fff9634bf3dc90709551

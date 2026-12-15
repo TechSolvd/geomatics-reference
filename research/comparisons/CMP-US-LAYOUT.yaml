@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-SCOPE
+subject: Construction and engineering measurement
+evidence:
+- EV-AL-CODE-02
+- EV-CO-12-04
+- EV-ID-54-05
+- EV-MS-LAW-13
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: CMP-US-LAYOUT
+method: Break a design model into measurements, project control, layout and boundary decisions.
+analysis: Alabama describes centerline-relative work within engineering project surveys. Colorado describes
+  geodetic work and project control within surveying. Idaho distinguishes two construction exclusions.
+  Mississippi distinguishes routine railroad employment from a specified acquisition.
+disagreements:
+- An exemption for staking cannot be extended automatically to control, conveyance, boundary adjustment
+  or machine model design. The Idaho, Alabama and Colorado descriptions alone leave commencement open.

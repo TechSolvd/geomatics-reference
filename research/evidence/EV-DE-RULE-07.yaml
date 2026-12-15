@@ -4,7 +4,7 @@ status: pending
 id: EV-DE-RULE-07
 author: codex-capital
 source: SRC-DE-RULE
-section: 24 DE Admin. Code 2700 §§ 12.10, 12.12.1–3
+section: 24 DE Admin. Code 2700 §§ 12.12.1–3
 page: 11–12
 discipline: Land surveying
 subject_id: SUB-RECORDS
@@ -16,10 +16,11 @@ applicability: Delaware · Documents sent electronically to a client or governme
 exceptions:
 - Properly certified document scans fall outside § 12.12.1. Digital signatures have independent authentication
   requirements.
-locator: 24 DE Admin. Code 2700 §§ 12.10, 12.12.1–3
+locator: 24 DE Admin. Code 2700 §§ 12.12.1–3
 limitations:
 - Provision date unresolved.
 - Check placement under the mortgage plan subsection and Board format approval before extending this rule.
+- Partial summary. Check the prescribed statement replacing the signature and date after seal removal.
 provision:
   jurisdiction: Delaware
   activity: Electronic transmission
@@ -32,5 +33,5 @@ provision:
   effective: null
   expires: null
   binding: unknown
-notes: Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm
-  amendment dates, Attachment A and intervening orders before reliance.
+notes: Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry
+  different dates. Verify commencement and subsequent orders separately.

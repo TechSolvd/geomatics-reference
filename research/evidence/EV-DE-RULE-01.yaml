@@ -18,6 +18,7 @@ exceptions:
 locator: 24 DE Admin. Code 2700 §§ 2.0, 12.13
 limitations:
 - Provision date unresolved.
+- Partial summary. Also check crew instructions about procedures, scope, materials and data.
 provision:
   jurisdiction: Delaware
   activity: Field oversight
@@ -29,5 +30,5 @@ provision:
   effective: null
   expires: null
   binding: unknown
-notes: Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm
-  amendment dates, Attachment A and intervening orders before reliance.
+notes: Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry
+  different dates. Verify commencement and subsequent orders separately.

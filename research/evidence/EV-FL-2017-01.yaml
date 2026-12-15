@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-FL-2017-01
 author: codex-south
 source: SRC-FL-2017
@@ -28,4 +28,9 @@ provision:
   effective: 2017-07-01
   expires: null
   binding: unknown
-notes: Reopened after the review at 31bbf00 to clarify the locator or date. Excluded from synthesis.
+notes: Claude independently compared the cited version at 6ed9177. Limited to the identified passages.
+  Recheck current applicability.
+reviewer: claude-final02-evidence
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: fc8791beb683c189691336e44a6cb5432cfa0ebb3f88a4fc93133270fc093df9

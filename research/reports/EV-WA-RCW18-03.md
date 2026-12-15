@@ -1,6 +1,6 @@
 # Research record EV-WA-RCW18-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-pacific
 
+## Reviewer
+
+    claude-final02-evidence
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    aa5d7a94810212807c8599aafd6e8b38341e2bf08eaf2b44b1e74bf130c5e9aa
+
 ## Notes
 
-    Previously open commencement. Recheck RCW text against the enrolled chapter.
+    Claude independently compared the cited version at 6ed9177. Limited to the identified passages. Recheck current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

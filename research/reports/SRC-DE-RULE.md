@@ -1,6 +1,6 @@
 # Research record SRC-DE-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-capital
 
+## Reviewer
+
+    claude-final02-evidence
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    80ca460c5b63fa80181ad3e02069857905217fd3f5ea4633bcf3418cad64567b
+
 ## Notes
 
-    Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm amendment dates, Attachment A and intervening orders before reliance.
+    Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm amendment dates, Attachment A and intervening orders before reliance. Claude independently compared the cited version at 6ed9177. Limited to the identified passages. Recheck current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

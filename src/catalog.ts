@@ -11,6 +11,8 @@ export interface Entry {
   reviewed_on: string | null;
   reviewer_kind: string | null;
   subject?: string;
+  analysis?: string;
+  disagreements?: string[];
   title?: string;
   edition?: string;
   publisher?: string;

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-DE-RULE
 author: codex-capital
-status: pending
+status: verified
 title: 24 DE Admin. Code 2700
 publisher: Delaware Board of Professional Land Surveyors
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: c2ab1a24070039afb655328e05bc9a44236231461f5f054b5f0178c3e0433ece
 notes: Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm
-  amendment dates, Attachment A and intervening orders before reliance.
+  amendment dates, Attachment A and intervening orders before reliance. Claude independently compared
+  the cited version at 6ed9177. Limited to the identified passages. Recheck current applicability.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-final02-evidence
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 80ca460c5b63fa80181ad3e02069857905217fd3f5ea4633bcf3418cad64567b

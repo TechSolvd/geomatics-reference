@@ -9,10 +9,10 @@ page: '9'
 discipline: Land surveying
 subject_id: SUB-CHARGE
 subject: Geodetic supervision
-finding: The geodetic survey provision calls for direct control and personal supervision by a licensed
-  professional land surveyor. It points to current NGS-accepted coordinate and measurement standards.
+finding: The supervision clause concerns geodetic work. The NGS coordinate and measurement standards clause
+  extends to all surveys subject to the client alternative.
 classification: legal
-applicability: Delaware · Geodetic surveys including publication of horizontal and vertical values
+applicability: Delaware · Geodetic supervision and separate standards clause for all surveys
 exceptions:
 - A client can request an alternative coordinate system or distance measurement. No supervision waiver
   inferred.
@@ -32,5 +32,5 @@ provision:
   effective: null
   expires: null
   binding: unknown
-notes: Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm
-  amendment dates, Attachment A and intervening orders before reliance.
+notes: Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry
+  different dates. Verify commencement and subsequent orders separately.

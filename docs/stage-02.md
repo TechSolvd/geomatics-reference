@@ -1,5 +1,7 @@
 # Stage 02 · Surveying and professional practice
 
+See the [national reconciliation and pending inventory](stage-02-final.md) for post-merge review. The assignments and pilot statuses below describe the original plan.
+
 ## Assignment register
 
 Start each regional branch from freshly fetched main. Use the [NCEES directory](https://ncees.org/about/member-licensing-board-directory/) to locate the relevant boards, including separate engineering boards. Treat model texts as discovery aids. Recheck the enacted text, rule register, board and agency publications, amendments and commencement clauses. Search decisions and attorney general opinions for contested boundaries of practice. Distinguish a bill from enacted text and an archived version from continuing law.

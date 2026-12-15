@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-LA-RULE-05
 author: codex-delta
 source: SRC-LA-RULE
@@ -31,5 +31,9 @@ provision:
   effective: 2024-08-20
   expires: null
   binding: conditional
-notes: At 3627fcb Claude flagged a missing Class A example. Expanded to distinguish highly developed commercial
-  property from Class B. Pending independent check of the revised summary.
+notes: Claude independently compared the cited version at 6ed9177. Limited to the identified passages.
+  Recheck current applicability.
+reviewer: claude-final02-evidence
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 356784837cfdb3fdd35a62bbc0da9e6bdd44ec495386094d61b49cff2df7c859

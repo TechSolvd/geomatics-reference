@@ -1,6 +1,6 @@
 # Research record SRC-WA-134
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Reviewer
+
+    claude-final02-evidence
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e2fe0f34ef1fb010a4ab89ba217c648d5813f18b99ad80532aa08051f0670128
+
 ## Notes
 
-    Use enrollment header for commencement. Compare amendment markup with the certified chapter.
+    Use enrollment header for commencement. Compare amendment markup with the certified chapter. Claude independently compared the cited version at 6ed9177. Limited to the identified passages. Recheck current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

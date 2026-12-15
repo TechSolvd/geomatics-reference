@@ -20,13 +20,14 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm amendment dates, Attachment A and intervening orders before reliance.
+    Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry different dates. Verify commencement and subsequent orders separately.
 
 ## Limitations
 
     [
       "Provision date unresolved.",
-      "Check placement under the mortgage plan subsection and Board format approval before extending this rule."
+      "Check placement under the mortgage plan subsection and Board format approval before extending this rule.",
+      "Partial summary. Check the prescribed statement replacing the signature and date after seal removal."
     ]
 
 ## Replaces
@@ -47,7 +48,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    24 DE Admin. Code 2700 §§ 12.10, 12.12.1–3
+    24 DE Admin. Code 2700 §§ 12.12.1–3
 
 ## Page
 
@@ -101,7 +102,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    24 DE Admin. Code 2700 §§ 12.10, 12.12.1–3
+    24 DE Admin. Code 2700 §§ 12.12.1–3
 
 ## Conflicts
 

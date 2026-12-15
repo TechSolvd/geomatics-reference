@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm amendment dates, Attachment A and intervening orders before reliance.
+    Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry different dates. Verify commencement and subsequent orders separately.
 
 ## Limitations
 
