@@ -8,7 +8,7 @@ citations:
   - EV-NY-A3937-01
 ---
 
-**Observation** New York’s engineering definition connects work such as design and construction supervision with engineering principles and data, in the context of life, health and property. (EV-NY-7201-01)
+**Observation** New York’s engineering definition connects work such as design and construction supervision with engineering principles and data, in the context of life, health and property. The effective date of this definition remains unresolved. (EV-NY-7201-01)
 
 **Observation** The survey definition refers to measuring and plotting features including boundaries and contours. It also addresses local subdivision provisions. The reading text alone does not establish commencement. (EV-NY-7203-01)
 
