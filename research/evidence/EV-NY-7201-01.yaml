@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: EV-NY-7201-01
 source: SRC-NY-7201
@@ -17,3 +17,8 @@ exceptions: []
 locator: Education Law § 7201
 limitations:
 - Definition only. No inference of separate geomatics licensure.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 014cbc2e0acd2b10c5676f783f6e394c4973e1fe1fdfbdbc0e56cfdc33c3e15b

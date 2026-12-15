@@ -1,6 +1,6 @@
 # Research record SRC-RI-L9
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    5a15a566c00d53d865676bbfe7b300767828633e40ce06d79381e5c48787de3b
+
 ## Notes
 
-    Exact commencement of the selected route remains unconfirmed. Check other education routes separately.
+    Exact commencement of the selected route remains unconfirmed. Check other education routes separately. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

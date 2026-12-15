@@ -28,3 +28,5 @@ provision:
   effective: 2014-01-01
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Later endorsement rules unresolved. Excluded
+  from synthesis.

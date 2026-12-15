@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 author: codex-coast
 id: SRC-RI-L19
-status: pending
+status: verified
 title: General Laws § 5-8.1-19
 publisher: Rhode Island General Assembly
 jurisdiction: Rhode Island
@@ -19,4 +19,9 @@ url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-8.1/5-8.1-19.htm
 limitations:
 - Exact publication date unconfirmed. No common effective date established. Check each provision and subsequent
   changes.
-notes: Check commencement and local intake requirements separately.
+notes: Check commencement and local intake requirements separately. Claude checked selected original passages
+  at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f22c15d15d0f288060b8655de432debba605f52d3382ddeeaa3f62dc096a5a23

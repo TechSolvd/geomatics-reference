@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Notes
+
+    Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
@@ -71,7 +75,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    Massachusetts · Use of a specific mapping layer
+    Massachusetts · Layer provenance under (h) and positional information on a survey or other work product generally under (i).
 
 ## Exceptions
 
@@ -87,7 +91,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "actors": [
         "Surveyors"
       ],
-      "trigger": "Use of a specific mapping layer",
+      "trigger": "Use of layer information under (h) or display of positional information under (i).",
       "exemptions": [
         "Only ground markings delivered."
       ],

@@ -14,7 +14,8 @@ finding: For covered political subdivision public works the text requires profes
 classification: legal
 applicability: New York · Political subdivisions · Public works involving engineering or surveying
 exceptions:
-- County roads, town highways and other projects with contemplated completed cost no greater than $5,000.
+- Construction, improvement or maintenance of county roads or town highways.
+- Other public works with contemplated completed project expenditure no greater than $5,000.
 locator: Education Law § 7209(3)
 limitations:
 - Check the separate architect clause.
@@ -26,7 +27,9 @@ provision:
   - Political subdivisions
   trigger: Public works involving engineering or surveying
   exemptions:
-  - County roads, town highways and other projects with contemplated completed cost no greater than $5,000.
+  - Construction, improvement or maintenance of county roads or town highways.
+  - Other public works with contemplated completed project expenditure no greater than $5,000.
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

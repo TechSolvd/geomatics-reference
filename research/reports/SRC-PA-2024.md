@@ -1,6 +1,6 @@
 # Research record SRC-PA-2024
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a24d3b52822e495b63512319f38b3ee660a04060ae60bd6073c540bca8b37b55
+
 ## Notes
 
-    General Assembly enactment hosted by the Department. Section 5 sets 60 days after June 28. The amendment omits unchanged provisions.
+    General Assembly enactment hosted by the Department. Section 5 sets 60 days after June 28. The amendment omits unchanged provisions. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

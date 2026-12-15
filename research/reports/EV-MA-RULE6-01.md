@@ -1,6 +1,6 @@
 # Research record EV-MA-RULE6-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    91dc918a21bfd15b1078fda15e1206372b4f184dcc01274997b1ccfb0f717c61
+
+## Notes
+
+    Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

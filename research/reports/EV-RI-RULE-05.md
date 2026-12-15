@@ -1,6 +1,6 @@
 # Research record EV-RI-RULE-05
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    12b69249a34a621a875079fde09e09c18639a5f9818a1b0ff5d0f5c3f5972190
+
+## Notes
+
+    Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 # Research record SRC-NH-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    850e4d398cde98ff1832dc270e71dae5245265dd3bfa5297728fa3c2e6be6360
+
 ## Notes
 
-    Historical version only. No single compilation publication or commencement date. Recheck 2026 rulemaking, expiration, renewal and any replacement before application. Do not treat the online version as proof of current force.
+    Historical version only. No single compilation publication or commencement date. Recheck 2026 rulemaking, expiration, renewal and any replacement before application. Do not treat the online version as proof of current force. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-RI-RULE-04
 author: codex-coast
 source: SRC-RI-RULE
@@ -27,3 +27,8 @@ provision:
   effective: 2022-01-04
   expires: null
   binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: a2e9a8908ff1dcf8d958a5b8d58274c4e0e7fea14585389a26d0200c641bdd56

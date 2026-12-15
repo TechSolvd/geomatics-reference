@@ -1,6 +1,6 @@
 # Research record SRC-RI-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    44ec31d6d7794cd4a118866bf064a634298b38eeaf6f3ef50996503a862ae023
+
 ## Notes
 
-    Board of Registration for Professional Land Surveyors. Effective date refers to unchanged refile per Department of State history. HTML tables lose layout and some symbols. No reconstruction of ambiguous formulas or incorporated standard text.
+    Board of Registration for Professional Land Surveyors. Effective date refers to unchanged refile per Department of State history. HTML tables lose layout and some symbols. No reconstruction of ambiguous formulas or incorporated standard text. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

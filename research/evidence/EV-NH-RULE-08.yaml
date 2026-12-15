@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NH-RULE-08
 author: codex-north
 source: SRC-NH-RULE
@@ -29,3 +29,8 @@ provision:
   effective: 2016-11-01
   expires: null
   binding: unknown
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 622a41f7fa32cbc66965f897f03858dffd8916281629362b9ae31f0f9c992b87

@@ -18,10 +18,15 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Notes
+
+    Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
-      "Commencement unresolved. Keep pending."
+      "Commencement unresolved. Keep pending.",
+      "The installation example alone does not decide independent staking."
     ]
 
 ## Replaces
@@ -70,9 +75,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Exceptions
 
-    [
-      "The installation example alone does not decide independent staking."
-    ]
+    []
 
 ## Provision
 
@@ -83,9 +86,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Practitioners of other recognized professions and trades"
       ],
       "trigger": "Other professional or trade practice, including preparation of installation drawings",
-      "exemptions": [
-        "The installation example alone does not decide independent staking."
-      ],
+      "exemptions": [],
       "incorporated": [],
       "binding": "unknown"
     }

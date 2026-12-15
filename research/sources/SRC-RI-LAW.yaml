@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 author: codex-coast
 id: SRC-RI-LAW
-status: pending
+status: verified
 title: General Laws § 5-8.1-2
 publisher: Rhode Island General Assembly
 jurisdiction: Rhode Island
@@ -19,4 +19,9 @@ url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-8.1/5-8.1-2.htm
 limitations:
 - Exact publication date unconfirmed. Effective date identifies the cited version only.
 notes: Section date follows SRC-RI-ACT §§ 3 and 7, not the first appearance of these definitions. Check
-  companion enactment chapter 298 for historical application.
+  companion enactment chapter 298 for historical application. Claude checked selected original passages
+  at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: e75c0916e33c1d84e061a02234c2d5821a951e60b3d73148d64bdf9066547493

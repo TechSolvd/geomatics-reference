@@ -14,19 +14,19 @@ finding: The clause protects other legally recognized professions and trades. It
 classification: legal
 applicability: Massachusetts · Other professional or trade practice, including preparation of installation
   drawings
-exceptions:
-- The installation example alone does not decide independent staking.
+exceptions: []
 locator: c. 112 § 81R(a)
 limitations:
 - Commencement unresolved. Keep pending.
+- The installation example alone does not decide independent staking.
 provision:
   jurisdiction: Massachusetts
   activity: Exceptions to licensure
   actors:
   - Practitioners of other recognized professions and trades
   trigger: Other professional or trade practice, including preparation of installation drawings
-  exemptions:
-  - The installation example alone does not decide independent staking.
+  exemptions: []
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

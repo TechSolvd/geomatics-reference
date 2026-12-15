@@ -1,6 +1,6 @@
 # Research record SRC-RI-PE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    483e43e6320850133c2d99be9d21b8d4ad5c47f61e4c6e2bb62cfbdc2713b21c
+
 ## Notes
 
-    Effective date follows section history for the amended version, not first adoption of subdivision (h).
+    Effective date follows section history for the amended version, not first adoption of subdivision (h). Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 # Research record EV-NH-LAW-11
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,10 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    1d9daef55608a7625ec7365469a689cf18725dfb32d95c857a12c42c54824cee
+
+## Notes
+
+    Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+
 ## Limitations
 
     [
-      "Check later amendments before use."
+      "Check later amendments before use.",
+      "No boundary survey exemption inferred."
     ]
 
 ## Replaces
@@ -30,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -71,7 +92,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Exceptions
 
     [
-      "Substantially equivalent legend language is allowed. No boundary survey exemption inferred."
+      "Substantially equivalent legend language is allowed."
     ]
 
 ## Provision
@@ -84,7 +105,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "Preparing a mortgage plot plan or mortgage inspection report",
       "exemptions": [
-        "Substantially equivalent legend language is allowed. No boundary survey exemption inferred."
+        "Substantially equivalent legend language is allowed."
       ],
       "effective": "1996-01-01",
       "incorporated": [],

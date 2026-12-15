@@ -18,10 +18,15 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Notes
+
+    Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
-      "Commencement unresolved. Keep pending."
+      "Commencement unresolved. Keep pending.",
+      "No general right to determine boundaries inferred."
     ]
 
 ## Replaces
@@ -70,9 +75,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Exceptions
 
-    [
-      "No general right to determine boundaries inferred."
-    ]
+    []
 
 ## Provision
 
@@ -83,9 +86,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Chapter 390 licensees"
       ],
       "trigger": "Work incidental to architecture",
-      "exemptions": [
-        "No general right to determine boundaries inferred."
-      ],
+      "exemptions": [],
       "incorporated": [],
       "binding": "unknown"
     }

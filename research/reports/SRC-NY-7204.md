@@ -1,6 +1,6 @@
 # Research record SRC-NY-7204
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    34e89e0be563bebdf773494dd5e9c280fabba582e881377cfb338a331055a924
+
 ## Notes
 
-    Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 0f181543b3a1a90ebdf5094a51e46c6d11209800397c8ced12d5c3d1527c26be.
+    Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 0f181543b3a1a90ebdf5094a51e46c6d11209800397c8ced12d5c3d1527c26be. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

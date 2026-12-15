@@ -13,19 +13,19 @@ finding: The corporate exception conditions engineering work on its being incide
   or manufacturing.
 classification: legal
 applicability: Connecticut · Work in the course of the specified employment
-exceptions:
-- No independent surveying entitlement inferred.
+exceptions: []
 locator: § 20-309(3)
 limitations:
 - Commencement unresolved. Keep pending.
+- No independent surveying entitlement inferred.
 provision:
   jurisdiction: Connecticut
   activity: Exceptions to licensure
   actors:
   - Manufacturing or scientific research and development corporations, officers and employees
   trigger: Work in the course of the specified employment
-  exemptions:
-  - No independent surveying entitlement inferred.
+  exemptions: []
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

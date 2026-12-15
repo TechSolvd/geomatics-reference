@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-RI-EX-04
 author: codex-coordinator
 source: SRC-RI-EX
@@ -13,19 +13,23 @@ finding: The exemption identifies engineering, architecture and landscape archit
   practices.
 classification: legal
 applicability: Rhode Island · Practice within one of the named professions
-exceptions:
-- The clause alone does not classify a disputed service or grant a survey credential.
+exceptions: []
 locator: 2016 Public Law 363 § 2, § 5-8.1-13(a)(3)
 limitations:
 - Check later amendments before use.
+- The clause alone does not classify a disputed service or grant a survey credential.
 provision:
   jurisdiction: Rhode Island
   activity: Exceptions to licensure
   actors:
   - Engineering, architecture and landscape architecture practitioners
   trigger: Practice within one of the named professions
-  exemptions:
-  - The clause alone does not classify a disputed service or grant a survey credential.
+  exemptions: []
   effective: 2016-07-06
   expires: null
-  binding: conditional
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 33cc624a29ae52c30b40e181a1581f067ab6f605dd01011ddac5008a7ca7f5bd

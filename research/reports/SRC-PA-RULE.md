@@ -1,6 +1,6 @@
 # Research record SRC-PA-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    757c62a9a929ee5478ed85d83a1fa1e3c276a3d83c73b3244f4b312b1c00af69
+
 ## Notes
 
-    Each date refers to the latest section version shown, including corrections. No single commencement. Consult the printed version for layout discrepancies.
+    Each date refers to the latest section version shown, including corrections. No single commencement. Consult the printed version for layout discrepancies. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

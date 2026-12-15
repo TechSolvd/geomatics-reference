@@ -1,6 +1,6 @@
 # Research record SRC-ME-ACT
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    46ee40ae6ebefde9c0fb83ee88629efa01f5ce7952f7cf77651992473fa06cc5
+
 ## Notes
 
-    Section 5 enacted Title 32 Chapter 141. Section 6 supplies a specific date. Cross-checked cited clauses locally against the uncertified Chapter 141 compilation through October 1, 2026 at https://legislature.maine.gov/statutes/32/title32ch141.pdf. The State of Maine reserves rights to the codified text. No compilation text reproduced or sent for review. Later endorsement procedures require separate research.
+    Section 5 enacted Title 32 Chapter 141. Section 6 supplies a specific date. Cross-checked cited clauses locally against the uncertified Chapter 141 compilation through October 1, 2026 at https://legislature.maine.gov/statutes/32/title32ch141.pdf. The State of Maine reserves rights to the codified text. No compilation text reproduced or sent for review. Later endorsement procedures require separate research. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

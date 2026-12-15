@@ -1,6 +1,6 @@
 # Research record SRC-RI-EX
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    0d22917520282ea93bcca6a18509f394dc98eddf857ca9104a316a64b1354420
+
 ## Notes
 
-    Sections 2 and 4 and enactment heading date this version. Cross-checked against https://webserver.rilegislature.gov/Statutes/TITLE5/5-8.1/5-8.1-13.htm. Section history also identifies companion chapter 347. No assertion of original commencement.
+    Sections 2 and 4 and enactment heading date this version. Cross-checked against https://webserver.rilegislature.gov/Statutes/TITLE5/5-8.1/5-8.1-13.htm. Section history also identifies companion chapter 347. No assertion of original commencement. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

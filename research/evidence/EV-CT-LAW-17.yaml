@@ -12,19 +12,19 @@ subject: Exceptions to licensure
 finding: The exception addresses licensed architects doing incidental professional work.
 classification: legal
 applicability: Connecticut · Work incidental to architecture
-exceptions:
-- No general right to determine boundaries inferred.
+exceptions: []
 locator: § 20-309(5)
 limitations:
 - Commencement unresolved. Keep pending.
+- No general right to determine boundaries inferred.
 provision:
   jurisdiction: Connecticut
   activity: Exceptions to licensure
   actors:
   - Chapter 390 licensees
   trigger: Work incidental to architecture
-  exemptions:
-  - No general right to determine boundaries inferred.
+  exemptions: []
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

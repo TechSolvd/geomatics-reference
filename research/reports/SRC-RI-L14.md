@@ -1,6 +1,6 @@
 # Research record SRC-RI-L14
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    93287c1ea1d03f94c108f32bc63d7050fda74e18e730235fb7b6ce2516548af5
+
 ## Notes
 
-    The history cites 1990 chapter 330. No exact commencement confirmed from this section.
+    The history cites 1990 chapter 330. No exact commencement confirmed from this section. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

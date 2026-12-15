@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: EV-PA-RULE-08
 source: SRC-PA-RULE
@@ -27,3 +27,8 @@ provision:
   effective: 2022-12-17
   expires: null
   binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 15f4c96dc39ba71c4bf508cbfc1aabf0c9a5d5cdb5b8d6f1a6adcbd7c1f9bcf5

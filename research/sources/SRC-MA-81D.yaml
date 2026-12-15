@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MA-81D
 author: codex-north
-status: pending
+status: verified
 title: General Laws, c. 112, § 81D
 publisher: General Court of the Commonwealth of Massachusetts
 source_type: statute
@@ -18,5 +18,10 @@ sharing: public
 digest: 91149654d62c9d6d99b17ac194169d0a878fef7fb3e045f0d7adef5cc4ff687a
 notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
   Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 95857aa57c97b0b8cbe2978c49874621f15ca725288f01eb66bcb409211278f6.
+  Claude checked selected original passages at 3d59026. Edition and passage check only.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 05c0882032fe7d68bb6ecccf23e7f67d04f3a0a22a70d0199cca8ba219276dd8

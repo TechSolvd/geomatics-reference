@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 author: codex-coast
 id: SRC-ME-DATE
-status: pending
+status: verified
 title: 2013 Laws of Maine volume 1
 publisher: Maine Legislature
 jurisdiction: Maine
@@ -20,4 +20,9 @@ limitations:
 - Exact publication date unconfirmed. No common effective date established. Check each provision and subsequent
   changes.
 notes: Title page only. The Revisor identifies October 9, 2013 as the general date for non-emergency laws.
-  Separate commencement clauses control their own acts.
+  Separate commencement clauses control their own acts. Claude checked selected original passages at 3d59026.
+  Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 06da463698e726a07b8e064379e460ca03b42a709328da33a4be969009ac1616

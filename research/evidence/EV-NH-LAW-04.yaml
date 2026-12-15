@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NH-LAW-04
 author: codex-north
 source: SRC-NH-LAW
@@ -28,3 +28,8 @@ provision:
   effective: 2024-07-01
   expires: null
   binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 776d296c51ae9113ebd838699601008aff329482975c9c47ccc3a168a8fc50fe

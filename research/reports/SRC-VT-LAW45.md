@@ -1,6 +1,6 @@
 # Research record SRC-VT-LAW45
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    55762cc7bf3ca5b56122af5f177dae9edc792fe7d660d34be1ee71e913c3c3dd
+
 ## Notes
 
-    No single publication or effective date confirmed for the whole source. Check individual provisions. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 b34b1c41b9cd3b60a8bb8d85d3d89f0469b29331847d9e1df64d2fc60f219e30.
+    No single publication or effective date confirmed for the whole source. Check individual provisions. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 b34b1c41b9cd3b60a8bb8d85d3d89f0469b29331847d9e1df64d2fc60f219e30. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

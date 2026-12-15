@@ -1,6 +1,6 @@
 # Research record SRC-NY-7206A
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    07d361edff905816efbe2d4498d62ec707f69c2d29f816e4b342b495487bfadb
+
 ## Notes
 
-    Senate revision label only. Provision commencement needs session law evidence. Dynamic markup, compare complete extracted text. For § 7206-a(2-b) see the signed 2019 amendment. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 2a95347410ad19c1ec2867df5d335658a129e0e8f011fa5f588050d184605ef0.
+    Senate revision label only. Provision commencement needs session law evidence. Dynamic markup, compare complete extracted text. For § 7206-a(2-b) see the signed 2019 amendment. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 2a95347410ad19c1ec2867df5d335658a129e0e8f011fa5f588050d184605ef0. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

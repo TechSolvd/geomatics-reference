@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-VT-ACT
 author: codex-north
-status: pending
+status: verified
 title: Act 116 (2012)
 publisher: Vermont General Assembly
 source_type: statute
@@ -18,6 +18,10 @@ sharing: public
 digest: 674226d48dc47818b29be6348a6d135809ca1b41e3c68baac3f8b8ef34467653
 notes: Approval is distinct from publication. Section 71 provides several effective dates. Only commencement,
   numbering and the new endorsement route are examined. Extraction loses legislative strikeout and insertion
-  marks.
+  marks. Claude checked selected original passages at 3d59026. Edition and passage check only.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 3d5c8a0befc2187a735a7a9d1d28b97ce1be01c3fe1b9d2ac9cd989dd41fbfba

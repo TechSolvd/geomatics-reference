@@ -37,3 +37,4 @@ measurement:
   dimensionality: Vertical
   procedure: Level run of a closed loop
   methodology: Differential leveling
+notes: Claude checked selected original passages at 3d59026. Renewal unresolved. Excluded from synthesis.

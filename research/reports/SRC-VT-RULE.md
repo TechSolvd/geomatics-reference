@@ -1,6 +1,6 @@
 # Research record SRC-VT-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    07cf101ffe7a6efb011f767b75c918682b814511b9495be41cf3f9edf0a9e716
+
 ## Notes
 
-    Effective date on title page. Separate publication date unknown. Confirm later revisions before reliance.
+    Effective date on title page. Separate publication date unknown. Confirm later revisions before reliance. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

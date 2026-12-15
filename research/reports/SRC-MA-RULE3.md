@@ -1,6 +1,6 @@
 # Research record SRC-MA-RULE3
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a5ed7014564025e4a07be9926aefd90276ef4427cb0cc1f3c826960ca4cd62ab
+
 ## Notes
 
-    Massachusetts Register edition. The footer gives an issue date. Commencement and later changes need separate confirmation. The PDF has no continuous printed pagination. Page references count physical sheets.
+    Massachusetts Register edition. The footer gives an issue date. Commencement and later changes need separate confirmation. The PDF has no continuous printed pagination. Page references count physical sheets. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

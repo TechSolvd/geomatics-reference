@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-PA-2024
 limitations:
@@ -19,4 +19,9 @@ title: Engineer, Land Surveyor and Geologist Registration Law · Omnibus amendme
 publisher: Pennsylvania Department of State
 url: https://www.pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/engineers/act-32-of-2024.pdf
 notes: General Assembly enactment hosted by the Department. Section 5 sets 60 days after June 28. The
-  amendment omits unchanged provisions.
+  amendment omits unchanged provisions. Claude checked selected original passages at 3d59026. Edition
+  and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: a24d3b52822e495b63512319f38b3ee660a04060ae60bd6073c540bca8b37b55

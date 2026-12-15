@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-NY-A3937
 limitations:
@@ -21,3 +21,8 @@ url: https://www.nysenate.gov/legislation/bills/2019/A3937/amendment/A
 notes: Signed A print only. Section 2 gives eighteen months for substantive provisions and immediate authority
   for implementing rules. Dynamic markup, compare complete extracted text. Broker matched the complete
   visible text despite differing HTML bytes. Visible SHA-256 a085c4140ec18ced584b74d6384c9d71bb082203f6029389ea3529f1f0095f96.
+  Claude checked selected original passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 90dc0cfd0091908036070be6eab2ecb02708dff3e6f8c5dc44b53e3e0681bb73

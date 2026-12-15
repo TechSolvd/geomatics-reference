@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: EV-NJ-LAW-03
 source: SRC-NJ-LAW
@@ -29,3 +29,8 @@ provision:
   effective: 2016-01-11
   expires: null
   binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: ab08849e4978e13045206b61d0a991affdb84dd1edf590252f89692bb1e870c5

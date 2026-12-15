@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Notes
+
+    Claude checked selected original passages at 3d59026. Later endorsement rules unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [

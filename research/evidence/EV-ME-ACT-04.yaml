@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-ME-ACT-04
 author: codex-coast
 source: SRC-ME-ACT
@@ -26,3 +26,8 @@ provision:
   effective: 2014-01-01
   expires: null
   binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: fb3c260c893c3a9617836c68f360c67176fe62aecda4dd639ca94ea08e69efdf

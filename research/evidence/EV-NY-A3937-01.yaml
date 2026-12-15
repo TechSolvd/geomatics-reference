@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: EV-NY-A3937-01
 source: SRC-NY-A3937
@@ -31,3 +31,8 @@ provision:
   effective: 2021-04-03
   expires: 2029-04-03
   binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: ffc648a6291013540989fbef166c815f3b8bed07ff25e65d4a48b71ddaf57d30

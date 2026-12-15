@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-RI-RULE-10
 author: codex-coast
 source: SRC-RI-RULE
@@ -38,3 +38,8 @@ measurement:
   dimensionality: horizontal
   survey_class: I
   methodology: Traverse
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: df884696a4238941ce0415de13a43ee1269bed7d0c4b6374b09f733a1a41452f

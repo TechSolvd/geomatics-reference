@@ -1,6 +1,6 @@
 # Research record SRC-VT-ACT
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    3d5c8a0befc2187a735a7a9d1d28b97ce1be01c3fe1b9d2ac9cd989dd41fbfba
+
 ## Notes
 
-    Approval is distinct from publication. Section 71 provides several effective dates. Only commencement, numbering and the new endorsement route are examined. Extraction loses legislative strikeout and insertion marks.
+    Approval is distinct from publication. Section 71 provides several effective dates. Only commencement, numbering and the new endorsement route are examined. Extraction loses legislative strikeout and insertion marks. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

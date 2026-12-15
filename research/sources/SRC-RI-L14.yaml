@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 author: codex-coast
 id: SRC-RI-L14
-status: pending
+status: verified
 title: General Laws § 5-8.1-14
 publisher: Rhode Island General Assembly
 jurisdiction: Rhode Island
@@ -19,4 +19,9 @@ url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-8.1/5-8.1-14.htm
 limitations:
 - Exact publication date unconfirmed. No common effective date established. Check each provision and subsequent
   changes.
-notes: The history cites 1990 chapter 330. No exact commencement confirmed from this section.
+notes: The history cites 1990 chapter 330. No exact commencement confirmed from this section. Claude checked
+  selected original passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 93287c1ea1d03f94c108f32bc63d7050fda74e18e730235fb7b6ce2516548af5

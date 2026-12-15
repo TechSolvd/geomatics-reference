@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: EV-PA-GIS-02
 source: SRC-PA-GIS
@@ -17,3 +17,8 @@ exceptions: []
 locator: Southeastern Reprographics, 2235 C.D. 2014, majority, § 2(e), (f), (j)(i)–(v) · 7–8
 limitations:
 - Historical judicial account only. Recheck the current statute, Act 32 of 2024 and later case treatment.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: d0ea1a203bce4c80e7edb124e8185e894a213f11ecb9f50ab37f63ef767fb91c

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-NY-7206A
 limitations:
@@ -21,3 +21,8 @@ url: https://www.nysenate.gov/legislation/laws/EDN/7206-A
 notes: Senate revision label only. Provision commencement needs session law evidence. Dynamic markup,
   compare complete extracted text. For § 7206-a(2-b) see the signed 2019 amendment. Broker matched the
   complete visible text despite differing HTML bytes. Visible SHA-256 2a95347410ad19c1ec2867df5d335658a129e0e8f011fa5f588050d184605ef0.
+  Claude checked selected original passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 07d361edff905816efbe2d4498d62ec707f69c2d29f816e4b342b495487bfadb

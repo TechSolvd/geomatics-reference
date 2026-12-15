@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-VT-ACT-01
 author: codex-north
 source: SRC-VT-ACT
@@ -27,3 +27,8 @@ provision:
   effective: 2012-07-01
   expires: null
   binding: unknown
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: d66b152182212aabb7e27f7595d13d9f0a678de7458deb56b687b83c011eab95

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-VT-LAW45-01
 author: codex-north
 source: SRC-VT-LAW45
@@ -27,3 +27,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 8ac2ccb078b0babe0737dd4bfd4d19146a516e6e619a991a37a840fda53928a3

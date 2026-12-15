@@ -1,6 +1,6 @@
 # Research record SRC-NJ-2019
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    acf0320b693a8d041907d64fc8319b21b4a60c4ce99f2e73995f1bf51028d4c2
+
 ## Notes
 
-    Section 2 sets the first day of the sixth month following enactment for this version. Earlier eligibility dates within the text have separate significance.
+    Section 2 sets the first day of the sixth month following enactment for this version. Earlier eligibility dates within the text have separate significance. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

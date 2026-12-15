@@ -1,6 +1,6 @@
 # Research record SRC-ME-DATE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    06da463698e726a07b8e064379e460ca03b42a709328da33a4be969009ac1616
+
 ## Notes
 
-    Title page only. The Revisor identifies October 9, 2013 as the general date for non-emergency laws. Separate commencement clauses control their own acts.
+    Title page only. The Revisor identifies October 9, 2013 as the general date for non-emergency laws. Separate commencement clauses control their own acts. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

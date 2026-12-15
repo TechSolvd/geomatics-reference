@@ -9,8 +9,8 @@ page: null
 discipline: Land surveying
 subject_id: SUB-EXEMPT
 subject: Exceptions to licensure
-finding: A qualified applicant meeting the residence or practice-location conditions can declare intended
-  interim practice for the reasonable Board decision period.
+finding: For an otherwise qualifying applicant under (b), interim practice lasts only for the reasonable
+  decision period. The applicant intending such practice must declare that intent on the application.
 classification: legal
 applicability: New York · Engineers and surveyors · Pending New York application with qualifying home
   or prior credentials
@@ -30,3 +30,4 @@ provision:
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

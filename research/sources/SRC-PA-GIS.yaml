@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-PA-GIS
 limitations:
@@ -19,4 +19,9 @@ title: Southeastern Reprographics, Inc. v. Bureau of Professional and Occupation
 publisher: Commonwealth Court of Pennsylvania
 url: https://www.pacourts.us/assets/opinions/Commonwealth/out/2235cd14_5-24-16.pdf
 notes: Archive denotes the official judicial opinion and dissent. No statutory commencement. The later
-  Act 32 changed the engineering definition. No current exemption inferred.
+  Act 32 changed the engineering definition. No current exemption inferred. Claude checked selected original
+  passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: cfbc2d7821c77467273c7782ed1d07ad7596e1a0983dc2227ea1d55d1c384f02

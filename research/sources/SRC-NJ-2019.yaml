@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-NJ-2019
 limitations:
@@ -19,4 +19,9 @@ title: P.L. 2019, c. 117 · Land surveyor licensing
 publisher: New Jersey Legislature
 url: https://pub.njleg.state.nj.us/Bills/2018/PL19/117_.HTM
 notes: Section 2 sets the first day of the sixth month following enactment for this version. Earlier eligibility
-  dates within the text have separate significance.
+  dates within the text have separate significance. Claude checked selected original passages at 3d59026.
+  Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: acf0320b693a8d041907d64fc8319b21b4a60c4ce99f2e73995f1bf51028d4c2

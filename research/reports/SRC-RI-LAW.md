@@ -1,6 +1,6 @@
 # Research record SRC-RI-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e75c0916e33c1d84e061a02234c2d5821a951e60b3d73148d64bdf9066547493
+
 ## Notes
 
-    Section date follows SRC-RI-ACT §§ 3 and 7, not the first appearance of these definitions. Check companion enactment chapter 298 for historical application.
+    Section date follows SRC-RI-ACT §§ 3 and 7, not the first appearance of these definitions. Check companion enactment chapter 298 for historical application. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MA-81J
 author: codex-north
-status: pending
+status: verified
 title: General Laws, c. 112, § 81J
 publisher: General Court of the Commonwealth of Massachusetts
 source_type: statute
@@ -18,5 +18,10 @@ sharing: public
 digest: f5747820f9474f69b431e5d5228899462db4aed842d54d84b9338d332c50b3c0
 notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
   Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 1ff9a86f456f39a1156360ca2f225a0f9b44bcf72e5c75b5cd8277516d6f9418.
+  Claude checked selected original passages at 3d59026. Edition and passage check only.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 40d5e3640e21d57c3d9207d6af664948bba6f4f854ead3c54534e95314b3f402

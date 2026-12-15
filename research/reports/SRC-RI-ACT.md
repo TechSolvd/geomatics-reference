@@ -1,6 +1,6 @@
 # Research record SRC-RI-ACT
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a5cd76eb7a4b54018e52da127bf41ec1442daee88f029cf78534c1c47eccb1c3
+
 ## Notes
 
-    Enactment heading and § 7 date the § 3 restatement of § 5-8.1-2. Numbering differs from consolidated text. Use SRC-RI-LAW for subdivision numbers.
+    Enactment heading and § 7 date the § 3 restatement of § 5-8.1-2. Numbering differs from consolidated text. Use SRC-RI-LAW for subdivision numbers. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-VT-RULE-05
 author: codex-north
 source: SRC-VT-RULE
@@ -39,3 +39,8 @@ measurement:
   confidence: 95%
   procedure: Accuracy alternative under 5.5(b)(1)
   survey_class: Suburban
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: f8dd0582d29bfbba0ee148baa49083d03f2a8144bf4935a20317ff1ace484804

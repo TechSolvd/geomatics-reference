@@ -1,6 +1,6 @@
 # Research record SRC-ME-ENG
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    6c71305ecba95fbca5a2e0e0211c222b3084d8eb88a653ea8247b5869afd5e92
+
 ## Notes
 
-    The closing effective-date line and SRC-ME-DATE identify the general commencement. Checked operative language against Title 32 § 1251(3) at https://legislature.maine.gov/statutes/32/title32sec1251.html. Maine reserves rights to its codification. Only the session law is used for review.
+    The closing effective-date line and SRC-ME-DATE identify the general commencement. Checked operative language against Title 32 § 1251(3) at https://legislature.maine.gov/statutes/32/title32sec1251.html. Maine reserves rights to its codification. Only the session law is used for review. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 author: codex-coast
 id: SRC-RI-ACT
-status: pending
+status: verified
 title: 2013 Public Law chapter 378
 publisher: Rhode Island General Assembly
 jurisdiction: Rhode Island
@@ -19,4 +19,9 @@ url: https://webserver.rilegislature.gov/PublicLaws/law13/law13378.htm
 limitations:
 - Exact publication date unconfirmed. Effective date identifies the cited version only.
 notes: Enactment heading and § 7 date the § 3 restatement of § 5-8.1-2. Numbering differs from consolidated
-  text. Use SRC-RI-LAW for subdivision numbers.
+  text. Use SRC-RI-LAW for subdivision numbers. Claude checked selected original passages at 3d59026.
+  Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: a5cd76eb7a4b54018e52da127bf41ec1442daee88f029cf78534c1c47eccb1c3

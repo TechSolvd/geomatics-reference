@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: EV-NJ-2011-02
 source: SRC-NJ-2011
@@ -38,3 +38,8 @@ measurement:
   statistic: rounding increment
   survey_class: Major subdivision plat
   procedure: Round to nearest increment
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 982174c2859c9cbd3436280690e63014a128690d0b8e4e603389906b68bb7d1c

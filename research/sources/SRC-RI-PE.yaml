@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 author: codex-coast
 id: SRC-RI-PE
-status: pending
+status: verified
 title: General Laws § 5-8-2
 publisher: Rhode Island General Assembly
 jurisdiction: Rhode Island
@@ -19,4 +19,8 @@ url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-8/5-8-2.HTM
 limitations:
 - Exact publication date unconfirmed. Effective date identifies the cited version only.
 notes: Effective date follows section history for the amended version, not first adoption of subdivision
-  (h).
+  (h). Claude checked selected original passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 483e43e6320850133c2d99be9d21b8d4ad5c47f61e4c6e2bb62cfbdc2713b21c

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 author: codex-coast
 id: SRC-RI-L9
-status: pending
+status: verified
 title: General Laws § 5-8.1-9
 publisher: Rhode Island General Assembly
 jurisdiction: Rhode Island
@@ -20,3 +20,8 @@ limitations:
 - Exact publication date unconfirmed. No common effective date established. Check each provision and subsequent
   changes.
 notes: Exact commencement of the selected route remains unconfirmed. Check other education routes separately.
+  Claude checked selected original passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 5a15a566c00d53d865676bbfe7b300767828633e40ce06d79381e5c48787de3b

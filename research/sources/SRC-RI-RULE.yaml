@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 author: codex-coast
 id: SRC-RI-RULE
-status: pending
+status: verified
 title: 435-RICR-00-00-1
 publisher: Rhode Island Department of State
 jurisdiction: Rhode Island
@@ -20,4 +20,9 @@ limitations:
 - Exact publication date unconfirmed. Effective date identifies the cited version only.
 notes: Board of Registration for Professional Land Surveyors. Effective date refers to unchanged refile
   per Department of State history. HTML tables lose layout and some symbols. No reconstruction of ambiguous
-  formulas or incorporated standard text.
+  formulas or incorporated standard text. Claude checked selected original passages at 3d59026. Edition
+  and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 44ec31d6d7794cd4a118866bf064a634298b38eeaf6f3ef50996503a862ae023

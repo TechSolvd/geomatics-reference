@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-VT-RULE-07
 author: codex-north
 source: SRC-VT-RULE
@@ -39,3 +39,8 @@ measurement:
   confidence: 95%
   procedure: Accuracy alternative under 5.5(b)(1)
   survey_class: Rural
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: f9a3c79b8002a31a878807b533732d75b5ddd087c81157c90497b5509b7c0d20

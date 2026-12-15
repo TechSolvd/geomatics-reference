@@ -18,10 +18,15 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Notes
+
+    Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
-      "Commencement unresolved. Keep pending."
+      "Commencement unresolved. Keep pending.",
+      "No independent surveying entitlement inferred."
     ]
 
 ## Replaces
@@ -70,9 +75,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Exceptions
 
-    [
-      "No independent surveying entitlement inferred."
-    ]
+    []
 
 ## Provision
 
@@ -83,9 +86,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Manufacturing or scientific research and development corporations, officers and employees"
       ],
       "trigger": "Work in the course of the specified employment",
-      "exemptions": [
-        "No independent surveying entitlement inferred."
-      ],
+      "exemptions": [],
       "incorporated": [],
       "binding": "unknown"
     }

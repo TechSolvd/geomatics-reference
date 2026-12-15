@@ -1,6 +1,6 @@
 # Research record SRC-NJ-2011
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    8c67fd8af458132aceef41e1f557eff803b076902d1df5ddaa7245f55da7d0a3
+
 ## Notes
 
-    Section 3 sets the first day of the fourth month following enactment. Check intervening amendments and local map rules.
+    Section 3 sets the first day of the fourth month following enactment. Check intervening amendments and local map rules. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

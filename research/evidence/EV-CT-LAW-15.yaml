@@ -13,19 +13,19 @@ finding: The exemption names regulated corporations and officers and employees o
   affiliated contracting corporations.
 classification: legal
 applicability: Connecticut · Operations under Public Utilities Regulatory Authority jurisdiction
-exceptions:
-- Affiliation matters. Do not extend this to every contractor serving a utility.
+exceptions: []
 locator: § 20-309(2)
 limitations:
 - Commencement unresolved. Keep pending.
+- Affiliation matters. Do not extend this to every contractor serving a utility.
 provision:
   jurisdiction: Connecticut
   activity: Exceptions to licensure
   actors:
   - Utility corporations and specified personnel
   trigger: Operations under Public Utilities Regulatory Authority jurisdiction
-  exemptions:
-  - Affiliation matters. Do not extend this to every contractor serving a utility.
+  exemptions: []
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

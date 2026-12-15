@@ -1,6 +1,6 @@
 # Research record SRC-NH-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    281491ec9252552b92469c23d8caa03c58d691f67d4380b1e6f3f0ace4439a87
+
 ## Notes
 
-    Section dates use the latest amendment listed in each history, not necessarily the original clause date. No single date for the compilation.
+    Section dates use the latest amendment listed in each history, not necessarily the original clause date. No single date for the compilation. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

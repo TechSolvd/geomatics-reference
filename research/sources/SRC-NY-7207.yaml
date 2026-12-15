@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-NY-7207
 limitations:
@@ -20,4 +20,9 @@ publisher: New York State Senate
 url: https://www.nysenate.gov/legislation/laws/EDN/7207
 notes: Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete
   extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256
-  163290a2983bfebcd1d7dd1e6dc543581f5fca81e0e1e669b75b79c3fdbe369c.
+  163290a2983bfebcd1d7dd1e6dc543581f5fca81e0e1e669b75b79c3fdbe369c. Claude checked selected original passages
+  at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: e500786ee6b852aa89030d2c6abc06a566e9072edae8b1998a26e558d5ef8332

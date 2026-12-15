@@ -1,6 +1,6 @@
 # Research record SRC-CT-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coast
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    bd4ef1af34313b3834fdcd130b1e84ac021f9ca2bc9ce65505d0abbfd7ec51c0
+
 ## Notes
 
-    Chapter 391 was absent from the Title 20 supplement index at https://prdext3.cga.ct.gov/2026/sup/title_20.htm. Dates for § 20-299(2) and §§ 20-302 and 20-304 follow the section histories for P.A. 00-192 and P.A. 16-185 respectively. Section revision dates do not establish original enactment. Check later acts and regulations.
+    Chapter 391 was absent from the Title 20 supplement index at https://prdext3.cga.ct.gov/2026/sup/title_20.htm. Dates for § 20-299(2) and §§ 20-302 and 20-304 follow the section histories for P.A. 00-192 and P.A. 16-185 respectively. Section revision dates do not establish original enactment. Check later acts and regulations. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

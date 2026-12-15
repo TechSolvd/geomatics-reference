@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NH-LAW-11
 author: codex-coordinator
 source: SRC-NH-LAW
@@ -14,10 +14,11 @@ finding: The exception conditions drawings on a conspicuous mortgage-only, non-s
 classification: legal
 applicability: New Hampshire · Preparing a mortgage plot plan or mortgage inspection report
 exceptions:
-- Substantially equivalent legend language is allowed. No boundary survey exemption inferred.
+- Substantially equivalent legend language is allowed.
 locator: RSA 310-A:74 V(a)–(b)
 limitations:
 - Check later amendments before use.
+- No boundary survey exemption inferred.
 provision:
   jurisdiction: New Hampshire
   activity: Exceptions to licensure
@@ -25,7 +26,12 @@ provision:
   - Preparers of mortgage plot plans and inspection reports
   trigger: Preparing a mortgage plot plan or mortgage inspection report
   exemptions:
-  - Substantially equivalent legend language is allowed. No boundary survey exemption inferred.
+  - Substantially equivalent legend language is allowed.
   effective: 1996-01-01
   expires: null
   binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 1d9daef55608a7625ec7365469a689cf18725dfb32d95c857a12c42c54824cee

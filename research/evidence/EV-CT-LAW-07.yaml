@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-CT-LAW-07
 author: codex-coast
 source: SRC-CT-LAW
@@ -33,3 +33,8 @@ provision:
   effective: 2016-07-01
   expires: null
   binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 60e65c52108afa0b4e3fda4bdc12db75dbcba8ed1bc55668de128d229a2e2bf4

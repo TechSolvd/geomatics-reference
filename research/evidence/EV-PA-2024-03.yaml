@@ -29,3 +29,5 @@ provision:
   effective: 2024-08-27
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Applicant stage unresolved. Excluded from
+  synthesis.

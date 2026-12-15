@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MA-81D-01
 author: codex-north
 source: SRC-MA-81D
@@ -27,3 +27,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: b889f70148fcf5cabb649a6c29afc18ce7651ae61d4f6338e3cde13ba0afb35d

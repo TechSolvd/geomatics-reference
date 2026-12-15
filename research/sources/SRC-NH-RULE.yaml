@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-NH-RULE
 author: codex-north
-status: pending
+status: verified
 title: Administrative Rules, Lan 100–500
 publisher: New Hampshire Board of Licensure for Land Surveyors
 source_type: rule
@@ -18,6 +18,10 @@ sharing: public
 digest: a5d2d73c9d99c3d3c6d2c146619e482f8f2f32d1360737a1a520de59c8f7ebe9
 notes: Historical version only. No single compilation publication or commencement date. Recheck 2026 rulemaking,
   expiration, renewal and any replacement before application. Do not treat the online version as proof
-  of current force.
+  of current force. Claude checked selected original passages at 3d59026. Edition and passage check only.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 850e4d398cde98ff1832dc270e71dae5245265dd3bfa5297728fa3c2e6be6360

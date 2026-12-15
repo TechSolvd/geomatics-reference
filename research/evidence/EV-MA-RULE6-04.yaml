@@ -12,7 +12,8 @@ subject: GIS provenance
 finding: Survey products identify source and positional accuracy for layer-derived features or attributes.
   The positional standard refers to appropriate national map accuracy at compilation scale.
 classification: legal
-applicability: Massachusetts · Use of a specific mapping layer
+applicability: Massachusetts · Layer provenance under (h) and positional information on a survey or other
+  work product generally under (i).
 exceptions:
 - Only ground markings delivered.
 locator: 250 CMR 6.01(5)(h)–(i)
@@ -24,9 +25,10 @@ provision:
   activity: GIS provenance
   actors:
   - Surveyors
-  trigger: Use of a specific mapping layer
+  trigger: Use of layer information under (h) or display of positional information under (i).
   exemptions:
   - Only ground markings delivered.
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

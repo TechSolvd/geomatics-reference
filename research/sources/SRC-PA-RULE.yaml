@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-PA-RULE
 limitations:
@@ -21,4 +21,9 @@ title: 49 Pa. Code, Chapter 37 · State Registration Board for Professional Engi
 publisher: Pennsylvania Code
 url: https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter37/chap37toc.html
 notes: Each date refers to the latest section version shown, including corrections. No single commencement.
-  Consult the printed version for layout discrepancies.
+  Consult the printed version for layout discrepancies. Claude checked selected original passages at 3d59026.
+  Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 757c62a9a929ee5478ed85d83a1fa1e3c276a3d83c73b3244f4b312b1c00af69

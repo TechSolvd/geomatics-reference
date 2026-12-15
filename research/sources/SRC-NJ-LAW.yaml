@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-NJ-LAW
 limitations:
@@ -19,4 +19,8 @@ title: P.L. 2015, c. 200 · Professional practice definitions
 publisher: New Jersey Legislature
 url: https://pub.njleg.state.nj.us/Bills/2014/PL15/200_.HTM
 notes: Section 4 provides immediate effect. Section 1 supplies the cited version, not the entire license
-  law.
+  law. Claude checked selected original passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 237854a27a689f3e36a353b53250fb78b0306ab86d9a082a7f3826fd11ff26a2

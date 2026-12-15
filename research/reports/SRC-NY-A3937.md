@@ -1,6 +1,6 @@
 # Research record SRC-NY-A3937
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    90dc0cfd0091908036070be6eab2ecb02708dff3e6f8c5dc44b53e3e0681bb73
+
 ## Notes
 
-    Signed A print only. Section 2 gives eighteen months for substantive provisions and immediate authority for implementing rules. Dynamic markup, compare complete extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 a085c4140ec18ced584b74d6384c9d71bb082203f6029389ea3529f1f0095f96.
+    Signed A print only. Section 2 gives eighteen months for substantive provisions and immediate authority for implementing rules. Dynamic markup, compare complete extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256 a085c4140ec18ced584b74d6384c9d71bb082203f6029389ea3529f1f0095f96. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

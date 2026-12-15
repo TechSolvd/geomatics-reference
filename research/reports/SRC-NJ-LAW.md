@@ -1,6 +1,6 @@
 # Research record SRC-NJ-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    237854a27a689f3e36a353b53250fb78b0306ab86d9a082a7f3826fd11ff26a2
+
 ## Notes
 
-    Section 4 provides immediate effect. Section 1 supplies the cited version, not the entire license law.
+    Section 4 provides immediate effect. Section 1 supplies the cited version, not the entire license law. Claude checked selected original passages at 3d59026. Edition and passage check only.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

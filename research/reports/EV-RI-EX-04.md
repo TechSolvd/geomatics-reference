@@ -1,6 +1,6 @@
 # Research record EV-RI-EX-04
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,10 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Reviewer
+
+    claude-stage02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    33cc624a29ae52c30b40e181a1581f067ab6f605dd01011ddac5008a7ca7f5bd
+
+## Notes
+
+    Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+
 ## Limitations
 
     [
-      "Check later amendments before use."
+      "Check later amendments before use.",
+      "The clause alone does not classify a disputed service or grant a survey credential."
     ]
 
 ## Replaces
@@ -30,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -70,9 +91,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Exceptions
 
-    [
-      "The clause alone does not classify a disputed service or grant a survey credential."
-    ]
+    []
 
 ## Provision
 
@@ -83,12 +102,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Engineering, architecture and landscape architecture practitioners"
       ],
       "trigger": "Practice within one of the named professions",
-      "exemptions": [
-        "The clause alone does not classify a disputed service or grant a survey credential."
-      ],
+      "exemptions": [],
       "effective": "2016-07-06",
       "incorporated": [],
-      "binding": "conditional"
+      "binding": "binding"
     }
 
 ## Locator

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MA-RULE6
 author: codex-north
-status: pending
+status: verified
 title: 250 CMR 6.00, land surveying procedures and standards
 publisher: Massachusetts Board of Registration of Professional Engineers and Land Surveyors
 source_type: rule
@@ -18,6 +18,10 @@ sharing: public
 digest: 5202b2582b9183fba269400b2412f6098e2aceef38146d053498043c9c18acf3
 notes: Massachusetts Register edition. The footer gives an issue date. Commencement and later changes
   need separate confirmation. The PDF has no continuous printed pagination. Page references count physical
-  sheets.
+  sheets. Claude checked selected original passages at 3d59026. Edition and passage check only.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 6f7300ad5e4323546ac9e980b409966a0d4ca953944d7fd7a9be675db0c38dd6

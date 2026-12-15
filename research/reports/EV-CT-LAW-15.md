@@ -18,10 +18,15 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Notes
+
+    Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
-      "Commencement unresolved. Keep pending."
+      "Commencement unresolved. Keep pending.",
+      "Affiliation matters. Do not extend this to every contractor serving a utility."
     ]
 
 ## Replaces
@@ -70,9 +75,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Exceptions
 
-    [
-      "Affiliation matters. Do not extend this to every contractor serving a utility."
-    ]
+    []
 
 ## Provision
 
@@ -83,9 +86,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Utility corporations and specified personnel"
       ],
       "trigger": "Operations under Public Utilities Regulatory Authority jurisdiction",
-      "exemptions": [
-        "Affiliation matters. Do not extend this to every contractor serving a utility."
-      ],
+      "exemptions": [],
       "incorporated": [],
       "binding": "unknown"
     }

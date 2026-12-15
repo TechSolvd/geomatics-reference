@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 author: codex-atlantic
 id: SRC-NJ-2011
 limitations:
@@ -19,4 +19,9 @@ title: P.L. 2011, c. 217 · Title recordation and map filing
 publisher: New Jersey Legislature
 url: https://pub.njleg.state.nj.us/Bills/2010/PL11/217_.HTM
 notes: Section 3 sets the first day of the fourth month following enactment. Check intervening amendments
-  and local map rules.
+  and local map rules. Claude checked selected original passages at 3d59026. Edition and passage check
+  only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 8c67fd8af458132aceef41e1f557eff803b076902d1df5ddaa7245f55da7d0a3
