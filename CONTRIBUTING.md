@@ -56,9 +56,9 @@ Clients need outbound provider connectivity. No agent service remains in Compose
 | `just build`                    | Validate, build the real publication and check internal links                          |
 | `just check`                    | Run the host suite                                                                     |
 | `just isolation`                | Check resolved Compose services and mounts                                             |
-| `just image` then `just verify` | Build tools with locked dependencies and run the suite offline as in CI                |
+| `just image` then `just verify` | Optional isolated local run of the suite with networking disabled                      |
 
-Acquire dependencies through Socket Firewall. Keep both lockfiles in sync. Never override a blocked installation. CI checks pull requests and main with read-only repository permissions and no deployment job.
+Acquire dependencies through Socket Firewall. Keep both lockfiles in sync. Never override a blocked installation. CI runs `just check` directly on the GitHub runner for pull requests and main with read-only repository permissions and no deployment job.
 
 Record changed IDs, evidence and rights checks, unresolved questions, rendered proof review, tests run and reviewer identity. Review the exact proposed revision. Reproduce defects before fixing them and rerun checks after changes. Missing independent review, failed gates, broken traceability, incorrect scope, security issues and unclear reuse permission block release. Follow the escalation rules in AGENTS.md. Record consequential changes in a sequential ADR with status, context, decision and consequences.
 

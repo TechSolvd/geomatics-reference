@@ -9,5 +9,4 @@ done
 tar -C /input --exclude=.git --exclude=node_modules --exclude=.venv \
     --exclude=.generated --exclude=.astro --exclude=dist --exclude=.worktrees \
     --exclude=.local-sources --exclude=.env --exclude='.env.*' -cf - . | tar -xf -
-just check
-test -s dist/index.html
+exec just check

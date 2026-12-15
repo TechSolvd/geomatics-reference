@@ -7,4 +7,4 @@ Add your domain in Vercel and rebuild. No custom environment variables or creden
 - **Previews** run `just build` with draft labels, local research links and no production sitemap.
 - **Production** checks the deployment commit against a fresh public clone of `main` and runs `just release-build` for validated, commit-pinned links. A stale commit stops the build. Deploy from current main instead of promoting a preview.
 
-GitHub’s required `verify` check builds the site and tests both modes offline before merge. The checksum-verified mise bootstrap installs the pinned tools. Socket Firewall protects the locked project dependency installs. Keep fork protection enabled and authorize production releases separately. See [release checks](../CONTRIBUTING.md#release-provenance).
+GitHub’s required `verify` check builds the site and tests both modes directly on the GitHub runner before merge. The checksum-verified mise bootstrap installs the pinned tools. Socket Firewall protects the locked project dependency installs. Keep fork protection enabled and authorize production releases separately. See [release checks](../CONTRIBUTING.md#release-provenance).

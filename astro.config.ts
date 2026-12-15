@@ -8,7 +8,7 @@ const domain = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 if (production && process.env.MANUAL_RELEASE !== "1") {
   throw new Error("Production requires the release build");
 }
-if (production && (!domain || !/^[a-z0-9.-]+$/i.test(domain))) {
+if (production && (!domain || !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(domain))) {
   throw new Error("Missing or invalid Vercel production domain");
 }
 
