@@ -10,7 +10,7 @@ discipline: Remote sensing
 subject_id: SUB-REMOTE
 subject: Baseline quality and edition
 finding: The Wisconsin program overview describes baseline 3DEP lidar at quality level 2 or better
-  and points to Lidar Base Specification 2025 revision A or newer requirements.
+  and specifies compliance with Lidar Base Specification 2025 revision A or newer as a baseline requirement.
 classification: fact
 applicability: United States · USGS 2026 Wisconsin overview of 3DEP baseline products.
 exceptions: []

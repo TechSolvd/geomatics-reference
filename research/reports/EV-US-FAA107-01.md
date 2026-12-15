@@ -84,7 +84,12 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Civil operators"
       ],
       "trigger": "Small unmanned aircraft systems within the United States",
-      "exemptions": [],
+      "exemptions": [
+        "Air carrier operations.",
+        "Aircraft subject to 49 USC 44809.",
+        "Operations elected under a PL 112-95 section 333 or 49 USC 44807 exemption unless otherwise specified in that exemption.",
+        "Operations elected under Part 91 with a small unmanned aircraft system issued an airworthiness certificate."
+      ],
       "incorporated": [],
       "binding": "unknown"
     }

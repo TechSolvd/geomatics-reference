@@ -59,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The operating subpart addresses remote identification separately and points to §§ 89.110 and 89.115 for the compliance routes.
+    The operating subpart addresses remote identification separately and points to §§ 89.110 and 89.115 for the compliance routes. Section 89.105 states the operating restriction applies after September 16, 2023. This is a compliance threshold, separate from commencement.
 
 ## Classification
 
@@ -84,7 +84,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Unmanned aircraft operators"
       ],
       "trigger": "Operations involving aircraft registered or subject to registration under Parts 47 or 48 and foreign civil unmanned aircraft in the US",
-      "exemptions": [],
+      "exemptions": [
+        "Part 91 operations transmitting ADS-B Out pursuant to § 91.225 are excluded from this subpart."
+      ],
       "incorporated": [],
       "binding": "unknown"
     }

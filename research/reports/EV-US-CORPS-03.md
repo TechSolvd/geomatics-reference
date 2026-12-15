@@ -63,7 +63,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    For precise location of the coastal shoreward limit, the text calls for surveying the mean high water line using the available tidal datum, preferably averaged over 18.6 years.
+    For precise location of the coastal shoreward limit, the provision requires surveying the mean high water line using the available tidal datum, preferably averaged over 18.6 years.
 
 ## Classification
 

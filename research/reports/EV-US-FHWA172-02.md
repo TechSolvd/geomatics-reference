@@ -72,7 +72,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Exceptions
 
     [
-      "Noncompetitive grounds include a single available source, qualifying emergency or inadequate competition after solicitation. The section also sets procedural conditions."
+      "Noncompetitive grounds include a single available source, qualifying emergency or inadequate competition after solicitation. The contracting agency submits justification to FHWA and obtains its approval before using this method."
     ]
 
 ## Provision

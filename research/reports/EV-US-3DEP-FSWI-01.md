@@ -58,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The Wisconsin program overview describes baseline 3DEP lidar at quality level 2 or better and points to Lidar Base Specification 2025 revision A or newer requirements.
+    The Wisconsin program overview describes baseline 3DEP lidar at quality level 2 or better and specifies compliance with Lidar Base Specification 2025 revision A or newer as a baseline requirement.
 
 ## Classification
 
