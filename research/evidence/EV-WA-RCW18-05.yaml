@@ -17,7 +17,7 @@ applicability: Washington · Engineering or surveying practice
 exceptions: []
 locator: RCW 18.43.130(6)(a)(i)–(ii)
 limitations:
-- Provision date unresolved.
+- Version date from SRC-WA-134, enrollment heading and § 11. Check subsequent rules and amendments.
 - Partial conditions only. Check remaining authorization provisions and entity type.
 provision:
   jurisdiction: Washington
@@ -26,7 +26,7 @@ provision:
   - Corporations
   trigger: Engineering or surveying practice
   exemptions: []
-  effective: null
+  effective: 2026-06-11
   expires: null
-  binding: unknown
-notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+  binding: conditional
+notes: Previously open commencement. Recheck RCW text against the enrolled chapter.

@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-DE-RULE
+author: codex-capital
+status: pending
+title: 24 DE Admin. Code 2700
+publisher: Delaware Board of Professional Land Surveyors
+source_type: rule
+jurisdiction: Delaware
+edition: 24 DE Admin. Code 2700, PDF history through 29 DE Reg. 223
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://regulations.delaware.gov/api/AdminCode/title24/2700/756e1576-f965-400a-bfde-16b0985ad1cd
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: c2ab1a24070039afb655328e05bc9a44236231461f5f054b5f0178c3e0433ece
+notes: Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm
+  amendment dates, Attachment A and intervening orders before reliance.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

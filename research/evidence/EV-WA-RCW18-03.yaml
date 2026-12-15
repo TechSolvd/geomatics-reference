@@ -16,8 +16,7 @@ applicability: Washington · Registration application
 exceptions: []
 locator: RCW 18.43.100(1)
 limitations:
-- Provision date unresolved.
-- Confirm commencement of 2026 c 134 § 10.
+- Version date from SRC-WA-134, enrollment heading and § 10. Check subsequent rules and amendments.
 provision:
   jurisdiction: Washington
   activity: Outside credentials
@@ -25,7 +24,7 @@ provision:
   - Outside registrants
   trigger: Registration application
   exemptions: []
-  effective: null
+  effective: 2026-06-11
   expires: null
-  binding: unknown
-notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+  binding: conditional
+notes: Previously open commencement. Recheck RCW text against the enrolled chapter.

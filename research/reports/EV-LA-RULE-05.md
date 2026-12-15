@@ -25,7 +25,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Use the full class definitions. Geographic labels alone may mislead."
+      "Use the full class definitions. Geographic labels alone may mislead.",
+      "August 20, 2024 dates the composite section under SRC-LA-DATE and SRC-LA-2024. Subsection B through B.4 was carried forward. Original commencement of those classes remains open."
     ]
 
 ## Replaces
@@ -50,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Page
 
-    38
+    Printed page 38
 
 ## Discipline
 

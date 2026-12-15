@@ -20,13 +20,12 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+    Previously open commencement. Recheck RCW text against the enrolled chapter.
 
 ## Limitations
 
     [
-      "Provision date unresolved.",
-      "Confirm commencement of 2026 c 134 § 10."
+      "Version date from SRC-WA-134, enrollment heading and § 10. Check subsequent rules and amendments."
     ]
 
 ## Replaces
@@ -91,8 +90,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "Registration application",
       "exemptions": [],
+      "effective": "2026-06-11",
       "incorporated": [],
-      "binding": "unknown"
+      "binding": "conditional"
     }
 
 ## Locator

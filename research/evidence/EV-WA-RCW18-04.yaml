@@ -16,7 +16,7 @@ applicability: Washington · Assistance under statutory supervision
 exceptions: []
 locator: RCW 18.43.130(2)
 limitations:
-- Provision date unresolved.
+- Version date from SRC-WA-134, enrollment heading and § 11. Check subsequent rules and amendments.
 provision:
   jurisdiction: Washington
   activity: Employee exception
@@ -24,7 +24,7 @@ provision:
   - Employees and subordinates
   trigger: Assistance under statutory supervision
   exemptions: []
-  effective: null
+  effective: 2026-06-11
   expires: null
-  binding: unknown
-notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+  binding: conditional
+notes: Previously open commencement. Recheck RCW text against the enrolled chapter.

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-WA-134
+author: codex-coordinator
+status: pending
+title: Engrossed Substitute House Bill 2229
+publisher: Washington State Legislature
+source_type: statute
+jurisdiction: Washington
+edition: Chapter 134, Laws of 2026
+published: null
+effective: 2026-06-11
+accessed: 2026-12-15
+url: https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/2229-S.SL.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 195a84bf5401e57e52df3595eb04b27c1274cb54e06f23ed1b6d8623f1f4bb57
+notes: Use enrollment header for commencement. Compare amendment markup with the certified chapter.
+limitations:
+- Sections 10 and 11 only. Check subsequent legislation.

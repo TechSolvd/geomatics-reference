@@ -20,12 +20,12 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+    Previously open commencement. Recheck RCW text against the enrolled chapter.
 
 ## Limitations
 
     [
-      "Provision date unresolved."
+      "Version date from SRC-WA-134, enrollment heading and § 11. Check subsequent rules and amendments."
     ]
 
 ## Replaces
@@ -90,8 +90,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "Assistance under statutory supervision",
       "exemptions": [],
+      "effective": "2026-06-11",
       "incorporated": [],
-      "binding": "unknown"
+      "binding": "conditional"
     }
 
 ## Locator

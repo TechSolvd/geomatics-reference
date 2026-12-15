@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-RULE-05
+author: codex-capital
+source: SRC-DE-RULE
+section: 24 DE Admin. Code 2700 §§ 12.2 and 12.5
+page: 7, 9
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: ALTA/NSPS reference
+finding: The land title survey provision references the current ALTA/NSPS standard with amendments, including
+  a link between plat title and current publication.
+classification: fact
+applicability: Delaware · ALTA/NSPS land title survey
+exceptions: []
+locator: 24 DE Admin. Code 2700 §§ 12.2 and 12.5
+limitations:
+- Textual scope only. Commencement unresolved.
+- No fixed edition identified here. Incorporation scope and third-party technical requirements outside
+  this finding.
+provision:
+  jurisdiction: Delaware
+  activity: ALTA/NSPS reference
+  actors:
+  - Land surveyors
+  trigger: ALTA/NSPS land title survey
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm
+  amendment dates, Attachment A and intervening orders before reliance.

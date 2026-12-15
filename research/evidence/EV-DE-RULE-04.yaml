@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-RULE-04
+author: codex-capital
+source: SRC-DE-RULE
+section: 24 DE Admin. Code 2700 §§ 12.1–12.2, 12.2.6–7, 12.2.15
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Discrepancy reporting
+finding: The plat provisions cover notable discrepancies, title source and the nature of inconsistencies
+  such as gaps and overlaps. Showing physical boundary evidence involves surveyor judgment.
+classification: legal
+applicability: Delaware · Boundary, subdivision or ALTA/NSPS land title survey
+exceptions: []
+locator: 24 DE Admin. Code 2700 §§ 12.1–12.2, 12.2.6–7, 12.2.15
+limitations:
+- Provision date unresolved.
+- Stricter specifications and Board exceptions require separate checks.
+provision:
+  jurisdiction: Delaware
+  activity: Discrepancy reporting
+  actors:
+  - Land surveyors
+  trigger: Boundary, subdivision or ALTA/NSPS land title survey
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Restored from the deferred Atlantic packet. Retrieval now matches the original digest. Confirm
+  amendment dates, Attachment A and intervening orders before reliance.
