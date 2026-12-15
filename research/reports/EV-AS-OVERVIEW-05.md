@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "For small UAS projects disclose actual counts below 30. Reporting a reduced test does not establish full conformity."
+      "Reporting a statistic alone does not establish conformity."
     ]
 
 ## Replaces
@@ -42,11 +42,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    pp. 251–252
+    Accuracy Reporting
 
 ## Page
 
-    251–252
+    251
 
 ## Discipline
 
@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    Report checkpoint residuals, extrema, mean, median, standard deviation and RMSE with the class. Separate measured results from intended production accuracy.
+    The reporting list includes individual checkpoint residuals, extrema, mean, median, standard deviation and RMSE.
 
 ## Classification
 
@@ -70,7 +70,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    International · Digital positional accuracy. For small UAS projects disclose actual counts below 30. Reporting a reduced test does not establish full conformity.
+    International · Digital positional accuracy. Reporting a statistic alone does not establish conformity.
 
 ## Exceptions
 
@@ -78,7 +78,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    pp. 251–252, Accuracy Reporting and reporting by data users
+    p. 251, Accuracy Reporting, list of statistics
 
 ## Conflicts
 

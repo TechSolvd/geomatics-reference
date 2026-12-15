@@ -58,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Edition
 
-    Unannotated online code through 2026 session
+    Unannotated online Chapter 22, accessed December 15, 2026
 
 ## Accessed
 

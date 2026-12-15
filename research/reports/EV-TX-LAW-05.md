@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "See §1071.002(8) for the state surveying scope involving General Land Office filings."
+      "Section version after repeal of (c) in 2019. Clauses (a) and (b) are distinct from ordinary registration."
     ]
 
 ## Replaces
@@ -66,7 +66,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    Texas · Licensure and entry. See §1071.002(8) for the state surveying scope involving General Land Office filings.
+    Texas · Licensure and entry. Section version after repeal of (c) in 2019. Clauses (a) and (b) are distinct from ordinary registration.
 
 ## Exceptions
 
@@ -82,7 +82,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "State land surveyor licensing separately requires professional registration, examination approval and passage, and an official oath.",
       "exemptions": [],
-      "effective": "2003-06-01",
+      "effective": "2019-09-01",
       "incorporated": [],
       "binding": "conditional"
     }

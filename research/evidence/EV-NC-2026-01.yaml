@@ -9,21 +9,21 @@ page: null
 discipline: Land surveying
 subject_id: SUB-SCOPE
 subject: Scope of surveying
-finding: The 2026 revisions to the definitions, qualification and exceptions sections took effect October 1,
-  2026.
+finding: Section 38A.1(n) dates the specific amendments in (c), (f) and (k) to October 1, 2026.
 classification: legal
-applicability: North Carolina · Scope of surveying. Does not date every unchanged clause or address later enactments.
+applicability: North Carolina · Scope of surveying. Subsections (a) and (b) instead apply retroactively from
+  July 1, 2022 to certificates or licenses issued from that date under (m).
 exceptions: []
 locator: §38A.1(c), (f), (k), (n)
 limitations:
-- Does not date every unchanged clause or address later enactments.
+- Subsections (a) and (b) instead apply retroactively from July 1, 2022 to certificates or licenses issued
+  from that date under (m).
 provision:
   jurisdiction: North Carolina
   activity: Scope of surveying
   actors:
   - Persons performing the defined activity
-  trigger: The 2026 revisions to the definitions, qualification and exceptions sections took effect October
-    1, 2026.
+  trigger: Section 38A.1(n) dates the specific amendments in (c), (f) and (k) to October 1, 2026.
   exemptions: []
   effective: 2026-10-01
   expires: null

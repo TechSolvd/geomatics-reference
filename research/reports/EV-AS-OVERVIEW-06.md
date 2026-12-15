@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Select assessment by deliverable and sensor. Platform choice alone does not set the class."
+      "Applies to the described UAS workflows."
     ]
 
 ## Replaces
@@ -43,6 +43,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Section
 
     Addenda discussion
+
+## Page
+
+    255
 
 ## Discipline
 
@@ -66,7 +70,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    International · Digital positional accuracy. Select assessment by deliverable and sensor. Platform choice alone does not set the class.
+    International · Digital positional accuracy. Applies to the described UAS workflows.
 
 ## Exceptions
 
@@ -74,7 +78,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    Addenda discussion, Addendum V
+    p. 255, Addendum V discussion
 
 ## Conflicts
 

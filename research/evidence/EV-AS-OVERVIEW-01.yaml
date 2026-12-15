@@ -12,9 +12,9 @@ subject: Digital positional accuracy
 finding: Compare mapped planimetric coordinates to more accurate reference coordinates and express the horizontal
   class using horizontal root mean square error (RMSE).
 classification: fact
-applicability: International · Digital positional accuracy. For orthophotos use unambiguously identifiable
-  points. Class selection depends on project needs.
+applicability: International · Digital positional accuracy. Horizontal and vertical tests address different
+  quantities.
 exceptions: []
 locator: pp. 249–250, Horizontal Positional Accuracy and Accuracy Assessment
 limitations:
-- For orthophotos use unambiguously identifiable points. Class selection depends on project needs.
+- Horizontal and vertical tests address different quantities.

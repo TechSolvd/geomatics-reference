@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Board copy checked against the OAH text for the cited sections. OAH direct retrieval timed out. Dates identify amendment histories in this snapshot. Later amendments and incorporated FGDC editions need confirmation before use.
+    Board-hosted copy. The researcher also read section .1600 through the OAH web publication on December 15, 2026. Direct broker retrieval from OAH timed out. Independent review uses this Board snapshot only. Check later amendments and incorporated editions separately.
 
 ## Limitations
 

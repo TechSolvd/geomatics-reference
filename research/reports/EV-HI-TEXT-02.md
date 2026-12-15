@@ -74,7 +74,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    §§ 716, 723, Land Chains and Standard Chains
+    § 716, last sentence on wear, and § 723, Standard Chains
 
 ## Conflicts
 

@@ -36,7 +36,7 @@ measurement:
   unit: ft
   measurement_type: Axis limit constant
   conditions: Class C positional testing limits each 95% error ellipse axis to 0.15 feet or 0.046 meters plus
-    150 ppm. Relative to referenced horizontal control.
+    150 ppm. Relative to referenced horizontal control points or property corners.
   relation: <=
   survey_class: C
   confidence: 95%

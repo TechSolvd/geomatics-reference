@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Prior agreements may change vegetated acceptance criteria. Separate internal swath consistency from absolute accuracy."
+      "The article discusses nonvegetated and vegetated results separately. Check project terms before applying acceptance criteria."
     ]
 
 ## Replaces
@@ -70,7 +70,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    International · Digital positional accuracy. Prior agreements may change vegetated acceptance criteria. Separate internal swath consistency from absolute accuracy.
+    International · Digital positional accuracy. The article discusses nonvegetated and vegetated results separately. Check project terms before applying acceptance criteria.
 
 ## Exceptions
 

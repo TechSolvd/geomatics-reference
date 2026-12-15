@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "The parties may adapt sampling for project conditions. Reduced tests require explicit qualification."
+      "Do not infer vegetated counts or small-project conformance from this example."
     ]
 
 ## Replaces
@@ -42,11 +42,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    pp. 250–251
+    Accuracy Assessment, condition 4
 
 ## Page
 
-    250–251
+    250
 
 ## Discipline
 
@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    For horizontal and nonvegetated assessments, 30 points is the starting recommendation through 1000 square kilometres. Larger areas warrant more. Vegetated assessment separately starts at 30.
+    For horizontal and nonvegetated accuracy the article describes a minimum of 30 checkpoints for a 1,000 square kilometre project and increasing counts with project size.
 
 ## Classification
 
@@ -70,7 +70,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    International · Digital positional accuracy. The parties may adapt sampling for project conditions. Reduced tests require explicit qualification.
+    International · Digital positional accuracy. Do not infer vegetated counts or small-project conformance from this example.
 
 ## Exceptions
 
@@ -78,7 +78,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    pp. 250–251, Accuracy Assessment, Table 4 and following discussion
+    p. 250, Accuracy Assessment, condition 4
 
 ## Conflicts
 

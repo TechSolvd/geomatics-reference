@@ -12,12 +12,12 @@ subject: Licensure and entry
 finding: State land surveyor licensing separately requires professional registration, examination approval
   and passage, and an official oath.
 classification: legal
-applicability: Texas · Licensure and entry. See §1071.002(8) for the state surveying scope involving General
-  Land Office filings.
+applicability: Texas · Licensure and entry. Section version after repeal of (c) in 2019. Clauses (a) and (b)
+  are distinct from ordinary registration.
 exceptions: []
 locator: §1071.255(a)–(b)
 limitations:
-- See §1071.002(8) for the state surveying scope involving General Land Office filings.
+- Section version after repeal of (c) in 2019. Clauses (a) and (b) are distinct from ordinary registration.
 provision:
   jurisdiction: Texas
   activity: Licensure and entry
@@ -26,6 +26,6 @@ provision:
   trigger: State land surveyor licensing separately requires professional registration, examination approval
     and passage, and an official oath.
   exemptions: []
-  effective: 2003-06-01
+  effective: 2019-09-01
   expires: null
   binding: conditional

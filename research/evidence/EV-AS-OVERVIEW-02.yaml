@@ -12,10 +12,10 @@ subject: Digital positional accuracy
 finding: Assess vertical error by comparing interpolated elevations with higher-accuracy checkpoints. Nonvegetated
   vertical RMSE drives acceptance while vegetated performance is reported separately.
 classification: fact
-applicability: International · Digital positional accuracy. Prior agreements may change vegetated acceptance
-  criteria. Separate internal swath consistency from absolute accuracy.
+applicability: International · Digital positional accuracy. The article discusses nonvegetated and vegetated
+  results separately. Check project terms before applying acceptance criteria.
 exceptions: []
 locator: pp. 249–250, Vertical Positional Accuracy and Accuracy Assessment
 limitations:
-- Prior agreements may change vegetated acceptance criteria. Separate internal swath consistency from absolute
-  accuracy.
+- The article discusses nonvegetated and vegetated results separately. Check project terms before applying
+  acceptance criteria.

@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "For orthophotos use unambiguously identifiable points. Class selection depends on project needs."
+      "Horizontal and vertical tests address different quantities."
     ]
 
 ## Replaces
@@ -70,7 +70,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    International · Digital positional accuracy. For orthophotos use unambiguously identifiable points. Class selection depends on project needs.
+    International · Digital positional accuracy. Horizontal and vertical tests address different quantities.
 
 ## Exceptions
 

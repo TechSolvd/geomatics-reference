@@ -4,17 +4,17 @@ status: pending
 id: EV-AS-OVERVIEW-04
 author: codex-as
 source: SRC-AS-OVERVIEW
-section: pp. 250–251
-page: 250–251
+section: Accuracy Assessment, condition 4
+page: '250'
 discipline: Remote sensing
 subject_id: SUB-REMOTE
 subject: Digital positional accuracy
-finding: For horizontal and nonvegetated assessments, 30 points is the starting recommendation through 1000
-  square kilometres. Larger areas warrant more. Vegetated assessment separately starts at 30.
+finding: For horizontal and nonvegetated accuracy the article describes a minimum of 30 checkpoints for a 1,000
+  square kilometre project and increasing counts with project size.
 classification: fact
-applicability: International · Digital positional accuracy. The parties may adapt sampling for project conditions.
-  Reduced tests require explicit qualification.
+applicability: International · Digital positional accuracy. Do not infer vegetated counts or small-project
+  conformance from this example.
 exceptions: []
-locator: pp. 250–251, Accuracy Assessment, Table 4 and following discussion
+locator: p. 250, Accuracy Assessment, condition 4
 limitations:
-- The parties may adapt sampling for project conditions. Reduced tests require explicit qualification.
+- Do not infer vegetated counts or small-project conformance from this example.

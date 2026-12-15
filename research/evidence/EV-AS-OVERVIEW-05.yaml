@@ -4,18 +4,17 @@ status: pending
 id: EV-AS-OVERVIEW-05
 author: codex-as
 source: SRC-AS-OVERVIEW
-section: pp. 251–252
-page: 251–252
+section: Accuracy Reporting
+page: '251'
 discipline: Remote sensing
 subject_id: SUB-REMOTE
 subject: Digital positional accuracy
-finding: Report checkpoint residuals, extrema, mean, median, standard deviation and RMSE with the class. Separate
-  measured results from intended production accuracy.
+finding: The reporting list includes individual checkpoint residuals, extrema, mean, median, standard deviation
+  and RMSE.
 classification: fact
-applicability: International · Digital positional accuracy. For small UAS projects disclose actual counts below
-  30. Reporting a reduced test does not establish full conformity.
-exceptions: []
-locator: pp. 251–252, Accuracy Reporting and reporting by data users
-limitations:
-- For small UAS projects disclose actual counts below 30. Reporting a reduced test does not establish full
+applicability: International · Digital positional accuracy. Reporting a statistic alone does not establish
   conformity.
+exceptions: []
+locator: p. 251, Accuracy Reporting, list of statistics
+limitations:
+- Reporting a statistic alone does not establish conformity.

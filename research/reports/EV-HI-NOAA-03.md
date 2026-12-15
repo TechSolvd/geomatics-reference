@@ -58,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    NGS reports GPS coordinates precise to an inch or better for the accepted monument site, while treating its established location as controlling.
+    NGS reports GPS coordinates accurate to an inch or better for the accepted monument site, while treating its established location as controlling.
 
 ## Classification
 
