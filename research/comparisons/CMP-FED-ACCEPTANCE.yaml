@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+id: CMP-FED-ACCEPTANCE
+author: codex-coordinator
+status: draft
+subject_id: SUB-ACCURACY
+subject: What did the independent check establish?
+evidence:
+- EV-US-GEO-FGCS-01
+- EV-US-GEO-FGCS-02
+- EV-US-3DEP-LBS13-02
+- EV-US-3DEP-LBS13-03
+- EV-US-3DEP-FSND-01
+- EV-US-FGDC-02
+- EV-US-FGDC-03
+- EV-US-FGDC-04
+- EV-US-FGDC-05
+method: Compare the test object, independence, statistic, sample and reporting convention before considering
+  any numerical ordering.
+analysis: Within FGCSVERT 4.1 first order has a higher minimum endpoint check count than the other orders.
+  The counts apply to different order classes. Neither is a substitute for a distributed product accuracy
+  sample. Historical lidar calibration control and independent checkpoints serve different roles. Report
+  a tested surface, statistic and method together.
+disagreements: []
+limitations:
+- A program summary error limit cannot be ranked against a confidence statement or a number of observations.
+  No universal tolerance follows.
+- Edition-specific comparison. Recheck amendments, agency instructions, contract terms and local applicability.

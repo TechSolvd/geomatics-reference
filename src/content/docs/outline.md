@@ -20,7 +20,7 @@ Use the chapters for practical decisions and the [research library](/research/) 
 6. [Survey control](/chapters/height-transfer/#design-the-check-before-observing)
 7. Instrumentation and calibration
 8. [Boundary and cadastral surveying](/chapters/retracement/)
-9. Topographic and engineering surveying
+9. [Topographic and engineering surveying](/chapters/tidal-crossing/)
 10. Construction surveying
 11. Field data collection
 12. Field-to-finish
