@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    For independent testing the NSSDA specifies at least 20 check points distributed to reflect the area of interest and error distribution. Planimetric coordinates or elevations are compared with corresponding points from a more accurate independent source.
+    For independent testing the NSSDA specifies at least 20 check points distributed to reflect the area of interest and error distribution. Horizontal testing compares planimetric coordinates of well-defined points. Vertical testing compares elevations. Both tests use corresponding points from a more accurate independent source.
 
 ## Classification
 
@@ -87,7 +87,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "unit": "check points",
       "relation": ">=",
       "conditions": "Independent positional accuracy test when enough check points can be identified. Distribute across the area of interest and error pattern.",
-      "methodology": "Compare corresponding point coordinates or elevations against an independent higher-accuracy source."
+      "methodology": "Compare well-defined point positions horizontally or corresponding elevations vertically against an independent higher-accuracy source."
     }
 
 ## Locator

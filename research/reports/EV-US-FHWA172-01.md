@@ -84,7 +84,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Recipients and subrecipients"
       ],
       "trigger": "Federally funded engineering and design related contracts for highway construction subject to 23 USC 112(a)",
-      "exemptions": [],
+      "exemptions": [
+        "Services outside the engineering and design related definition.",
+        "Services outside the furtherance of a highway construction project or activity subject to 23 USC 112(a)."
+      ],
       "incorporated": [],
       "binding": "unknown"
     }

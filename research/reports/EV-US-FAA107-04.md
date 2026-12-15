@@ -59,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The text distinguishes continuous ability to see the aircraft with vision unaided except corrective lenses from exercising that ability throughout flight. The latter falls to the pilot in command and control operator together or a visual observer.
+    The text distinguishes continuous ability to see the aircraft with vision unaided except corrective lenses from exercising that ability throughout flight. The ability condition covers the remote pilot in command, the person at the controls and any visual observer used. The latter falls to the pilot in command and control operator together or a visual observer.
 
 ## Classification
 

@@ -10,7 +10,7 @@ discipline: Land surveying
 subject_id: SUB-ACCURACY
 subject: Independent accuracy testing
 finding: For independent testing the NSSDA specifies at least 20 check points distributed to reflect
-  the area of interest and error distribution. Planimetric coordinates or elevations are compared with
+  the area of interest and error distribution. Horizontal testing compares planimetric coordinates of well-defined points. Vertical testing compares elevations. Both tests use
   corresponding points from a more accurate independent source.
 classification: standard
 applicability: United States · NSSDA positional accuracy testing within the geographic extent chosen
@@ -29,5 +29,5 @@ measurement:
   relation: '>='
   conditions: Independent positional accuracy test when enough check points can be identified. Distribute
     across the area of interest and error pattern.
-  methodology: Compare corresponding point coordinates or elevations against an independent higher-accuracy
+  methodology: Compare well-defined point positions horizontally or corresponding elevations vertically against an independent higher-accuracy
     source.

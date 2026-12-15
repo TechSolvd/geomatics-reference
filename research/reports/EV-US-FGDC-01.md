@@ -58,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The 2024 Code describes covered agency responsibilities for documenting geospatial data with relevant metadata and providing access to that metadata through the GeoPlatform.
+    The 2024 Code describes covered agency responsibilities for using geospatial data standards, including metadata standards, and other appropriate standards, documenting geospatial data with relevant metadata and providing access to that metadata through the GeoPlatform.
 
 ## Classification
 
