@@ -14,11 +14,9 @@ unset MANUAL_RELEASE
 case "${VERCEL_ENV:-}" in
     preview)
         target=build
-        unset SITE_URL
         ;;
     production)
         target=release-build
-        [[ -n ${SITE_URL:-} ]] || fail "Production needs SITE_URL"
         [[ ${VERCEL_GIT_PROVIDER:-} == github &&
            ${VERCEL_GIT_REPO_OWNER:-}/${VERCEL_GIT_REPO_SLUG:-} == TechSolvd/geomatics-reference &&
            ${VERCEL_GIT_COMMIT_REF:-} == main &&

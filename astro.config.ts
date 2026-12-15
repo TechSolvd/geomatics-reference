@@ -3,27 +3,17 @@ import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import celestia from "starlight-theme-celestia";
 
-const site = process.env.SITE_URL || undefined;
-if (
-  process.env.VERCEL_ENV === "production" &&
-  (!site || process.env.MANUAL_RELEASE !== "1")
-) {
-  throw new Error("Production requires SITE_URL and the release build");
+const production = process.env.VERCEL_ENV === "production";
+const domain = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+if (production && process.env.MANUAL_RELEASE !== "1") {
+  throw new Error("Production requires the release build");
 }
-if (site) {
-  const url = new URL(site);
-  if (
-    url.protocol !== "https:" ||
-    (site !== url.origin && site !== url.origin + "/")
-  ) {
-    throw new Error(
-      "SITE_URL must be an HTTPS origin without credentials, path, query or fragment",
-    );
-  }
+if (production && (!domain || !/^[a-z0-9.-]+$/i.test(domain))) {
+  throw new Error("Missing or invalid Vercel production domain");
 }
 
 export default defineConfig({
-  site,
+  site: production ? `https://${domain}` : undefined,
   integrations: [
     {
       name: "validated-research",

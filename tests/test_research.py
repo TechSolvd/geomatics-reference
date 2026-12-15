@@ -536,6 +536,8 @@ class Publication(unittest.TestCase):
         oid = git("rev-parse", "HEAD")
         git("update-ref", "refs/remotes/origin/main", oid)
 
+        domain = "manual.example.org"
+
         def build(release, ok=True, **variables):
             result = subprocess.run(
                 ["node_modules/.bin/astro", "build"],
@@ -544,7 +546,7 @@ class Publication(unittest.TestCase):
                 env=os.environ
                 | {
                     "MANUAL_RELEASE": str(int(release)),
-                    "SITE_URL": "",
+                    "VERCEL_PROJECT_PRODUCTION_URL": domain,
                     "VERCEL_ENV": "preview",
                 }
                 | variables,
@@ -564,12 +566,16 @@ class Publication(unittest.TestCase):
         self.assertTrue((self.root / "dist/records/EV-SC.yaml").exists())
         for url in links.urls:
             self.assertNotIn("/blob/", url)
-        site = "https://manual.example.org"
-        self.assertIn(
-            "release build", build(False, False, VERCEL_ENV="production", SITE_URL=site)
-        )
-        self.assertIn("HTTPS origin", build(True, False, SITE_URL=site + "/unexpected"))
-        build(True, SITE_URL=site, VERCEL_ENV="production")
+        self.assertFalse((self.root / "dist/sitemap-index.xml").exists())
+        site = f"https://{domain}"
+        self.assertNotIn(site, html)
+        self.assertIn("release build", build(False, False, VERCEL_ENV="production"))
+        for invalid in ("", "example.org/unexpected"):
+            self.assertIn(
+                "invalid Vercel production domain",
+                build(True, False, VERCEL_ENV="production", VERCEL_PROJECT_PRODUCTION_URL=invalid),
+            )
+        build(True, VERCEL_ENV="production")
         self.assertIn(
             site + "/sitemap-0.xml", (self.root / "dist/sitemap-index.xml").read_text()
         )
@@ -577,6 +583,7 @@ class Publication(unittest.TestCase):
             site + "/observation/", (self.root / "dist/sitemap-0.xml").read_text()
         )
         draft_html = (self.root / "dist/observation/index.html").read_text()
+        self.assertIn(f'rel="canonical" href="{site}/observation/"', draft_html)
         self.assertIn("No technical approval", draft_html)
         self.assertIn(f"/blob/{oid}/research/evidence/EV-HISTORY.yaml", draft_html)
         self.assertIn("https://example.invalid/exercise", draft_html)

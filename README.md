@@ -50,4 +50,4 @@ Codex delegates bounded packages, integrates findings, invokes independent Claud
 
 ## Vercel
 
-Follow the [Vercel setup and release checks](docs/vercel.md) to configure static Git previews, the production origin and validated releases from main.
+Follow the [Vercel setup and release checks](docs/vercel.md) to configure static Git previews and validated releases from main.

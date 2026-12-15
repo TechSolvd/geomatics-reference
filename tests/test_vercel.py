@@ -73,7 +73,7 @@ class Deployment(unittest.TestCase):
             "GIT_CONFIG_KEY_0": f"url.{self.repo.as_uri()}.insteadOf",
             "GIT_CONFIG_VALUE_0": "https://github.com/TechSolvd/geomatics-reference.git",
             "GIT_ALLOW_PROTOCOL": "file",
-            "SITE_URL": "https://manual.example.org",
+            "VERCEL_PROJECT_PRODUCTION_URL": "manual.example.org",
             "VERCEL_ENV": "production",
             "VERCEL_GIT_PROVIDER": "github",
             "VERCEL_GIT_REPO_OWNER": "TechSolvd",
@@ -94,11 +94,11 @@ case "$*" in
         test -f .installed
         test "$(git rev-parse refs/remotes/origin/main)" = "$VERCEL_GIT_COMMIT_SHA"
         mkdir dist
-        echo "$SITE_URL" > dist/sitemap-index.xml
+        echo "$VERCEL_PROJECT_PRODUCTION_URL" > dist/sitemap-index.xml
         ;;
     'exec -- just build')
         test -f .installed
-        test -z "${SITE_URL:-}${MANUAL_RELEASE:-}"
+        test -z "${MANUAL_RELEASE:-}"
         mkdir dist
         echo draft > dist/index.html
         ;;
@@ -130,14 +130,13 @@ esac
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(
             (self.workspace / "dist/sitemap-index.xml").read_text().strip(),
-            self.env["SITE_URL"],
+            self.env["VERCEL_PROJECT_PRODUCTION_URL"],
         )
         self.assertFalse((self.workspace / ".installed").exists())
 
     def test_fail_closed(self):
         for key, value in [
             ("VERCEL_ENV", ""),
-            ("SITE_URL", ""),
             ("VERCEL_GIT_PROVIDER", "other"),
             ("VERCEL_GIT_REPO_OWNER", "other"),
             ("VERCEL_GIT_REPO_SLUG", "other"),

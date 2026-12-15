@@ -28,4 +28,5 @@ jobs:
           just-version: 1.59.0
       - run: just image
       - run: just versions
-      - run: just verify
+      - name: Test and build Astro offline, including preview and release checks
+        run: just verify
