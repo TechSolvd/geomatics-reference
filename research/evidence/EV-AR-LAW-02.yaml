@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AR-LAW-02
+author: codex-delta
+source: SRC-AR-LAW
+section: A.C.A. § 17-30-101(4)(A), (C)
+page: PDF 46–47
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: The definition includes engineering surveys and construction compliance inspection where engineering
+  expertise is required. It excludes measuring land and other listed routine work.
+classification: fact
+applicability: Arkansas · Engineering chapter in the board’s 2020 reading text
+exceptions: []
+locator: A.C.A. § 17-30-101(4)(A), (C)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Subsequent acts and overlap with surveying measurement certification require separate review.
+provision:
+  jurisdiction: Arkansas
+  activity: Engineering scope
+  actors:
+  - Practitioners and firms
+  trigger: Engineering chapter in the board’s 2020 reading text
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: a9ba82da3850351b46e6a53ab34ce581a7d03f286fad4789cb36e38a6c215f85

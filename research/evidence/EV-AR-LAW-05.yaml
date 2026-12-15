@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AR-LAW-05
+author: codex-delta
+source: SRC-AR-LAW
+section: A.C.A. §§ 17-48-101(1), -201(c), -207(a), (c)–(d)
+page: PDF 60, 64–65, 71
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm authorization
+finding: Surveying firms generally obtain board authorization. The professional in responsible charge
+  signs and seals surveys and retains personal responsibility.
+classification: legal
+applicability: Arkansas · Survey services through a firm
+exceptions:
+- An individual operating under their own name is outside the firm definition. Section 207(c) exempts
+  surveying for the firm itself, its parent or subsidiary from the authorization certificate.
+locator: A.C.A. §§ 17-48-101(1), -201(c), -207(a), (c)–(d)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Arkansas
+  activity: Firm authorization
+  actors:
+  - Practitioners and firms
+  trigger: Survey services through a firm
+  exemptions:
+  - An individual operating under their own name is outside the firm definition. Section 207(c) exempts
+    surveying for the firm itself, its parent or subsidiary from the authorization certificate.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

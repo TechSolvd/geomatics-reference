@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KY-KAR150-07
+author: codex-delta
+source: SRC-KY-KAR150
+section: 201 KAR 18:150 § 10(2)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Permanent survey records
+finding: Permanent records include the survey plat or copy, any new description, sourced research, notes,
+  electronic field data and calculations supporting boundary location and reproduction.
+classification: legal
+applicability: Kentucky · Records used for a covered boundary survey
+exceptions: []
+locator: 201 KAR 18:150 § 10(2)–(3)
+limitations:
+- 2010 rule text, later certified. The site flags a separate proposal. Check replacement or renewal before
+  use.
+provision:
+  jurisdiction: Kentucky
+  activity: Permanent survey records
+  actors:
+  - Professional land surveyors
+  trigger: Records used for a covered boundary survey
+  exemptions: []
+  effective: 2010-12-03
+  expires: 2027-02-14
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 8bd5465f03510f5c18644207bd5a616a0d9b68086b2c3e542aad37e0ab1fe73d

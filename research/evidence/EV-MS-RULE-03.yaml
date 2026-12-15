@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MS-RULE-03
+author: codex-gulf
+source: SRC-MS-RULE
+section: Part 901, Rule 7.2 and Rule 7.3, opening paragraphs
+page: 33–34
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Survey plats
+finding: Boundary, route, easement and lease surveys require a plat sealed and signed by the responsible
+  professional surveyor, dated on sealing and showing scale, area and survey class.
+classification: legal
+applicability: Mississippi · Covered survey deliverables
+exceptions: []
+locator: Part 901, Rule 7.2 and Rule 7.3, opening paragraphs
+limitations:
+- Temporary version only. Check expiration, supersession and permanent adoption before reliance.
+provision:
+  jurisdiction: Mississippi
+  activity: Survey plats
+  actors:
+  - Professional surveyors
+  trigger: Covered survey deliverables
+  exemptions: []
+  effective: 2026-10-16
+  expires: null
+  binding: conditional
+notes: Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link. Claude checked
+  selected original passages at 3627fcb6. Limited to the cited edition and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 2baffc1a74bbda6d83b3941f7e154138e167f85d3f7751e15d2b9f465f22017d

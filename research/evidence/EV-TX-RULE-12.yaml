@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-RULE-12
+author: codex-plains
+source: SRC-TX-RULE
+section: 22 TAC § 138.91(c)
+page: '100'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Direction reference
+finding: Courses on survey drawings refer to an identifiable monumented line or an established geodetic
+  system for directional control.
+classification: legal
+applicability: Texas · Survey drawings showing courses
+exceptions: []
+locator: 22 TAC § 138.91(c)
+limitations:
+- Direction reference only. No fixed datum or coordinate accuracy inferred.
+provision:
+  jurisdiction: Texas
+  activity: Direction reference
+  actors:
+  - Land surveyors
+  trigger: Survey drawings showing courses
+  exemptions: []
+  effective: 2021-04-01
+  expires: null
+  binding: conditional
+notes: Stage 02C extended the pilot reading to the selected passages on pages 95–101. See the page field
+  for this provision. Claude checked selected original passages at 3627fcb6. Limited to the cited edition
+  and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 7506527006c771ee48a306d9f2cefd6229d2aec957536c1c4b12ee5da9ec1fbb

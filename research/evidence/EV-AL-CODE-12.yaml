@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-12
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-11(a)(13)–(16)
+page: 17–19
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Professional discipline
+finding: Discipline grounds include false information to the board, services outside competence and branch
+  practice without day-to-day supervision by the appropriate licensed professional.
+classification: legal
+applicability: Alabama · Board disciplinary proceedings
+exceptions: []
+locator: § 34-11-11(a)(13)–(16)
+limitations:
+- Provision date unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Professional discipline
+  actors:
+  - Licensees
+  trigger: Board disciplinary proceedings
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

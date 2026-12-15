@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-10
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-7(c)
+page: '14'
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Certified work product
+finding: Issued work product including plats and reports calls for seal, signature and date under board
+  rules to certify competence and responsibility. A digital signature is permitted.
+classification: legal
+applicability: Alabama · Issuance of professional work product
+exceptions: []
+locator: § 34-11-7(c)
+limitations:
+- Provision date unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Certified work product
+  actors:
+  - Licensees
+  trigger: Issuance of professional work product
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

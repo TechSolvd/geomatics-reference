@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-OK-R13
+author: codex-plains
+status: verified
+title: OAC 245:15-13-1 through 245:15-13-4
+publisher: Oklahoma State Board of Licensure for Professional Engineers and Surveyors
+source_type: rule
+jurisdiction: Oklahoma
+edition: Board reading text, September 2026 revision
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://oklahoma.gov/pes/resources/regulatory-documents/administrative-rules/chapter-15/subchapter-13/subchapters-245-15-13-1---245-15-13-4.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: f8080ecd5b40007962383d61bff432aafcc64977d752fa133ced466efd3769c6
+notes: Provision version dates per SRC-OK-INDEX and revised sections in SRC-OK-ORDER. No inference of
+  first enactment. Individual publication date unknown. Claude checked selected original passages at 3627fcb6.
+  Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: d19e8699440d83f06ecd6d4a2f58f9592617f7bdd91b0b5587d71653ad8ea015

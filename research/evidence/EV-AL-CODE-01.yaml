@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AL-CODE-01
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-1(13)a–b
+page: '5'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering practice
+finding: Services requiring engineering expertise include engineering surveys and construction review
+  for conformance with drawings and specifications. The definition addresses designated work involving
+  public protection.
+classification: fact
+applicability: Alabama · Professional engineering services
+exceptions: []
+locator: § 34-11-1(13)a–b
+limitations:
+- Textual scope only. Commencement unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Engineering practice
+  actors:
+  - Engineers
+  trigger: Professional engineering services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 1ccdc14d7b0e3d67ddfbcf327bcb227e0b0afb5758276b291225814f5c411ece

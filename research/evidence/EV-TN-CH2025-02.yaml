@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TN-CH2025-02
+author: codex-gulf
+source: SRC-TN-CH2025
+section: SB 0980, PC 178
+page: '57'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Deed description history
+finding: The April 2025 enactment summary describes surveyor preparation of a conveyance deed description
+  for property not previously described in a recorded instrument.
+classification: fact
+applicability: Tennessee · Deed descriptions under the 2025 version
+exceptions:
+- The abstract excepts deeds prepared for or by government agencies or departments.
+locator: SB 0980, PC 178
+limitations:
+- Historical version. See PC 996 in 2026 for a later change. Do not apply alone.
+provision:
+  jurisdiction: Tennessee
+  activity: Deed description history
+  actors:
+  - Registered land surveyors
+  trigger: Deed descriptions under the 2025 version
+  exemptions:
+  - The abstract excepts deeds prepared for or by government agencies or departments.
+  effective: 2025-04-11
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 2ef62c6a24e9fd696893ae1e0a399a1e04e0da76d047ba6d8af272e1d29c6ea8

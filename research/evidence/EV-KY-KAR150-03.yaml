@@ -1,0 +1,47 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KY-KAR150-03
+author: codex-delta
+source: SRC-KY-KAR150
+section: 201 KAR 18:150 § 7(1), (4)–(5), table row Unadjusted Closure
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Urban closure
+finding: The minimum unadjusted closure ratio is 1:10,000.
+classification: legal
+applicability: Kentucky · Urban boundary survey under § 7(4), loop or between control monuments
+exceptions:
+- Higher precision may apply. Rural is residual after urban criteria, which include qualifying suburban
+  properties.
+locator: 201 KAR 18:150 § 7(1), (4)–(5), table row Unadjusted Closure
+limitations:
+- 2010 rule text, later certified. The site flags a separate proposal. Check replacement or renewal before
+  use.
+provision:
+  jurisdiction: Kentucky
+  activity: Urban closure
+  actors:
+  - Professional land surveyors
+  trigger: Urban boundary survey under § 7(4), loop or between control monuments
+  exemptions:
+  - Higher precision may apply. Rural is residual after urban criteria, which include qualifying suburban
+    properties.
+  effective: 2010-12-03
+  expires: 2027-02-14
+  binding: conditional
+measurement:
+  value: '10000'
+  original: 1:10,000
+  unit: ratio denominator
+  measurement_type: Unadjusted closure
+  relation: '>='
+  conditions: Urban boundary survey under § 7(4), loop or between control monuments
+  survey_class: Urban
+  statistic: Unadjusted closure ratio
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 470593a45536d74ac3201f4d3e243594381d1dfdb927937f34ea26d2189b5ae8

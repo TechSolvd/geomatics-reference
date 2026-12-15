@@ -1,0 +1,46 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MS-RULE-07
+author: codex-gulf
+source: SRC-MS-RULE
+section: Part 901, Rule 7.4 and Rule 7.5(1), Unadjusted Closure, Class B
+page: 36–37
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Minimum unadjusted closure, Class B
+finding: Class B minimum unadjusted closure is 1:7,500 for the specified traverse.
+classification: legal
+applicability: Mississippi · Property subject to costly improvements justifying high accuracy. Conventional
+  traverse loop or traverse between known control monuments
+exceptions: []
+locator: Part 901, Rule 7.4 and Rule 7.5(1), Unadjusted Closure, Class B
+limitations:
+- Temporary version only. Check expiration, supersession and permanent adoption before reliance.
+provision:
+  jurisdiction: Mississippi
+  activity: Minimum unadjusted closure, Class B
+  actors:
+  - Surveyors
+  trigger: Property subject to costly improvements justifying high accuracy. Conventional traverse loop
+    or traverse between known control monuments
+  exemptions: []
+  effective: 2026-10-16
+  expires: null
+  binding: conditional
+measurement:
+  value: '7500'
+  original: 1:7,500
+  unit: ratio denominator
+  relation: '>='
+  measurement_type: Unadjusted closure
+  survey_class: B
+  conditions: Property subject to costly improvements justifying high accuracy
+  statistic: Unadjusted closure ratio
+  procedure: Conventional traverse loop or traverse between known control monuments
+notes: Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link. Claude checked
+  selected original passages at 3627fcb6. Limited to the cited edition and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: fd3aaf8b75ce4cd54b364095dbbf24ad4582ae638f00b9fa3d237874ad8a1f42

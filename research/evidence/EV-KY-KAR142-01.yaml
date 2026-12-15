@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KY-KAR142-01
+author: codex-delta
+source: SRC-KY-KAR142
+section: 201 KAR 18:142 §§ 1(3)–(4), 8(6)–(8)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Delegation
+finding: A surveyor may delegate aspects reasonably judged not to need personal participation to an employee
+  with actual review of all work. Only a licensee sets scope.
+classification: legal
+applicability: Kentucky · Work under direct supervisory control
+exceptions:
+- Employee definition excludes outside consultants and specialists. Site visits depend on project characteristics
+  and failure to visit a substantial proportion of surveys signals inadequate control.
+locator: 201 KAR 18:142 §§ 1(3)–(4), 8(6)–(8)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kentucky
+  activity: Delegation
+  actors:
+  - Professional land surveyors
+  trigger: Work under direct supervisory control
+  exemptions:
+  - Employee definition excludes outside consultants and specialists. Site visits depend on project characteristics
+    and failure to visit a substantial proportion of surveys signals inadequate control.
+  effective: 2015-12-04
+  expires: 2033-11-30
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 1588661162657310539b10a5d0a087f2408e13d3b8666adbd6fee3488ee29eb2

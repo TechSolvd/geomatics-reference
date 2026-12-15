@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-TN-JOURNAL
+author: codex-gulf
+status: verified
+title: House journal April 7, 2026
+publisher: Tennessee House of Representatives
+source_type: archive
+jurisdiction: Tennessee
+edition: April 7, 2026, fifty-fifth legislative day
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://capitol.tn.gov/bills/114/House/Journals/04072026RD55.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 29ddaa79f7006968093cdc53a278e7f72aba019b80a8c962fc6ae6f6253fd869
+notes: House legislative action only. Neither a final chapter nor confirmation of operative language.
+  Separate publication date unknown. Claude checked selected original passages at 3627fcb6. Limited to
+  the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 2875162930c38048f0cfe9fb6b736cf280f237254b431d3b6b36fe090ec60701

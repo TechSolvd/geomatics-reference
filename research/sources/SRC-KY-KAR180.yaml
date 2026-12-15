@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-KY-KAR180
+author: codex-delta
+status: verified
+title: 201 KAR 18:180. Business entity permits
+publisher: Kentucky Legislative Research Commission
+source_type: rule
+jurisdiction: Kentucky
+edition: 201 KAR 18:180 at access, amendment effective 2004-08-26
+published: null
+effective: 2004-08-26
+accessed: 2026-12-15
+url: https://apps.legislature.ky.gov/law/kar/titles/201/018/180/
+rights: Kentucky Legislative Research Commission © 2024 for site material. Restrict use to public legal
+  text, factual dates, attribution and original paraphrase. No third-party content or editorial reuse.
+sharing: public
+digest: 41bd51246c5237be546806ae61648534e0f7e4b413f540d87e10b06ea6c85be7
+notes: Current text as labelled at access. Rule dates follow the latest amendment, distinct from certification
+  or expiration. Publication date unknown. Claude checked selected original passages at 3627fcb6. Limited
+  to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: c9e459e860e9946b90900a8456e813aef4671fa8b2affa230b7ade0dd5508fa7

@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-SSC-LAYOUT
+subject_id: SUB-SCOPE
+subject: Does the layout establish a relationship to ownership?
+evidence:
+- EV-AL-CODE-02
+- EV-LA-RULE-01
+- EV-TX-PE-01
+- EV-KY-ACT-03
+classification: recommendation
+proposal: Describe the reference line and intended reliance before assigning project measurements. If
+  a layout request introduces a property determination, revisit professional responsibility and identify
+  who will establish the boundary relationship.
+rationale: The legal scope turns on what the measurement establishes and who takes responsibility.
+applicability: Planning layout, record measurements and related control.
+alternatives:
+- Separate the property determination from project layout and document the interface between the professionals.
+jurisdiction_exceptions:
+- Review Louisiana’s engineering interpretation condition and the Chapter 1071 boundary in Texas. Confirm
+  Kentucky’s current text.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/south-central/checks.md

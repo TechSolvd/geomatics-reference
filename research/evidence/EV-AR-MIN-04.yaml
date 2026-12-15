@@ -1,0 +1,47 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AR-MIN-04
+author: codex-delta
+source: SRC-AR-MIN
+section: §§ 1.2–1.3, 2.1 Table 1, Class D
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Relative positional tolerance
+finding: The table gives a horizontal tolerance of ±1.50 feet for Class D.
+classification: legal
+applicability: Arkansas · Class D (Mountain or Marsh) property, relative positions of corners within the
+  same survey
+exceptions: []
+locator: §§ 1.2–1.3, 2.1 Table 1, Class D
+limitations:
+- 2020 edition only. Check current codification, more stringent requirements and any necessary deviations
+  explained on the plat.
+provision:
+  jurisdiction: Arkansas
+  activity: Relative positional tolerance
+  actors:
+  - Licensed surveyors
+  trigger: Class D (Mountain or Marsh) property, relative positions of corners within the same survey
+  exemptions: []
+  effective: 2020-08-07
+  expires: null
+  binding: conditional
+measurement:
+  value: '1.50'
+  original: ±(1.50)
+  unit: ft
+  measurement_type: Horizontal positional tolerance
+  relation: ±
+  conditions: Class D (Mountain or Marsh) property, relative positions of corners within the same survey.
+    Distance without direction between measured marker and computed position. No confidence or adjustment
+    method inferred.
+  survey_class: D
+  statistic: Maximum allowable positional tolerance
+  dimensionality: 2D
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 087917047e4bd05874b42ac75ca8d5bdaba3dbdd3be28256add633fa36007e08

@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MS-LAW-12
+author: codex-gulf
+source: SRC-MS-LAW
+section: HB 1150 § 25, § 73-13-49(1)(b)–(c)
+page: '47'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Staff and federal exceptions
+finding: The exceptions cover employee or subordinate work for licensees under licensed responsibility,
+  checking and supervision, and US officers and employees practicing for the federal government in Mississippi.
+classification: legal
+applicability: Mississippi · Qualifying delegated or federal work
+exceptions:
+- The subordinate exception excludes final designs and decisions.
+locator: HB 1150 § 25, § 73-13-49(1)(b)–(c)
+limitations:
+- Version date per § 33 and SRC-MS-HISTORY. Compare subsequent amendments.
+provision:
+  jurisdiction: Mississippi
+  activity: Staff and federal exceptions
+  actors:
+  - Employees and subordinates
+  - United States government officers and employees performing federal engineering or surveying work in
+    Mississippi
+  trigger: Qualifying delegated or federal work
+  exemptions:
+  - The subordinate exception excludes final designs and decisions.
+  effective: 2026-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 7f1405e0673931853b35035449998ffcf5ed8813ca7874b9c251fce8fc6a87eb

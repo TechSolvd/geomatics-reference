@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-11
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-1(7), 9(a)(1)–(3), (7), (b)
+page: 4, 15–16
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm authorization
+finding: Firm practice or offers require board authorization. Multi-office Alabama services call for a
+  managing agent and resident professional. Authorization does not remove individual responsibility.
+classification: legal
+applicability: Alabama · Firm practice or offers
+exceptions:
+- Own-name sole proprietors fall outside the definition. Self, parent and subsidiary services and specified
+  industry-connected activities have exceptions. The industrial provision retains licensed direction and
+  document controls.
+locator: § 34-11-1(7), 9(a)(1)–(3), (7), (b)
+limitations:
+- Provision date unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Firm authorization
+  actors:
+  - Engineering and surveying firms
+  trigger: Firm practice or offers
+  exemptions:
+  - Own-name sole proprietors fall outside the definition. Self, parent and subsidiary services and specified
+    industry-connected activities have exceptions. The industrial provision retains licensed direction
+    and document controls.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

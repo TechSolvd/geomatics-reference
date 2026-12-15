@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TN-2025-01
+author: codex-gulf
+source: SRC-TN-2025
+section: § 62-18-109(a)(1)–(5)
+page: 527–528
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Qualification review
+finding: The text directs attention to experience, project exhibits, recommendations, character references
+  and payment. It permits interviews when needed and identifies eligibility barriers including absence
+  of a high school diploma or GED.
+classification: fact
+applicability: Tennessee · 2025 codification of registration pathways
+exceptions: []
+locator: § 62-18-109(a)(1)–(5)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical code text. Confirm subsequent amendments and board transition before use.
+provision:
+  jurisdiction: Tennessee
+  activity: Qualification review
+  actors:
+  - Survey registration applicants
+  trigger: 2025 codification of registration pathways
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: cfef955e36a98de45862f855621bc6696d82eacb878a1574735df0d90e5e2c37

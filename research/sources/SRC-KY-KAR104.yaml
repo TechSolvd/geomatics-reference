@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-KY-KAR104
+author: codex-delta
+status: verified
+title: 201 KAR 18:104. Seals and signatures
+publisher: Kentucky Legislative Research Commission
+source_type: rule
+jurisdiction: Kentucky
+edition: 201 KAR 18:104 at access, amendment effective 2015-12-04
+published: null
+effective: 2015-12-04
+accessed: 2026-12-15
+url: https://apps.legislature.ky.gov/law/kar/titles/201/018/104/
+rights: Kentucky Legislative Research Commission © 2024 for site material. Restrict use to public legal
+  text, factual dates, attribution and original paraphrase. No third-party content or editorial reuse.
+sharing: public
+digest: 30b067797bc0bc1380df58fd3ba2acf13badb38cd7f27843552e14791114536b
+notes: Current text as labelled at access. Rule dates follow the latest amendment, distinct from certification
+  or expiration. Publication date unknown. Claude checked selected original passages at 3627fcb6. Limited
+  to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 21c900cbd71fa515ebff57fe355a5a9f1f85e182009c5793e3b14df9d6748eab

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AL-CODE-08
+author: codex-gulf
+source: SRC-AL-CODE
+section: § 34-11-4(3)a.1, (5)
+page: 9–11
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Civil engineering graduate route
+finding: One route uses an approved civil engineering curriculum of at least four years with 15 semester
+  or 22.5 quarter hours of surveying, approved fundamentals and practice exams and at least four years
+  of acceptable progressive office and field experience combined. The Alabama exam and character and other
+  qualifications still apply.
+classification: legal
+applicability: Alabama · Civil engineering route to initial licensure
+exceptions: []
+locator: § 34-11-4(3)a.1, (5)
+limitations:
+- Provision date unresolved.
+- Chapter version labelled July 2018 in the board compilation. Check later law and rules.
+provision:
+  jurisdiction: Alabama
+  activity: Civil engineering graduate route
+  actors:
+  - Surveyor applicants
+  trigger: Civil engineering route to initial licensure
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

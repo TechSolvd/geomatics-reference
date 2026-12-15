@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-LAW-09
+author: codex-plains
+source: SRC-TX-LAW
+section: Occupations Code § 1071.352(a), (b)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Entity offers
+finding: An association, partnership or corporation offering professional surveying needs Board registration
+  and full-time employment of a registered professional land surveyor where services are offered. Practice
+  arrangements identify the responsible surveyor.
+classification: legal
+applicability: Texas · Offering professional surveying
+exceptions: []
+locator: Occupations Code § 1071.352(a), (b)
+limitations:
+- Date of section version. Read with 22 TAC § 138.77 before applying to multiple locations.
+provision:
+  jurisdiction: Texas
+  activity: Entity offers
+  actors:
+  - Associations, partnerships and corporations
+  trigger: Offering professional surveying
+  exemptions: []
+  effective: 2019-09-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 226daa63c0a65f3578ad7fb03975a3665975e850d370df0dff77fc2f5ec3b7c4

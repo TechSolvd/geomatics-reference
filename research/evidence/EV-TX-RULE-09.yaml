@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-RULE-09
+author: codex-plains
+source: SRC-TX-RULE
+section: 22 TAC § 138.57(a)
+page: '96'
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Professional statements
+finding: Surveyors issue objective, truthful statements and avoid oral or written assertions that are
+  fraudulent, deceptive or create misleading impressions.
+classification: legal
+applicability: Texas · Surveying statements
+exceptions: []
+locator: 22 TAC § 138.57(a)
+limitations:
+- Rule version date. Other disclosure obligations require separate checks.
+provision:
+  jurisdiction: Texas
+  activity: Professional statements
+  actors:
+  - Land surveyors
+  trigger: Surveying statements
+  exemptions: []
+  effective: 2022-07-03
+  expires: null
+  binding: conditional
+notes: Stage 02C extended the pilot reading to the selected passages on pages 95–101. See the page field
+  for this provision. Claude checked selected original passages at 3627fcb6. Limited to the cited edition
+  and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 1c6b8c011b4aa8dcdedfe7ce8cba28f4a48827a3574b53f36368da95011969af

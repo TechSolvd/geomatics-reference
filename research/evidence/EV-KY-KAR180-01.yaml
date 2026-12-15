@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KY-KAR180-01
+author: codex-delta
+source: SRC-KY-KAR180
+section: 201 KAR 18:180 §§ 1, 3–4
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm permits
+finding: The permit rule specifies annual calendar-year renewal and incorporates the 2004 application
+  form.
+classification: legal
+applicability: Kentucky · Business entity permits
+exceptions: []
+locator: 201 KAR 18:180 §§ 1, 3–4
+limitations:
+- Check who needs a permit under KRS 322.060. The incorporated administrative form was not evaluated.
+provision:
+  jurisdiction: Kentucky
+  activity: Firm permits
+  actors:
+  - Engineering and land surveying businesses
+  trigger: Business entity permits
+  exemptions: []
+  effective: 2004-08-26
+  expires: 2033-11-30
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 43a3ddbf8de97229416d8cff15fdc82db75cc8190dacf500943b892006802bfe

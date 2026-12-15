@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TN-2023-02
+author: codex-gulf
+source: SRC-TN-2023
+section: § 39-13-902(a)(5)
+page: 839–840
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Unmanned survey imagery
+finding: The codification separately identifies image capture for statutory land surveying by a duly registered
+  land surveyor.
+classification: fact
+applicability: Tennessee · Unmanned aircraft image capture in the 2023 text
+exceptions:
+- Images of persons or things on private property are subject to § 39-13-905 as incidental captures.
+locator: § 39-13-902(a)(5)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical code text. Confirm subsequent changes and § 39-13-905. Image permission alone does not establish
+  authority to practice.
+provision:
+  jurisdiction: Tennessee
+  activity: Unmanned survey imagery
+  actors:
+  - Registered land surveyors
+  trigger: Unmanned aircraft image capture in the 2023 text
+  exemptions:
+  - Images of persons or things on private property are subject to § 39-13-905 as incidental captures.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: a96ef076d5229a16d04c36703e965c86cb6f3143cfeca2018cea6cac29f917fb

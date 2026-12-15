@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-S22-02
+author: codex-plains
+source: SRC-OK-S22
+section: 59 O.S. § 475.22(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Supervised work
+finding: The exception covers work under direct control, personal supervision and verification by a licensee
+  or lawful paragraph 2 practitioner. It excludes final designs and decisions.
+classification: legal
+applicability: Oklahoma · Engineering or surveying support
+exceptions:
+- No final engineering or surveying designs or decisions.
+locator: 59 O.S. § 475.22(3)
+limitations:
+- Provision date unresolved.
+- Board reading copy. Verify current session amendments before use.
+provision:
+  jurisdiction: Oklahoma
+  activity: Supervised work
+  actors:
+  - Employees or subordinates of licensees and employees of lawful paragraph 2 practitioners
+  trigger: Engineering or surveying support
+  exemptions:
+  - No final engineering or surveying designs or decisions.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

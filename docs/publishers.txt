@@ -1,3 +1,15 @@
+apps.legislature.ky.gov
+bels.alabama.gov
+billstatus.ls.state.ms.us
+capitol.tn.gov
+labor.arkansas.gov
+oklahoma.gov
+www.capitol.tn.gov
+www.labor.arkansas.gov
+www.lapels.com
+www.legislature.ms.gov
+www.pepls.ms.gov
+www.texasattorneygeneral.gov
 www.scstatehouse.gov
 agriculture.mo.gov
 codes.ohio.gov

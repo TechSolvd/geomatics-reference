@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OK-S1-01
+author: codex-plains
+source: SRC-OK-S1
+section: 59 O.S. § 475.1
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice restriction
+finding: The statute restricts engineering and surveying practice, offers and representations of licensure
+  to licensed, authorized or exempt parties.
+classification: legal
+applicability: Oklahoma · Practice or offers in Oklahoma
+exceptions:
+- Check statutory authorization and § 475.22 exceptions.
+locator: 59 O.S. § 475.1
+limitations:
+- Provision date unresolved.
+- Board reading copy. Verify current session amendments before use.
+provision:
+  jurisdiction: Oklahoma
+  activity: Practice restriction
+  actors:
+  - Individuals and entities
+  trigger: Practice or offers in Oklahoma
+  exemptions:
+  - Check statutory authorization and § 475.22 exceptions.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.

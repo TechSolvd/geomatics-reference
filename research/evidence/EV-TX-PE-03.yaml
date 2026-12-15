@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-PE-03
+author: codex-plains
+source: SRC-TX-PE
+section: Occupations Code § 1001.301(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice license
+finding: Chapter 1001 conditions engineering practice on a license under that chapter.
+classification: legal
+applicability: Texas · Texas engineering practice
+exceptions:
+- Subchapter B contains conditional exemptions. Check § 1001.051 and the specific route.
+locator: Occupations Code § 1001.301(a)
+limitations:
+- Practice only. Title and compensation clauses require separate checks.
+provision:
+  jurisdiction: Texas
+  activity: Practice license
+  actors:
+  - Engineering practitioners
+  trigger: Texas engineering practice
+  exemptions:
+  - Subchapter B contains conditional exemptions. Check § 1001.051 and the specific route.
+  effective: 2003-09-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: ad7843631a49e62c2d9d1c40f2117dd72a64f30d7f31723b4f94b46798f74e8b
