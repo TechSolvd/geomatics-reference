@@ -1,0 +1,43 @@
+schema_version: '2'
+clearance: public
+id: EV-US-CORPS-03
+author: codex-atlantic
+status: pending
+source: SRC-US-CORPS-329-12-24
+section: 33 CFR § 329.12(a)(1)–(2)
+page: '378'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Coastal mean high water survey
+finding: For precise location of the coastal shoreward limit, the text calls for surveying the mean
+  high water line using the available tidal datum, preferably averaged over 18.6 years.
+classification: fact
+applicability: United States · Corps regulatory jurisdiction under the coastal provision where precise
+  location is necessary.
+exceptions:
+- Physical indicators of apparent shoreline are limited to estimates.
+locator: 33 CFR § 329.12(a)(1)–(2) · 378
+limitations:
+- Separate the seaward baseline inquiry. No inference about ownership, other regulatory programs or
+  a minimum field occupation.
+- July 2024 text only. Provision commencement, current effect and site-specific application unresolved.
+provision:
+  jurisdiction: United States
+  activity: Coastal mean high water survey
+  actors:
+  - Persons locating the regulatory limit for Corps purposes
+  trigger: Corps regulatory jurisdiction under the coastal provision where precise location is necessary.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '18.6'
+  original: 18.6 years
+  measurement_type: Preferred tidal datum averaging period
+  unit: years
+  relation: '='
+  conditions: Preference only for the available tidal datum when precise determination is necessary.
+    No requirement to observe for this duration at each site.
+  statistic: Averaging period
+  reference_frame: Available tidal datum

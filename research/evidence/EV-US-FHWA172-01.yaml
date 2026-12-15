@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FHWA172-01
+author: codex-coordinator
+status: pending
+source: SRC-US-FHWA172
+section: 23 CFR §§ 172.1 and 172.3, Engineering and design related services
+page: null
+discipline: Land surveying
+subject_id: SUB-PROCUREMENT
+subject: Federal-aid highway coverage
+finding: The definition expressly includes surveying and mapping for the covered highway project. The
+  applicability text places subrecipient compliance oversight with state transportation agencies or other
+  recipients.
+classification: fact
+applicability: United States · Federally funded engineering and design related contracts for highway construction
+  subject to 23 USC 112(a)
+exceptions:
+- Outside services and work unrelated to qualifying construction fall outside Part 172. Check the other
+  federal award rules.
+locator: 23 CFR §§ 172.1 and 172.3, Engineering and design related services
+limitations:
+- An agency name alone does not establish project coverage.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Federal-aid highway coverage
+  actors:
+  - Recipients and subrecipients
+  trigger: Federally funded engineering and design related contracts for highway construction subject
+    to 23 USC 112(a)
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FAA107-04
+author: codex-coordinator
+status: pending
+source: SRC-US-FAA107
+section: 14 CFR §§ 107.31, 107.200 and 107.205(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-UAS
+subject: Visual contact during collection
+finding: The text distinguishes continuous ability to see the aircraft with vision unaided except corrective
+  lenses from exercising that ability throughout flight. The latter falls to the pilot in command and
+  control operator together or a visual observer.
+classification: fact
+applicability: United States · Part 107 operations subject to the visual line of sight rule
+exceptions:
+- Waivers are limited to specified deviations and conditions. Section 107.205(c) excludes waiver for carrying
+  another’s property for compensation or hire.
+locator: 14 CFR §§ 107.31, 107.200 and 107.205(c)
+limitations:
+- An observer does not remove the separate ability condition. No complete flight checklist is supplied.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Visual contact during collection
+  actors:
+  - Pilot in command, control operator and any visual observer
+  trigger: Part 107 operations subject to the visual line of sight rule
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

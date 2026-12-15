@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-FGDC-04
+source: SRC-US-FGDC-NSSDA
+section: NSSDA § 3.2.2, including continuation on page 3-5
+page: 3-4 to 3-5
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Independent accuracy testing
+finding: For independent testing the NSSDA specifies at least 20 check points distributed to reflect
+  the area of interest and error distribution. Planimetric coordinates or elevations are compared with
+  corresponding points from a more accurate independent source.
+classification: standard
+applicability: United States · NSSDA positional accuracy testing within the geographic extent chosen
+  by the producer.
+exceptions:
+- If fewer than twenty points can be identified for testing, the standard directs an alternative evaluation.
+locator: NSSDA § 3.2.2, including continuation on page 3-5
+limitations:
+- Correct recording and processing errors before computation. This minimum cannot establish compliance
+  with later or separate specifications.
+measurement:
+  value: '20'
+  original: '20'
+  measurement_type: Minimum independent checkpoint count
+  unit: check points
+  relation: '>='
+  conditions: Independent positional accuracy test when enough check points can be identified. Distribute
+    across the area of interest and error pattern.
+  methodology: Compare corresponding point coordinates or elevations against an independent higher-accuracy
+    source.

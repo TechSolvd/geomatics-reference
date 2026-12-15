@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-FGDC-01
+source: SRC-US-FGDC-43
+section: 43 USC § 2808(a)(6), read with § 2801(3), (5) and (11)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Federal agency metadata responsibilities
+finding: The 2024 Code describes covered agency responsibilities for documenting geospatial data with
+  relevant metadata and providing access to that metadata through the GeoPlatform.
+classification: fact
+applicability: United States · Qualifying executive departments engaged in mission-related geospatial
+  work directly or through others, NASA and the General Services Administration.
+exceptions:
+- The definition excludes the Department of Defense and intelligence community elements. Check the separate
+  tribal, security and other exclusions in § 2801(5)(D).
+locator: 43 USC § 2808(a)(6), read with § 2801(3), (5) and (11)
+limitations:
+- Check current law, covered agency status, applicable standards and contract terms. This paragraph selects
+  no specific 1998 edition.

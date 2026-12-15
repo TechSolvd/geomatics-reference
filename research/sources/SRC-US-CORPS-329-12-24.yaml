@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-CORPS-329-12-24
+author: codex-atlantic
+status: pending
+title: 33 CFR § 329.12 · Geographic and jurisdictional limits of oceanic and tidal waters
+publisher: US Army Corps of Engineers
+source_type: rule
+jurisdiction: United States
+edition: 2024 annual edition, revised July 1
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.govinfo.gov/content/pkg/CFR-2024-title33-vol3/pdf/CFR-2024-title33-vol3-sec329-12.pdf
+rights: US government text. Attribute the Corps of Engineers. Paraphrase agency text only. Exclude third-party
+  material.
+sharing: public
+digest: 4d1739b548ddd601101fee02070458d769a173fd7da8b459270bc8d5cc7f6e95
+limitations:
+- Confirm current directives, contract specifications and local requirements before use.
+notes: Revision date only. Publication and commencement dates unresolved.

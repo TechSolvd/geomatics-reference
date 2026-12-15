@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-FGDC-05
+source: SRC-US-FGDC-META
+section: CSDGM §§ 2.4.1.1–2.4.1.2.2 and 2.4.2.1–2.4.2.2.2
+page: 12–13
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Metadata fields for positional accuracy
+finding: For horizontal and vertical positional accuracy, the 1998 content standard distinguishes narrative
+  reports from quantitative assessments. The quantitative fields pair an estimate in ground meters with
+  identification of the test.
+classification: standard
+applicability: United States · Definitions for digital geospatial metadata under the June 1998 revision.
+exceptions: []
+locator: CSDGM §§ 2.4.1.1–2.4.1.2.2 and 2.4.2.1–2.4.2.2.2
+limitations:
+- Check element applicability and agency profile. Do not assume that a value in feet from an accuracy
+  statement can be copied unchanged into a meter field.

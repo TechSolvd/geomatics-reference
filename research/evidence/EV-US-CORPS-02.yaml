@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+id: EV-US-CORPS-02
+author: codex-atlantic
+status: pending
+source: SRC-US-CORPS-325-1-24
+section: 33 CFR § 325.1(d)(3)–(4)
+page: '330'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Dredging application quantities
+finding: The application description covers material type, composition and quantity, dredging method
+  and disposal site and plans.
+classification: fact
+applicability: United States · Permit application for dredging in navigable waters of the United States.
+exceptions:
+- Check separate discharge or ocean disposal information under (d)(4).
+locator: 33 CFR § 325.1(d)(3)–(4) · 330
+limitations:
+- The cited clause supplies no method for surveying or computing quantities.
+- July 2024 text only. Provision commencement, current effect and site-specific application unresolved.
+provision:
+  jurisdiction: United States
+  activity: Dredging application quantities
+  actors:
+  - Department of the Army permit applicants
+  trigger: Permit application for dredging in navigable waters of the United States.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

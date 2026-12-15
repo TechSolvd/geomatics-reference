@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FAA107-02
+author: codex-coordinator
+status: pending
+source: SRC-US-FAA107
+section: 14 CFR § 107.12(a)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-UAS
+subject: Remote pilot and supervised controls
+finding: The text distinguishes the pilot in command, with the small UAS rating and § 107.65 qualification,
+  from another person manipulating controls under direct supervision with immediate takeover available
+  to that pilot.
+classification: fact
+applicability: United States · Part 107 operations
+exceptions:
+- Paragraph (c) permits specific FAA authorization for foreign-registered aircraft.
+locator: 14 CFR § 107.12(a)–(c)
+limitations:
+- Remote pilot credentials do not resolve surveying licensure.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Remote pilot and supervised controls
+  actors:
+  - Remote pilot in command and person at the controls
+  trigger: Part 107 operations
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

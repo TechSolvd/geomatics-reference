@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-3DEP-FSWI
+author: codex-west
+status: pending
+title: The 3D Elevation Program—Supporting Wisconsin’s Economy
+publisher: U.S. Geological Survey
+source_type: agency
+jurisdiction: United States
+edition: USGS Fact Sheet 2026–3007
+published: 2026-07-27
+effective: null
+accessed: 2026-12-15
+url: https://pubs.usgs.gov/publication/fs20263007/full
+rights: Federal agency publication. Attribute USGS. Only original summaries and citations for publication.
+  Limit review to agency text and discrete facts. Exclude external standards, third-party content
+  and illustrations.
+sharing: excerpt-only
+digest: 59f7dcc6cf32eb689f7e196c928a9023de829fc8ade70698cb48874394e91a9c
+limitations:
+- Check project-specific terms, corrections and later revisions.
+notes: First posting date. Program overview only, without a legal effective date.

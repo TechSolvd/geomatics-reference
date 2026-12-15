@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: SRC-US-FGDC-META
+title: Content Standard for Digital Geospatial Metadata
+publisher: Federal Geographic Data Committee
+source_type: standard
+jurisdiction: United States
+edition: FGDC-STD-001-1998, revised June 1998
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.fgdc.gov/standards/projects/FGDC-standards-projects/metadata/base-metadata/v2_0698.pdf
+rights: Federal Geographic Data Committee. FGDC lists this 1998 standard as unrestricted at its Endorsed
+  Geospatial Standards List. Use original paraphrase and limited agency text for checking. Exclude third-party
+  standards, tables and graphics.
+sharing: public
+digest: b608ec5721afd8764c72774f52ca97953c3a05e6e2ef6c6fe40a285737efebe3
+notes: Revision month only. Verify agency profile and later standards separately. No single legal commencement
+  assigned.
+limitations:
+- Check agency and project adoption separately. No inference of current legal force.

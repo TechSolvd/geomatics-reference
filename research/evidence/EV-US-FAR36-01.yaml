@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FAR36-01
+author: codex-coordinator
+status: pending
+source: SRC-US-FAR36
+section: 48 CFR 36.600, 36.601-1 and 36.601-4(a)(4), (b)
+page: null
+discipline: Land surveying
+subject_id: SUB-PROCUREMENT
+subject: Federal surveying acquisitions
+finding: The FAR text treats surveying as an architect-engineer service acquired under 36.601 from registered
+  surveyors or architects and engineers. It describes public announcement and negotiation based on qualifications
+  and competence at fair and reasonable prices.
+classification: fact
+applicability: United States · Architect-engineer acquisitions under Subpart 36.6
+exceptions:
+- Check firm eligibility and the mixed-services provisions in 36.601-3.
+locator: 48 CFR 36.600, 36.601-1 and 36.601-4(a)(4), (b)
+limitations:
+- Verify agency deviations and state authorization separately.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Federal surveying acquisitions
+  actors:
+  - Federal contracting officers
+  trigger: Architect-engineer acquisitions under Subpart 36.6
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

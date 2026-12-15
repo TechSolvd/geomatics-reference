@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-US-3DEP-FSND-01
+author: codex-west
+source: SRC-US-3DEP-FSND
+section: High-Quality Data and Products, opening sentence
+page: PDF 2
+discipline: Remote sensing
+subject_id: SUB-ACCURACY
+subject: Program summary of vertical error
+finding: The North Dakota fact sheet summarizes the vertical error limit for 3DEP lidar as 10 centimeters
+  measured by root mean square error in elevation.
+classification: fact
+applicability: United States · USGS 2026 North Dakota overview of program coverage.
+exceptions: []
+locator: High-Quality Data and Products, opening sentence
+limitations:
+- The summary leaves the surface, land cover, checkpoint design and uncertainty model unresolved.
+  Check the project specification before use.
+measurement:
+  value: '10'
+  original: '10'
+  unit: centimeters
+  relation: <=
+  measurement_type: Vertical error
+  statistic: RMSEz
+  dimensionality: Vertical
+  conditions: Program overview for 3DEP lidar. No project acceptance inference.

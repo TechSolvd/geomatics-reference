@@ -1,0 +1,99 @@
+# Research record EV-US-FGDC-04
+
+Disposition **pending**
+
+This report documents a research decision. Only reviewed manual pages provide guidance.
+
+[Canonical YAML](../evidence/EV-US-FGDC-04.yaml)
+
+## Schema version
+
+    2
+
+## Clearance
+
+    public
+
+## Author
+
+    codex-central
+
+## Limitations
+
+    [
+      "Correct recording and processing errors before computation. This minimum cannot establish compliance with later or separate specifications."
+    ]
+
+## Replaces
+
+    []
+
+## Status
+
+    pending
+
+## Id
+
+    EV-US-FGDC-04
+
+## Source
+
+    SRC-US-FGDC-NSSDA
+
+## Section
+
+    NSSDA § 3.2.2, including continuation on page 3-5
+
+## Page
+
+    3-4 to 3-5
+
+## Discipline
+
+    Land surveying
+
+## Subject id
+
+    SUB-ACCURACY
+
+## Subject
+
+    Independent accuracy testing
+
+## Finding
+
+    For independent testing the NSSDA specifies at least 20 check points distributed to reflect the area of interest and error distribution. Planimetric coordinates or elevations are compared with corresponding points from a more accurate independent source.
+
+## Classification
+
+    standard
+
+## Applicability
+
+    United States · NSSDA positional accuracy testing within the geographic extent chosen by the producer.
+
+## Exceptions
+
+    [
+      "If fewer than twenty points can be identified for testing, the standard directs an alternative evaluation."
+    ]
+
+## Measurement
+
+    {
+      "value": "20",
+      "original": "20",
+      "measurement_type": "Minimum independent checkpoint count",
+      "unit": "check points",
+      "relation": ">=",
+      "conditions": "Independent positional accuracy test when enough check points can be identified. Distribute across the area of interest and error pattern.",
+      "methodology": "Compare corresponding point coordinates or elevations against an independent higher-accuracy source."
+    }
+
+## Locator
+
+    NSSDA § 3.2.2, including continuation on page 3-5
+
+## Conflicts
+
+    []

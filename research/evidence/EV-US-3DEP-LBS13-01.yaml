@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-US-3DEP-LBS13-01
+author: codex-west
+source: SRC-US-3DEP-LBS13
+section: Collection, Multiple Discrete Returns
+page: 5 (PDF 15)
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Acquisition return capability
+finding: Version 1.3 specified acquisition capability for at least three returns per pulse in conventional
+  lidar collection. Full waveform information was supplemental.
+classification: historical
+applicability: United States · Conventional collection under the February 2018 edition.
+exceptions: []
+locator: Collection, Multiple Discrete Returns
+limitations:
+- Capability describes the collection system. No observed return count per pulse inferred.
+  Confirm later specifications.
+measurement:
+  value: '3'
+  original: three
+  unit: returns per pulse
+  relation: '>='
+  measurement_type: Acquisition capability
+  conditions: Conventional collection under version 1.3
+  methodology: Multiple discrete returns

@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FAA89-01
+author: codex-coordinator
+status: pending
+source: SRC-US-FAA89
+section: 14 CFR §§ 89.101, 89.105 and 89.120
+page: null
+discipline: Land surveying
+subject_id: SUB-UAS
+subject: Remote identification scope
+finding: The operating subpart addresses remote identification separately and points to §§ 89.110 and
+  89.115 for the compliance routes.
+classification: fact
+applicability: United States · Operations involving aircraft registered or subject to registration under
+  Parts 47 or 48 and foreign civil unmanned aircraft in the US
+exceptions:
+- Check the Part 91 condition in § 89.101(b) and applicable Administrator authorizations. The special
+  research provision is conditional.
+locator: 14 CFR §§ 89.101, 89.105 and 89.120
+limitations:
+- Check current implementation separately. A mapping assignment alone establishes no exception.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Remote identification scope
+  actors:
+  - Unmanned aircraft operators
+  trigger: Operations involving aircraft registered or subject to registration under Parts 47 or 48 and
+    foreign civil unmanned aircraft in the US
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

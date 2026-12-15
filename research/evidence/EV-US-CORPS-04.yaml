@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+id: EV-US-CORPS-04
+author: codex-atlantic
+status: pending
+source: SRC-US-CORPS-329-12-24
+section: 33 CFR § 329.12(a)(2) and (b)
+page: '378'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Bays and estuaries
+finding: The bay and estuary provision uses the mean high water edge for tidal waters, including shallow
+  or obstructed portions.
+classification: fact
+applicability: United States · Corps regulatory limits in bays and estuaries subject to tidal action.
+exceptions:
+- For marshes and similar areas, check the extent of inundation by mean high waters.
+locator: 33 CFR § 329.12(a)(2) and (b) · 378
+limitations:
+- Separate inland river and lake tests and questions of title.
+- July 2024 text only. Provision commencement, current effect and site-specific application unresolved.
+provision:
+  jurisdiction: United States
+  activity: Bays and estuaries
+  actors:
+  - Persons locating the regulatory limit for Corps purposes
+  trigger: Corps regulatory limits in bays and estuaries subject to tidal action.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

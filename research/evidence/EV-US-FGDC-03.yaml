@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-FGDC-03
+source: SRC-US-FGDC-NSSDA
+section: NSSDA §§ 3.2.1 and 3.2.3
+page: 3-4 to 3-6
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Accuracy estimates and report units
+finding: The NSSDA estimates positional accuracy using root-mean-square error against independent higher-accuracy
+  coordinates of the same points. It expresses reported accuracy at 95% confidence in ground distances,
+  using metric units for coordinates in meters and feet for coordinates in feet.
+classification: standard
+applicability: United States · NSSDA reporting of tested positional accuracy.
+exceptions:
+- The reporting provisions distinguish components, mixed-accuracy datasets and alternative evaluations.
+locator: NSSDA §§ 3.2.1 and 3.2.3
+limitations:
+- The reported confidence-level accuracy and the underlying RMSE are different quantities. Check conversion
+  assumptions separately. Distinguish reporting statements from metadata field definitions.

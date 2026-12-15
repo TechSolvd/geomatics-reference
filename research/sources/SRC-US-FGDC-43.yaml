@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: SRC-US-FGDC-43
+title: United States Code, Title 43, Chapter 46, Geospatial Data
+publisher: Office of the Law Revision Counsel, U.S. House of Representatives
+source_type: statute
+jurisdiction: United States
+edition: 2024 edition, chapter 46
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.govinfo.gov/content/pkg/USCODE-2024-title43/html/USCODE-2024-title43-chap46.htm
+rights: Federal text. Attribute the issuing agency. Exclude linked materials and third-party content.
+  Paraphrase only.
+sharing: public
+digest: ff7ccdad11effe73453048ffab76180e4abf57c9b4b905a28e8ad26c81f67e65
+notes: Edition year only. No common commencement across provisions. Check enactments and later amendments.
+limitations:
+- Federal text or inventory as cited. Confirm currency and project applicability before reliance.

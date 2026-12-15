@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-CORPS-325-1-24
+author: codex-atlantic
+status: pending
+title: 33 CFR § 325.1 · Applications for permits
+publisher: US Army Corps of Engineers
+source_type: rule
+jurisdiction: United States
+edition: 2024 annual edition, revised July 1
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.govinfo.gov/content/pkg/CFR-2024-title33-vol3/pdf/CFR-2024-title33-vol3-sec325-1.pdf
+rights: US government text. Attribute the Corps of Engineers. Paraphrase agency text only. Exclude third-party
+  material.
+sharing: public
+digest: 776b64c8ec4c3a0546e2614ce5c230338d84533d8a55aab6c50df18b4b3a3f1a
+limitations:
+- Confirm current directives, contract specifications and local requirements before use.
+notes: Revision date only. Publication and commencement dates unresolved.

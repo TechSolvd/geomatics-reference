@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FAA107-01
+author: codex-coordinator
+status: pending
+source: SRC-US-FAA107
+section: 14 CFR § 107.1(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-UAS
+subject: Civil small UAS scope
+finding: Part 107 addresses registration, airman certification, operations and eligibility to operate
+  over people.
+classification: fact
+applicability: United States · Small unmanned aircraft systems within the United States
+exceptions:
+- The section excludes air carrier operations, aircraft subject to 49 USC 44809 and specified operations
+  under exemptions or Part 91.
+locator: 14 CFR § 107.1(a)–(b)
+limitations:
+- Check the actual operating regime, including any public aircraft status. This is a scope screen only.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Civil small UAS scope
+  actors:
+  - Civil operators
+  trigger: Small unmanned aircraft systems within the United States
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
