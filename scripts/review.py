@@ -316,7 +316,7 @@ def run(args, folder):
             + "\n"
             + json.dumps(bundle, ensure_ascii=False)
         ).encode()
-        if len(payload) > 520000:
+        if len(payload) > 650000:
             raise ValueError("split review into bounded assignments")
         log["input_digest"] = hashlib.sha256(payload).hexdigest()
         log["source_digests"] = {k: v["metadata"]["sha256"] for k, v in packets.items()}

@@ -76,3 +76,17 @@ class Windows(unittest.TestCase):
         for inputs in [{name: body}, {name: body + "extra", path: raw}]:
             with self.assertRaises(ValueError):
                 collapse_reports(inputs)
+
+    def test_isolated_parser(self):
+        from scripts.excerpts import pdf_pages
+
+        with patch("scripts.excerpts.subprocess.run") as runner:
+            runner.return_value.stdout = b"Page one\f"
+            self.assertEqual(pdf_pages(b"fixture", 1, 1), ["Page one"])
+            command = runner.call_args.args[0]
+            self.assertEqual(command[0], "bwrap")
+            self.assertIn("--unshare-all", command)
+            self.assertIn("--clearenv", command)
+            self.assertNotIn("--share-net", command)
+            self.assertNotIn("--bind", command)
+            self.assertEqual(runner.call_args.kwargs["input"], b"fixture")
