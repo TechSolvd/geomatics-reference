@@ -120,6 +120,7 @@ class Delivery(unittest.TestCase):
             REVIEW
             | {
                 "role": "research",
+                "scope": ["research/sources/SRC-A.yaml"],
                 "source_digests": {"SRC-A": "a" * 64},
                 "examined_sources": ["SRC-A"],
             }
@@ -133,6 +134,12 @@ class Delivery(unittest.TestCase):
             {"disposition": "blocked"},
             {"status": "failed"},
             {"role": "research"},
+            {
+                "role": "research",
+                "scope": ["research/sources/SRC-A.yaml", "research/sources/SRC-B.yaml"],
+                "source_digests": {"SRC-A": "a" * 64},
+                "examined_sources": ["SRC-A"],
+            },
             {"role": "research", "source_digests": {"SRC-A": "a" * 64}},
             {"findings": [finding | {"severity": "medium"}]},
             {"findings": None},
