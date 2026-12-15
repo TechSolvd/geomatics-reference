@@ -3,13 +3,13 @@ import MarkdownContent from "@astrojs/starlight/components/MarkdownContent.astro
 import ResearchReferences from "./ResearchReferences.astro";
 import {catalog} from "../catalog";
 const {entry}=Astro.locals.starlightRoute;
-const {kind,proof,citations}=entry.data;
+const {kind,proof,citations=[]}=entry.data;
 const labels:Record<string,string>={"educational-draft":"Draft educational material",proposal:"Proposed recommendation",example:"Illustrative example"};
 const path=entry.filePath?.split("src/content/docs/")[1];
 ---
 <MarkdownContent>
-{labels[kind] && <p><strong>{labels[kind]} · No technical approval</strong></p>}
+{labels[kind] && <p><strong>{labels[kind]} · No technical approval</strong> · <a href="/disclaimer/">Publication disclaimer</a></p>}
 <slot/>
-{proof && <ResearchReferences ids={[proof,...citations]}/>}
+{(proof || citations.length > 0) && <ResearchReferences ids={proof ? [proof,...citations] : citations}/>}
 {path && <p><a href={catalog.base+"/commits/main/"+(catalog.revision ? "src/content/docs/"+path : "")}>Documentation history on GitHub</a></p>}
 </MarkdownContent>

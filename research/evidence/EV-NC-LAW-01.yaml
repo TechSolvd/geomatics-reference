@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NC-LAW-01
+author: codex-nc
+source: SRC-NC-LAW
+section: G.S. 89C-3(7)a.1
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of surveying
+finding: Survey practice encompasses boundary and easement retracement, subdivision surveys, monument positioning
+  and geodetic work.
+classification: legal
+applicability: North Carolina · Scope of surveying. The statute limits design authority. Evaluate exemptions
+  in §89C-25. Definition version from S.L. 2026-41 §38A.1(c), (n).
+exceptions: []
+locator: G.S. 89C-3(7)a.1, 3, 4, 6 and (7)b
+limitations:
+- The statute limits design authority. Evaluate exemptions in §89C-25. Definition version from S.L. 2026-41
+  §38A.1(c), (n).
+provision:
+  jurisdiction: North Carolina
+  activity: Scope of surveying
+  actors:
+  - Persons performing the defined activity
+  trigger: Survey practice encompasses boundary and easement retracement, subdivision surveys, monument positioning
+    and geodetic work.
+  exemptions: []
+  effective: 2026-10-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 46205db7b72ad0595bd9be86dd5fe511c9e051e25317322ced6b5ab6cc49c463
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

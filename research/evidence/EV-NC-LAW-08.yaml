@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-08
+author: codex-nc
+source: SRC-NC-LAW
+section: G.S. 89C-25(4) and 89C-3(10)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: Employees or assistants may work under professional responsible charge, meaning direct control and
+  personal supervision.
+classification: legal
+applicability: North Carolina · Exceptions to licensure. Check supervising license scope. Other exclusions
+  include qualified nonresident consulting associates under (5), specified government work under (6), and conditional
+  industry work under (7a) and (8). Date of current clause unresolved.
+exceptions: []
+locator: G.S. 89C-25(4) and 89C-3(10)
+limitations:
+- Check supervising license scope. Other exclusions include qualified nonresident consulting associates under
+  (5), specified government work under (6), and conditional industry work under (7a) and (8). Date of current
+  clause unresolved.
+- Effective date unresolved. Keep pending.
+provision:
+  jurisdiction: North Carolina
+  activity: Exceptions to licensure
+  actors:
+  - Persons invoking the specified exception
+  trigger: Employees or assistants may work under professional responsible charge, meaning direct control and
+    personal supervision.
+  exemptions:
+  - Check supervising license scope. Other exclusions include qualified nonresident consulting associates under
+    (5), specified government work under (6), and conditional industry work under (7a) and (8). Date of current
+    clause unresolved.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis.

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AS-NEWS-04
+author: codex-as
+source: SRC-AS-NEWS
+section: June 28 announcement
+page: null
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: The summary identifies a 30-checkpoint minimum and a 120-point ceiling for large projects.
+classification: fact
+applicability: International · Digital positional accuracy. Check category, area and reduced-sample reporting
+  provisions before specifying counts. These are not a universal sampling plan.
+exceptions: []
+locator: June 28 announcement, significant changes items 5 and 6
+limitations:
+- Check category, area and reduced-sample reporting provisions before specifying counts. These are not a universal
+  sampling plan.
+measurement:
+  value: '30'
+  original: '30'
+  unit: checkpoints
+  measurement_type: Announced minimum
+  conditions: Check category, area and reduced-sample reporting provisions before specifying counts. These
+    are not a universal sampling plan.
+  relation: '>='
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: cae2fc499b7532561901c21267be57470f09e9a525166adb6ba2b8056b1c2aea
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

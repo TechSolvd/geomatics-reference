@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AS-INDEX-01
+author: codex-as
+source: SRC-AS-INDEX
+section: Published Standards
+page: null
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: ASPRS lists Edition 2, Version 2 (2024) for digital geospatial positional accuracy.
+classification: fact
+applicability: International · Digital positional accuracy. Check project adoption and any errata separately.
+  LAS entries concern another specification.
+exceptions: []
+locator: Published Standards, Positional Accuracy Standards entry
+limitations:
+- Check project adoption and any errata separately. LAS entries concern another specification.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: ecf7cdeef982224be72725e413448186132af6ad6ea213c8445f9b6552b9cdcb
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

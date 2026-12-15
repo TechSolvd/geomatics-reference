@@ -108,7 +108,7 @@ class Source(Research):
     accessed: ReviewDate
     url: HttpUrl
     rights: Text
-    sharing: Literal["public", "metadata-only"]
+    sharing: Literal["public", "metadata-only", "excerpt-only"]
     digest: Digest | None
 
     @model_validator(mode="after")
@@ -513,10 +513,44 @@ def page_digest(page, body):
     return digest([page.model_dump(), body.strip()])
 
 
+DRAFT_CLAIMS = {
+    "educational-draft": ("Observation", Evidence, "verified"),
+    "proposal": ("Draft proposal", Recommendation, "draft"),
+}
+
+
+def draft_claim(name, kind, label, item, data):
+    expected, record_type, status = DRAFT_CLAIMS[kind]
+    if label != expected:
+        raise ValueError(f"{name}: wrong draft claim classification")
+    if not isinstance(item, record_type) or item.status != status:
+        raise ValueError(f"{name}: expected {status} {record_type.__name__}")
+    if isinstance(item, Recommendation):
+        if name not in item.pages:
+            raise ValueError(f"{name}: missing proposal backlink")
+        findings = [data[key] for key in item.evidence]
+    else:
+        findings = [item]
+    for finding in findings:
+        if data[finding.source].source_type == "supplement":
+            raise ValueError(f"{name}: primary evidence required")
+        provision = finding.provision
+        if provision and (
+            provision.effective
+            and provision.effective > date.today()
+            or provision.expires
+            and provision.expires < date.today()
+        ):
+            raise ValueError(f"{name}: inactive provision")
+
+
 def claims(name, body, page, data):
     from markdown_it import MarkdownIt
 
-    tokens = MarkdownIt().parse(body)
+    parser = MarkdownIt()
+    if page.kind in DRAFT_CLAIMS:
+        parser.enable("strikethrough")
+    tokens = parser.parse(body)
     found = set()
     for index, token in enumerate(tokens):
         if token.type in (
@@ -556,6 +590,10 @@ def claims(name, body, page, data):
             raise ValueError(f"{name}: exactly one strong claim label required")
         label, _, key = match.groups()
         item = data.get(key)
+        if page.kind in DRAFT_CLAIMS:
+            draft_claim(name, page.kind, label, item, data)
+            found.add(key)
+            continue
         if not isinstance(item, (Evidence, Recommendation)) or item.status not in (
             "verified",
             "approved",
@@ -597,6 +635,11 @@ def invalid_draft(page, body):
     text = " ".join(
         " ".join([page.title, page.description, body, *visible]).casefold().split()
     )
+    if page.citations and re.search(
+        r"\b(?:must|shall|mandatory|required|approved|obligations?|legally binding)\b",
+        text,
+    ):
+        return True
     return any(
         label.casefold() in text for label in (*LABELS.values(), "approved guidance")
     )
@@ -619,7 +662,7 @@ def validate(root=Path("research"), docs=Path("src/content/docs")):
             path.suffix != ".md" or invalid_draft(page, body)
         ):
             raise ValueError(
-                f"{name}: unreviewed content requires Markdown without raw HTML or reviewed labels"
+                f"{name}: unreviewed content requires Markdown without raw HTML, reviewed labels or claims of obligation"
             )
         pages[name] = page
         if page.kind == "reviewed":
@@ -635,6 +678,13 @@ def validate(root=Path("research"), docs=Path("src/content/docs")):
                 or proof.content_digest != page_digest(page, body)
             ):
                 raise ValueError(f"{name}: missing or stale publication review")
+        elif page.kind in DRAFT_CLAIMS and (
+            page.citations
+            or any(f"**{label}**" in body for label, _, _ in DRAFT_CLAIMS.values())
+        ):
+            if page.proof or name in INFO:
+                raise ValueError(f"{name}: unexpected review metadata or reserved page")
+            claims(name, body, page, data)
         elif (
             (page.kind == "information") != (name in INFO)
             or page.proof

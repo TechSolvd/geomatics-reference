@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NC-RULE-13
+author: codex-nc
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1604(d)
+page: PDF 33–34
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plats and certification
+finding: Boundary plats generally require a surveyor’s dated signature and seal. The rule specifies certification
+  for maps outside §47-30 certification and for survey reports.
+classification: legal
+applicability: North Carolina · Plats and certification. Check the prescribed preliminary marking exception
+  and distinguish recording procedures.
+exceptions: []
+locator: 21 NCAC 56 .1604(d), opening sentence and (12)
+limitations:
+- Check the prescribed preliminary marking exception and distinguish recording procedures.
+provision:
+  jurisdiction: North Carolina
+  activity: Plats and certification
+  actors:
+  - Surveyor preparing or certifying the identified plat
+  trigger: Boundary plats generally require a surveyor’s dated signature and seal. The rule specifies certification
+    for maps outside §47-30 certification and for survey reports.
+  exemptions: []
+  effective: 2020-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 9892294a33abc2f60e57f3355f097093643e499d161282ed1ec1c210fe65e986
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

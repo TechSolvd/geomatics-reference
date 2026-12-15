@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AS-NEWS-01
+author: codex-as
+source: SRC-AS-NEWS
+section: June 28 announcement
+page: null
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: The board adopted Edition 2, Version 2 on June 24, 2024 following public review.
+classification: fact
+applicability: International · Digital positional accuracy. The announcement distinguishes this release from
+  Edition 2, Version 1 of August 2023.
+exceptions: []
+locator: June 28 announcement, public review paragraph
+limitations:
+- The announcement distinguishes this release from Edition 2, Version 1 of August 2023.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 78e9b44cdc0caa507648131e2b4a1444ba6a4332d8c878e1fcec8f0e34e47985
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

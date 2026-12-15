@@ -7,6 +7,10 @@ kind: information
 
 Use this manual to develop surveying, geomatics, engineering and construction standards suited to your work. This first edition is in preparation. The [outline](/outline/) shows the planned coverage. No regulatory conclusions have been published.
 
+## Stage 01 studies
+
+Explore [professional scope](/pilots/practice/), [boundary checks and plats](/pilots/boundary/), [historical measurement](/pilots/chains/) and [aerial accuracy](/pilots/mapping/). The [project proposals](/pilots/proposals/) are drafts. Research references show the exact records and the type of review.
+
 ## Reading a claim
 
 - **Verified fact** and **professional practice** distinguish checked observations from customary methods.

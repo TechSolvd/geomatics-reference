@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-VARA-01
+author: codex-tx
+source: SRC-TX-VARA
+section: Town Tract of San Felipe de Austin
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: The agency describes a compass adjusted to true north with 10°37′ east variation and a Mexican vara
+  for this town survey.
+classification: historical
+applicability: Texas · Retracement and period evidence. The account’s eight percent reduction from a yard implies
+  33.12 inches while subtracting its stated 2.6 inches gives 33.4 inches. Check the original before conversion.
+exceptions: []
+locator: Town Tract of San Felipe de Austin, 1828, survey description
+limitations:
+- The account’s eight percent reduction from a yard implies 33.12 inches while subtracting its stated 2.6 inches
+  gives 33.4 inches. Check the original before conversion.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 03ee05cb7e9e31ab69cbd1fee620c4784e8fcf75134380822b5a32db6ec48b41
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

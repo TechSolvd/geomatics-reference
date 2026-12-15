@@ -97,6 +97,13 @@ def extract(data, mime):
         or data.startswith(b"%PDF")
     ):
         return kind, charset, "manual-required", None
+    if (
+        not charset
+        and kind == "text/html"
+        and b'<meta http-equiv=content-type content="text/html; charset=windows-1252">'
+        in data[:1024].lower()
+    ):
+        charset = "windows-1252"
     encoding = charset or "utf-8"
     if encoding not in (
         "utf-8",

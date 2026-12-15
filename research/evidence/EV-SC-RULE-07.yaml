@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-SC-RULE-07
+author: codex-sc
+source: SRC-SC-RULE
+section: R. 49-450(C)
+page: '25'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plats and certification
+finding: The plat face lists primary materials used to establish boundaries.
+classification: legal
+applicability: South Carolina · Plats and certification. Boundary establishment. Local recording checks remain
+  separate.
+exceptions: []
+locator: R. 49-450(C), PDF p. 25
+limitations:
+- Boundary establishment. Local recording checks remain separate.
+provision:
+  jurisdiction: South Carolina
+  activity: Plats and certification
+  actors:
+  - Surveyor preparing or certifying the identified plat
+  trigger: The plat face lists primary materials used to establish boundaries.
+  exemptions: []
+  effective: 2022-05-27
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: e8de4cc5cfb36fd9187ee43a275e0bf7ce9005b17b8d1192084c397dae88110e
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

@@ -1,0 +1,44 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-SC-RULE-06
+author: codex-sc
+source: SRC-SC-RULE
+section: R. 49-460(B)(5)
+page: '27'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary accuracy
+finding: Residential lots in closing, loan or mortgage surveys use the less restrictive of class requirements
+  and maximum closure of 0.05 foot.
+classification: legal
+applicability: South Carolina · Boundary accuracy. Retain this context. A fixed closure cannot be ranked against
+  a ratio without geometry.
+exceptions: []
+locator: R. 49-460(B)(5), PDF p. 27
+limitations:
+- Retain this context. A fixed closure cannot be ranked against a ratio without geometry.
+provision:
+  jurisdiction: South Carolina
+  activity: Boundary accuracy
+  actors:
+  - Surveyor responsible for the selected service or class
+  trigger: Residential lots in closing, loan or mortgage surveys use the less restrictive of class requirements
+    and maximum closure of 0.05 foot.
+  exemptions: []
+  effective: 2022-05-27
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.05'
+  original: '0.05'
+  unit: ft
+  measurement_type: Closure
+  conditions: Residential lots in closing, loan or mortgage surveys use the less restrictive of class requirements
+    and maximum closure of 0.05 foot.
+  relation: <=
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 65a610643677b386a18080161550257b844fa097b989621f44667d680d226f71
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

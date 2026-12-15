@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-LAW-04
+author: codex-tx
+source: SRC-TX-LAW
+section: §1071.254(a)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The ordinary registration route includes trainee certification, two years minimum qualifying delegated
+  experience, an accredited associate or bachelor’s degree with at least 32 approved semester hours, principles
+  and practice examination and required Texas examination sections.
+classification: legal
+applicability: Texas · Licensure and entry. Check supervision, examination permissions, the limited waiver
+  language in (c) and out-of-state provisions in §1071.259. The section history includes 2025 SB 1259 §4.
+exceptions: []
+locator: §1071.254(a)–(c)
+limitations:
+- Check supervision, examination permissions, the limited waiver language in (c) and out-of-state provisions
+  in §1071.259. The section history includes 2025 SB 1259 §4.
+provision:
+  jurisdiction: Texas
+  activity: Licensure and entry
+  actors:
+  - Practitioners, applicants or firms within the cited route
+  trigger: The ordinary registration route includes trainee certification, two years minimum qualifying delegated
+    experience, an accredited associate or bachelor’s degree with at least 32 approved semester hours, principles
+    and practice examination and required Texas examination sections.
+  exemptions: []
+  effective: 2025-09-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 829e6132a211d9dd92b0e30325f8a45542d4832b83326f4459d794c6bcc21764
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

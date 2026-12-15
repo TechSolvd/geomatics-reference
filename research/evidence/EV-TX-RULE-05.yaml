@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-RULE-05
+author: codex-tx
+source: SRC-TX-RULE
+section: 22 TAC §138.91(d)–(e)
+page: '100'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plats and certification
+finding: Survey drawings identify the firm and registration number, responsible surveyor and contact details,
+  seal, original signature, survey date and monument evidence.
+classification: legal
+applicability: Texas · Plats and certification. Apply Subchapter B sealing requirements. Distinguish monuments
+  found, placed and relied upon. Narrative substitution is addressed separately in (g).
+exceptions: []
+locator: 22 TAC §138.91(d)–(e), p. 100
+limitations:
+- Apply Subchapter B sealing requirements. Distinguish monuments found, placed and relied upon. Narrative substitution
+  is addressed separately in (g).
+provision:
+  jurisdiction: Texas
+  activity: Plats and certification
+  actors:
+  - Surveyor preparing or certifying the identified plat
+  trigger: Survey drawings identify the firm and registration number, responsible surveyor and contact details,
+    seal, original signature, survey date and monument evidence.
+  exemptions: []
+  effective: 2021-04-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 30abb4a940c607519a67d99f52569b256f0f39ff3496f1bd8619ad0a44f5c68f
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition. Source
+  coverage extended to p. 101 at 7754ac5. Cited text unchanged.

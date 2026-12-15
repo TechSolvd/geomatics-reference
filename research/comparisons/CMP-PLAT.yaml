@@ -1,0 +1,28 @@
+schema_version: '2'
+id: CMP-PLAT
+author: codex-coordinator
+clearance: public
+status: draft
+subject_id: SUB-PLAT
+subject: Evidence on the face of a plat
+evidence:
+- EV-SC-RULE-07
+- EV-SC-RULE-08
+- EV-NC-PLAT-01
+- EV-NC-PLAT-02
+- EV-NC-RULE-13
+- EV-TX-RULE-04
+- EV-TX-RULE-05
+- EV-TX-RULE-06
+- EV-TX-PUBLIC-02
+limitations:
+- Consult the exact form, exceptions, effective dates and local recording office.
+method: Trace the signatory, supporting evidence and filing purpose separately for property surveys, recordation
+  and public lands.
+analysis: South Carolina calls for primary boundary references and a class certificate on general property
+  plats. North Carolina recordation addresses boundary sources, survey precision and lines left unsurveyed,
+  with provisions for sheet sets. Texas drawing rules identify the responsible practitioner and monument evidence.
+  Its public-land field-note certification is a separate inquiry.
+disagreements:
+- A seal alone does not establish the scope of certification. A public-land certificate is not transferable
+  to a subdivision filing.

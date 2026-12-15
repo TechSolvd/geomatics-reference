@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HI-TEXT-01
+author: codex-hi
+source: SRC-HI-TEXT
+section: § 720
+page: null
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Measurement units
+finding: Stanley reports that 100-foot chains were usual and 50-foot versions existed. Links commonly measured
+  one foot, with six-inch variants for flexibility.
+classification: historical
+applicability: United Kingdom · Measurement units. Confirm the actual chain and link convention rather than
+  assuming a fixed link count.
+exceptions: []
+locator: § 720, Feet Chains
+limitations:
+- Confirm the actual chain and link convention rather than assuming a fixed link count.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 81fce72898ea4f9e07c2396c3c6578921bb94b387a70a8224e11ac0e7f25e856
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

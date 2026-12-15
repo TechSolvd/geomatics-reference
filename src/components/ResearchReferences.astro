@@ -2,10 +2,20 @@
 import {catalog,trail} from "../catalog";
 interface Props { ids:string[]; }
 const entries=trail(Astro.props.ids);
+const cited=new Set(entries.map(item=>item.id));
+const comparisons=Object.values(catalog.entries).filter(item=>
+  item.id.startsWith("CMP-") && item.status==="draft" &&
+  item.support.some(id=>cited.has(id))
+);
 ---
 <section aria-label="Research references">
 <h2>Research references</h2>
 <p>{catalog.revision ? "Records pinned to "+catalog.revision : "Local preview · records from this build"}</p>
+{comparisons.length>0 && <aside>
+  <h3>Related draft comparisons</h3>
+  <p>These studies share evidence with this page. They carry no technical approval.</p>
+  <ul>{comparisons.map(item=><li><a href={item.report}>{item.subject}</a></li>)}</ul>
+</aside>}
 {entries.map(item=><article id={"ref-"+item.id}>
 <h3>{item.id} · {item.title ?? item.subject ?? "Publication review"}</h3>
 {item.url && <p><a href={item.url}>Original source · {item.publisher}</a> · Edition {item.edition ?? "unknown"}</p>}

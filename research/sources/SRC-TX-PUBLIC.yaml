@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: SRC-TX-PUBLIC
+title: Texas Natural Resources Code, Chapter 21, Surveys and Field Notes
+publisher: Texas Legislature
+source_type: statute
+jurisdiction: Texas
+edition: Online codification of Chapter 21
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://tcss.legis.texas.gov/resources/NR/htm/NR.21.htm
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: 31c106ae7cd383c0e39c3d04b665dac6153e36d373002208b7b8c815f7ed7a8b
+author: codex-tx
+notes: Selected sections only. Dates indicate the cited section versions in the legislative history, not necessarily
+  the first appearance of each subclause. No single publication date shown. Stage01 at 922c278. Claude matched
+  original excerpts to the source. Bibliography checked separately.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: e34ad4f3b13044290459cf7a8c11786e37788c111c5025871b7e8d859c0a9232

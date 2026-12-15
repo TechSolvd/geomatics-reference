@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-TX-LAW-02
+author: codex-tx
+source: SRC-TX-LAW
+section: §1071.002(6)(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Mapping and construction
+finding: Survey data acquisition and mapping enter scope through their connection to covered acts.
+classification: legal
+applicability: Texas · Mapping and construction. Screen GIS, photogrammetry and LiDAR by purpose. This provision
+  gives no technology-wide ruling on independent mapping.
+exceptions: []
+locator: §1071.002(6)(B)
+limitations:
+- Screen GIS, photogrammetry and LiDAR by purpose. This provision gives no technology-wide ruling on independent
+  mapping.
+provision:
+  jurisdiction: Texas
+  activity: Mapping and construction
+  actors:
+  - Providers of the specified mapping or layout work
+  trigger: Survey data acquisition and mapping enter scope through their connection to covered acts.
+  exemptions: []
+  effective: 2005-06-17
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 93517c58f41418e7abf08df9e42bc43d3c74df7c30fb45cad71fa978298535d9
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

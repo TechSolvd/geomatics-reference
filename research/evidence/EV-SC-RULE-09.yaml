@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-SC-RULE-09
+author: codex-sc
+source: SRC-SC-RULE
+section: R. 49-460(D)(2)
+page: '28'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Mapping and construction
+finding: Covered GIS surveys require a board licensee and certified information on methods, accuracy classification,
+  work date and datum.
+classification: legal
+applicability: South Carolina · Mapping and construction. Review statutory exclusions. Check the distinct reporting
+  provisions in D(5).
+exceptions: []
+locator: R. 49-460(D)(2), (4), PDF p. 28
+limitations:
+- Review statutory exclusions. Check the distinct reporting provisions in D(5).
+provision:
+  jurisdiction: South Carolina
+  activity: Mapping and construction
+  actors:
+  - Providers of the specified mapping or layout work
+  trigger: Covered GIS surveys require a board licensee and certified information on methods, accuracy classification,
+    work date and datum.
+  exemptions: []
+  effective: 2022-05-27
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 9e74a019cac10f43ab6998cb5526b109f2529b388144d0b32a72b651f0a5e2c0
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

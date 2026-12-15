@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NC-2026-01
+author: codex-nc
+source: SRC-NC-2026
+section: §38A.1(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of surveying
+finding: Section 38A.1(n) dates the specific amendments in (c), (f) and (k) to October 1, 2026.
+classification: legal
+applicability: North Carolina · Scope of surveying. Subsections (a) and (b) instead apply retroactively from
+  July 1, 2022 to certificates or licenses issued from that date under (m).
+exceptions: []
+locator: §38A.1(c), (f), (k), (n)
+limitations:
+- Subsections (a) and (b) instead apply retroactively from July 1, 2022 to certificates or licenses issued
+  from that date under (m).
+provision:
+  jurisdiction: North Carolina
+  activity: Scope of surveying
+  actors:
+  - Persons performing the defined activity
+  trigger: Section 38A.1(n) dates the specific amendments in (c), (f) and (k) to October 1, 2026.
+  exemptions: []
+  effective: 2026-10-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 11edbe2a5679af90095f7c53f2df257220a4c969b01e984f7a9bd27cc0d40520
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HI-GLO-02
+author: codex-hi
+source: SRC-HI-GLO
+section: Of Measurements
+page: '3'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: Crews usually measured with 33-foot, 50-link chains but reported full 100-link chains and checked
+  the working chain daily against a standard.
+classification: historical
+applicability: United States · Retracement and period evidence. Four-pole chains were also possible. The implement
+  and recorded unit could differ.
+exceptions: []
+locator: Of Measurements, Chaining, and Marking, item 2, p. 3 (PDF 9)
+limitations:
+- Four-pole chains were also possible. The implement and recorded unit could differ.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 45b72be047c1c33a0f3c38e1617ec27cf59f5de694cddecb21f6ae1e1ec098d6
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

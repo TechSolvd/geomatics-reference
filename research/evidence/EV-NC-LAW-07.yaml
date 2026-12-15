@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-07
+author: codex-nc
+source: SRC-NC-LAW
+section: G.S. 89C-13(b)(1a)a
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: For entrants passing Fundamentals after January 1, 2013, degree or school routes require progressive
+  experience under varying supervision plus examinations including North Carolina content.
+classification: legal
+applicability: North Carolina · Licensure and entry. Approved bachelor’s or equivalent, approved associate
+  and secondary routes list total/supervised years of 2/2, 8/4 and 16/9 respectively. Earlier cohorts, comity
+  and engineer pathways differ. Commencement unresolved.
+exceptions: []
+locator: G.S. 89C-13(b)(1a)a, b, d and 89C-15(b)(3)–(4)
+limitations:
+- Approved bachelor’s or equivalent, approved associate and secondary routes list total/supervised years of
+  2/2, 8/4 and 16/9 respectively. Earlier cohorts, comity and engineer pathways differ. Commencement unresolved.
+- Effective date unresolved. Keep pending.
+provision:
+  jurisdiction: North Carolina
+  activity: Licensure and entry
+  actors:
+  - Practitioners, applicants or firms within the cited route
+  trigger: For entrants passing Fundamentals after January 1, 2013, degree or school routes require progressive
+    experience under varying supervision plus examinations including North Carolina content.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis.

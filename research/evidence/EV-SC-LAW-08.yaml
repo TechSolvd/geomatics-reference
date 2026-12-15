@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-SC-LAW-08
+author: codex-sc
+source: SRC-SC-LAW
+section: § 40-22-290(2)–(5)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: Tier A exclusions include land-record transcription, public-record cadastre maintenance, civilian
+  or commercial satellite data use and specified local-government GIS duties.
+classification: legal
+applicability: South Carolina · Exceptions to licensure. Check all nine items. Satellite language alone cannot
+  establish an airborne LiDAR exclusion.
+exceptions: []
+locator: § 40-22-290(2)–(5), (9)
+limitations:
+- Check all nine items. Satellite language alone cannot establish an airborne LiDAR exclusion.
+provision:
+  jurisdiction: South Carolina
+  activity: Exceptions to licensure
+  actors:
+  - Persons invoking the specified exception
+  trigger: Tier A exclusions include land-record transcription, public-record cadastre maintenance, civilian
+    or commercial satellite data use and specified local-government GIS duties.
+  exemptions:
+  - Check all nine items. Satellite language alone cannot establish an airborne LiDAR exclusion.
+  effective: 2016-06-03
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: e45162c64552215eba23d616134ed9bb602499b944163c25c68916c0d9abab68
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

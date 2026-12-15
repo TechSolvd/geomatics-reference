@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HI-NIST-01
+author: codex-hi
+source: SRC-HI-NIST
+section: Conversion table
+page: null
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Measurement units
+finding: A linear rod, pole or perch is 16.5 feet, one quarter of a 66-foot chain.
+classification: historical
+applicability: United States · Measurement units. Distinguish linear measures from the square rod.
+exceptions: []
+locator: Conversion table, rod and chain rows
+limitations:
+- Distinguish linear measures from the square rod.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: c03b60b6aad7d0ee2c0bc577a23ee02d2e7aefcc118eaaee91543abc83890da4
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

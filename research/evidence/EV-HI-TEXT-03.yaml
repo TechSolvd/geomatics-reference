@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HI-TEXT-03
+author: codex-hi
+source: SRC-HI-TEXT
+section: § 742
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: Stanley describes temperature observations to account for metal expansion during high-accuracy work.
+classification: historical
+applicability: United Kingdom · Retracement and period evidence. Determine whether observations and corrections
+  exist for the survey in question.
+exceptions: []
+locator: § 742, Chain and Band Thermometer
+limitations:
+- Determine whether observations and corrections exist for the survey in question.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: ce3dfbe1ab450b16851f5b86aea6bf76fac8b9e891b888d151808679117df6de
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HI-NOAA-01
+author: codex-hi
+source: SRC-HI-NOAA
+section: Discussion of 1863 Act and Robbins letter of November 1
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: The specified western longitude referred to Washington. Reading the same survey against an incorrect
+  Greenwich meridian led to a misleading discrepancy.
+classification: historical
+applicability: United States · Retracement and period evidence. Specific to the Arizona–New Mexico line.
+exceptions: []
+locator: Discussion of 1863 Act and Robbins letter of November 1, 1875
+limitations:
+- Specific to the Arizona–New Mexico line.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: def7def62aa7284534d8beabbb78f636253a3b17946cc20b6f09a7cf55e952b8
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

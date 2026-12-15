@@ -1,0 +1,44 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NC-RULE-11
+author: codex-nc
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1603(4) ratio of precision
+page: PDF 32–33
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary accuracy
+finding: Class C permits closure error up to one foot per 5,000 feet of parcel perimeter (1:5,000).
+classification: legal
+applicability: North Carolina · Boundary accuracy. Class C (rural and farmland) boundary surveys. Report preadjustment
+  precision ratio or positional accuracy.
+exceptions: []
+locator: 21 NCAC 56 .1603(4) ratio of precision
+limitations:
+- Class C (rural and farmland) boundary surveys. Report preadjustment precision ratio or positional accuracy.
+provision:
+  jurisdiction: North Carolina
+  activity: Boundary accuracy
+  actors:
+  - Surveyor responsible for the selected service or class
+  trigger: Class C permits closure error up to one foot per 5,000 feet of parcel perimeter (1:5,000).
+  exemptions: []
+  effective: 2020-07-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '5000'
+  original: 1:5,000
+  unit: ratio denominator
+  measurement_type: Linear closure
+  conditions: Class C (rural and farmland) boundary surveys. Report preadjustment precision ratio or positional
+    accuracy.
+  relation: '>='
+  survey_class: C
+  statistic: Unadjusted precision ratio
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 2b35f3e7aaa55e9dd865177df9b0cf56d71999dc9b11773c9ac3d0021359fcef
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

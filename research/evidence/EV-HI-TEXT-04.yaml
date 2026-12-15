@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HI-TEXT-04
+author: codex-hi
+source: SRC-HI-TEXT
+section: § 128
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: A balanced compass needle could still be misaligned magnetically and compromise a declination correction.
+classification: historical
+applicability: United Kingdom · Retracement and period evidence. A possible instrumental error. Its occurrence
+  in a specific survey requires evidence.
+exceptions: []
+locator: § 128, Correction of Errors
+limitations:
+- A possible instrumental error. Its occurrence in a specific survey requires evidence.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: affabac77f52022461eac09cdba6840310a50935105b54b7def0d62c9138d681
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

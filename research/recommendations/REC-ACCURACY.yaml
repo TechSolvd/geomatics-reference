@@ -1,0 +1,28 @@
+schema_version: '2'
+id: REC-ACCURACY
+author: codex-coordinator
+clearance: public
+status: draft
+subject_id: SUB-ACCURACY
+subject: Specify a test before choosing a number
+evidence:
+- EV-SC-RULE-01
+- EV-SC-RULE-05
+- EV-SC-RULE-06
+- EV-NC-RULE-02
+- EV-NC-RULE-05
+- EV-NC-RULE-06
+- EV-TX-RULE-01
+limitations:
+- This is a planning example. A ratio cannot establish boundary correctness.
+proposal: For matched urban traverses, evaluate a 1:10,000 preadjustment check alongside the applicable local
+  tests. Record geometry, classification and the reason for choosing the test.
+classification: recommendation
+rationale: The two urban examples coincide. A stronger local control ratio answers a different question.
+applicability: Matched urban A survey examples in the two Carolinas.
+alternatives:
+- Where allowed use a documented positional assessment with the appropriate reference and confidence model.
+jurisdiction_exceptions:
+- Check the South Carolina residential exception. Select Texas tolerances by service.
+pages:
+- pilots/proposals.md

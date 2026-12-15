@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AS-OVERVIEW-01
+author: codex-as
+source: SRC-AS-OVERVIEW
+section: pp. 249–250
+page: 249–250
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: Compare mapped planimetric coordinates to more accurate reference coordinates and express the horizontal
+  class using horizontal root mean square error (RMSE).
+classification: fact
+applicability: International · Digital positional accuracy. Horizontal and vertical tests address different
+  quantities.
+exceptions: []
+locator: pp. 249–250, Horizontal Positional Accuracy and Accuracy Assessment
+limitations:
+- Horizontal and vertical tests address different quantities.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: be5b72ffda41f4933792f6cf81da8f78977bfa2c93fe2482b6bb5eef2d68499e
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

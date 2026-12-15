@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NC-PLAT-01
+author: codex-nc
+source: SRC-NC-PLAT
+section: G.S. 47-30(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plats and certification
+finding: For covered recordation, the supervisor’s signed and sealed certificate identifies boundary sources
+  and preadjustment precision ratio or positional accuracy. Flag and source unsurveyed lines.
+classification: legal
+applicability: North Carolina · Plats and certification. For submissions from July 1, 2017. Check older signed
+  maps, special filings and exclusions under (h), (j), (l)–(o), including specified governmental boundaries
+  and highway plans.
+exceptions: []
+locator: G.S. 47-30(d), first three paragraphs
+limitations:
+- For submissions from July 1, 2017. Check older signed maps, special filings and exclusions under (h), (j),
+  (l)–(o), including specified governmental boundaries and highway plans.
+provision:
+  jurisdiction: North Carolina
+  activity: Plats and certification
+  actors:
+  - Surveyor preparing or certifying the identified plat
+  trigger: For covered recordation, the supervisor’s signed and sealed certificate identifies boundary sources
+    and preadjustment precision ratio or positional accuracy. Flag and source unsurveyed lines.
+  exemptions: []
+  effective: 2017-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 316c4731975600a3e6f0f253f7fe465707401b5e439250e3d84b2d726d7f75b2
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

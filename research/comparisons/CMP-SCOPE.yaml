@@ -1,0 +1,30 @@
+schema_version: '2'
+id: CMP-SCOPE
+author: codex-coordinator
+clearance: public
+status: draft
+subject_id: SUB-SCOPE
+subject: Boundary work and professional entry
+evidence:
+- EV-SC-LAW-01
+- EV-SC-LAW-02
+- EV-SC-LAW-03
+- EV-NC-LAW-01
+- EV-NC-LAW-05
+- EV-NC-LAW-06
+- EV-NC-2026-01
+- EV-TX-LAW-01
+- EV-TX-LAW-03
+- EV-TX-LAW-04
+- EV-TX-LAW-05
+limitations:
+- Selected entry criteria only. Check the complete current route, entity rules and exemptions locally.
+method: Compare a private boundary retracement, then change the actor from individual to firm or state land
+  surveyor. Read each section at its cited version date. Reproduce with the listed IDs across SUB-LICENSE,
+  SUB-SCOPE.
+analysis: All three definitions reach locating existing boundaries. South Carolina distinguishes Tier A disciplines
+  and firm authorization. North Carolina links personal licensure to practice and offers, with references,
+  work exhibits and different entry paths. Texas distinguishes registration, certification and a separate state
+  land surveyor credential. Its offer provision excludes reliance on certification alone.
+disagreements:
+- The supervised years in one entry route cannot rank jurisdictions. Education and qualifying work differ.

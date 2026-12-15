@@ -314,6 +314,80 @@ class Publication(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unreviewed"):
             self.check()
 
+    def test_cited_draft(self):
+        path = self.docs / "draft.md"
+        draft = (
+            "---\ntitle: Timing\ndescription: Exercise\nkind: educational-draft\n"
+            "citations: [EV-DEMO]\n---\n## Observation intervals\n\n"
+            "**Observation** The exercise uses seconds. (EV-DEMO)"
+        )
+        path.write_text(draft)
+        self.check()
+        for invalid, error in [
+            (draft.replace("EV-DEMO", "EV-MISSING"), "expected verified"),
+            (draft.replace("EV-DEMO", "REC-DEMO"), "expected verified"),
+            (draft.replace("**Observation**", "**Draft proposal**"), "classification"),
+            (draft.replace("uses", "must use"), "unreviewed"),
+            (draft.replace("uses", "~~approved~~"), "unreviewed"),
+            (draft.replace("[EV-DEMO]", "[EV-OTHER]"), "disagree"),
+            (draft.replace("[EV-DEMO]", "[]"), "disagree"),
+            (draft.replace("[EV-DEMO]", "[]").replace(" (EV-DEMO)", ""), "each claim"),
+            (draft.replace(" (EV-DEMO)", ""), "each claim"),
+            (draft + "\n\nNo citation.", "each claim"),
+            (draft.replace("citations:", "proof: PUB-DEMO\ncitations:"), "unexpected"),
+            (draft.replace("educational-draft", "example"), "uncited"),
+        ]:
+            with (
+                self.subTest(invalid=invalid),
+                self.assertRaisesRegex(ValueError, error),
+            ):
+                path.write_text(invalid)
+                self.check()
+        path.write_text(draft)
+        for folder in ("recommendations", "comparisons", "publications"):
+            shutil.rmtree(self.data / folder)
+        (self.docs / "exercise.md").unlink()
+        self.change(
+            "EV-DEMO",
+            status="pending",
+            reviewer=None,
+            reviewed_on=None,
+            reviewer_kind=None,
+            review_digest=None,
+        )
+        with self.assertRaisesRegex(ValueError, "expected verified"):
+            self.check()
+
+    def test_cited_proposal(self):
+        path = self.docs / "proposal.md"
+        draft = (
+            "---\ntitle: Timing\ndescription: Exercise\nkind: proposal\n"
+            "citations: [REC-DEMO]\n---\n## Recording\n\n"
+            "**Draft proposal** Record the interval in seconds. (REC-DEMO)"
+        )
+        path.write_text(draft)
+        with self.assertRaisesRegex(ValueError, "expected draft"):
+            self.check()
+        (self.docs / "exercise.md").unlink()
+        shutil.rmtree(self.data / "publications")
+        self.change(
+            "REC-DEMO",
+            status="draft",
+            reviewer=None,
+            reviewed_on=None,
+            reviewer_kind=None,
+            review_digest=None,
+            pages=["proposal.md"],
+        )
+        self.check()
+        path.write_text(draft.replace("REC-DEMO", "EV-DEMO"))
+        with self.assertRaisesRegex(ValueError, "expected draft"):
+            self.check()
+        path.write_text(draft)
+        self.change("REC-DEMO", pages=[])
+        with self.assertRaisesRegex(ValueError, "backlink"):
+            self.check()
+
     def test_unreviewed_claim_labels(self):
         path = self.docs / "draft.md"
         for kind in ("proposal", "educational-draft", "example"):
@@ -417,6 +491,10 @@ class Publication(unittest.TestCase):
                 ),
             )
         self.sign_synthetic()
+        (content / "observation.md").write_text(
+            "---\ntitle: Observation\ndescription: Exercise\nkind: educational-draft\n"
+            "citations: [EV-HISTORY]\n---\n**Observation** The exercise uses seconds. (EV-HISTORY)"
+        )
         data = validate(self.data, content)
         self.assertEqual(len(data), 25)
         self.assertEqual(data["EV-SC"].provision.effective, date(2000, 5, 1))
@@ -475,6 +553,11 @@ class Publication(unittest.TestCase):
         self.assertTrue((self.root / "dist/records/EV-SC.yaml").exists())
         self.assertNotIn("/blob/", html)
         build(True)
+        draft_html = (self.root / "dist/observation/index.html").read_text()
+        self.assertIn("No technical approval", draft_html)
+        self.assertIn(f"/blob/{oid}/research/evidence/EV-HISTORY.yaml", draft_html)
+        self.assertIn("https://example.invalid/exercise", draft_html)
+        self.assertNotIn("PUB-HISTORY", draft_html)
         for name in ["SC", "NC", "TX", "HISTORY", "ASPRS"]:
             html = (self.root / f"dist/{name.lower()}/index.html").read_text()
             for prefix in ["EV", "REC", "CMP", "PUB", "SRC"]:

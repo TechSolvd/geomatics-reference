@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HI-NIST-02
+author: codex-hi
+source: SRC-HI-NIST
+section: Conversion table
+page: null
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Measurement units
+finding: A survey link is 0.66 foot, and 80 survey chains make one statute mile.
+classification: historical
+applicability: United States · Measurement units. These relations use 66-foot chains.
+exceptions: []
+locator: Conversion table, link and mile rows
+limitations:
+- These relations use 66-foot chains.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 651d7737ca44745d3a31a75da4f4e7bd93bc658c016e05cbe4c06d65823aa876
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
