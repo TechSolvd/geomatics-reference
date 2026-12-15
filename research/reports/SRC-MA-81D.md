@@ -1,6 +1,6 @@
 # Research record SRC-MA-81D
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-ma02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    30904e701be6bc624a13c6b94d21cf86c9fe1dbb4829dbba1f79648a1cf487fa
+
 ## Notes
 
-    No single publication or effective date confirmed for the whole source. Check individual provisions. Reopened after only the weather display changed on line 5. Full refreshed visible text SHA-256 ffdcda0c9447fd6234edff26d415dcafcc51c3e15df86e452ca98eb0b52a20bb. Earlier passage review at 3d59026.
+    No single publication or effective date confirmed for the whole source. Check individual provisions. Reopened after only the weather display changed on line 5. Full refreshed visible text SHA-256 ffdcda0c9447fd6234edff26d415dcafcc51c3e15df86e452ca98eb0b52a20bb. Earlier passage review at 3d59026. Claude rechecked refreshed passages at 06d0f72.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

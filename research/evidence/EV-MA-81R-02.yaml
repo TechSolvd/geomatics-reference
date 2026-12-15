@@ -30,3 +30,4 @@ provision:
   expires: null
   binding: unknown
 notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.
+  Claude rechecked refreshed passages at 06d0f72.

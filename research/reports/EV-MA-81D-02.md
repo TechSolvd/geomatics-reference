@@ -1,6 +1,6 @@
 # Research record EV-MA-81D-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-ma02a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    d91226f9d835c225ff240ab8ff7716666a700b74bc38931f3158c717c68ad4c0
+
 ## Notes
 
-    Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+    Claude checked selected original passages at 3d59026. Limited to the cited version and scope. Claude rechecked refreshed passages at 06d0f72.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
