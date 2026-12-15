@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OH-R39-01
 author: codex-lakes
 source: SRC-OH-R39
@@ -28,3 +28,8 @@ provision:
   effective: 2014-11-30
   expires: null
   binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: cb8b60654c3f154e6303a695f9bfbd354f91cdb56e64c6ba0f059b8b80af647a

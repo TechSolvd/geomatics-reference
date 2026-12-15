@@ -37,3 +37,4 @@ measurement:
   unit: arcseconds per square root of angle count
   conditions: Closed traverse. Multiply coefficient by square root of number of angles.
   statistic: Magnitude of difference of measured and theoretical angle sums
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

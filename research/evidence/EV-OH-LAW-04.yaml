@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OH-LAW-04
 author: codex-lakes
 source: SRC-OH-LAW
@@ -29,3 +29,8 @@ provision:
   effective: 2012-05-22
   expires: null
   binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 0db77be696d3c6eb64f56493b0e8757ef7d6a65881c2a96fe2fc1e14e0effc3b

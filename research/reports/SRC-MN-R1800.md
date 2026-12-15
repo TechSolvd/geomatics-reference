@@ -1,6 +1,6 @@
 # Research record SRC-MN-R1800
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    6c440f1b07dd4bedfa5e4a783655b198fb84cf1e69de0b44d6f2251c73b043ad
+
 ## Notes
 
-    Electronic publication dates in 2023 and 2018 do not establish commencement. No common effective date.
+    Electronic publication dates in 2023 and 2018 do not establish commencement. No common effective date. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

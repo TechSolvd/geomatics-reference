@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-IL-FIRM-02
 author: codex-lakes
 source: SRC-IL-FIRM
@@ -29,3 +29,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: b5be51e5aead1ae00e6dc75d770c40e36a9e42d8a0cbb4ec0aaab1246ce8493b

@@ -1,6 +1,6 @@
 # Research record SRC-OH-R39
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-lakes
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    f6648f282cef49a89e0388abe5b6f68d29cef03a27eb343ad97b42b451b114c7
+
 ## Notes
 
-    No single publication or effective date confirmed for the whole source. Check individual provisions.
+    No single publication or effective date confirmed for the whole source. Check individual provisions. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

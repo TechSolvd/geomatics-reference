@@ -1,6 +1,6 @@
 # Research record EV-MO-CHECK-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    adf8839a490ca8f9c08ef6e42afe5a2513baa77b03e7e7e692f9d0b46a4aa0ea
+
+## Notes
+
+    Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

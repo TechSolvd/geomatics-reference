@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-IL-FAQ-02
 author: codex-lakes
 source: SRC-IL-FAQ
@@ -29,3 +29,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: b7fcd8a7dad3ce4056d14074f37b95f8b8f16e8f06f0df70169a6707978f8773

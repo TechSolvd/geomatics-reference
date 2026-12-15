@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MI-SURVEY
 author: codex-north
-status: pending
+status: verified
 title: Act 132 of 1970
 publisher: Michigan Legislature
 source_type: statute
@@ -18,6 +18,11 @@ sharing: public
 digest: 05690221c3d3a2a45fb79e661b5965e3313e3161dfb7f408509d041e93626cd6
 notes: Act effective April 1, 1971. No common effective date for amended provisions. Publication date
   unresolved. Section dates identify latest amendments in this reading copy. Render timestamps may change
-  independently of legislative amendments.
+  independently of legislative amendments. Claude checked selected original passages at f92aec3e. Limited
+  to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 4f6796034b2a1fd2c0d9283e0415c28601a0a57c8a6eaefcaea0e9d9ad4775a2

@@ -1,6 +1,6 @@
 # Research record SRC-WI-S443
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    315b0ab40eb64fc858d2e498db6f1952dd6c8dff238942543b269b61b6e77d22
+
 ## Notes
 
-    Section dates vary. See SRC-WI-358 for specific changes. Distinguish the publication date of this consolidation.
+    Section dates vary. See SRC-WI-358 for specific changes. Distinguish the publication date of this consolidation. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

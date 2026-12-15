@@ -1,6 +1,6 @@
 # Research record SRC-MI-SURVEY
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    4f6796034b2a1fd2c0d9283e0415c28601a0a57c8a6eaefcaea0e9d9ad4775a2
+
 ## Notes
 
-    Act effective April 1, 1971. No common effective date for amended provisions. Publication date unresolved. Section dates identify latest amendments in this reading copy. Render timestamps may change independently of legislative amendments.
+    Act effective April 1, 1971. No common effective date for amended provisions. Publication date unresolved. Section dates identify latest amendments in this reading copy. Render timestamps may change independently of legislative amendments. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

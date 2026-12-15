@@ -34,3 +34,4 @@ provision:
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

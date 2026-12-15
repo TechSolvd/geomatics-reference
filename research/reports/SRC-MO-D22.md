@@ -1,6 +1,6 @@
 # Research record SRC-MO-D22
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    33a239c33db9e0ffdc2bccf9b9e89e12f49ed1799f29ca5207b14c06899f39bc
+
 ## Notes
 
-    Bill status only. Emergency flag concerns a different section per HB 2149 section B. No single effective date. Publication date uncertain.
+    Bill status only. Emergency flag concerns a different section per HB 2149 section B. No single effective date. Publication date uncertain. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

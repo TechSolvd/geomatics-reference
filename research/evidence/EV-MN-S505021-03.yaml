@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MN-S505021-03
 author: codex-north
 source: SRC-MN-S505021
@@ -29,3 +29,8 @@ provision:
   effective: 2015-08-01
   expires: null
   binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: a255099eeeffcfe83d3126f78026ac30b31c232da567bed13e11fbddf127f191

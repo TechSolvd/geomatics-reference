@@ -1,6 +1,6 @@
 # Research record SRC-IA-355
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    7a7b9d65e34bcd77ad6beafc13c768ce93c3d6161cfe6bdd98754f11fc714efa
+
 ## Notes
 
-    2026 compilation. Generation stamp does not establish publication date. Check individual commencement and later enactments.
+    2026 compilation. Generation stamp does not establish publication date. Check individual commencement and later enactments. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

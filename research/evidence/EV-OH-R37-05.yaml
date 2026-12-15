@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OH-R37-05
 author: codex-lakes
 source: SRC-OH-R37
@@ -36,3 +36,8 @@ measurement:
   conditions: New descriptions and plats
   survey_class: Boundary
   procedure: Compute latitude and departure from reported lengths and directions
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 0b0736acf3a06f6f382e3d338237aab83a0c80e1231eccda2c2aff3fbc598e2c

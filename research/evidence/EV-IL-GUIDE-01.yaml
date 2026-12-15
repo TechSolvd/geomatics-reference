@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-IL-GUIDE-01
 author: codex-lakes
 source: SRC-IL-GUIDE
@@ -29,3 +29,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: c4891c56501c823f89f9ac77f0d00576cab84d7d8551235a9b5004cf34ca7260

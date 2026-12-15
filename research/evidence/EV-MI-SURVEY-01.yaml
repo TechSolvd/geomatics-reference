@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MI-SURVEY-01
 author: codex-north
 source: SRC-MI-SURVEY
@@ -32,3 +32,8 @@ provision:
   effective: 2024-02-13
   expires: null
   binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 912ce5a852d402be07a4cc10459c3a6d46a793c98adacade2ea5f846846a170a

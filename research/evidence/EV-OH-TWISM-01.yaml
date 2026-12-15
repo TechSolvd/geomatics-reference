@@ -1,5 +1,5 @@
 schema_version: '2'
-status: pending
+status: verified
 id: EV-OH-TWISM-01
 source: SRC-OH-TWISM
 author: codex-cases
@@ -19,4 +19,9 @@ locator: 2022-Ohio-4677, ¶¶ 1–4 and 60–63
 limitations:
 - No extension to other roles, part-time work or a surveying firm. Check subsequent law, rule changes
   and later decisions before reliance.
-notes: Case-specific holding. Three justices concurred in judgment only.
+notes: Case-specific holding. Three justices concurred in judgment only. Claude checked selected original
+  passages at f92aec3e. Limited to the cited edition and scope.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f88331e1bbb08d82cc6c1c5066d7955fff03b669fe8a6cf519216ae4478838e1

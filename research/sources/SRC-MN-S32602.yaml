@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MN-S32602
 author: codex-north
-status: pending
+status: verified
 title: Minnesota Statutes, Section 326.02
 publisher: Minnesota Office of the Revisor of Statutes
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: c9e10b6aeca7f8cc939922d6293089118ac4e9ae5ff97fcafca1333e7360a5e7
 notes: No exact publication day identified. Check subdivision amendment dates separately. See SRC-MN-C7,
-  SRC-MN-C236 and SRC-MN-S64502 for selected version dates.
+  SRC-MN-C236 and SRC-MN-S64502 for selected version dates. Claude checked selected original passages
+  at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: fef157d84beafc5313610c687ee13fd2f03585527676bb274f1de91609e56825

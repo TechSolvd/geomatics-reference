@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WI-AE7-06
 author: codex-north
 source: SRC-WI-AE7
@@ -35,3 +35,8 @@ measurement:
   relation: '='
   conditions: Display precision only. Not a field observation tolerance.
   survey_class: Property survey
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 7e60bd2fd171d5e42709d7022768537207e4f0f5c792039c3a0f785366a23e3c

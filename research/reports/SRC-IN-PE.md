@@ -1,6 +1,6 @@
 # Research record SRC-IN-PE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-lakes
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    c8beaefb262b23e86636c859ce1a4a3410f8e06c68e115f88049c682a725fbc9
+
 ## Notes
 
-    Historical unofficial compilation. Only the reproduced statutory provisions and minimal source identifiers for verification. Do not apply as current law. Publication and commencement dates unresolved.
+    Historical unofficial compilation. Only the reproduced statutory provisions and minimal source identifiers for verification. Do not apply as current law. Publication and commencement dates unresolved. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

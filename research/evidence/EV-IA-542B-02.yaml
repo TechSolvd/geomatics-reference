@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-IA-542B-02
 author: codex-central
 source: SRC-IA-542B
@@ -32,3 +32,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 964cde90d2dda9b7781e8105c28a7cf96a7031253c9dee19e469767ab6cc9cc1

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-IA-R1050
 author: codex-central
-status: pending
+status: verified
 title: IAC 481, chapter 1050
 publisher: Iowa General Assembly
 source_type: rule
@@ -18,5 +18,10 @@ sharing: public
 digest: 6b7d49bee8bc8076b297c24ccb14c2ed82bd6df494d5c33346e0ddba6a177743
 notes: Rule history distinguishes substantive effect from June 24, 2026 editorial transfer from 193C.
   No separate publication date established. Check scheduled rescission April 10, 2029 and any renewal.
+  Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: e2cfd6453bf236022a315f1413f316380b07ea332f3dfb0a1309650134a6517b

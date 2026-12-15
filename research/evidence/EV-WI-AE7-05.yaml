@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WI-AE7-05
 author: codex-north
 source: SRC-WI-AE7
@@ -35,3 +35,8 @@ measurement:
   conditions: Normalized 1:n denominator, which reverses the strict inequality. Depicted closed traverse.
   survey_class: Property survey
   statistic: Closure ratio
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 4ddc10a4c9f8353a2de821f209020a8b3e287ec86bba63ec3768c00eafb8eed6

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MO-S833-03
 author: codex-central
 source: SRC-MO-S833
@@ -30,3 +30,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 2dab59425e35a6e68111615f10ecb80ace6290380a6512fc9a4e4a98f72be434

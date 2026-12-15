@@ -1,6 +1,6 @@
 # Research record EV-OH-TWISM-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-cases
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    f88331e1bbb08d82cc6c1c5066d7955fff03b669fe8a6cf519216ae4478838e1
+
 ## Notes
 
-    Case-specific holding. Three justices concurred in judgment only.
+    Case-specific holding. Three justices concurred in judgment only. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

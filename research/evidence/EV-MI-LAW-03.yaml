@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MI-LAW-03
 author: codex-north
 source: SRC-MI-LAW
@@ -27,3 +27,8 @@ provision:
   effective: 1998-07-01
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: d78b73f0bb34df7b1fa0a21d6cd8f3529147a6fa1fdb1fa11cfaed135cb74444

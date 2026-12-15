@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-IL-GUIDE
 author: codex-lakes
-status: pending
+status: verified
 title: Illinois Code Enforcement Manual
 publisher: Illinois Department of Financial and Professional Regulation
 source_type: agency
@@ -17,6 +17,10 @@ rights: Public agency material. Author’s original paraphrase and bibliographic
 sharing: excerpt-only
 digest: f214024744d4d22f6fb5bde2203de74b16a4add89c2bdae4cd8623394fd58e28
 notes: Revision month only. IDFPR guidance, not direct legislative verification. Check current Act and
-  Part 1270.
+  Part 1270. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: cf878aaa56e348813f30a502dee93fb5ed6c566550bb2c4bba5ffd83f6fcaafe

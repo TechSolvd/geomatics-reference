@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MO-S809-01
 author: codex-central
 source: SRC-MO-S809
@@ -32,3 +32,8 @@ provision:
   effective: 2014-08-28
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 7d57e4f2d9d38653a78c6c73d5cf7909ee485f4cb2c229443538fb3811910095

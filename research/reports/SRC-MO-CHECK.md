@@ -1,6 +1,6 @@
 # Research record SRC-MO-CHECK
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    8be480a051a1b90ac81eeee06472179cc4244d41d9be2f7491f76183d058a4e9
+
 ## Notes
 
-    Historical administrative review prompts only. No enactment inferred. Printed version date only. Check current rules independently.
+    Historical administrative review prompts only. No enactment inferred. Printed version date only. Check current rules independently. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

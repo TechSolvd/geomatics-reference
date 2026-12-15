@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MO-S809
 author: codex-central
-status: pending
+status: verified
 title: SB 809, 2014, truly agreed to and finally passed
 publisher: Missouri Senate
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 8afa80910e3a0213c2085126f2e35006c9f08a957b2f998fcd67366be0518c56
 notes: Use § 327.181 only. See SRC-MO-D14 for signature and effective date. Other sections have changed.
-  Bracketed deletions excluded. Publication date unknown.
+  Bracketed deletions excluded. Publication date unknown. Claude checked selected original passages at
+  f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: c709abdbbbee350802c96ab759b571d94cb3e085fdcea8678ab81b6e0d503206

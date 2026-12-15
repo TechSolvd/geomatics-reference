@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OH-R37-08
 author: codex-lakes
 source: SRC-OH-R37
@@ -36,3 +36,8 @@ measurement:
   conditions: Reported distance of at least two hundred feet
   survey_class: Boundary
   procedure: Divide the distance established by the survey by this divisor to obtain the maximum error
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 92210a33353371cd3bd6f9b37d3337b172b21cab9fab5d179ade6b09959dccfb

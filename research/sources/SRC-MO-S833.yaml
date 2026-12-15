@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MO-S833
 author: codex-central
-status: pending
+status: verified
 title: SB 833, 2016, truly agreed to and finally passed
 publisher: Missouri Senate
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: d5010923c7d936f45d0423083281f6ae15d4fcda590a5b7a682b673cc33e878e
 notes: Final text. Revisor identifies SB 833 in § 327.272 history, effective August 28, 2016. History
-  requires a query URL unsupported by the broker. Confirm date separately. Publication date unknown.
+  requires a query URL unsupported by the broker. Confirm date separately. Publication date unknown. Claude
+  checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 6645e00e1cae3ea7f22316d50f3687c43ea789539136d96c230823c4f9268270

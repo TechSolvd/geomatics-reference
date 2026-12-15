@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-MW-CLOSURE
+subject_id: SUB-ACCURACY
+subject: Document the object of the closure check
+evidence:
+- EV-OH-R37-05
+- EV-MN-S505021-01
+- EV-MI-PLAT-01
+- EV-WI-AE7-05
+classification: recommendation
+proposal: Record the tested figure, component or ratio, units and inequality beside each closure result.
+  Compare results only after matching the tests.
+rationale: Equal decimal values can describe different tests.
+applicability: Plat and description review
+alternatives:
+- Keep separate calculation sheets for each figure.
+jurisdiction_exceptions:
+- Retain each jurisdiction’s inequality, units and object.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/midwest/checks.md

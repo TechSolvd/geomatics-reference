@@ -1,6 +1,6 @@
 # Research record SRC-MI-PLAT
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    2d137dc8ced7e54ddbc75bb464096b64a640cedb0b405928f2c0f3785b3f2d59
+
 ## Notes
 
-    No common publication or commencement date. Section dates identify latest amendments in this reading copy. Render timestamps may change independently of legislative amendments.
+    No common publication or commencement date. Section dates identify latest amendments in this reading copy. Render timestamps may change independently of legislative amendments. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 # Research record SRC-IA-R1052
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a0a7e97eefeef4a6c144ce98ce34881ce15dc28494d2f188f776753783380a0f
+
 ## Notes
 
-    Rule history distinguishes substantive effect from June 24, 2026 editorial transfer from 193C. No separate publication date established. Check scheduled rescission April 10, 2029 and any renewal.
+    Rule history distinguishes substantive effect from June 24, 2026 editorial transfer from 193C. No separate publication date established. Check scheduled rescission April 10, 2029 and any renewal. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

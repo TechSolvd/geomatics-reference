@@ -1,6 +1,6 @@
 # Research record SRC-MN-S64502
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    cd2148242cf53fa44a1170ef8841571ecb24e8378c4cb72973f600ac50c98cd0
+
 ## Notes
 
-    No exact publication day identified. Check subdivision amendment dates separately. See SRC-MN-C7, SRC-MN-C236 and SRC-MN-S64502 for selected version dates.
+    No exact publication day identified. Check subdivision amendment dates separately. See SRC-MN-C7, SRC-MN-C236 and SRC-MN-S64502 for selected version dates. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

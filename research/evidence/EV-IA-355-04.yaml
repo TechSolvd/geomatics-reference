@@ -35,3 +35,4 @@ measurement:
   relation: '>='
   statistic: Denominator of reciprocal closure error ratio
   conditions: Subdivision plat, exterior boundary where applicable
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

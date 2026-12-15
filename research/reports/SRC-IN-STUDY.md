@@ -1,6 +1,6 @@
 # Research record SRC-IN-STUDY
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-lakes
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a0f1541ffbfc12024df5cc4a18a7e72b55148fc1cccea3ce123efb0834fe1d40
+
 ## Notes
 
-    Month of edition only. Exam guidance, not a dated legal text.
+    Month of edition only. Exam guidance, not a dated legal text. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

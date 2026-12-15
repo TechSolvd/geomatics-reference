@@ -1,6 +1,6 @@
 # Research record SRC-IL-GUIDE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-lakes
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    cf878aaa56e348813f30a502dee93fb5ed6c566550bb2c4bba5ffd83f6fcaafe
+
 ## Notes
 
-    Revision month only. IDFPR guidance, not direct legislative verification. Check current Act and Part 1270.
+    Revision month only. IDFPR guidance, not direct legislative verification. Check current Act and Part 1270. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MO-CHECK-02
 author: codex-central
 source: SRC-MO-CHECK
@@ -29,3 +29,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: adf8839a490ca8f9c08ef6e42afe5a2513baa77b03e7e7e692f9d0b46a4aa0ea

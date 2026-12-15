@@ -1,5 +1,5 @@
 schema_version: '2'
-status: pending
+status: verified
 id: SRC-OH-TWISM
 author: codex-cases
 clearance: public
@@ -16,6 +16,11 @@ rights: Official judicial opinion. Attribute court. Paraphrase only and exclude 
 sharing: public
 digest: a260d4ae3567ff1273e1f48eaf4832cf1b4aaef4582e8e687559b23c71609377
 url: https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2022/2022-Ohio-4677.pdf
-notes: Judicial opinion. No statutory commencement assigned.
+notes: Judicial opinion. No statutory commencement assigned. Claude checked selected original passages
+  at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Case-specific appellate decision. No subsequent history or present reliance established.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 4d099688111d39c6fd7dea237ff134a82e2e7fe024aa3e4ddd3a0602fcc5c9c9

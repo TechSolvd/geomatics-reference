@@ -1,6 +1,6 @@
 # Research record SRC-MO-S809
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    c709abdbbbee350802c96ab759b571d94cb3e085fdcea8678ab81b6e0d503206
+
 ## Notes
 
-    Use § 327.181 only. See SRC-MO-D14 for signature and effective date. Other sections have changed. Bracketed deletions excluded. Publication date unknown.
+    Use § 327.181 only. See SRC-MO-D14 for signature and effective date. Other sections have changed. Bracketed deletions excluded. Publication date unknown. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

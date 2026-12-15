@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-IL-ENTRY
 author: codex-lakes
-status: pending
+status: verified
 title: Qualifications for licensure
 publisher: Illinois Department of Financial and Professional Regulation
 source_type: agency
@@ -17,5 +17,10 @@ rights: Public agency material. Author’s original paraphrase and bibliographic
 sharing: excerpt-only
 digest: c904141f3b726c9daf120628f4058560eda7de7f0b9b79295d60bde8586a7725
 notes: June 2018 and September 2025 describe the guide, not statutory dates. No precise day established.
+  Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 0f42ad84eb0d69e0376e1a12eb6f4dae01945055d25cfec61fba22f22d2b32c5

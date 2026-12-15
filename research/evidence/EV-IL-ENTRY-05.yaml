@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-IL-ENTRY-05
 author: codex-lakes
 source: SRC-IL-ENTRY
@@ -29,3 +29,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: bed7c2643718c2901a93ee95aaf6fbe89d8bd3d35445327c77c791aee8de2c9a

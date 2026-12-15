@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-IA-R1049-01
 author: codex-central
 source: SRC-IA-R1049
@@ -30,3 +30,8 @@ provision:
   effective: 2024-04-10
   expires: 2029-04-10
   binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 72b145f603de00980508e840e69a91992a12941ea7d00a5d19a2682dfceffb15

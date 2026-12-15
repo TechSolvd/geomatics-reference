@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MI-PLAT-02
 author: codex-north
 source: SRC-MI-PLAT
@@ -27,3 +27,8 @@ provision:
   effective: 1969-08-14
   expires: null
   binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 065a8dfa7d202be571e6a4a51aab35c3aefe0c1a9b3276f86df092e95a3292a9

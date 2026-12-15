@@ -1,6 +1,6 @@
 # Research record SRC-WI-S59
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    786edc2d5dca11cac7d6e5bfa62b46e7d4e7d1dc4511b2c9348157cb3593e125
+
 ## Notes
 
-    Section history includes multiple amendments. Effective dates need further confirmation.
+    Section history includes multiple amendments. Effective dates need further confirmation. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

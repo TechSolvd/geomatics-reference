@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MO-D14-01
 author: codex-central
 source: SRC-MO-D14
@@ -26,3 +26,8 @@ provision:
   effective: 2014-08-28
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 697adfb44bc9f59b4daf90beaf64e7193f12c63e96176399ab9a5015cc7afc22

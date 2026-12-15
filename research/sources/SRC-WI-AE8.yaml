@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-WI-AE8
 author: codex-north
-status: pending
+status: verified
 title: Wisconsin Administrative Code, A-E 8
 publisher: Wisconsin Legislative Reference Bureau
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: ccb0e8480cc7c0975467f7bfe1c42cc65efc0ae8e81618ecae57c13f31208bfa
 notes: No exact publication day identified. Effective dates follow section histories. The PDF extractor
-  substitutes characters for some quotation marks.
+  substitutes characters for some quotation marks. Claude checked selected original passages at f92aec3e.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 9372eca2a7ec54947570218145230486e9bb104d07b8c61e0522eea37591376e

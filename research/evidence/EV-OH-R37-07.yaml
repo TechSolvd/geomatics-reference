@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OH-R37-07
 author: codex-lakes
 source: SRC-OH-R37
@@ -37,3 +37,8 @@ measurement:
   conditions: Between any two points
   survey_class: Boundary
   methodology: Direct or indirect determination
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 6b32239bf75e20d94b62dcd826a954866bb02804ffc886723e40013cbf50ace0

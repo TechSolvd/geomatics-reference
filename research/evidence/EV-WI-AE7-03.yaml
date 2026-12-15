@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WI-AE7-03
 author: codex-north
 source: SRC-WI-AE7
@@ -30,3 +30,8 @@ provision:
   effective: 2025-06-01
   expires: null
   binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 127187322ff832b74e3992ced14af40778a8c01a370b08913995e55850cf910f

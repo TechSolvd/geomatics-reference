@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WI-S443-01
 author: codex-north
 source: SRC-WI-S443
@@ -28,3 +28,8 @@ provision:
   effective: 2014-08-01
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: cdc63f6ff43bf3abe9968be5650f4b4c8857d6bb2511d6791db978007ca17de5

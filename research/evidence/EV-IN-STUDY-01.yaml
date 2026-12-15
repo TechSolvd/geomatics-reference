@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-IN-STUDY-01
 author: codex-lakes
 source: SRC-IN-STUDY
@@ -28,3 +28,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: bc1a5ab54f8379921b550d23f41f6d65bba4adb64c952010ea5b27c6b643b9de

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-IA-355
 author: codex-central
-status: pending
+status: verified
 title: Iowa Code chapter 355, Standards for Land Surveying
 publisher: Iowa General Assembly
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 47810c53f298f3f44ae224f2d3752cc71bfcc4a0410c1079ec4657d7946d064b
 notes: 2026 compilation. Generation stamp does not establish publication date. Check individual commencement
-  and later enactments.
+  and later enactments. Claude checked selected original passages at f92aec3e. Limited to the cited edition
+  and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 7a7b9d65e34bcd77ad6beafc13c768ce93c3d6161cfe6bdd98754f11fc714efa

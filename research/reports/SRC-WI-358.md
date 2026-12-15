@@ -1,6 +1,6 @@
 # Research record SRC-WI-358
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    578257a8c3287f06b97a2cd4c05f81dabed166176f4db9f2fc7ba7fe2e9fa610
+
 ## Notes
 
-    Section 154 specifies the first day of the fourth month beginning after publication. Check separate initial applicability provisions. Use consolidated text to resolve edit marks.
+    Section 154 specifies the first day of the fourth month beginning after publication. Check separate initial applicability provisions. Use consolidated text to resolve edit marks. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

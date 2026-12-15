@@ -1,6 +1,6 @@
 # Research record SRC-MN-C236
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    ab4a9a9d748727a6fe56856c642dceb628b9a7512ca47b3549d9165a0d36e768
+
 ## Notes
 
-    Signature date distinct from publication. Version date inferred under Minn. Stat. § 645.02. Check separately for earlier language.
+    Signature date distinct from publication. Version date inferred under Minn. Stat. § 645.02. Check separately for earlier language. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

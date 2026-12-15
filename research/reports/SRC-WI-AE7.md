@@ -1,6 +1,6 @@
 # Research record SRC-WI-AE7
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e34345ccbcb7ade1d947429337409006461a0d631ad8d3d0afc3758a98efe0fc
+
 ## Notes
 
-    No exact publication day identified. Effective dates follow section histories. The PDF extractor substitutes characters for some quotation marks.
+    No exact publication day identified. Effective dates follow section histories. The PDF extractor substitutes characters for some quotation marks. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

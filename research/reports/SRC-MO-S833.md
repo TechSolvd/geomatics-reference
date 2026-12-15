@@ -1,6 +1,6 @@
 # Research record SRC-MO-S833
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    6645e00e1cae3ea7f22316d50f3687c43ea789539136d96c230823c4f9268270
+
 ## Notes
 
-    Final text. Revisor identifies SB 833 in § 327.272 history, effective August 28, 2016. History requires a query URL unsupported by the broker. Confirm date separately. Publication date unknown.
+    Final text. Revisor identifies SB 833 in § 327.272 history, effective August 28, 2016. History requires a query URL unsupported by the broker. Confirm date separately. Publication date unknown. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

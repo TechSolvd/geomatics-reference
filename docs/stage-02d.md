@@ -8,14 +8,14 @@ Counts cover new records only. Existing pilot evidence and sources retain their 
 
 | Jurisdiction | New sources | Verified findings | Pending findings |
 | ------------ | ----------: | ----------------: | ---------------: |
-| Illinois     |           4 |                 0 |               13 |
-| Indiana      |           3 |                 0 |               13 |
-| Iowa         |           5 |                 0 |               20 |
-| Michigan     |           3 |                 0 |               14 |
-| Minnesota    |           9 |                 0 |               16 |
-| Missouri     |           7 |                 0 |               19 |
-| Ohio         |           5 |                 0 |               20 |
-| Wisconsin    |           5 |                 0 |               16 |
+| Illinois     |           4 |                13 |                0 |
+| Indiana      |           3 |                13 |                0 |
+| Iowa         |           5 |                 9 |               11 |
+| Michigan     |           3 |                14 |                0 |
+| Minnesota    |           9 |                 8 |                8 |
+| Missouri     |           7 |                13 |                6 |
+| Ohio         |           5 |                20 |                0 |
+| Wisconsin    |           5 |                13 |                3 |
 
 ## Iowa, Missouri
 
@@ -156,3 +156,5 @@ Local filing procedures, intervening legislation, federal requirements and full 
 ## Verification history
 
 At 5efbe79 Claude examined 41 selected originals. The coordinator corrected two Missouri page ranges and the examination section, clarified the Illinois guide’s wording, expanded the Ohio sewage exception and judicial locator, identified Iowa’s application cohort, added Wisconsin report conditions and removed the Michigan amendment date from the whole act. Minnesota commencement inferences depend on the absence of a special clause in the search. The selected passages do not reproduce full negative searches or inaccessible Missouri histories. Independent review of these searches, later treatments and rendered pages remains separate.
+
+Claude checked all 131 records against selections from 41 originals at f92aec3. For GIS comparisons, search SUB-TECH for electronic data operations and SUB-GIS for the specific agency exception. Illinois and Indiana agency materials and the Missouri checklist remain limited to their stated purpose. The complete negative searches and rendered report bodies were outside the selected passages.

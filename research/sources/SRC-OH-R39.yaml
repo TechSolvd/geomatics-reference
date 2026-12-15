@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-OH-R39
 author: codex-lakes
-status: pending
+status: verified
 title: Ohio Administrative Code Chapter 4733-39
 publisher: Ohio Legislative Service Commission
 source_type: rule
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: ca5f42a6c9a9c156956dddb05db6948d7ef915353d1d3050011db35d630873a2
 notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+  Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f6648f282cef49a89e0388abe5b6f68d29cef03a27eb343ad97b42b451b114c7

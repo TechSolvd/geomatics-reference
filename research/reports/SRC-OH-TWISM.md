@@ -1,6 +1,6 @@
 # Research record SRC-OH-TWISM
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-cases
 
+## Reviewer
+
+    claude-stage02d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    4d099688111d39c6fd7dea237ff134a82e2e7fe024aa3e4ddd3a0602fcc5c9c9
+
 ## Notes
 
-    Judicial opinion. No statutory commencement assigned.
+    Judicial opinion. No statutory commencement assigned. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

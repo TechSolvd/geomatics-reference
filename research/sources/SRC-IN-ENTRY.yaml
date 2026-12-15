@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-IN-ENTRY
 author: codex-lakes
-status: pending
+status: verified
 title: Surveyors licensing information
 publisher: Indiana Professional Licensing Agency
 source_type: agency
@@ -17,5 +17,10 @@ rights: Public agency material. Author’s original paraphrase and bibliographic
 sharing: excerpt-only
 digest: cc922a1ac0af178714098691c1211754bd3ff1ffeb61c6a52242d07bf29b369b
 notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+  Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: af5bc32f468bdf4e06370e1d7142a84479fa28c84fe20970fb4dfdd08e83126d

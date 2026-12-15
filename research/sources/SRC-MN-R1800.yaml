@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MN-R1800
 author: codex-north
-status: pending
+status: verified
 title: Minnesota Rules, Chapter 1800
 publisher: Minnesota Office of the Revisor of Statutes
 source_type: rule
@@ -17,6 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 46dce3f4222f262a93f4fa11dafac5e7e41eebfc0ed9debbbe0d58a217134a36
 notes: Electronic publication dates in 2023 and 2018 do not establish commencement. No common effective
-  date.
+  date. Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 6c440f1b07dd4bedfa5e4a783655b198fb84cf1e69de0b44d6f2251c73b043ad
