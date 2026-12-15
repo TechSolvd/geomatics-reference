@@ -10,7 +10,7 @@ discipline: Remote sensing
 subject_id: SUB-REMOTE
 subject: Acquisition return capability
 finding: Version 1.3 specified acquisition capability for at least three returns per pulse in conventional
-  lidar collection. Full waveform information was supplemental.
+  lidar collection. It also required derivation and delivery of multiple discrete returns. Capability does not imply three observed returns from each pulse. Full waveform information was supplemental.
 classification: historical
 applicability: United States · Conventional collection under the February 2018 edition.
 exceptions: []

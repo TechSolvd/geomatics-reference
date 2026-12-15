@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    Version 1.3 specified acquisition capability for at least three returns per pulse in conventional lidar collection. Full waveform information was supplemental.
+    Version 1.3 specified acquisition capability for at least three returns per pulse in conventional lidar collection. It also required derivation and delivery of multiple discrete returns. Capability does not imply three observed returns from each pulse. Full waveform information was supplemental.
 
 ## Classification
 

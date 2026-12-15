@@ -72,7 +72,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Exceptions
 
     [
-      "Paragraph (c) permits specific FAA authorization for foreign-registered aircraft."
+      "Paragraph (c) allows the Administrator, consistent with international standards, to authorize an airman operating a civil foreign-registered small unmanned aircraft without the FAA-issued remote pilot certificate with small UAS rating."
     ]
 
 ## Provision
@@ -84,7 +84,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Remote pilot in command and person at the controls"
       ],
       "trigger": "Part 107 operations",
-      "exemptions": [],
+      "exemptions": [
+        "Conditional relief from the FAA-issued remote pilot certificate under § 107.12(c) for authorized civil foreign-registered small unmanned aircraft operations."
+      ],
       "incorporated": [],
       "binding": "unknown"
     }
