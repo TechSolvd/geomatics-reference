@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Analysis
 
-    Nevada specifies component values. Washington specifies a distance-dependent relative test with a confidence level. The archived Oregon plat test used the greater of two quantities. Hawaii’s Land Court guide discusses closure by feature.
+    Nevada measures components relative to a controlling monument at a confidence level of at least 95 percent. Washington specifies a distance-dependent relative test with a 95 percent confidence level. The archived Oregon plat test used the greater of two quantities. Hawaii’s Land Court guide discusses closure by feature.
 
 ## Disagreements
 
