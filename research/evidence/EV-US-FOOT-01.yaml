@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FOOT-01
 author: codex-central
-status: pending
+status: verified
 source: SRC-US-FOOT
 section: 85 FR 62699, Summary and Notice of Final Determination
 page: '62699'
@@ -26,3 +26,9 @@ measurement:
   measurement_type: Exact conversion factor
   relation: '='
   conditions: International foot only.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03a
+notes: Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding
+  of current legal effect.
+review_digest: 95988b44d8608d25410acc2bc950e35e05510e6516817445349357b3f3efc4b8

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FEMA60-02
 author: codex-atlantic
-status: pending
+status: verified
 source: SRC-US-FEMA60
 section: 44 CFR § 60.3(e) opening and (e)(1)–(2)
 page: '138'
@@ -33,3 +33,9 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03a
+notes: Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding
+  of current legal effect.
+review_digest: 4b2ed66bbf5f3482db741ad90ef326833fc3ee005f67b4ae13e2eb287e141a34

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-US-NGS-LEVEL
 author: codex-coordinator
-status: pending
+status: verified
 title: Geodetic Leveling
 publisher: NOAA National Geodetic Survey
 source_type: agency
@@ -19,3 +19,9 @@ digest: 4b6a34731fb6f556407c35be5a06dcfcd685016674cff702674e0e6370aaded4
 limitations:
 - No common provision commencement assigned. Verify amendments and transition dates separately.
 notes: Edition-specific research. Check subsequent action and applicable project instructions before reliance.
+  Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding
+  of current legal effect.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03a
+review_digest: 46077e154747cdfeeb95c193b0a7f5177e430631c8ca1ec40b066baddbcbee66

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-NGS-LEVEL-02
 author: codex-west
-status: pending
+status: verified
 source: SRC-US-NGS-LEVEL
 section: Geodetic Leveling § 5, additional submission conditions
 page: null
@@ -28,3 +28,9 @@ measurement:
   measurement_type: Linear separation
   relation: '>='
   conditions: Distance alternative for tie marks in the stated submission process.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03a
+notes: Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding
+  of current legal effect.
+review_digest: 52e2f0afe017c06d1f962dfb42465d61943f1e50a66ffd839669f4e5ab76a32b

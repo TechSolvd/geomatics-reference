@@ -1,6 +1,6 @@
 # Research record EV-US-FOOT-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b24606e0e442927975bae4b83d6f397ce2c8a6fdecc6b55c403332755c985abe
+
+## Notes
+
+    Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding of current legal effect.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 # Research record EV-US-FEMA60-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage03a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b10387ad367f72c86ed18d210ef8eaa3e4a19d27b88cc8044e9d0d29df2a690a
+
+## Notes
+
+    Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding of current legal effect.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

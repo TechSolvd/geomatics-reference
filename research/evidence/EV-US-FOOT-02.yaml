@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FOOT-02
 author: codex-central
-status: pending
+status: verified
 source: SRC-US-FOOT
 section: 85 FR 62706, Implementation Summary and Actions
 page: '62706'
@@ -19,3 +19,9 @@ exceptions:
 locator: 85 FR 62706, Implementation Summary and Actions
 limitations:
 - Verify actual service availability and the source unit for the particular dataset.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03a
+notes: Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding
+  of current legal effect.
+review_digest: b24606e0e442927975bae4b83d6f397ce2c8a6fdecc6b55c403332755c985abe

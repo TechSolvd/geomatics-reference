@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-US-FEMA60
 author: codex-coordinator
-status: pending
+status: verified
 title: 44 CFR § 60.3 · Flood plain management criteria for flood-prone areas
 publisher: Federal Emergency Management Agency
 source_type: rule
@@ -19,3 +19,9 @@ digest: 7149699388aa1680d450ff4c4b33f25f7a69113e2f8cf151d9db354b19168c08
 limitations:
 - No common provision commencement assigned. Verify amendments and transition dates separately.
 notes: Edition-specific research. Check subsequent action and applicable project instructions before reliance.
+  Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding
+  of current legal effect.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03a
+review_digest: e9e33627cc0e76bfd0efdee99d27e4437c42b2bfbf8cb87c36b9f1fcd172c8b8

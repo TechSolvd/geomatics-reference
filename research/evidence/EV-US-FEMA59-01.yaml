@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FEMA59-01
 author: codex-atlantic
-status: pending
+status: verified
 source: SRC-US-FEMA59
 section: 44 CFR § 59.22(a) opening, (a)(9)(iii) and (b)(1)
 page: 129–130
@@ -37,3 +37,9 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03a
+notes: Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding
+  of current legal effect.
+review_digest: 96fa733646e8d94e3363ea7175f2a730944d3998e3c215707e4d53407b0e18a6

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-US-FOOT
 author: codex-coordinator
-status: pending
+status: verified
 title: Deprecation of the United States (U.S.) Survey Foot
 publisher: National Institute of Standards and Technology and National Oceanic and Atmospheric Administration
 source_type: agency
@@ -20,3 +20,9 @@ limitations:
 - Deprecation date in the Implementation Summary on page 62706. Distinguish January 1, 2023 guidance for
   subsequent data and separate legacy processing.
 notes: Edition-specific research. Check subsequent action and applicable project instructions before reliance.
+  Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding
+  of current legal effect.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03a
+review_digest: f624f60cc830594379a3a1557a1a1a9692cb026fcb1a561d3ba6332ae8e42685

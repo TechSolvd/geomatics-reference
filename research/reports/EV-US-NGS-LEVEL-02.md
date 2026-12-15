@@ -1,6 +1,6 @@
 # Research record EV-US-NGS-LEVEL-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-west
 
+## Reviewer
+
+    claude-stage03a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    52e2f0afe017c06d1f962dfb42465d61943f1e50a66ffd839669f4e5ab76a32b
+
+## Notes
+
+    Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding of current legal effect.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

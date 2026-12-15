@@ -1,6 +1,6 @@
 # Research record SRC-US-NGS-LEVEL
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Reviewer
+
+    claude-stage03a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    46077e154747cdfeeb95c193b0a7f5177e430631c8ca1ec40b066baddbcbee66
+
 ## Notes
 
-    Edition-specific research. Check subsequent action and applicable project instructions before reliance.
+    Edition-specific research. Check subsequent action and applicable project instructions before reliance. Claude checked the selected original at 6ba877f177. Limited to the cited text and edition. No finding of current legal effect.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
