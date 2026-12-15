@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-S115-01
+author: codex-capital
+source: SRC-DC-S115
+section: D.C. Code § 47-2853.115(1)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Emergency civil liability
+finding: The civil protection covers good-faith unpaid surveying assistance at a life-threatening built-environment
+  emergency during a Mayor-declared public emergency or within 90 days after it ends. It requires official
+  direction, request or approval and specified training.
+classification: legal
+applicability: District of Columbia · Federal or District official reasonably believed to act officially
+  and completed training using California Governor’s Office of Emergency Services Safety Assessment Program
+exceptions:
+- Gross negligence and willful misconduct excluded.
+locator: D.C. Code § 47-2853.115(1)–(4)
+limitations:
+- D.C. Law 26-176 § 2(c)(2). Civil protection only, no licensure exemption inferred.
+provision:
+  jurisdiction: District of Columbia
+  activity: Emergency civil liability
+  actors:
+  - Validly licensed professional land surveyors
+  trigger: Federal or District official reasonably believed to act officially and completed training using
+    California Governor’s Office of Emergency Services Safety Assessment Program
+  exemptions:
+  - Gross negligence and willful misconduct excluded.
+  effective: 2026-09-05
+  expires: null
+  binding: conditional

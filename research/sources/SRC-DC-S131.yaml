@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-DC-S131
+author: codex-capital
+status: pending
+title: D.C. Code § 47-2853.131
+publisher: Council of the District of Columbia
+source_type: statute
+jurisdiction: District of Columbia
+edition: D.C. Law Library reading copy on access date
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://code.dccouncil.gov/us/dc/council/code/sections/47-2853.131
+rights: Council of the District of Columbia identifies its codes and laws as public domain. Attribute
+  the Council and use original paraphrase.
+sharing: public
+digest: 3ededcf3a30fd82963ca9408c1e6351b4235b8ad01a7d38d42ed07ca89ec787a
+notes: Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261
+  for commencement where relevant.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

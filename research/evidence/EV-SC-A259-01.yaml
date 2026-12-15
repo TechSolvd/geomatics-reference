@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-A259-01
+author: codex-south
+source: SRC-SC-A259
+section: §§ 15, 17, § 40-22-280(A)(1), (2), (8)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exemption amendment history
+finding: The June 3, 2016 version restated the exceptions for legitimate overlap with another regulated
+  field, work subordinate to a certificate holder and specified construction graphics under compliant
+  plans.
+classification: fact
+applicability: South Carolina · Reconstructing the exemption sequence
+exceptions: []
+locator: §§ 15, 17, § 40-22-280(A)(1), (2), (8)
+limitations:
+- Enactment history only. Check the consolidated text for operative terms.
+provision:
+  jurisdiction: South Carolina
+  activity: Exemption amendment history
+  actors:
+  - Researchers tracing Chapter 22
+  trigger: Reconstructing the exemption sequence
+  exemptions: []
+  effective: 2016-06-03
+  expires: null
+  binding: unknown

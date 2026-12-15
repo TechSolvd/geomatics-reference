@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-472-03
+author: codex-south
+source: SRC-FL-472
+section: § 472.005(6), (10)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: Direct control and personal supervision distinguish responsible charge from routine tasks such
+  as digitizing or aerial photography piloting. The subordinate definition refers to direction, supervision
+  and responsible charge by a chapter registrant.
+classification: fact
+applicability: Florida · Definitions in chapter 472
+exceptions: []
+locator: § 472.005(6), (10)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Florida
+  activity: Responsible charge
+  actors:
+  - Surveyors and mappers
+  trigger: Definitions in chapter 472
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

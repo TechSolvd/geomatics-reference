@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+author: codex-supp
+status: pending
+id: EV-DE-TITLE24-03
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2702(5)(b)
+locator: 24 Del. C. § 2702(5)(b)
+page: '338'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Photogrammetric control and boundary GPS
+finding: The code identifies horizontal and vertical control for aerial surveys and photogrammetric compilation.
+  It separately specifies GPS surveying related to boundaries and describes satellite observations and
+  data handling.
+classification: fact
+applicability: Delaware · Classifying aerial control and boundary positioning
+exceptions: []
+limitations:
+- Provision effective date unresolved.
+- Does not classify every image, scan or GPS use.
+provision:
+  jurisdiction: Delaware
+  activity: Photogrammetric control and boundary GPS
+  actors:
+  - Land surveyors
+  trigger: Classifying aerial control and boundary positioning
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-17
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20, Documents Incorporated by Reference
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Incorporation register
+finding: The compilation’s incorporation index lists no currently incorporated document for this chapter.
+classification: fact
+applicability: Virginia · Chapter index at access
+exceptions: []
+locator: 18VAC10-20, Documents Incorporated by Reference
+limitations:
+- Textual scope only. Commencement unresolved.
+- An index check cannot resolve cross-references, other regulations or statutory adoption.
+provision:
+  jurisdiction: Virginia
+  activity: Incorporation register
+  actors:
+  - Regulatory readers
+  trigger: Chapter index at access
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

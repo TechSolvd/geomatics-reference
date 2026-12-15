@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-A259-03
+author: codex-south
+source: SRC-SC-A259
+section: §§ 3, 17, § 40-22-20(12), (25)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering and survey overlap
+finding: The practice definition includes engineering surveys and construction compliance review involving
+  safety and engineering expertise. Engineering surveys comprise minor project support.
+classification: fact
+applicability: South Carolina · Chapter 22 as revised in 2016
+exceptions:
+- Excludes establishing boundaries, easements and rights-of-way and independent surveys or resurveys of
+  general land masses. Mere contractor execution or construction supervision as foreman or superintendent
+  of PE-designed work is outside the engineering definition.
+locator: §§ 3, 17, § 40-22-20(12), (25)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: South Carolina
+  activity: Engineering and survey overlap
+  actors:
+  - Engineering practitioners
+  trigger: Chapter 22 as revised in 2016
+  exemptions:
+  - Excludes establishing boundaries, easements and rights-of-way and independent surveys or resurveys
+    of general land masses. Mere contractor execution or construction supervision as foreman or superintendent
+    of PE-designed work is outside the engineering definition.
+  effective: 2016-06-03
+  expires: null
+  binding: unknown

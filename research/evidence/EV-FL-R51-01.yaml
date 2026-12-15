@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-R51-01
+author: codex-south
+source: SRC-FL-R51
+section: 5J-17.051(2)
+page: PDF 1
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Independent accuracy verification
+finding: Measurement accuracy is tied to survey type and expected use of survey and map. The rule calls
+  for independent verification of data accuracy.
+classification: legal
+applicability: Florida · All acquisition methods
+exceptions: []
+locator: 5J-17.051(2)
+limitations:
+- No fixed numerical ratio or verification design in this clause.
+provision:
+  jurisdiction: Florida
+  activity: Independent accuracy verification
+  actors:
+  - Surveyors and mappers
+  trigger: All acquisition methods
+  exemptions: []
+  effective: 2017-11-13
+  expires: null
+  binding: conditional

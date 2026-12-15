@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-11
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-370(E)(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Corner control
+finding: For a division surveyed without the full parcel, new corners on an existing property line entail
+  establishing its whole length and recovering or reestablishing both ends.
+classification: legal
+applicability: Virginia · Division-only survey with new corners on existing lines
+exceptions: []
+locator: 18VAC10-20-370(E)(1)–(2)
+limitations:
+- Check separate monumentation procedures and local subdivision ordinances.
+provision:
+  jurisdiction: Virginia
+  activity: Corner control
+  actors:
+  - Survey professionals
+  trigger: Division-only survey with new corners on existing lines
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

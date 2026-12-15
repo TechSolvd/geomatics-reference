@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE6-01
+author: codex-south
+source: SRC-GA-RULE6
+section: 180-6-.03(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Professional competence
+finding: A registrant limits work to phases within specific technical competence by education or experience.
+  Qualified others sign, seal and assume responsibility for remaining phases.
+classification: legal
+applicability: Georgia · Multidisciplinary assignments
+exceptions: []
+locator: 180-6-.03(1)–(2)
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+provision:
+  jurisdiction: Georgia
+  activity: Professional competence
+  actors:
+  - Engineers and surveyors
+  trigger: Multidisciplinary assignments
+  exemptions: []
+  effective: 2026-02-01
+  expires: null
+  binding: conditional

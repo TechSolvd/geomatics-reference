@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-01
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-310(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure examinations
+finding: After at least four additional years of relevant approved experience, a surveyor-in-training
+  faces principles and practice, Virginia-specific and regulation exams for land surveying. The photogrammetrist
+  route uses the specialist and regulation exams.
+classification: legal
+applicability: Virginia · Initial license under § 310, in addition to § 300 and other board requirements
+exceptions: []
+locator: 18VAC10-20-310(A)–(B)
+limitations:
+- Check alternate entry and endorsement pathways separately.
+provision:
+  jurisdiction: Virginia
+  activity: Licensure examinations
+  actors:
+  - Surveyors-in-training
+  trigger: Initial license under § 310, in addition to § 300 and other board requirements
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

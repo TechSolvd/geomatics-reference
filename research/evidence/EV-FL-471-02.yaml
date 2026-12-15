@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-471-02
+author: codex-south
+source: SRC-FL-471
+section: § 471.017(3)(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-STANDARDS
+subject: Engineering competency cross-reference
+finding: The continuing competency rulemaking direction references substantial consistency with the most
+  recently published NCEES Continuing Professional Competency Guidelines.
+classification: fact
+applicability: Florida · Engineering license renewal rulemaking
+exceptions: []
+locator: § 471.017(3)(b)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Rolling cross-reference only. No fixed edition or survey accuracy adoption inferred.
+provision:
+  jurisdiction: Florida
+  activity: Engineering competency cross-reference
+  actors:
+  - Engineering board
+  trigger: Engineering license renewal rulemaking
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

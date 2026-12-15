@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-S15-301-02
+author: codex-capital
+source: SRC-MD-S15-301
+section: Business Occupations and Professions § 15-301(b)(4)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Topography exception
+finding: The licensing section excepts measurement exclusively to determine topography and contours when
+  the individual has certification from a Board-acceptable entity, irrespective of technology.
+classification: legal
+applicability: Maryland · Sole purpose of determining topography and contours
+exceptions:
+- Limited to § 15-301 and the stated purpose and credential.
+locator: Business Occupations and Professions § 15-301(b)(4)
+limitations:
+- See SRC-MD-ACT and COMAR 09.13.06.04F. No blanket mapping exemption.
+provision:
+  jurisdiction: Maryland
+  activity: Topography exception
+  actors:
+  - Certified individuals
+  trigger: Sole purpose of determining topography and contours
+  exemptions:
+  - Limited to § 15-301 and the stated purpose and credential.
+  effective: 2021-10-01
+  expires: null
+  binding: conditional

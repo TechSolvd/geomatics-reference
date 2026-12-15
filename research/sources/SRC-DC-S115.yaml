@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-DC-S115
+author: codex-capital
+status: pending
+title: D.C. Code § 47-2853.115
+publisher: Council of the District of Columbia
+source_type: statute
+jurisdiction: District of Columbia
+edition: D.C. Law Library reading copy on access date
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://code.dccouncil.gov/us/dc/council/code/sections/47-2853.115
+rights: Council of the District of Columbia identifies its codes and laws as public domain. Attribute
+  the Council and use original paraphrase.
+sharing: public
+digest: 546299c92d4ff7687a3485bf537a4becae7bda0cfc3c8ade1cd727edbe0b7f99
+notes: Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261
+  for commencement where relevant.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

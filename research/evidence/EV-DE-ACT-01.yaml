@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-ACT-01
+author: codex-capital
+source: SRC-DE-ACT
+section: 72 Del. Laws c. 265 § 1, substituted § 2702(5)(b)
+page: 468–469
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Aerial survey control
+finding: The 2000 definition named horizontal and vertical control for aerial surveys and photogrammetric
+  compilation, and GPS surveying in the boundary context.
+classification: fact
+applicability: Delaware · Land use and development in this enactment
+exceptions: []
+locator: 72 Del. Laws c. 265 § 1, substituted § 2702(5)(b)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical version only. Approval in 2000 does not establish continued effect. Recheck the current code.
+  The scan confirms subsection lettering lost in OCR. No inference about all imagery.
+provision:
+  jurisdiction: Delaware
+  activity: Aerial survey control
+  actors:
+  - Land surveyors
+  trigger: Land use and development in this enactment
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

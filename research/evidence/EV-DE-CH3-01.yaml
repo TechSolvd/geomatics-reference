@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-CH3-01
+author: codex-capital
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2718(1)–(4)
+page: '344'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Chapter exceptions
+finding: The chapter preserves activities of Delaware engineering and architecture licensees, teaching
+  alone, federal employees surveying for the United States and persons under direct supervision of a Delaware
+  professional land surveyor who accepts responsibility.
+classification: legal
+applicability: Delaware · Scope of Chapter 27
+exceptions: []
+locator: 24 Del. C. § 2718(1)–(4)
+limitations:
+- Provision date unresolved.
+- Reconcile supervised staff with § 2722(c). No general authority beyond the applicable professional license
+  inferred.
+provision:
+  jurisdiction: Delaware
+  activity: Chapter exceptions
+  actors:
+  - Licensees, teachers, federal employees and supervised workers
+  trigger: Scope of Chapter 27
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Rechecked against consolidated Title 24 after intermittent access to the individual chapter. Printed
+  page number. Confirm commencement separately.

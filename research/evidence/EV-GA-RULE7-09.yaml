@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE7-09
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.04(5)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Public elevation data
+finding: For covered exempt public inputs the rule calls for attribution, acquisition date if known, contour
+  interval, collection method, other available pertinent data and a prescribed noncertification and risk
+  notice.
+classification: legal
+applicability: Georgia · Incorporation of exempt public contour or elevation data under § 43-15-29(b)(7)
+exceptions: []
+locator: 180-7-.04(5)
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+- Omission can trigger responsibility. Check the source exemption separately.
+provision:
+  jurisdiction: Georgia
+  activity: Public elevation data
+  actors:
+  - Land surveyors
+  trigger: Incorporation of exempt public contour or elevation data under § 43-15-29(b)(7)
+  exemptions: []
+  effective: 2022-09-13
+  expires: null
+  binding: conditional

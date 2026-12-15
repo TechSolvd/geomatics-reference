@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-A311-01
+author: codex-south
+source: SRC-SC-A311
+section: §§ 1, 2, § 40-22-280(A)(1), (2), (8)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exemption amendment history
+finding: Act 311 included legitimate regulated overlap, subordinate work for a registrant and specified
+  contractor or supplier graphics for construction under compliant plans in the replacement chapter effective
+  May 26, 2000.
+classification: fact
+applicability: South Carolina · Reconstructing the exemption sequence
+exceptions: []
+locator: §§ 1, 2, § 40-22-280(A)(1), (2), (8)
+limitations:
+- Enactment history only. Check the consolidated text for operative terms.
+provision:
+  jurisdiction: South Carolina
+  activity: Exemption amendment history
+  actors:
+  - Researchers tracing Chapter 22
+  trigger: Reconstructing the exemption sequence
+  exemptions: []
+  effective: 2000-05-26
+  expires: null
+  binding: unknown

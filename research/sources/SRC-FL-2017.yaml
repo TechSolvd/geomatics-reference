@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-FL-2017
+author: codex-south
+status: pending
+title: Chapter 2017-85, Laws of Florida
+publisher: Florida Department of State
+source_type: statute
+jurisdiction: Florida
+edition: Enacted session law, chapter 2017-85
+published: null
+effective: 2017-07-01
+accessed: 2026-12-15
+url: https://laws.flrules.org/2017/85
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: c33ba9e691fd0954e6c4aab001eca61a800a9c1f0d295087136a46fc01d0961a
+notes: Section 40 gives commencement. Publication date unconfirmed. Extraction loses deletion and insertion
+  styling. Consult the consolidated text for operative wording.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

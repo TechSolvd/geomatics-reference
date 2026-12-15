@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-FL-R53
+author: codex-south
+status: pending
+title: Florida Administrative Code, 5J-17.053
+publisher: Florida Department of Agriculture and Consumer Services
+source_type: rule
+jurisdiction: Florida
+edition: Agency PDF, version amended 2018-07-15
+published: null
+effective: 2018-07-15
+accessed: 2026-12-15
+url: https://ccmedia.fdacs.gov/content/download/79777/file/5J-17.053.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: b007b0022347696109233b17257ec78aad699da9f33ba227a162405f0f2c5323
+notes: Last amendment in rule history dates this version. Separate publication date unknown. Recheck the
+  Florida Administrative Code for amendments.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MD-ACT
+author: codex-capital
+status: pending
+title: 2021 Maryland Laws, Chapter 432, HB 684
+publisher: Maryland General Assembly
+source_type: statute
+jurisdiction: Maryland
+edition: 2021 Maryland Laws, Ch. 432, as enacted
+published: null
+effective: 2021-10-01
+accessed: 2026-12-15
+url: https://mgaleg.maryland.gov/2021rs/Chapters_noln/CH_432_hb0684t.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: b5e3dfcb101eded358ebb00ded301ea0c2c5c8e6ffe34230372cde19881068e5
+notes: Enacted May 30, 2021. Effective under § 2. Publication date unknown. Compare amendment typography
+  with 2026RS reading text.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,42 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-RULE-03
+author: codex-capital
+source: SRC-MD-RULE
+section: COMAR 09.13.06.04B, E(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Large-scale mapping
+finding: On topographic maps published at scales larger than 1:20,000, at most 10 percent of tested well-defined
+  points may exceed 1/30 inch horizontal error at publication scale.
+classification: legal
+applicability: Maryland · Topographic publication at larger scales
+exceptions:
+- Component worksheets and raw data excluded from .04. At 1:20,000 and smaller the separate threshold
+  is 1/50 inch.
+locator: COMAR 09.13.06.04B, E(1)–(2)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Maryland
+  activity: Large-scale mapping
+  actors:
+  - Land surveyors
+  trigger: Topographic publication at larger scales
+  exemptions:
+  - Component worksheets and raw data excluded from .04. At 1:20,000 and smaller the separate threshold
+    is 1/50 inch.
+  effective: 2022-12-12
+  expires: null
+  binding: conditional
+measurement:
+  value: '10'
+  original: 10 percent
+  measurement_type: Horizontal error exceedance
+  unit: percent of tested well-defined points
+  relation: <=
+  conditions: Map error over 1/30 inch, scale larger than 1:20,000
+  procedure: Test well-defined positions measured at publication scale
+  survey_class: Topographic

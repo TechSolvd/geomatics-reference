@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-12
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-370(F)(2)(q)–(r), (v)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Survey basis
+finding: Boundary depictions distinguish current field survey and loop method from compilation. A compiled
+  plat title discloses the absence of a current survey and avoids a land boundary survey designation.
+classification: legal
+applicability: Virginia · Boundary survey plats and maps
+exceptions: []
+locator: 18VAC10-20-370(F)(2)(q)–(r), (v)
+limitations:
+- Also check found and set monument descriptions and dated seal and signature.
+provision:
+  jurisdiction: Virginia
+  activity: Survey basis
+  actors:
+  - Survey professionals
+  trigger: Boundary survey plats and maps
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

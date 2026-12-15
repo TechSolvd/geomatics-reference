@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE12-01
+author: codex-south
+source: SRC-GA-RULE12
+section: 180-12-.02(1)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Seals and supervision
+finding: Final originals to clients or public agencies, including digital work, carry seal, signature,
+  date and entity authorization details. The seal certifies personal performance or daily direct supervisory
+  control.
+classification: legal
+applicability: Georgia · Issuing original final documents
+exceptions:
+- Drafts have separate unsigned marking provisions. Transmission and sheet exceptions require separate
+  review.
+locator: 180-12-.02(1)–(4)
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+provision:
+  jurisdiction: Georgia
+  activity: Seals and supervision
+  actors:
+  - Registrants
+  trigger: Issuing original final documents
+  exemptions:
+  - Drafts have separate unsigned marking provisions. Transmission and sheet exceptions require separate
+    review.
+  effective: 2022-09-13
+  expires: null
+  binding: conditional

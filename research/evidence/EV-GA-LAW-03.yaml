@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-LAW-03
+author: codex-south
+source: SRC-GA-LAW
+section: § 43-15-2(10)
+page: '167'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: The engineering definition includes design and responsible construction supervision where welfare
+  or protection of life, health or property and the specified engineering and scientific knowledge are
+  involved.
+classification: fact
+applicability: Georgia · 2025 supplement, engineering services and offers
+exceptions:
+- Ordinary machinery and equipment operation or maintenance excluded.
+locator: § 43-15-2(10)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Georgia
+  activity: Engineering scope
+  actors:
+  - Engineers
+  trigger: 2025 supplement, engineering services and offers
+  exemptions:
+  - Ordinary machinery and equipment operation or maintenance excluded.
+  effective: null
+  expires: null
+  binding: unknown

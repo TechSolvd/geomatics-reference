@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-LAW-01
+author: codex-ridge
+source: SRC-VA-LAW
+section: § 54.1-400, practice of land surveying
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying definition
+finding: The definition includes setting or restoring land boundaries, finding contours and physical improvements,
+  and land and subdivision planning.
+classification: fact
+applicability: Virginia · Scope of named activities
+exceptions: []
+locator: § 54.1-400, practice of land surveying
+limitations:
+- Textual scope only. Commencement unresolved.
+- Section 54.1-408 limits engineering design.
+provision:
+  jurisdiction: Virginia
+  activity: Surveying definition
+  actors:
+  - Surveyors
+  trigger: Scope of named activities
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

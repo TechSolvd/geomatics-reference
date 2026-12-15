@@ -1,0 +1,42 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-RULE-04
+author: codex-capital
+source: SRC-MD-RULE
+section: COMAR 09.13.06.04B, E(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Contour mapping
+finding: For a topographic contour map at any publication scale, at most 10 percent of tested elevations
+  may exceed half the contour interval in error.
+classification: legal
+applicability: Maryland · Published contour mapping
+exceptions:
+- Component worksheets and raw data excluded from .04. Checking may assume a horizontal shift within applicable
+  horizontal tolerance.
+locator: COMAR 09.13.06.04B, E(3)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Maryland
+  activity: Contour mapping
+  actors:
+  - Land surveyors
+  trigger: Published contour mapping
+  exemptions:
+  - Component worksheets and raw data excluded from .04. Checking may assume a horizontal shift within
+    applicable horizontal tolerance.
+  effective: 2022-12-12
+  expires: null
+  binding: conditional
+measurement:
+  value: '10'
+  original: 10 percent
+  measurement_type: Vertical error exceedance
+  unit: percent of elevations tested
+  relation: <=
+  conditions: More than 1/2 the contour interval, all scales
+  procedure: Check elevations from contour maps with permitted horizontal displacement
+  survey_class: Topographic

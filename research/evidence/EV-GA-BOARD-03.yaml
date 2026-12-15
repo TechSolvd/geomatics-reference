@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-BOARD-03
+author: codex-south
+source: SRC-GA-BOARD
+section: § 43-15-29(b)(2)
+page: PDF 22
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Federal service
+finding: The compilation excepts federal officers and employees practicing the listed professions in Georgia
+  for the federal government.
+classification: legal
+applicability: Georgia · Government work only
+exceptions: []
+locator: § 43-15-29(b)(2)
+limitations:
+- Provision date unresolved.
+- Board compilation only. Confirm against the current official code and amendments.
+provision:
+  jurisdiction: Georgia
+  activity: Federal service
+  actors:
+  - Federal officers and employees
+  trigger: Government work only
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

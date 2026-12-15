@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-S15-101-03
+author: codex-capital
+source: SRC-MD-S15-101
+section: Business Occupations and Professions § 15-101(k)(2)(v)
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Photogrammetry and GIS
+finding: The examples include aerial photogrammetry, GPS, land information systems and GIS for evaluating
+  or locating property boundaries, easements or rights-of-way.
+classification: fact
+applicability: Maryland · Measurement systems used for the enumerated purposes
+exceptions: []
+locator: Business Occupations and Professions § 15-101(k)(2)(v)
+limitations:
+- See SRC-MD-ACT. No inference that every use or raw collection is covered.
+provision:
+  jurisdiction: Maryland
+  activity: Photogrammetry and GIS
+  actors:
+  - Service providers
+  trigger: Measurement systems used for the enumerated purposes
+  exemptions: []
+  effective: 2021-10-01
+  expires: null
+  binding: unknown

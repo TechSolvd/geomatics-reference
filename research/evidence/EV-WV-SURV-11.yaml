@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-11
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-10(b)(6), (9)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: GIS authority
+finding: Surveyor charge covers authoritative GIS parcel boundaries potentially affecting title or development
+  rights, and specified parcel-to-geodetic-layer analysis, adjustment or transformation affirming positional
+  accuracy.
+classification: legal
+applicability: West Virginia · GIS cadastral products meeting the cited conditions
+exceptions:
+- Check § 10(c) activity exclusions and § 11 licensing exemptions separately.
+locator: § 30-13A-10(b)(6), (9)
+limitations:
+- Version from HB 4721. See EV-WV-ACT-01.
+provision:
+  jurisdiction: West Virginia
+  activity: GIS authority
+  actors:
+  - Survey service providers
+  trigger: GIS cadastral products meeting the cited conditions
+  exemptions:
+  - Check § 10(c) activity exclusions and § 11 licensing exemptions separately.
+  effective: 2024-06-06
+  expires: null
+  binding: conditional

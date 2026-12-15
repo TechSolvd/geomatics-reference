@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-L12-261-01
+author: codex-capital
+source: SRC-DC-L12-261
+section: D.C. Law 12-261, Law Information, Effective
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Reform date
+finding: The Council gives April 20, 1999 as the effective date of the Second Omnibus Regulatory Reform
+  Amendment Act of 1998.
+classification: fact
+applicability: District of Columbia · Checking the Act date against Code histories
+exceptions: []
+locator: D.C. Law 12-261, Law Information, Effective
+limitations:
+- Act date only. Use the codified sections for their substantive wording.
+provision:
+  jurisdiction: District of Columbia
+  activity: Reform date
+  actors:
+  - Covered practitioners
+  trigger: Checking the Act date against Code histories
+  exemptions: []
+  effective: 1999-04-20
+  expires: null
+  binding: unknown

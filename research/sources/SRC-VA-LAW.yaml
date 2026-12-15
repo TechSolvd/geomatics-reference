@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-VA-LAW
+author: codex-ridge
+status: pending
+title: Code of Virginia, Title 54.1 Chapter 4
+publisher: Virginia General Assembly
+source_type: statute
+jurisdiction: Virginia
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://law.lis.virginia.gov/vacodefull/title54.1/chapter4/
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: f6dd23621fa697c15f45d6535aa16ff3875f2996186ef0e2d76d924b6a3bbf18
+notes: No single publication or commencement date established for the complete text. Consult official
+  amendments. Refreshed original includes additional Virginia Law Library navigation in the footer. No
+  cited lines changed.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

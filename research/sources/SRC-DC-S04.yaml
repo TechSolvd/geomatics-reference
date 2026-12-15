@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-DC-S04
+author: codex-capital
+status: pending
+title: D.C. Code § 47-2853.04
+publisher: Council of the District of Columbia
+source_type: statute
+jurisdiction: District of Columbia
+edition: D.C. Law Library reading copy on access date
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://code.dccouncil.gov/us/dc/council/code/sections/47-2853.04
+rights: Council of the District of Columbia identifies its codes and laws as public domain. Attribute
+  the Council and use original paraphrase.
+sharing: public
+digest: f7d1f5ed7a9cd15353615398e5c09fcfc20a40faad56b5982066a4c77348d6a2
+notes: Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261
+  for commencement where relevant.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

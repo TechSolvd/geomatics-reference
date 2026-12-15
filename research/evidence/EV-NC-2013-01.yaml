@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-2013-01
+author: codex-ridge
+source: SRC-NC-2013
+section: S.L. 2013-98 §§ 3–4 and approval line
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Examination amendment
+finding: The amendment of G.S. 89C-15(b), including the land surveying exams, took effect on enactment
+  on June 12, 2013.
+classification: fact
+applicability: North Carolina · Examination amendment timing
+exceptions: []
+locator: S.L. 2013-98 §§ 3–4 and approval line
+limitations:
+- Does not resolve the separate experience criteria in G.S. 89C-13.
+provision:
+  jurisdiction: North Carolina
+  activity: Examination amendment
+  actors:
+  - Examination applicants
+  trigger: Examination amendment timing
+  exemptions: []
+  effective: 2013-06-12
+  expires: null
+  binding: unknown

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-S04-01
+author: codex-capital
+source: SRC-DC-S04
+section: D.C. Code § 47-2853.04(a)(23), (31)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Regulated professions
+finding: Land surveyor and professional engineer appear as separate entries in the non-health professions
+  list.
+classification: fact
+applicability: District of Columbia · Listed occupations
+exceptions: []
+locator: D.C. Code § 47-2853.04(a)(23), (31)
+limitations:
+- Textual scope only. Commencement unresolved.
+- The 2026 section history does not alone date each listing.
+provision:
+  jurisdiction: District of Columbia
+  activity: Regulated professions
+  actors:
+  - Surveyors and engineers
+  trigger: Listed occupations
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

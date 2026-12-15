@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-07
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-370(D)(2), classes in 18VAC10-20-295
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Angular closure
+finding: The angular error ceiling is 10 arcseconds times the square root of the number of angles turned.
+classification: legal
+applicability: Virginia · Urban/suburban land boundary survey, closed loop control traverse
+exceptions: []
+locator: 18VAC10-20-370(D)(2), classes in 18VAC10-20-295
+limitations:
+- Distinct from distance and ellipse tests.
+provision:
+  jurisdiction: Virginia
+  activity: Angular closure
+  actors:
+  - Survey professionals
+  trigger: Urban/suburban land boundary survey, closed loop control traverse
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '10'
+  original: 10 seconds
+  unit: arcsec
+  measurement_type: Angular closure coefficient
+  statistic: Angular misclosure
+  conditions: Urban/suburban land boundary survey, closed loop control traverse. Multiply by square root
+    of angle count.
+  survey_class: Urban/suburban
+  relation: <=

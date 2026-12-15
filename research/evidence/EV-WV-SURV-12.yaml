@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-12
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-10(c)(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Tax map exclusion
+finding: The exclusion covers manual or electronic public-record transcription into a GIS or LIS cadastre
+  and maintenance, including tax or zoning maps, when alterations are purely graphical and boundary authority
+  is clearly disavowed by intent.
+classification: legal
+applicability: West Virginia · Public record transcription and maintenance
+exceptions:
+- No extension to authoritative boundary work.
+locator: § 30-13A-10(c)(3)
+limitations:
+- Version from HB 4721. See EV-WV-ACT-01.
+provision:
+  jurisdiction: West Virginia
+  activity: Tax map exclusion
+  actors:
+  - Survey service providers
+  trigger: Public record transcription and maintenance
+  exemptions:
+  - No extension to authoritative boundary work.
+  effective: 2024-06-06
+  expires: null
+  binding: conditional

@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE7-06
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.04(1)(c), (2), (4)(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Stereo photogrammetry
+finding: Traditional manned stereo mapping uses at least four surveyed 3D targets or photo-identifiable
+  positions, increasing with project size, overlap and camera height. Independent checks at least match
+  required control count, with vertical accuracy reported individually or averaged.
+classification: legal
+applicability: Georgia · Manned stereo topographic mapping
+exceptions: []
+locator: 180-7-.04(1)(c), (2), (4)(b)
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+provision:
+  jurisdiction: Georgia
+  activity: Stereo photogrammetry
+  actors:
+  - Land surveyors
+  trigger: Manned stereo topographic mapping
+  exemptions: []
+  effective: 2022-09-13
+  expires: null
+  binding: conditional
+measurement:
+  value: '4'
+  original: four (4)
+  unit: control points
+  relation: '>='
+  measurement_type: Minimum surveyed control count
+  conditions: Manned stereo only, may increase. Independent checks additional.
+  dimensionality: three-dimensional

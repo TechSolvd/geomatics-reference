@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-RULE-05
+author: codex-capital
+source: SRC-MD-RULE
+section: COMAR 09.13.06.04F and .02B(6), (15)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Topographic qualifications
+finding: The rule permits topographic surveys after successful completion of Board-acceptable qualifying
+  activity in relevant measurement systems through a certification entity. The nonexclusive examples include
+  ASPRS and GIS Certification Institute.
+classification: legal
+applicability: Maryland · Topographic survey production
+exceptions:
+- Read with the exclusive-purpose and certification conditions in § 15-301(b)(4).
+locator: COMAR 09.13.06.04F and .02B(6), (15)
+limitations:
+- A named organization alone does not prove qualification or adoption of its standards. Confirm the specific
+  activity and certification with the Board.
+provision:
+  jurisdiction: Maryland
+  activity: Topographic qualifications
+  actors:
+  - Qualifying individuals
+  trigger: Topographic survey production
+  exemptions:
+  - Read with the exclusive-purpose and certification conditions in § 15-301(b)(4).
+  effective: 2022-12-12
+  expires: null
+  binding: conditional

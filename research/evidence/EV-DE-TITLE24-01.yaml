@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+author: codex-supp
+status: pending
+id: EV-DE-TITLE24-01
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2702(5)(a)
+locator: 24 Del. C. § 2702(5)(a)
+page: '338'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Property measurements
+finding: The consolidated definition includes professional measurement or establishment of corners, boundaries,
+  elevations, contours and natural or constructed features for property purposes such as area, topography,
+  tidal datums and geodetic location.
+classification: fact
+applicability: Delaware · Land use and development work applying mathematics, related sciences and law
+exceptions: []
+limitations:
+- Provision effective date unresolved.
+- Classification depends on purpose. No blanket conclusion about data acquisition.
+provision:
+  jurisdiction: Delaware
+  activity: Property measurements
+  actors:
+  - Land surveyors
+  trigger: Land use and development work applying mathematics, related sciences and law
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

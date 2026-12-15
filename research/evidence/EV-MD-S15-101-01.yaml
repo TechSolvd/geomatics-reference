@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-S15-101-01
+author: codex-capital
+source: SRC-MD-S15-101
+section: Business Occupations and Professions § 15-101(k)(1)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Authoritative positioning
+finding: The definition covers providing or offering professional services using special mathematical,
+  scientific and legal knowledge to locate real property features, objects or boundaries authoritatively
+  and precisely, regardless of method.
+classification: fact
+applicability: Maryland · Position relative to the earth’s surface, above or below it
+exceptions: []
+locator: Business Occupations and Professions § 15-101(k)(1)
+limitations:
+- Version in SRC-MD-ACT. Application to individual acquisition tasks unresolved.
+provision:
+  jurisdiction: Maryland
+  activity: Authoritative positioning
+  actors:
+  - Service providers
+  trigger: Position relative to the earth’s surface, above or below it
+  exemptions: []
+  effective: 2021-10-01
+  expires: null
+  binding: unknown

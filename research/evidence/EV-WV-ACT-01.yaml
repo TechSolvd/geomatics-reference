@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-ACT-01
+author: codex-ridge
+source: SRC-WV-ACT
+section: HB 4721 (2024), cover and § 30-13A-10(a)
+page: Cover and printed page 1
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Version date
+finding: The enrolled amendment to survey scope gives March 8, 2024 passage and a ninety-day delay, yielding
+  June 6, 2024.
+classification: fact
+applicability: West Virginia · Timing of § 30-13A-10 reenactment
+exceptions: []
+locator: HB 4721 (2024), cover and § 30-13A-10(a)
+limitations:
+- Calculated from passage. Section 10 text cross-checked against the legislative code.
+provision:
+  jurisdiction: West Virginia
+  activity: Version date
+  actors:
+  - Surveyors
+  trigger: Timing of § 30-13A-10 reenactment
+  exemptions: []
+  effective: 2024-06-06
+  expires: null
+  binding: unknown

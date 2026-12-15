@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-10
+author: codex-ridge
+source: SRC-NC-LAW
+section: G.S. 89C-3(6)a–b
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering overlap
+finding: The engineering definition includes engineering surveys and construction compliance observation
+  but withholds authority for property-line work or land boundary descriptions for conveyance.
+classification: fact
+applicability: North Carolina · Engineering scope as defined
+exceptions: []
+locator: G.S. 89C-3(6)a–b
+limitations:
+- Textual scope only. Commencement unresolved.
+- Check surveying authority separately.
+provision:
+  jurisdiction: North Carolina
+  activity: Engineering overlap
+  actors:
+  - Engineering providers
+  trigger: Engineering scope as defined
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

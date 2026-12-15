@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-13
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-10(c)(6)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Inventory maps
+finding: Inventory mapping wholly within properties under organizational rights or management can fall
+  outside practice. External distribution calls for accuracy, compilation method, sources, dates and explicit
+  disclaimers against survey use.
+classification: legal
+applicability: West Virginia · Organizational physical feature, facility or infrastructure inventory
+exceptions:
+- The outside-distribution conditions do not create a general GIS exception.
+locator: § 30-13A-10(c)(6)
+limitations:
+- Version from HB 4721. See EV-WV-ACT-01.
+provision:
+  jurisdiction: West Virginia
+  activity: Inventory maps
+  actors:
+  - Survey service providers
+  trigger: Organizational physical feature, facility or infrastructure inventory
+  exemptions:
+  - The outside-distribution conditions do not create a general GIS exception.
+  effective: 2024-06-06
+  expires: null
+  binding: conditional

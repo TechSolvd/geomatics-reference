@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-GA-HIST
+author: codex-south
+status: pending
+title: Department 180, rule history
+publisher: Georgia Secretary of State
+source_type: rule
+jurisdiction: Georgia
+edition: Department 180 administrative history through February 4, 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://rules.sos.ga.gov/gac/180
+rights: Georgia Secretary of State, public rules and filing dates. Fastcase © 2026 site material excluded.
+  Cite and paraphrase only the law and factual dates.
+sharing: excerpt-only
+digest: 218f8555942f2632e9cbbe2cf4b5a90507c309f3562501ec1916d008f5b0dcea
+notes: No single publication or effective date established for the compilation. Check each provision separately.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

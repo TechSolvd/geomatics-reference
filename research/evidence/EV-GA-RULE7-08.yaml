@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE7-08
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.04(1)(c), (2), (4)(d)1–2
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: UAS elevation checks
+finding: The UAS schedule pairs surveyed control along flight lines with separate perimeter and interior
+  checks. The displayed schedule overlaps at 10, 25 and 100 acres and jumps from the 100–200 band to 300
+  acres or more.
+classification: fact
+applicability: Georgia · UAS optical, laser or other remote elevation mapping
+exceptions: []
+locator: 180-7-.04(1)(c), (2), (4)(d)1–2
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+- No check count assigned for overlapping endpoints, under one acre or above 200 and below 300. Seek board
+  interpretation.
+provision:
+  jurisdiction: Georgia
+  activity: UAS elevation checks
+  actors:
+  - Land surveyors
+  trigger: UAS optical, laser or other remote elevation mapping
+  exemptions: []
+  effective: 2022-09-13
+  expires: null
+  binding: unknown

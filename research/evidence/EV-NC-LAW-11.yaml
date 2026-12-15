@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-11
+author: codex-ridge
+source: SRC-NC-LAW
+section: G.S. 89C-13(b)(1a)f
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Interstate licensing
+finding: The comparable-credentials route retains a North Carolina law, procedure and practice exam and
+  allows further Board testing.
+classification: legal
+applicability: North Carolina · Comity or endorsement from a qualifying US jurisdiction
+exceptions: []
+locator: G.S. 89C-13(b)(1a)f
+limitations:
+- Provision date unresolved.
+- Section 13 consolidation has an unresolved discrepancy concerning other routes. Check enactments before
+  reliance.
+provision:
+  jurisdiction: North Carolina
+  activity: Interstate licensing
+  actors:
+  - Survey applicants
+  trigger: Comity or endorsement from a qualifying US jurisdiction
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

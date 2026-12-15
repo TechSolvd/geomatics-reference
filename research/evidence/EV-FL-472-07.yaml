@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-472-07
+author: codex-south
+source: SRC-FL-472
+section: § 472.003(1), (5)(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Public staff
+finding: The exclusions distinguish salaried surveyors working solely for the US government and Florida
+  public employees subordinate to a registered person in responsible charge.
+classification: legal
+applicability: Florida · Specified government service
+exceptions:
+- For Florida government employees, supervision must meet any applicable board standards.
+locator: § 472.003(1), (5)(a)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Florida
+  activity: Public staff
+  actors:
+  - Federal surveyors and Florida government employees
+  trigger: Specified government service
+  exemptions:
+  - For Florida government employees, supervision must meet any applicable board standards.
+  effective: null
+  expires: null
+  binding: unknown

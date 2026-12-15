@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MD-S15-303
+author: codex-capital
+status: pending
+title: Business Occupations and Professions § 15-303
+publisher: Maryland General Assembly
+source_type: statute
+jurisdiction: Maryland
+edition: 2026RS statutory reading copy
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gbo/15-303.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: b6b1885ed9ff89a371000badc2e950e7ec8421d64d6a73573cd0f3e58c95e989
+notes: Publication date unconfirmed. Dates for §§ 15-101(k) and 15-301 refer to the version in SRC-MD-ACT
+  § 1, effective under § 2. Other dates unresolved.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

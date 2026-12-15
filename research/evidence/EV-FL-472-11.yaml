@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-472-11
+author: codex-south
+source: SRC-FL-472
+section: § 472.025(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Final document sealing
+finding: Final conforming drawings, plans, specifications, plats and reports carry the registrant’s signature,
+  date and seal. Electronic registration of seals and electronic execution are addressed under §§ 668.001–668.006.
+classification: legal
+applicability: Florida · Final work under board standards
+exceptions: []
+locator: § 472.025(1)
+limitations:
+- Version date from chapter 2017-85 §§ 7, 40. Electronic requirements need separate review.
+provision:
+  jurisdiction: Florida
+  activity: Final document sealing
+  actors:
+  - Registrants
+  trigger: Final work under board standards
+  exemptions: []
+  effective: 2017-07-01
+  expires: null
+  binding: conditional

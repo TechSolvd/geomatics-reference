@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-14
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-390
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Geodetic control
+finding: Geodetic surveys within land surveying, including GPS determination and publication of horizontal
+  and vertical values, call for direct control and personal supervision by a Part I professional.
+classification: legal
+applicability: Virginia · Geodetic work related to statutory surveying practice
+exceptions: []
+locator: 18VAC10-20-390
+limitations:
+- Confirm license scope and applicable exemptions.
+provision:
+  jurisdiction: Virginia
+  activity: Geodetic control
+  actors:
+  - Survey professionals
+  trigger: Geodetic work related to statutory surveying practice
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

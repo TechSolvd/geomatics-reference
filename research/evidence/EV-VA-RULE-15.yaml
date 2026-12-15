@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-15
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-392
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Remote survey supervision
+finding: The rule assigns direct control and supervision to a licensed land surveyor or licensed surveyor
+  photogrammetrist.
+classification: legal
+applicability: Virginia · Photogrammetry or similar remote sensing performing any part of statutory land
+  surveying
+exceptions:
+- Read with Code § 54.1-402(C). Resolve limited-license boundaries separately.
+locator: 18VAC10-20-392
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Virginia
+  activity: Remote survey supervision
+  actors:
+  - Survey professionals
+  trigger: Photogrammetry or similar remote sensing performing any part of statutory land surveying
+  exemptions:
+  - Read with Code § 54.1-402(C). Resolve limited-license boundaries separately.
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-S02-01
+author: codex-capital
+source: SRC-DC-S02
+section: D.C. Code § 47-2853.02(a)–(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: General credential rule
+finding: Where this subchapter requires credentials, the rule covers practice, attempted practice and
+  offers, and preserves separate business license and permit requirements.
+classification: legal
+applicability: District of Columbia · Subchapter I-B credential required
+exceptions:
+- Check § 47-2853.05 for federal services and other provisions for coverage.
+locator: D.C. Code § 47-2853.02(a)–(d)
+limitations:
+- This general rule alone does not identify the required credential.
+provision:
+  jurisdiction: District of Columbia
+  activity: General credential rule
+  actors:
+  - Persons practicing or offering covered services
+  trigger: Subchapter I-B credential required
+  exemptions:
+  - Check § 47-2853.05 for federal services and other provisions for coverage.
+  effective: 1999-04-20
+  expires: null
+  binding: conditional

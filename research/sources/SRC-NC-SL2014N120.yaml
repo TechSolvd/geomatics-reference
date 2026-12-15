@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-NC-SL2014N120
+author: codex-ridge
+status: pending
+title: Session Law 2014-120
+publisher: North Carolina General Assembly
+source_type: statute
+jurisdiction: North Carolina
+edition: S.L. 2014-120, enacted HTML
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2013-2014/SL2014-120.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: ff5efe46ef8fbed88a4cc08a9ca8fa5c240cc61489ab1e138155dedf220321a6
+notes: Approval is distinct from publication. No whole-document effective or publication date assigned.
+  Text extraction drops deletions and additions formatting. Check the original markup before applying
+  amended language.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

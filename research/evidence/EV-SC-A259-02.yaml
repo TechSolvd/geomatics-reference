@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-A259-02
+author: codex-south
+source: SRC-SC-A259
+section: §§ 3, 17, § 40-22-20(8)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: The definition ties charge and direct supervision to personal connection, firsthand knowledge,
+  direct control and acceptance of professional responsibility.
+classification: fact
+applicability: South Carolina · Chapter 22 as revised in 2016
+exceptions: []
+locator: §§ 3, 17, § 40-22-20(8)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: South Carolina
+  activity: Responsible charge
+  actors:
+  - Supervising professionals
+  trigger: Chapter 22 as revised in 2016
+  exemptions: []
+  effective: 2016-06-03
+  expires: null
+  binding: unknown

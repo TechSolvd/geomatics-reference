@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-S113-01
+author: codex-capital
+source: SRC-DC-S113
+section: D.C. Code § 47-2853.113
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Intern credentials
+finding: The Board has discretion to provide for registration or licensure of land surveyors in training
+  by regulation.
+classification: fact
+applicability: District of Columbia · Establishing intern credentials
+exceptions: []
+locator: D.C. Code § 47-2853.113
+limitations:
+- Does not establish implementing rules or independent practice rights.
+provision:
+  jurisdiction: District of Columbia
+  activity: Intern credentials
+  actors:
+  - Board of Professional Engineering
+  trigger: Establishing intern credentials
+  exemptions: []
+  effective: 1999-04-20
+  expires: null
+  binding: unknown

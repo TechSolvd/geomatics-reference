@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-RULE-01
+author: codex-capital
+source: SRC-MD-RULE
+section: COMAR 09.13.06.03B–C
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary research
+finding: The requesting party supplies records sufficient to assess boundaries and conflicts. The surveyor
+  makes reasonable efforts to find and review referenced private surveys material to location or conflicting
+  descriptions.
+classification: legal
+applicability: Maryland · Boundary survey
+exceptions: []
+locator: COMAR 09.13.06.03B–C
+limitations:
+- Regulation version date. Public record boundary identification qualified by existence and proper indexing.
+provision:
+  jurisdiction: Maryland
+  activity: Boundary research
+  actors:
+  - Land surveyors
+  trigger: Boundary survey
+  exemptions: []
+  effective: 2015-01-05
+  expires: null
+  binding: conditional

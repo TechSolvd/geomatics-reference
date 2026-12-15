@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-471-01
+author: codex-south
+source: SRC-FL-471
+section: § 471.005(7)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering surveys
+finding: The engineering definition expressly includes engineering surveys, land and water use planning
+  and general construction compliance inspections within its expertise and protection criteria.
+classification: fact
+applicability: Florida · Chapter 471 definition
+exceptions: []
+locator: § 471.005(7)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Does not resolve the boundary of independent chapter 472 practice.
+provision:
+  jurisdiction: Florida
+  activity: Engineering surveys
+  actors:
+  - Engineering practitioners
+  trigger: Chapter 471 definition
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

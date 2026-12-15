@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-12
+author: codex-ridge
+source: SRC-NC-LAW
+section: G.S. 89C-24, first paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Practice firms
+finding: The text pairs business licensure and an application fee with continuing individual responsibility
+  for performance or responsible charge.
+classification: legal
+applicability: North Carolina · Engineering or land surveying practice
+exceptions: []
+locator: G.S. 89C-24, first paragraph
+limitations:
+- Provision date unresolved.
+- Check exemptions and corporate organization rules separately.
+provision:
+  jurisdiction: North Carolina
+  activity: Practice firms
+  actors:
+  - Corporations and business firms
+  trigger: Engineering or land surveying practice
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-VA-RULE
+author: codex-ridge
+status: pending
+title: 18VAC10-20, Board regulations
+publisher: Virginia Board for Architects, Professional Engineers, Land Surveyors, Certified Interior Designers
+  and Landscape Architects
+source_type: rule
+jurisdiction: Virginia
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://law.lis.virginia.gov/admincodefull/title18/agency10/chapter20/
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: dea989fefcbee09eed0ba64de1ffefbaa46f4b6a7f08c83a474aa08b19f9e749
+notes: The date on each reviewed rule is its last amendment listed in that section’s historical notes.
+  No common publication or commencement date. Topographic accuracy tables omitted from the packet.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-RULE-08
+author: codex-capital
+source: SRC-MD-RULE
+section: COMAR 09.13.06.12I–J
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Authentication
+finding: Digital signatures identify the licensee uniquely, remain exclusively controlled and verifiable,
+  and link to the file so later modifications defeat attribution of preparation or approval.
+classification: legal
+applicability: Maryland · Signing electronic or digital surveying documents
+exceptions:
+- Permanent ink signature is another signing method. Paragraph I certification obligations remain.
+locator: COMAR 09.13.06.12I–J
+limitations:
+- Date for .12J. Paragraph I has its own amendment history. Verify the responsible-charge cross-reference
+  before reliance.
+provision:
+  jurisdiction: Maryland
+  activity: Authentication
+  actors:
+  - Land surveyors
+  trigger: Signing electronic or digital surveying documents
+  exemptions:
+  - Permanent ink signature is another signing method. Paragraph I certification obligations remain.
+  effective: 2018-08-27
+  expires: null
+  binding: conditional

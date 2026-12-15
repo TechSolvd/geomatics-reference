@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE7-07
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.04(1)(c), (2), (4)(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Ground laser scanning
+finding: For vehicle or tripod laser mapping the rule specifies surveyed perimeter control and independent
+  checks where relevant, with vertical accuracy individually or averaged and reporting of equipment, dates,
+  outside contributions and check results.
+classification: legal
+applicability: Georgia · Elevation data from ground-based remote sensing
+exceptions: []
+locator: 180-7-.04(1)(c), (2), (4)(c)
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+- Does not classify raw acquisition independently.
+provision:
+  jurisdiction: Georgia
+  activity: Ground laser scanning
+  actors:
+  - Land surveyors
+  trigger: Elevation data from ground-based remote sensing
+  exemptions: []
+  effective: 2022-09-13
+  expires: null
+  binding: conditional

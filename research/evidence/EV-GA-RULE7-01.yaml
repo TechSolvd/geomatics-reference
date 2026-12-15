@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE7-01
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.02(1)(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary reconciliation
+finding: The rule calls for prior record analysis and connection of appropriate available monuments before
+  setting corners, reporting overlaps and gores, and explaining irreconcilable differences and the basis
+  for lines or corners shown.
+classification: legal
+applicability: Georgia · Parcel boundary work
+exceptions: []
+locator: 180-7-.02(1)(a)–(b)
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+provision:
+  jurisdiction: Georgia
+  activity: Boundary reconciliation
+  actors:
+  - Land surveyors
+  trigger: Parcel boundary work
+  exemptions: []
+  effective: 2008-03-16
+  expires: null
+  binding: conditional

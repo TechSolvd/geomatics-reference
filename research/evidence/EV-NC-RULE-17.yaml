@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-RULE-17
+author: codex-ridge
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1606(c), opening text
+page: PDF 35
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Imagery standard reference
+finding: The text includes USDA National Agriculture Imagery Program standards among accuracy alternatives
+  and expressly carries forward amendments and editions.
+classification: fact
+applicability: North Carolina · Covered topographic or planimetric maps, orthophotos and related data
+exceptions:
+- Preliminary map exception. Check contract, state and FGDC alternatives and Class B default.
+locator: 21 NCAC 56 .1606(c), opening text
+limitations:
+- Board version, last amendment shown. No fixed edition inferred from its link. Standard itself unexamined.
+provision:
+  jurisdiction: North Carolina
+  activity: Imagery standard reference
+  actors:
+  - Surveyors
+  trigger: Covered topographic or planimetric maps, orthophotos and related data
+  exemptions:
+  - Preliminary map exception. Check contract, state and FGDC alternatives and Class B default.
+  effective: 2014-08-01
+  expires: null
+  binding: unknown

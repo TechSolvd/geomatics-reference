@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-ACT-03
+author: codex-capital
+source: SRC-DE-ACT
+section: 72 Del. Laws c. 265 § 1, substituted §§ 2707 and 2718
+page: 471, 475
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice and titles
+finding: The enactment tied practice and holding out to licensure and barred practice on expired, suspended
+  or revoked credentials.
+classification: legal
+applicability: Delaware · 2000 chapter replacement
+exceptions:
+- § 2718 identifies engineering or architecture licensees, teaching only, federal employees surveying
+  for the government and directly supervised work under a responsible Delaware licensee.
+locator: 72 Del. Laws c. 265 § 1, substituted §§ 2707 and 2718
+limitations:
+- Provision date unresolved.
+- Historical version only. Approval in 2000 does not establish continued effect. Recheck the current code.
+provision:
+  jurisdiction: Delaware
+  activity: Practice and titles
+  actors:
+  - Persons practicing or representing qualifications
+  trigger: 2000 chapter replacement
+  exemptions:
+  - § 2718 identifies engineering or architecture licensees, teaching only, federal employees surveying
+    for the government and directly supervised work under a responsible Delaware licensee.
+  effective: null
+  expires: null
+  binding: unknown

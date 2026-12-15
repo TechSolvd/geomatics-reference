@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-A259-04
+author: codex-south
+source: SRC-SC-A259
+section: §§ 13, 17, § 40-22-260(A)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Temporary engineering practice
+finding: The temporary individual engineering route covers one named project up to one year for qualified
+  recent residents or nonresidents without an established local business, with another state license,
+  application, approval and fee.
+classification: legal
+applicability: South Carolina · 2016 individual permit route
+exceptions:
+- No renewal or applications for more than one specific project per three years. No individual survey
+  permission inferred.
+locator: §§ 13, 17, § 40-22-260(A)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: South Carolina
+  activity: Temporary engineering practice
+  actors:
+  - Engineers
+  trigger: 2016 individual permit route
+  exemptions:
+  - No renewal or applications for more than one specific project per three years. No individual survey
+    permission inferred.
+  effective: 2016-06-03
+  expires: null
+  binding: conditional

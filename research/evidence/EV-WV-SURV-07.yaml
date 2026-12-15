@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-07
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-10(a), first sentence
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Recording offer
+finding: For a measured parcel the licensee offers the client recording of the survey map or plat for
+  a reasonable fee with the county commission clerk where the land lies.
+classification: legal
+applicability: West Virginia · Measuring a parcel of land
+exceptions:
+- An offer alone does not establish mandatory filing of every survey.
+locator: § 30-13A-10(a), first sentence
+limitations:
+- Version from HB 4721. See EV-WV-ACT-01.
+provision:
+  jurisdiction: West Virginia
+  activity: Recording offer
+  actors:
+  - Licensed surveyors
+  trigger: Measuring a parcel of land
+  exemptions:
+  - An offer alone does not establish mandatory filing of every survey.
+  effective: 2024-06-06
+  expires: null
+  binding: conditional

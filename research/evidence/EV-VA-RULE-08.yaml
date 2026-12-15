@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-08
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-370(D)(2), classes in 18VAC10-20-295
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Linear closure
+finding: The ratio-of-precision limit is one foot of error per 20,000 feet of closed loop control traverse
+  perimeter.
+classification: legal
+applicability: Virginia · Urban/suburban land boundary survey, closed loop control traverse
+exceptions: []
+locator: 18VAC10-20-370(D)(2), classes in 18VAC10-20-295
+limitations:
+- Use traverse perimeter. Parcel perimeter is a different basis.
+provision:
+  jurisdiction: Virginia
+  activity: Linear closure
+  actors:
+  - Survey professionals
+  trigger: Urban/suburban land boundary survey, closed loop control traverse
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '20000'
+  original: 1:20,000
+  unit: ratio denominator
+  measurement_type: Linear closure
+  statistic: Ratio of precision
+  conditions: Urban/suburban land boundary survey, closed loop control traverse. One foot of error per
+    20,000 feet of closed loop control traverse perimeter.
+  survey_class: Urban/suburban
+  relation: '>='

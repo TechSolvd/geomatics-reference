@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-S15-101-02
+author: codex-capital
+source: SRC-MD-S15-101
+section: Business Occupations and Professions § 15-101(k)(2)(ii)–(iv)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Control and construction
+finding: The listed services encompass boundary, easement and right-of-way monumentation, horizontal and
+  vertical control, proposed construction layout or staking and preparation and platting of as-constructed
+  surveys.
+classification: fact
+applicability: Maryland · Land surveying definition
+exceptions: []
+locator: Business Occupations and Professions § 15-101(k)(2)(ii)–(iv)
+limitations:
+- See SRC-MD-ACT. Scope alone cannot resolve actor exemptions.
+provision:
+  jurisdiction: Maryland
+  activity: Control and construction
+  actors:
+  - Service providers
+  trigger: Land surveying definition
+  exemptions: []
+  effective: 2021-10-01
+  expires: null
+  binding: unknown

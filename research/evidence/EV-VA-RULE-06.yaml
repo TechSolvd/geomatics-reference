@@ -1,0 +1,44 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-06
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-370(D)(1), classes in 18VAC10-20-295
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Relative positional accuracy
+finding: Neither axis of the relative 95% error ellipse may exceed 0.10 foot (or 0.030 meters) plus 50
+  ppm.
+classification: legal
+applicability: Virginia · Rural boundary survey, network adjustment of control points, property corners
+  and independent points located on the boundary
+exceptions: []
+locator: 18VAC10-20-370(D)(1), classes in 18VAC10-20-295
+limitations:
+- Separate GPS positional uncertainty language needs interpretation. Do not substitute this constant alone.
+provision:
+  jurisdiction: Virginia
+  activity: Relative positional accuracy
+  actors:
+  - Survey professionals
+  trigger: Rural boundary survey, network adjustment of control points, property corners and independent
+    points located on the boundary
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.10'
+  original: 0.10 foot
+  unit: ft
+  measurement_type: Axis limit constant
+  statistic: Error ellipse axis
+  conditions: Neither axis of the relative 95% error ellipse may exceed 0.10 foot (or 0.030 meters) plus
+    50 ppm. Relative to any other survey point.
+  survey_class: Rural
+  relation: <=
+  confidence: 95%
+  dimensionality: 2D
+  procedure: Network adjustment

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-04
+author: codex-ridge
+source: SRC-WV-SURV
+section: §§ 30-13A-1(b), -3(k), -20, -21(a)–(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm authorization
+finding: A practicing firm needs authorization and a West Virginia licensee managing and supervising all
+  surveying as surveyor-in-charge.
+classification: legal
+applicability: West Virginia · Survey services by a firm
+exceptions: []
+locator: §§ 30-13A-1(b), -3(k), -20, -21(a)–(d)
+limitations:
+- Provision date unresolved.
+- Multiple designations need board consent. Part-time or consulting designation is limited to officers,
+  majority interest holders or owners.
+provision:
+  jurisdiction: West Virginia
+  activity: Firm authorization
+  actors:
+  - Nongovernmental surveying businesses
+  trigger: Survey services by a firm
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

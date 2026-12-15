@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-SL2017N108-01
+author: codex-ridge
+source: SRC-NC-SL2017N108
+section: S.L. 2017-108 §§ 16, 22 and approval line
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Employee exception history
+finding: The 2017 act reproduces the short employee and assistant clause ending with the professional
+  surveyor reference.
+classification: fact
+applicability: North Carolina · Corroboration of G.S. 89C-25(4)
+exceptions: []
+locator: S.L. 2017-108 §§ 16, 22 and approval line
+limitations:
+- Enactment date for this act, not origin of the exception.
+provision:
+  jurisdiction: North Carolina
+  activity: Employee exception history
+  actors:
+  - Employees and assistants
+  trigger: Corroboration of G.S. 89C-25(4)
+  exemptions: []
+  effective: 2017-07-12
+  expires: null
+  binding: unknown

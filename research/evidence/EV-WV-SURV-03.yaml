@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-03
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-13
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Interstate licensing
+finding: The board may license a qualified out-of-state practitioner subject to character, equivalent
+  credentials, disciplinary screening, no previous failed West Virginia licensing examination, fees and
+  other required action.
+classification: legal
+applicability: West Virginia · Valid license or authorization in another state
+exceptions: []
+locator: § 30-13A-13
+limitations:
+- Provision date unresolved.
+- Check other portability statutes independently.
+provision:
+  jurisdiction: West Virginia
+  activity: Interstate licensing
+  actors:
+  - Out-of-state applicants
+  trigger: Valid license or authorization in another state
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

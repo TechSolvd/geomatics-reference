@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-SC-A18
+author: codex-south
+status: pending
+title: Act 18, Bill 342 (2017-2018)
+publisher: South Carolina General Assembly
+source_type: statute
+jurisdiction: South Carolina
+edition: Act 18 of 2017, as enacted
+published: null
+effective: 2017-05-09
+accessed: 2026-12-15
+url: https://www.scstatehouse.gov/sess122_2017-2018/bills/342
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: fbe2cf51be6faa2efc40d82b6dd855f1fafb73068a80e6724d85f051310d1a97
+notes: Date applies to the selected version. Publication date not independently established.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-10
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-10(b)(4)–(5)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Measurement responsibility
+finding: The list under professional surveyor charge includes certifying positional accuracy of maps or
+  measured survey data, adjusting raw survey data and authoritatively interpreting it.
+classification: legal
+applicability: West Virginia · Certification, adjustment or authoritative interpretation
+exceptions:
+- Check § 10(c) activity exclusions and § 11 licensing exemptions separately.
+locator: § 30-13A-10(b)(4)–(5)
+limitations:
+- Version from HB 4721. See EV-WV-ACT-01.
+provision:
+  jurisdiction: West Virginia
+  activity: Measurement responsibility
+  actors:
+  - Survey service providers
+  trigger: Certification, adjustment or authoritative interpretation
+  exemptions:
+  - Check § 10(c) activity exclusions and § 11 licensing exemptions separately.
+  effective: 2024-06-06
+  expires: null
+  binding: conditional

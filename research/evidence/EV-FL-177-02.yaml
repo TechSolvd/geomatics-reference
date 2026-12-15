@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-177-02
+author: codex-south
+source: SRC-FL-177
+section: § 177.091(7)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Permanent reference monuments
+finding: The rule for subdivision recording calls for permanent reference monuments before recording at
+  boundary corners or direction changes, at most 1,400 feet apart and indicated on the plat.
+classification: legal
+applicability: Florida · Subdivision plats offered for recording
+exceptions:
+- Inaccessible corners use nearby interior offsets noted on the plat. Identify coincident prior markers
+  by required number or indicate absence.
+locator: § 177.091(7)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Florida
+  activity: Permanent reference monuments
+  actors:
+  - Surveyors and mappers
+  trigger: Subdivision plats offered for recording
+  exemptions:
+  - Inaccessible corners use nearby interior offsets noted on the plat. Identify coincident prior markers
+    by required number or indicate absence.
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '1400'
+  original: 1,400 feet
+  unit: feet
+  relation: <=
+  measurement_type: Permanent reference monument spacing
+  conditions: Boundary of subdivision being platted. Not an accuracy tolerance.

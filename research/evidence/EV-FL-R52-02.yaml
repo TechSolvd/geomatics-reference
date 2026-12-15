@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-R52-02
+author: codex-south
+source: SRC-FL-R52
+section: 5J-17.052(4)(a)–(b)
+page: PDF 2
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Easements and rights-of-way
+finding: The map locates recorded public and private rights-of-way shown on applicable recorded plats
+  adjoining or crossing the land. It also locates easements shown on applicable record plats and open
+  and notorious evidence of easements or rights-of-way on or across the land.
+classification: legal
+applicability: Florida · Boundary survey maps
+exceptions: []
+locator: 5J-17.052(4)(a)–(b)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Florida
+  activity: Easements and rights-of-way
+  actors:
+  - Surveyors and mappers
+  trigger: Boundary survey maps
+  exemptions: []
+  effective: 2018-07-15
+  expires: null
+  binding: conditional

@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-cases
+id: EV-NC-2022-ROUTE
+source: SRC-NC-2022
+section: S.L. 2022-1 §1(b), (g)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The session law substitutes at least five years of progressive practical experience under a practicing
+  professional land surveyor for the split experience test in the approved surveying technology associate
+  degree route.
+classification: legal
+applicability: North Carolina · applications on or after July 1, 2022 under this enactment. The consolidated
+  reading differs.
+exceptions: []
+locator: S.L. 2022-1 §1(b), G.S. 89C-13(b)(1a)b and §1(g)
+limitations:
+- The application of this text after subsequent amendments remains unresolved. Other entry conditions
+  and examinations remain separate.
+notes: Coordinator inspected strikeouts and insertions in the original HTML. Four is struck, five and
+  or more are inserted, and the old cohort language is struck. Plain text alone loses those distinctions.
+  Seek Board confirmation before reliance.
+conflicts:
+- EV-NC-LAW-07
+provision:
+  jurisdiction: North Carolina
+  actors:
+  - Applicants with a Board-approved surveying technology associate degree
+  activity: Surveyor licensure
+  trigger: Licensure application under the cited associate pathway
+  exemptions: []
+  effective: 2022-07-01
+  expires: null
+  binding: unknown

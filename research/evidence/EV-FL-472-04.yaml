@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-472-04
+author: codex-south
+source: SRC-FL-472
+section: § 472.031(1)(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey registration
+finding: The chapter bars practice and offers without registration.
+classification: legal
+applicability: Florida · Chapter 472 services
+exceptions:
+- Check exclusions in § 472.003.
+locator: § 472.031(1)(a)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Florida
+  activity: Survey registration
+  actors:
+  - Persons offering or practicing surveying and mapping
+  trigger: Chapter 472 services
+  exemptions:
+  - Check exclusions in § 472.003.
+  effective: null
+  expires: null
+  binding: unknown

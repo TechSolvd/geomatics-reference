@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+author: codex-supp
+status: pending
+id: EV-DE-TITLE24-04
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2702(7)
+locator: 24 Del. C. § 2702(7)
+page: '338'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: The definition ties direct control and personal direction of survey investigation, operations
+  and execution to initiative, professional skill and independent judgment as party chief or survey manager.
+classification: fact
+applicability: Delaware · Evaluating charge of land surveying work
+exceptions: []
+limitations:
+- Provision effective date unresolved.
+- Check project duties rather than inferring charge from title alone.
+provision:
+  jurisdiction: Delaware
+  activity: Responsible charge
+  actors:
+  - Land surveyors
+  trigger: Evaluating charge of land surveying work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-SL2014N120-01
+author: codex-ridge
+source: SRC-NC-SL2014N120
+section: S.L. 2014-120 §§ 11(a), 61 and approval line
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Employee exception amendment
+finding: The amendment to the employee and assistant clause operates under the act’s default commencement
+  on enactment, September 18, 2014.
+classification: fact
+applicability: North Carolina · G.S. 89C-25(4) wording
+exceptions: []
+locator: S.L. 2014-120 §§ 11(a), 61 and approval line
+limitations:
+- The original HTML strikes the former nonresident language and proviso. Plain text loses deletion marks.
+  Compare S.L. 2017-108 § 16 and the codified text.
+provision:
+  jurisdiction: North Carolina
+  activity: Employee exception amendment
+  actors:
+  - Employees and assistants
+  trigger: G.S. 89C-25(4) wording
+  exemptions: []
+  effective: 2014-09-18
+  expires: null
+  binding: unknown

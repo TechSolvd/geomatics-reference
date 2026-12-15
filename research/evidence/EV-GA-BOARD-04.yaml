@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-BOARD-04
+author: codex-south
+source: SRC-GA-BOARD
+section: § 43-15-29(b)(7)
+page: PDF 22
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Public agency mapping
+finding: The compilation describes an exemption for geospatial and photogrammetric data work for agency
+  cataloging or mapping.
+classification: legal
+applicability: Georgia · Gathering, processing, managing and sharing data for their respective agency
+exceptions:
+- No extension to independent contractors established.
+locator: § 43-15-29(b)(7)
+limitations:
+- Provision date unresolved.
+- Board compilation only. Confirm against the current official code and amendments.
+provision:
+  jurisdiction: Georgia
+  activity: Public agency mapping
+  actors:
+  - Officers and employees of state agencies or departments, counties, municipalities, regional commissions
+    or utility authorities
+  trigger: Gathering, processing, managing and sharing data for their respective agency
+  exemptions:
+  - No extension to independent contractors established.
+  effective: null
+  expires: null
+  binding: unknown

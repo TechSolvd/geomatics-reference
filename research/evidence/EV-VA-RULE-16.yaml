@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-16
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-760(B)–(E)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Electronic execution
+finding: An electronic seal, signature and date may substitute where uniquely identifying, verifiable
+  and under the professional’s direct control, subject to the other sealing requirements.
+classification: legal
+applicability: Virginia · Final work by licensed or certified professionals, including § 54.1-402 work
+exceptions:
+- Identified incomplete work under D need not be signed, sealed or dated.
+locator: 18VAC10-20-760(B)–(E)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Virginia
+  activity: Electronic execution
+  actors:
+  - Survey professionals
+  trigger: Final work by licensed or certified professionals, including § 54.1-402 work
+  exemptions:
+  - Identified incomplete work under D need not be signed, sealed or dated.
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

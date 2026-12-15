@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-S114-01
+author: codex-capital
+source: SRC-DC-S114
+section: D.C. Code § 47-2853.114
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor titles
+finding: The title provision bars use of land surveyor or licensed land surveyor and words implying authorization
+  without licensure under the subchapter.
+classification: legal
+applicability: District of Columbia · Representation of surveyor authority
+exceptions:
+- Federal services require a separate § 47-2853.05 check.
+locator: D.C. Code § 47-2853.114
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: District of Columbia
+  activity: Surveyor titles
+  actors:
+  - Persons using occupational titles
+  trigger: Representation of surveyor authority
+  exemptions:
+  - Federal services require a separate § 47-2853.05 check.
+  effective: 1999-04-20
+  expires: null
+  binding: conditional

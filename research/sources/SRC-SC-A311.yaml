@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-SC-A311
+author: codex-south
+status: pending
+title: Act 311, Bill 962 (1999-2000)
+publisher: South Carolina General Assembly
+source_type: statute
+jurisdiction: South Carolina
+edition: Act 311 of 2000, as enacted
+published: null
+effective: 2000-05-26
+accessed: 2026-12-15
+url: https://www.scstatehouse.gov/sess113_1999-2000/bills/962
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: f6cfa1b0fa052e7cceb11393a76bbf854892a2d6531061bfb40557eadad5ed68
+notes: Date applies to the selected version. Publication date not independently established.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

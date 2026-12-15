@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-R53-01
+author: codex-south
+source: SRC-FL-R53
+section: 5J-17.053(5)
+page: PDF 2
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Survey record retention
+finding: For each survey the text specifies at least six years from creation for copies of signed and
+  sealed deliverables, related calculations and field notes, documented record research and written lack-of-insurance
+  notice. Paper or digital storage is allowed.
+classification: legal
+applicability: Florida · Survey work product retention
+exceptions:
+- Subparagraph (a) excepts licensees lacking ownership rights. Discontinuance separately triggers six
+  years of safe storage and reasonable client access.
+locator: 5J-17.053(5)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Florida
+  activity: Survey record retention
+  actors:
+  - Licensees with ownership rights
+  trigger: Survey work product retention
+  exemptions:
+  - Subparagraph (a) excepts licensees lacking ownership rights. Discontinuance separately triggers six
+    years of safe storage and reasonable client access.
+  effective: 2018-07-15
+  expires: null
+  binding: conditional

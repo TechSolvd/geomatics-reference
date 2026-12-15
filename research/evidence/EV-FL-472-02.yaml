@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-472-02
+author: codex-south
+source: SRC-FL-472
+section: § 472.005(3), (4)(b), (8)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Photogrammetric work
+finding: The definitions include certifiable measurement through accepted photogrammetric procedures,
+  photogrammetric control and survey work using aerial or terrestrial photography or other image sources.
+classification: fact
+applicability: Florida · Definition review of chapter 472
+exceptions: []
+locator: § 472.005(3), (4)(b), (8)
+limitations:
+- Textual scope only. Commencement unresolved.
+- No classification of image acquisition alone or independent LiDAR capture.
+provision:
+  jurisdiction: Florida
+  activity: Photogrammetric work
+  actors:
+  - Photogrammetrists
+  trigger: Definition review of chapter 472
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

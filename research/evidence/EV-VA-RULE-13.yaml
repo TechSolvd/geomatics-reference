@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-13
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-382(B)(12)
+page: null
+discipline: Land surveying
+subject_id: SUB-REMOTE
+subject: Topographic certification
+finding: The prescribed statement addresses supervision, method, original acquisition date and accuracy
+  qualifications. It expressly includes airborne, terrestrial and mobile LiDAR alongside photogrammetry
+  as remotely sensed data.
+classification: legal
+applicability: Virginia · Topographic survey plats, maps or digital geospatial data including metadata
+  under Title 54.1 Chapter 4
+exceptions: []
+locator: 18VAC10-20-382(B)(12)
+limitations:
+- Specific to the certification. It does not independently classify all sensor use.
+provision:
+  jurisdiction: Virginia
+  activity: Topographic certification
+  actors:
+  - Survey professionals
+  trigger: Topographic survey plats, maps or digital geospatial data including metadata under Title 54.1
+    Chapter 4
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

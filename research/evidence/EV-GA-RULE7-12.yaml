@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE7-12
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.07(b)7
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Plat retention
+finding: The text specifies retention of original maps or plats in paper or electronic form and supporting
+  work including field notes, field data, computations, coordinates, electronic drawings and property
+  research for six years from the more recent date shown.
+classification: legal
+applicability: Georgia · Covered boundary maps and plats
+exceptions: []
+locator: 180-7-.07(b)7
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+- The HTML omits a rule number in the preceding signature cross-reference. No inference about that provision.
+provision:
+  jurisdiction: Georgia
+  activity: Plat retention
+  actors:
+  - Surveyors or survey firms
+  trigger: Covered boundary maps and plats
+  exemptions: []
+  effective: 2023-12-18
+  expires: null
+  binding: conditional

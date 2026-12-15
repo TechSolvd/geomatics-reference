@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-13
+author: codex-ridge
+source: SRC-NC-LAW
+section: G.S. 89C-16(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Final documents
+finding: When issued, licensee-prepared final drawings, specifications, plans and reports carry certification
+  and a seal or facsimile. Engineers practicing surveying use their surveyor seal.
+classification: legal
+applicability: North Carolina · Issuance of final professional work
+exceptions: []
+locator: G.S. 89C-16(c)
+limitations:
+- Section version from S.L. 2026-41 § 38A.1(h), (n). Confirm media-specific procedures and exemptions.
+provision:
+  jurisdiction: North Carolina
+  activity: Final documents
+  actors:
+  - Licensees
+  trigger: Issuance of final professional work
+  exemptions: []
+  effective: 2026-10-01
+  expires: null
+  binding: conditional

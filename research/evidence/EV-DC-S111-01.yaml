@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-S111-01
+author: codex-capital
+source: SRC-DC-S111
+section: D.C. Code § 47-2853.111
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying definition
+finding: Professional survey work encompasses mapping and interpreting measurements of land, improvements
+  and space above the earth for survey maps, plans, descriptions, reports or projects.
+classification: fact
+applicability: District of Columbia · Part H professional services
+exceptions: []
+locator: D.C. Code § 47-2853.111
+limitations:
+- The definition does not resolve treatment of any particular sensor or raw capture.
+provision:
+  jurisdiction: District of Columbia
+  activity: Surveying definition
+  actors:
+  - Land surveyors
+  trigger: Part H professional services
+  exemptions: []
+  effective: 1999-04-20
+  expires: null
+  binding: unknown

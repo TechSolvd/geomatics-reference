@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-WV-ACT
+author: codex-ridge
+status: pending
+title: House Bill 4721, enrolled
+publisher: West Virginia Legislature
+source_type: statute
+jurisdiction: West Virginia
+edition: 2024 regular session, HB 4721 as enrolled
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb4721%20enr.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: de9848a9434dc90f0a45830f7027522a955c357bc1c31f92c2993131d089cb31
+notes: Enrolled text and commencement clause. Passage dated March 8. No publication date or executed signature
+  established here. Check the codified text in SRC-WV-SURV.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

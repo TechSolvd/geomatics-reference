@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-10
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-370(E), opening text
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: GNSS checks
+finding: The rule calls for multiple simultaneous and concurrent observations for baseline solutions.
+  A single RTK vector alone supplies no independent check.
+classification: legal
+applicability: Virginia · GNSS boundary work for closure and relative accuracy
+exceptions: []
+locator: 18VAC10-20-370(E), opening text
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Virginia
+  activity: GNSS checks
+  actors:
+  - Survey professionals
+  trigger: GNSS boundary work for closure and relative accuracy
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-X05-01
+author: codex-capital
+source: SRC-DC-X05
+section: D.C. Code § 47-2853.05
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Federal services
+finding: The subchapter excludes services for the federal government at a federal facility in the District.
+  A separate clause permits particular services covered by a federal license or certificate without corresponding
+  District credentials.
+classification: legal
+applicability: District of Columbia · Federal facility work for the federal government or services within
+  the federal credential
+exceptions:
+- The second route is limited to the federal credential’s scope.
+locator: D.C. Code § 47-2853.05
+limitations:
+- A government client alone does not establish the location or credential conditions.
+provision:
+  jurisdiction: District of Columbia
+  activity: Federal services
+  actors:
+  - Federal service providers or federal credential holders
+  trigger: Federal facility work for the federal government or services within the federal credential
+  exemptions:
+  - The second route is limited to the federal credential’s scope.
+  effective: 1999-04-20
+  expires: null
+  binding: conditional

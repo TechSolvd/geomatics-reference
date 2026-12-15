@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-DC-L12-261
+author: codex-capital
+status: pending
+title: D.C. Law 12-261
+publisher: Council of the District of Columbia
+source_type: statute
+jurisdiction: District of Columbia
+edition: D.C. Law 12-261 as recorded by the Council
+published: null
+effective: 1999-04-20
+accessed: 2026-12-15
+url: https://code.dccouncil.gov/us/dc/council/laws/12-261
+rights: Council of the District of Columbia identifies its codes and laws as public domain. Attribute
+  the Council and use original paraphrase.
+sharing: public
+digest: f2c35e4b23446b563ee6507a17b559a20f66c5e761d9203188d7bfcda8d3f08b
+notes: Effective date per Council Law Information. Website publication date unresolved. Metadata only
+  in the HTML for the sections at issue. Use separate codified sections for their wording.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

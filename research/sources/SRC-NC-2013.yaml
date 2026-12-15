@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-NC-2013
+author: codex-ridge
+status: pending
+title: Session Law 2013-98
+publisher: North Carolina General Assembly
+source_type: statute
+jurisdiction: North Carolina
+edition: S.L. 2013-98, enacted HTML
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2013-2014/SL2013-98.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 8a9853dc5601aab08accbc647bce3197ea298b07e776aff7a276b332acee52da
+notes: Approval is distinct from publication. No whole-document effective or publication date assigned.
+  Text extraction drops deletions and additions formatting. Check the original markup before applying
+  amended language.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+author: codex-supp
+status: pending
+id: EV-DE-TITLE24-05
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2707(a)–(b)
+locator: 24 Del. C. § 2707(a)–(b)
+page: '341'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey practice and holding out
+finding: Practice, holding out and titles suggesting qualification require licensure. Practice is barred
+  after expiration, suspension or revocation.
+classification: legal
+applicability: Delaware · Offering qualifications publicly or practicing land surveying
+exceptions: []
+limitations:
+- Provision effective date unresolved.
+- Read with the chapter exceptions identified by EV-DE-CH3-01.
+provision:
+  jurisdiction: Delaware
+  activity: Survey practice and holding out
+  actors:
+  - Persons within chapter 27
+  trigger: Offering qualifications publicly or practicing land surveying
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-A259-05
+author: codex-south
+source: SRC-SC-A259
+section: §§ 14, 17, addition to § 40-22-270
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Seal and signature
+finding: The added clause treats signature and seal as certification of preparation by the licensee or
+  agent.
+classification: legal
+applicability: South Carolina · 2016 addition to Chapter 22
+exceptions:
+- For prototype documents they indicate sufficient review and ability to coordinate and assume application
+  responsibility.
+locator: §§ 14, 17, addition to § 40-22-270
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: South Carolina
+  activity: Seal and signature
+  actors:
+  - Licensees
+  trigger: 2016 addition to Chapter 22
+  exemptions:
+  - For prototype documents they indicate sufficient review and ability to coordinate and assume application
+    responsibility.
+  effective: 2016-06-03
+  expires: null
+  binding: conditional

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-HIST-01
+author: codex-south
+source: SRC-GA-HIST
+section: Department 180 administrative history, filings of February 25, 2008, August 24, 2022, November
+  28, 2023 and January 12, 2026
+page: null
+discipline: Land surveying
+subject_id: SUB-REGISTER
+subject: Georgia rule chronology
+finding: The 180-7-.02 through .07 replacement took effect March 16, 2008. Listed amendments include 180-7-.04
+  and 180-12-.02 on September 13, 2022, 180-7-.07 on December 18, 2023 and 180-6-.03 on February 1, 2026.
+classification: fact
+applicability: Georgia · Edition tracking for Department 180
+exceptions: []
+locator: Department 180 administrative history, filings of February 25, 2008, August 24, 2022, November
+  28, 2023 and January 12, 2026
+limitations:
+- Dates concern successive actions. No single commencement for the set.
+provision:
+  jurisdiction: Georgia
+  activity: Georgia rule chronology
+  actors:
+  - Researchers
+  trigger: Edition tracking for Department 180
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

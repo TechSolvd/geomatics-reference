@@ -1,0 +1,48 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-RULE-02
+author: codex-capital
+source: SRC-MD-RULE
+section: COMAR 09.13.06.03G and .02B(16)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary relative precision
+finding: The boundary test limits relative positional precision to 0.07 feet (or 2 centimeters) plus 50
+  parts per million of direct corner separation. The surveyor checks uncertainty and documents necessary
+  site-related deviations.
+classification: legal
+applicability: Maryland · Boundary survey corner pair
+exceptions:
+- Size, configuration, relief, vegetation or improvements causing excess require a note explaining the
+  conditions.
+locator: COMAR 09.13.06.03G and .02B(16)
+limitations:
+- Regulation .03 revision date. Definition in the .02B version dated December 12, 2022. The alternatives
+  are transcribed, not treated as exact conversions. No distribution inferred.
+provision:
+  jurisdiction: Maryland
+  activity: Boundary relative precision
+  actors:
+  - Land surveyors
+  trigger: Boundary survey corner pair
+  exemptions:
+  - Size, configuration, relief, vegetation or improvements causing excess require a note explaining the
+    conditions.
+  effective: 2015-01-05
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.07'
+  original: 0.07 feet (or 2 centimeters) plus 50 parts per million
+  unit: feet, fixed component
+  relation: <=
+  measurement_type: Relative positional precision
+  conditions: Add 50 ppm of direct corner distance to the fixed component. Alternative fixed component
+    2 centimeters.
+  statistic: Error ellipse semi-major axis from random measurement uncertainty
+  confidence: 95 percent confidence level (two standard deviations)
+  dimensionality: Two-dimensional error ellipse
+  procedure: Propagate random errors and compensate systematic effects as needed
+  survey_class: Boundary

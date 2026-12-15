@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-RULE7-04
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.03(a)2
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Corner positional tolerance
+finding: The maximum relative corner tolerance within one survey for the listed suburban interior blocks,
+  lots or parcels is 0.25 foot.
+classification: legal
+applicability: Georgia · Suburban subdivision interior blocks or suburban lots or parcels
+exceptions:
+- Check closer tolerances on narrow dimensions.
+locator: 180-7-.03(a)2
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+provision:
+  jurisdiction: Georgia
+  activity: Corner positional tolerance
+  actors:
+  - Land surveyors
+  trigger: Suburban subdivision interior blocks or suburban lots or parcels
+  exemptions:
+  - Check closer tolerances on narrow dimensions.
+  effective: 2008-03-16
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.25'
+  original: 0.25 foot
+  unit: foot
+  relation: <=
+  measurement_type: Relative property corner positional tolerance
+  survey_class: Suburban
+  conditions: Within one survey. No conversion to a precision ratio.
+  dimensionality: horizontal

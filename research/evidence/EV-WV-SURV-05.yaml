@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-05
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-11(a)(1), (b)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: In-house exception
+finding: Exclusive employee work for the employer or listed corporate relatives can qualify if the enterprise
+  does not hold itself out to the public as a surveying business. Board minimum standards still apply.
+classification: legal
+applicability: West Virginia · Internal surveying only
+exceptions:
+- Public offering and outside work require separate analysis.
+locator: § 30-13A-11(a)(1), (b)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: West Virginia
+  activity: In-house exception
+  actors:
+  - Employees
+  trigger: Internal surveying only
+  exemptions:
+  - Public offering and outside work require separate analysis.
+  effective: null
+  expires: null
+  binding: unknown

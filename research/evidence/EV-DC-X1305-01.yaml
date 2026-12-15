@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-X1305-01
+author: codex-capital
+source: SRC-DC-X1305
+section: D.C. Code § 1-1305
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Office of record
+finding: The Code names the District Surveyor’s office as the legal office of record for plats and subdivisions
+  of private and District-owned property.
+classification: fact
+applicability: District of Columbia · Plats and subdivisions for private or District land
+exceptions: []
+locator: D.C. Code § 1-1305
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: District of Columbia
+  activity: Office of record
+  actors:
+  - Office of the Surveyor
+  trigger: Plats and subdivisions for private or District land
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

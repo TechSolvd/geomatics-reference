@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+author: codex-supp
+status: pending
+id: EV-DE-TITLE24-02
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2702(5)(b)–(c)
+locator: 24 Del. C. § 2702(5)(b)–(c)
+page: '338'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Improvement surveys and design limits
+finding: The code includes proposed improvement layout, measurement and plans of existing improvements
+  after construction, and listed plan work such as grading and subdivision plans. The design list does
+  not authorize bridge design or construction plans for engineering or architectural projects.
+classification: fact
+applicability: Delaware · Classifying construction and development services
+exceptions: []
+limitations:
+- Provision effective date unresolved.
+- Other facilities are excluded in paragraph (c). Check project scope and independent licensing.
+provision:
+  jurisdiction: Delaware
+  activity: Improvement surveys and design limits
+  actors:
+  - Land surveyors
+  trigger: Classifying construction and development services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

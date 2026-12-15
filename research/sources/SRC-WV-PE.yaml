@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-WV-PE
+author: codex-ridge
+status: pending
+title: West Virginia Code, Chapter 30 Article 13, §3
+publisher: West Virginia Legislature
+source_type: statute
+jurisdiction: West Virginia
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://code.wvlegislature.gov/email/30-13-3/
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 9b028642e479242d2668febed775d98851e1dbc40c7a76fe2c445a4a06e02e51
+notes: No single publication or commencement date established for the complete text. Consult official
+  amendments.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-FL-177
+author: codex-south
+status: pending
+title: Florida Statutes, Chapter 177
+publisher: Florida Senate
+source_type: statute
+jurisdiction: Florida
+edition: 2026 Florida Statutes
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.flsenate.gov/Laws/Statutes/2026/Chapter177/All
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: ffb0ab5a97bae0bd84035b503f82a5f76def1e2cc558e637fe550a269d4bca32
+notes: No single publication or effective date established for the compilation. Check each provision separately.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-RULE-03
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-370(B), (F)(2)(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary evidence
+finding: The professional compares relevant land records, adjoining descriptions and other known evidence
+  including field evidence, disclosing common-boundary inconsistencies on plats, maps and reports.
+classification: legal
+applicability: Virginia · Land boundary survey
+exceptions: []
+locator: 18VAC10-20-370(B), (F)(2)(d)
+limitations:
+- The rule disclaims intent to require title or encumbrance research.
+provision:
+  jurisdiction: Virginia
+  activity: Boundary evidence
+  actors:
+  - Survey professionals
+  trigger: Land boundary survey
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional

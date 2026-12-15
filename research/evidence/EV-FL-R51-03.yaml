@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-R51-03
+author: codex-south
+source: SRC-FL-R51
+section: 5J-17.051(2)(d)
+page: PDF 1
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Measurement records
+finding: Dated measurement and computation records use the acquisition date and supply enough data to
+  substantiate the products.
+classification: legal
+applicability: Florida · Survey and mapping products
+exceptions: []
+locator: 5J-17.051(2)(d)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Florida
+  activity: Measurement records
+  actors:
+  - Surveyors and mappers
+  trigger: Survey and mapping products
+  exemptions: []
+  effective: 2017-11-13
+  expires: null
+  binding: conditional

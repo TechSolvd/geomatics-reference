@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-DC-X1318
+author: codex-capital
+status: pending
+title: D.C. Code § 1-1318
+publisher: Council of the District of Columbia
+source_type: statute
+jurisdiction: District of Columbia
+edition: D.C. Law Library reading copy on access date
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://code.dccouncil.gov/us/dc/council/code/sections/1-1318
+rights: Council of the District of Columbia identifies its codes and laws as public domain. Attribute
+  the Council and use original paraphrase.
+sharing: public
+digest: 84995744f8aeb040581c7198e7634a40858d7f5dc1bdd51cdc4141cfbf118d76
+notes: Publication date unknown. Provision dates refer to cited versions in section histories. See SRC-DC-L12-261
+  for commencement where relevant.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

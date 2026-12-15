@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-CH3-03
+author: codex-capital
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2720
+page: 344–345
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Public work
+finding: Public work involving surveying calls for direct field supervision and preparation or certification
+  of resulting drawings and documents by a Chapter 27 professional surveyor or person authorized under
+  Chapter 28 to practice professional engineering.
+classification: legal
+applicability: Delaware · Allowing public work involving land surveying to begin or continue
+exceptions: []
+locator: 24 Del. C. § 2720
+limitations:
+- Provision date unresolved.
+- Check specialized Board rules and professional competence separately.
+provision:
+  jurisdiction: Delaware
+  activity: Public work
+  actors:
+  - State, subdivisions and their officials and employees
+  trigger: Allowing public work involving land surveying to begin or continue
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Rechecked against consolidated Title 24 after intermittent access to the individual chapter. Printed
+  page number. Confirm commencement separately.

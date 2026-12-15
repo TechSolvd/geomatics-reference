@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-NC-2022
+author: codex-ridge
+status: pending
+title: Session Law 2022-1
+publisher: North Carolina General Assembly
+source_type: statute
+jurisdiction: North Carolina
+edition: S.L. 2022-1, enacted HTML
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2021-2022/SL2022-1.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: c758baa7f41e2efc22f207def554c2ed38e95dd463f19d6664ee43427c4f0eab
+notes: Approval is distinct from publication. No whole-document effective or publication date assigned.
+  Text extraction drops deletions and additions formatting. Check the original markup before applying
+  amended language.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

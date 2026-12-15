@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-R51-02
+author: codex-south
+source: SRC-FL-R51
+section: 5J-17.051(2)(a)–(c)
+page: PDF 1
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Horizontal and vertical documentation
+finding: For elevation data and mapped features respectively, the survey product states datum and describes
+  control, with documentation of vertical or horizontal accuracy and evaluation method.
+classification: legal
+applicability: Florida · Products with elevation data or mapped features
+exceptions:
+- Assumed datum allowed with obviously distinct numerical basis, clearly noted base elevation for vertical
+  data and communicated adequate controls for independent reproduction and verification.
+locator: 5J-17.051(2)(a)–(c)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Florida
+  activity: Horizontal and vertical documentation
+  actors:
+  - Surveyors and mappers
+  trigger: Products with elevation data or mapped features
+  exemptions:
+  - Assumed datum allowed with obviously distinct numerical basis, clearly noted base elevation for vertical
+    data and communicated adequate controls for independent reproduction and verification.
+  effective: 2017-11-13
+  expires: null
+  binding: conditional

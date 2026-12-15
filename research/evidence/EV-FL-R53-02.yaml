@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-R53-02
+author: codex-south
+source: SRC-FL-R53
+section: 5J-17.053(1)(b)1
+page: PDF 1
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Truthful reporting
+finding: The conduct rule covers material omissions needed for a complete and accurate understanding,
+  including in unsworn professional communications.
+classification: legal
+applicability: Florida · Professional statements, reports and testimony
+exceptions: []
+locator: 5J-17.053(1)(b)1
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Florida
+  activity: Truthful reporting
+  actors:
+  - Licensees
+  trigger: Professional statements, reports and testimony
+  exemptions: []
+  effective: 2018-07-15
+  expires: null
+  binding: conditional

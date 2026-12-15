@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-S131-01
+author: codex-capital
+source: SRC-DC-S131
+section: D.C. Code § 47-2853.131
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: Engineering surveys and studies and review of construction for compliance with drawings and specifications
+  appear within the definition applying engineering sciences and analysis and design.
+classification: fact
+applicability: District of Columbia · Part J work on listed projects and systems that may implicate life,
+  health or property
+exceptions: []
+locator: D.C. Code § 47-2853.131
+limitations:
+- Does not itself grant authority to conduct land surveys.
+provision:
+  jurisdiction: District of Columbia
+  activity: Engineering scope
+  actors:
+  - Engineering service providers
+  trigger: Part J work on listed projects and systems that may implicate life, health or property
+  exemptions: []
+  effective: 1999-04-20
+  expires: null
+  binding: unknown
