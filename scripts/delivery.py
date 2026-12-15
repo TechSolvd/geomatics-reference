@@ -77,10 +77,15 @@ def ready(task, branch, revision, review, body, checks_passed, disclosure_cleare
     )
     if review["role"] == "research":
         sources = review.get("source_digests")
+        expected = {
+            path.stem
+            for path in map(Path, review["scope"])
+            if path.parent == Path("research/sources") and path.suffix == ".yaml"
+        }
         require(
             isinstance(sources, dict)
             and sources
-            and set(sources) == set(result.examined_sources)
+            and expected == set(sources) == set(result.examined_sources)
             and all(re.fullmatch("[0-9a-f]{64}", value) for value in sources.values()),
             "Missing independent original-source review",
         )

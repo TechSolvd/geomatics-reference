@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.research import records
-from scripts.source import download, extract, fetch, packet
+from scripts.source import SourceUnavailable, download, extract, fetch, packet
 
 
 class Retrieval(unittest.TestCase):
@@ -54,6 +54,26 @@ class Retrieval(unittest.TestCase):
             )["outcome"],
             "failed",
         )
+
+    def test_access_vs_infrastructure(self):
+        for code, status, error in (
+            (22, b"403", SourceUnavailable),
+            (22, b"503", SourceUnavailable),
+            (28, b"000", SourceUnavailable),
+            (7, b"000", SourceUnavailable),
+            (6, b"000", OSError),  # curl DNS error despite address pinning.
+            (23, b"200", OSError),  # Local write failure.
+            (60, b"000", OSError),  # TLS trust failure.
+        ):
+            with (
+                self.subTest(code=code, status=status),
+                patch(
+                    "subprocess.run",
+                    return_value=subprocess.CompletedProcess([], code, status),
+                ),
+                self.assertRaises(error),
+            ):
+                download("https://example.invalid", "example.invalid", "8.8.8.8")
 
     def test_success_and_packet(self):
         from pydantic import HttpUrl
