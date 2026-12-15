@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WY-33-08
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-604(a)(i)–(iii)
+page: PDF 496–497
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Public and subordinate exceptions
+finding: Federal personnel acting within authority and employment are excepted. Wyoming regulatory reviewers
+  have narrower conditions. Individuals working for a licensee or business entity qualify where a licensee
+  exercises responsible charge over the listed final § 801 filings.
+classification: legal
+applicability: Wyoming · Activity within each enumerated role
+exceptions:
+- Observe state licensure representation and water petition limitations. No general public employee exemption
+  inferred.
+locator: W.S. 33-29-604(a)(i)–(iii)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: Public and subordinate exceptions
+  actors:
+  - Federal and state personnel and persons working for entities or licensees
+  trigger: Activity within each enumerated role
+  exemptions:
+  - Observe state licensure representation and water petition limitations. No general public employee
+    exemption inferred.
+  effective: 2013-07-01
+  expires: null
+  binding: conditional

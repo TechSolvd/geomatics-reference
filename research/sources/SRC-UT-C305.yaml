@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-UT-C305
+author: codex-rockies
+status: pending
+title: Utah Code § 58-22-305
+publisher: Utah Legislature
+source_type: statute
+jurisdiction: Utah
+edition: Utah Code, section text with effective date 2022-07-01
+published: null
+effective: 2022-07-01
+accessed: 2026-12-15
+url: https://le.utah.gov/xcode/Title58/Chapter22/C58-22-S305_2022050420220701.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 7cd3b53656c1bef7e55ae0a149b9a7c989155c9da095a077059f1163159000b2
+notes: Legislative HTML version. Publication date not established. Do not infer commencement from filename.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

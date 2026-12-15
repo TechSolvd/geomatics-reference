@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-SD-P4
+author: codex-prairie
+status: pending
+title: SDCL 11-3-4
+publisher: South Dakota Legislature
+source_type: statute
+jurisdiction: South Dakota
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://sdlegislature.gov/api/Statutes/11-3-4.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: b54da9295a3c38ed87f8f8a7acfb8c409e8b46ee7e1dcfad9036384ebf1ff00f
+notes: Session history identifies enactment or amendment leads but does not establish operative dates.
+  Exact publication date unknown.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

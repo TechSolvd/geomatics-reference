@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NE-LAW-05
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC ch. 12 (F)(5)–(7)
+page: PDF 29
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Survey checks and disagreements
+finding: Under personal performance or direct supervision, verify found evidence by measurement, check
+  plat work with measurements and computations, and attempt to resolve relevant disagreements by contacting
+  the prior surveyor if possible.
+classification: legal
+applicability: Nebraska · Nebraska land surveys
+exceptions: []
+locator: 234 NAC ch. 12 (F)(5)–(7)
+limitations:
+- 'Version effective date from board cover, not original enactment. Check subsequent rules. '
+provision:
+  jurisdiction: Nebraska
+  activity: Survey checks and disagreements
+  actors:
+  - Land surveyors
+  trigger: Nebraska land surveys
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: conditional

@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-54-03
+author: codex-rockies
+source: SRC-ID-54
+section: § 54-1202(1), (9), (12)(a)
+page: 1–3
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Authoritative surveying
+finding: Professional surveying involves responsible charge of authoritative services using sciences including
+  geodesy and photogrammetry to measure and develop products. Listed uses include terrain and fixed features,
+  geodetic positioning, boundary retracement including easements and leases, subdivisions and elevation
+  certification. Authoritative refers to professional surveyor certification.
+classification: fact
+applicability: Idaho · Measurement and survey products
+exceptions:
+- Read exclusions in paragraph (12)(b).
+locator: § 54-1202(1), (9), (12)(a)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Legislature reading copy. Confirm effective date and amendments before applying.
+provision:
+  jurisdiction: Idaho
+  activity: Authoritative surveying
+  actors:
+  - Survey practitioners
+  trigger: Measurement and survey products
+  exemptions:
+  - Read exclusions in paragraph (12)(b).
+  effective: null
+  expires: null
+  binding: unknown

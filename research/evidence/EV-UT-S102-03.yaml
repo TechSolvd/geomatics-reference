@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-UT-S102-03
+author: codex-rockies
+source: SRC-UT-S102
+section: § 58-22-102(7), (16)
+page: 1, 3
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Principals and supervision
+finding: A principal is a licensee in responsible charge of organizational practice. Supervision entails
+  responsibility and personal review, necessary correction and approval of directed employee, subordinate,
+  associate or drafter work.
+classification: fact
+applicability: Utah · Organization and staff responsibilities
+exceptions: []
+locator: § 58-22-102(7), (16)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Principals and supervision
+  actors:
+  - Licensed professionals
+  trigger: Organization and staff responsibilities
+  exemptions: []
+  effective: 2022-05-04
+  expires: null
+  binding: unknown

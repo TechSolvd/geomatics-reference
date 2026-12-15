@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-UT-S603
+author: codex-rockies
+status: pending
+title: Utah Code § 58-22-603
+publisher: Utah Legislature
+source_type: statute
+jurisdiction: Utah
+edition: Utah Code, version effective 2025-05-07
+published: null
+effective: 2025-05-07
+accessed: 2026-12-15
+url: https://le.utah.gov/xcode/Title58/Chapter22/C58-22-S603_2025050720250507.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: cf256936722893b98356b07c41115ee8f583f0ea685a73e267985f1e945ffcbc
+notes: Section-specific effective date printed in this version. Publication date not separately established.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

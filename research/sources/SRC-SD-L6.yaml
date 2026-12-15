@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-SD-L6
+author: codex-prairie
+status: pending
+title: SDCL 43-18-6
+publisher: South Dakota Legislature
+source_type: statute
+jurisdiction: South Dakota
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://sdlegislature.gov/api/Statutes/43-18-6.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 5d7b8b6efdeabc87914bb6f1eb8768b39a12460eec997419a4e195505d66f5eb
+notes: Session history identifies enactment or amendment leads but does not establish operative dates.
+  Exact publication date unknown.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

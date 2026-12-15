@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-54-10
+author: codex-rockies
+source: SRC-ID-54
+section: § 54-1227(1)–(4)
+page: '18'
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Boundary corner monuments
+finding: Nonpreliminary professional boundary surveys call for durable magnetically detectable monuments
+  with license identification at field-located unmonumented corners. Found nondetectable monuments are
+  addressed by a remonumentation clause.
+classification: legal
+applicability: Idaho · Nonpreliminary professional boundary survey
+exceptions:
+- Special circumstances allow qualifying alternatives or, if the corner cannot be monumented, marked references
+  or a witness corner. Check notice obligations before acting.
+locator: § 54-1227(1)–(4)
+limitations:
+- Provision date unresolved.
+- Legislature reading copy. Confirm effective date and amendments before applying.
+provision:
+  jurisdiction: Idaho
+  activity: Boundary corner monuments
+  actors:
+  - Professional surveyors
+  trigger: Nonpreliminary professional boundary survey
+  exemptions:
+  - Special circumstances allow qualifying alternatives or, if the corner cannot be monumented, marked
+    references or a witness corner. Check notice obligations before acting.
+  effective: null
+  expires: null
+  binding: unknown

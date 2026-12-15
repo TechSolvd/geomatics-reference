@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-54-11
+author: codex-rockies
+source: SRC-ID-54
+section: § 54-1202(4), 54-1235(1)
+page: 1, 20–21
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Business authorization and final work
+finding: Covered entities require board authorization and licensed or lawfully exempt practitioners. Covered
+  final documents for Idaho use, delivery or public record need date, signature and seal of the preparing
+  or approving professional.
+classification: legal
+applicability: Idaho · Entity practice or offers
+exceptions:
+- Sole proprietorships are outside this business definition. Idaho public utilities commission regulated
+  utilities have a certificate exception.
+locator: § 54-1202(4), 54-1235(1)
+limitations:
+- Provision date unresolved.
+- Legislature reading copy. Confirm effective date and amendments before applying.
+provision:
+  jurisdiction: Idaho
+  activity: Business authorization and final work
+  actors:
+  - Engineering and surveying entities
+  trigger: Entity practice or offers
+  exemptions:
+  - Sole proprietorships are outside this business definition. Idaho public utilities commission regulated
+    utilities have a certificate exception.
+  effective: null
+  expires: null
+  binding: unknown

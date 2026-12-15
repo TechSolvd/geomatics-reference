@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CO-38-01
+author: codex-rockies
+source: SRC-CO-38
+section: § 38-51-102(7.5), 38-51-109.3
+page: 1425, 1436
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: GIS land positions
+finding: A mapping control position for parcel boundaries may be obtained by methods including photogrammetry
+  or remote sensing. For a professional surveyor this GIS determination is exempt from § 38-51-103, does
+  not qualify as a land survey and cannot establish an aliquot or control corner before complete research
+  and evaluation under the article.
+classification: legal
+applicability: Colorado · GIS land position determination
+exceptions: []
+locator: § 38-51-102(7.5), 38-51-109.3
+limitations:
+- Provision version from the statutory source history. Confirm applicable board rules.
+provision:
+  jurisdiction: Colorado
+  activity: GIS land positions
+  actors:
+  - Professional land surveyors
+  trigger: GIS land position determination
+  exemptions: []
+  effective: 1997-08-06
+  expires: null
+  binding: conditional

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-LAW-09
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-29(1)
+page: '11'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Temporary permits
+finding: The reciprocal temporary engineering route requires prior written application and fee and allows
+  a one-time permit for a specified job up to one year. Land surveyors cannot receive this permit.
+classification: legal
+applicability: North Dakota · Out-of-state or foreign engineering registration with reciprocity and nonresidency
+  or no established in-state business location
+exceptions: []
+locator: NDCC 43-19.1-29(1)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: North Dakota
+  activity: Temporary permits
+  actors:
+  - Engineers and land surveyors
+  trigger: Out-of-state or foreign engineering registration with reciprocity and nonresidency or no established
+    in-state business location
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

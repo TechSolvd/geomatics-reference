@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-RULE-01
+author: codex-prairie
+source: SRC-ND-RULE
+section: NDAC 28-03.1-01-10, opening and (1)
+page: '5'
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Conflict disclosure
+finding: Disclose in advance to employer or client all known or potential conflicts capable of actually
+  or apparently affecting judgment or service quality. If the association or financial interest draws
+  objection, end it or offer to relinquish the employment.
+classification: legal
+applicability: North Dakota · Handling interests affecting employer or client
+exceptions: []
+locator: NDAC 28-03.1-01-10, opening and (1)
+limitations:
+- Rule version amendment date. Check separate restrictions on acceptance and public bodies.
+provision:
+  jurisdiction: North Dakota
+  activity: Conflict disclosure
+  actors:
+  - Registrants
+  trigger: Handling interests affecting employer or client
+  exemptions: []
+  effective: 2021-10-01
+  expires: null
+  binding: conditional

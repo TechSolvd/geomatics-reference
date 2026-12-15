@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-KS-7001
+author: codex-high
+status: pending
+title: K.S.A. 74-7001
+publisher: Kansas Office of Revisor of Statutes
+source_type: statute
+jurisdiction: Kansas
+edition: Kansas online statutes at access, history through 2014
+published: null
+effective: 2014-07-01
+accessed: 2026-12-15
+url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_070_0001.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 944dfedc6f90ebd23ba0d4229e3e66892bb1f9f6f2729b9dfdfda33a7401440c
+notes: Date tracks the final session year and July 1 notation in the section history. Confirm subsequent
+  laws. Publication day unknown.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

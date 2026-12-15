@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-UT-S302-02
+author: codex-rockies
+source: SRC-UT-S302
+section: § 58-22-302(4)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Endorsement
+finding: Endorsement requires application, fee, proof of current good-standing licensure in a recognized
+  jurisdiction, an approved exam and full-time employment as a principal in the applicable licensed profession
+  for at least five of the seven years immediately preceding application. Meet with the board or division
+  representative if requested.
+classification: legal
+applicability: Utah · Licensure by endorsement
+exceptions: []
+locator: § 58-22-302(4)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Endorsement
+  actors:
+  - Engineering and survey applicants
+  trigger: Licensure by endorsement
+  exemptions: []
+  effective: 2026-05-06
+  expires: null
+  binding: conditional

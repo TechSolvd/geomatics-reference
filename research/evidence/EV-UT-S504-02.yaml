@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-UT-S504-02
+author: codex-rockies
+source: SRC-UT-S504
+section: § 17-73-504(2)–(4)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Map and narrative
+finding: Show the bearing basis, required ties and measured bearings, angles and distances separately
+  from record data. Distinguish found and set monuments. Include the surveyor’s seal or stamp and explain
+  purpose, line basis and controlling monuments and deed elements.
+classification: legal
+applicability: Utah · Boundary survey map preparation
+exceptions:
+- Separate narratives need identification, stamp or seal and reciprocal references.
+locator: § 17-73-504(2)–(4)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Map and narrative
+  actors:
+  - Professional surveyors
+  trigger: Boundary survey map preparation
+  exemptions:
+  - Separate narratives need identification, stamp or seal and reciprocal references.
+  effective: 2026-05-06
+  expires: null
+  binding: conditional

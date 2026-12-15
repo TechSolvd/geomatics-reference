@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-LAW-10
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-29(2)
+page: 11–12
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Subordinate work
+finding: The exception for registrants’ employees or subordinates and temporary practitioners’ employees
+  excludes final designs or decisions and requires direct supervision and verification by an authorized
+  practitioner.
+classification: legal
+applicability: North Dakota · Staff working for a registrant or a person practicing lawfully under subsection
+  1
+exceptions: []
+locator: NDCC 43-19.1-29(2)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: North Dakota
+  activity: Subordinate work
+  actors:
+  - Engineering and surveying staff
+  trigger: Staff working for a registrant or a person practicing lawfully under subsection 1
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

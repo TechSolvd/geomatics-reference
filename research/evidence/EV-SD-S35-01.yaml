@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S35-01
+author: codex-prairie
+source: SRC-SD-S35
+section: SDCL 36-18A-35
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Comity
+finding: The board may consider active license holders under nonconflicting standards at least as high
+  as applicable state standards when licensed. It may credit later qualifying experience and require competency
+  exams.
+classification: legal
+applicability: South Dakota · Considering comity for current valid professional credentials
+exceptions: []
+locator: SDCL 36-18A-35
+limitations:
+- Provision date unresolved.
+- No automatic practice right.
+provision:
+  jurisdiction: South Dakota
+  activity: Comity
+  actors:
+  - Out-of-jurisdiction practitioners
+  trigger: Considering comity for current valid professional credentials
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

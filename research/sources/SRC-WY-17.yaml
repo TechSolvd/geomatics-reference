@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-WY-17
+author: codex-high
+status: pending
+title: 2017 Wyoming Session Laws, Chapter 43
+publisher: Wyoming Legislature
+source_type: statute
+jurisdiction: Wyoming
+edition: 2017 Wyoming Session Laws, chapter 43
+published: null
+effective: 2017-07-01
+accessed: 2026-12-15
+url: https://wyoleg.gov/2017/Session%20Laws.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 0b720e256a244313934d6cfb603c11c471f1ffcb7591c97a99338736054e6691
+notes: Date specified in the act. Publication date unknown. Plain text loses legislative editing marks.
+  Use the compilation to read amended provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

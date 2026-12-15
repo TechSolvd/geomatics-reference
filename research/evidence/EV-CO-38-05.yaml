@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CO-38-05
+author: codex-rockies
+source: SRC-CO-38
+section: § 38-52-106, 38-52-106.5
+page: 1442–1443
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Coordinate versions and accuracy disclosure
+finding: The 2025 update permits current or prior National Geodetic Survey or successor state plane versions
+  and preserves use of the 1927 and 1983 systems. Section 106 separately ties named legacy zones on documents
+  to statutory coordinates and an accuracy standard statement.
+classification: fact
+applicability: Colorado · State plane positions and legacy zone labels
+exceptions:
+- The update reserves § 38-52-104. Check interaction of the override with legacy labeling obligations.
+locator: § 38-52-106, 38-52-106.5
+limitations:
+- Update date only. Section 106 dates to July 1, 1988. Interpretation of overlap remains open.
+provision:
+  jurisdiction: Colorado
+  activity: Coordinate versions and accuracy disclosure
+  actors:
+  - Coordinate users
+  trigger: State plane positions and legacy zone labels
+  exemptions:
+  - The update reserves § 38-52-104. Check interaction of the override with legacy labeling obligations.
+  effective: 2025-08-06
+  expires: null
+  binding: unknown

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-RULE-02
+author: codex-rockies
+source: SRC-ID-RULE
+section: IDAPA 24.32.01.200.02.e
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Adjoining owner notice
+finding: Before setting a monument representing a material discrepancy with an existing monument at a
+  corner of record, notify all affected adjoining landowners and the board in writing.
+classification: legal
+applicability: Idaho · Proposed discrepant monument
+exceptions: []
+locator: IDAPA 24.32.01.200.02.e
+limitations:
+- Version per rule date marker. Check replacement rules.
+provision:
+  jurisdiction: Idaho
+  activity: Adjoining owner notice
+  actors:
+  - Land surveyors
+  trigger: Proposed discrepant monument
+  exemptions: []
+  effective: 2025-07-01
+  expires: null
+  binding: conditional

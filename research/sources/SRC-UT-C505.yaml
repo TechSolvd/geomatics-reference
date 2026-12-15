@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-UT-C505
+author: codex-rockies
+status: pending
+title: Utah Code § 17-73-505
+publisher: Utah Legislature
+source_type: statute
+jurisdiction: Utah
+edition: Utah Code, section text with effective date 2025-11-06
+published: null
+effective: 2025-11-06
+accessed: 2026-12-15
+url: https://le.utah.gov/xcode/Title17/Chapter73/C17-73-S505_2025110620251206.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: be5fc455f010fe271db7ac40f0a6a98d166e19a4082f2c73120a0fbb6c8ec1bb
+notes: Legislative HTML version. Publication date not established. Do not infer commencement from filename.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

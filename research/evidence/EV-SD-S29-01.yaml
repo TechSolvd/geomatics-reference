@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S29-01
+author: codex-prairie
+source: SRC-SD-S29
+section: SDCL 36-18A-29(1)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor entry
+finding: The statute calls for graduation from an accredited listed program with at least twenty survey
+  credit hours, diversified experience supervised by a licensed land surveyor and successful examinations.
+classification: legal
+applicability: South Dakota · Demonstrating entry qualifications
+exceptions:
+- Board-acceptable experience may substitute for all or part of the education.
+locator: SDCL 36-18A-29(1)–(3)
+limitations:
+- Provision date unresolved.
+- Check rules for exact routes and required years.
+provision:
+  jurisdiction: South Dakota
+  activity: Surveyor entry
+  actors:
+  - Surveyor applicants
+  trigger: Demonstrating entry qualifications
+  exemptions:
+  - Board-acceptable experience may substitute for all or part of the education.
+  effective: null
+  expires: null
+  binding: unknown

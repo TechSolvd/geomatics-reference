@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MT-ACT
+author: codex-high
+status: pending
+title: 2015 Montana Session Laws, Chapter 4, HB 63
+publisher: Montana Legislature
+source_type: statute
+jurisdiction: Montana
+edition: 2015 Laws of Montana, Volume 1, chapter 4
+published: null
+effective: 2015-02-12
+accessed: 2026-12-15
+url: https://archive.legmt.gov/content/Publications/sales/2015-session-law-volume-1.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 963c4f6f3cee1bd7417610e55ed505eec4ef8e90436f892040b42737f6c39512
+notes: Approved and effective February 12. Publication date unresolved. Consult the compiled provisions
+  for operative wording because plain text loses amendment formatting.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NE-ACT-06
+author: codex-prairie
+source: SRC-NE-ACT
+section: Neb. Rev. Stat. § 81-8,122.01
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Survey record filing
+finding: For covered surveys the filing period is ninety days from completion. Include a graphic, description,
+  corner data and ties, recorded and field dimensions and completion date.
+classification: legal
+applicability: Nebraska · Filing the official survey record for a covered section 81-8,109(2)(a)–(c) survey
+exceptions:
+- Reasonable-cause extension by the filing office. Check special city filing choices and final paragraph
+  exclusions.
+locator: Neb. Rev. Stat. § 81-8,122.01
+limitations:
+- Provision date unresolved.
+- Check repository and county destinations before filing.
+provision:
+  jurisdiction: Nebraska
+  activity: Survey record filing
+  actors:
+  - Land surveyors
+  trigger: Filing the official survey record for a covered section 81-8,109(2)(a)–(c) survey
+  exemptions:
+  - Reasonable-cause extension by the filing office. Check special city filing choices and final paragraph
+    exclusions.
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NE-LAW-03
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC ch. 12 (C)(2)
+page: PDF 26
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Control survey definition
+finding: The definition ties subsidiary surveys, potentially including photogrammetry and route alignment,
+  to primary monument positions for horizontal and vertical control.
+classification: fact
+applicability: Nebraska · Nebraska land surveys
+exceptions: []
+locator: 234 NAC ch. 12 (C)(2)
+limitations:
+- Version effective date from board cover, not original enactment. Check subsequent rules. No general
+  photogrammetry permission inferred.
+provision:
+  jurisdiction: Nebraska
+  activity: Control survey definition
+  actors:
+  - Land surveyors
+  trigger: Nebraska land surveys
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: unknown

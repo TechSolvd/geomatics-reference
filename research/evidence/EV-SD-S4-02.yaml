@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S4-02
+author: codex-prairie
+source: SRC-SD-S4
+section: SDCL 36-18A-4(6)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: GIS operations
+finding: Surveying includes creating, preparing or modifying electronic or computerized data including
+  GIS relative to activities in subdivisions (1) through (5).
+classification: fact
+applicability: South Dakota · Data related to the listed survey activities
+exceptions: []
+locator: SDCL 36-18A-4(6)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Does not classify all database administration.
+provision:
+  jurisdiction: South Dakota
+  activity: GIS operations
+  actors:
+  - GIS practitioners
+  trigger: Data related to the listed survey activities
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

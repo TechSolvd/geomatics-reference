@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-WY-33
+author: codex-high
+status: pending
+title: Wyoming Statutes, Title 33
+publisher: Wyoming Legislature
+source_type: statute
+jurisdiction: Wyoming
+edition: Wyoming Statutes Title 33, legislature PDF at access
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://wyoleg.gov/statutes/compress/title33.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 7afd55b8bb0b2c0013bebbb03d6974c203ed1c70f2657dbe40a97cb607fa56ca
+notes: Undated compilation. No common commencement date. Dates track selected session law versions. Reconfirm
+  currency, later acts and applicable rules.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

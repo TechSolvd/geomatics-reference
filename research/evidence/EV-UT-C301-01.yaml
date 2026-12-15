@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-UT-C301-01
+author: codex-rockies
+source: SRC-UT-C301
+section: § 58-22-301(1)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensed disciplines
+finding: The statute requires licensure and separately identifies professional engineers, structural engineers
+  and land surveyors.
+classification: legal
+applicability: Utah · Practice in Utah
+exceptions:
+- Check §§ 58-1-307 and 58-22-305.
+locator: § 58-22-301(1)–(3)
+limitations:
+- Provision date unresolved.
+- 1996 amendment notation only. No commencement supplied in this text.
+provision:
+  jurisdiction: Utah
+  activity: Licensed disciplines
+  actors:
+  - Engineering and survey practitioners
+  trigger: Practice in Utah
+  exemptions:
+  - Check §§ 58-1-307 and 58-22-305.
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-UT-S504
+author: codex-rockies
+status: pending
+title: Utah Code § 17-73-504
+publisher: Utah Legislature
+source_type: statute
+jurisdiction: Utah
+edition: Utah Code, version effective 2026-05-06
+published: null
+effective: 2026-05-06
+accessed: 2026-12-15
+url: https://le.utah.gov/xcode/Title17/Chapter73/C17-73-S504_2026050620260506.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: acb4069e7bc40c7f5da6d0b70664a910399184d339a2ae17c28c433ac3dad476
+notes: Section-specific effective date printed in this version. Publication date not separately established.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

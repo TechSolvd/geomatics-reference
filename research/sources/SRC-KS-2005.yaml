@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-KS-2005
+author: codex-high
+status: pending
+title: K.S.A. 58-2005
+publisher: Kansas Office of Revisor of Statutes
+source_type: statute
+jurisdiction: Kansas
+edition: Kansas online statutes at access, history through 2011
+published: null
+effective: 2011-07-01
+accessed: 2026-12-15
+url: https://www.ksrevisor.gov/statutes/chapters/ch58/058_020_0005.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 89c065c3c146fb9ad6e0bb43599ee71ebe971eda97a292d6594cf1df559ef9ca
+notes: Date tracks the final session year and July 1 notation in the section history. Confirm subsequent
+  laws. Publication day unknown.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

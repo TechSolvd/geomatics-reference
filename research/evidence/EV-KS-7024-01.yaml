@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KS-7024-01
+author: codex-high
+source: SRC-KS-7024
+section: K.S.A. 74-7024
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Reciprocity
+finding: The board may exempt qualifying current licensees from examination where the original standard
+  is acceptable and the record meets all other state requirements. Licensure remains subject to application
+  and fee.
+classification: legal
+applicability: Kansas · Licenses from another state or political subdivision of the United States
+exceptions: []
+locator: K.S.A. 74-7024
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kansas
+  activity: Reciprocity
+  actors:
+  - Out-of-state applicants
+  trigger: Licenses from another state or political subdivision of the United States
+  exemptions: []
+  effective: 2014-07-01
+  expires: null
+  binding: conditional

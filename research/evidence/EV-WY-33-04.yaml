@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WY-33-04
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-406(a)–(b)
+page: PDF 493–494
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Comity
+finding: Applicants can use equivalency at original licensure or board-accepted NCEES or successor requirements.
+  Another route concerns licenses held for the immediately preceding fifteen years. Background criteria
+  and any required Wyoming law and ethics examinations apply.
+classification: legal
+applicability: Wyoming · Holders of licenses from another jurisdiction
+exceptions: []
+locator: W.S. 33-29-406(a)–(b)
+limitations:
+- Issuance is discretionary. Reference to equivalent qualifications does not enact model surveying rules.
+provision:
+  jurisdiction: Wyoming
+  activity: Comity
+  actors:
+  - Engineering and surveying applicants
+  trigger: Holders of licenses from another jurisdiction
+  exemptions: []
+  effective: 2018-07-01
+  expires: null
+  binding: conditional

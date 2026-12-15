@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NE-ACT-02
+author: codex-prairie
+source: SRC-NE-ACT
+section: Neb. Rev. Stat. § 81-8,108
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor licensure
+finding: Practicing or offering land surveying requires qualification and licensing under the Act.
+classification: legal
+applicability: Nebraska · Offering or performing surveying
+exceptions:
+- Check statutory exceptions, particularly section 81-8,126.
+locator: Neb. Rev. Stat. § 81-8,108
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Nebraska
+  activity: Surveyor licensure
+  actors:
+  - Land surveyors
+  trigger: Offering or performing surveying
+  exemptions:
+  - Check statutory exceptions, particularly section 81-8,126.
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KS-7022-01
+author: codex-high
+source: SRC-KS-7022
+section: K.S.A. 74-7022(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey entry
+finding: Applicants show education and surveying experience under board rules and pass the required examinations.
+  Separate intern certification is discretionary where regulatory criteria are met.
+classification: legal
+applicability: Kansas · Professional surveyor and intern applications
+exceptions: []
+locator: K.S.A. 74-7022(a)–(b)
+limitations:
+- Board rules on curriculum, time and examination details remain to be confirmed.
+provision:
+  jurisdiction: Kansas
+  activity: Survey entry
+  actors:
+  - Applicants
+  trigger: Professional surveyor and intern applications
+  exemptions: []
+  effective: 2014-07-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-RULE-01
+author: codex-rockies
+source: SRC-ID-RULE
+section: IDAPA 24.32.01.100.03.b
+page: '5'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey examination sequence
+finding: The examining procedure specifies three written exams covering fundamentals for intern certification,
+  principles and practice, and Idaho-specific surveying. The board sets the Idaho-specific passing score.
+classification: legal
+applicability: Idaho · Professional licensure by examination
+exceptions: []
+locator: IDAPA 24.32.01.100.03.b
+limitations:
+- Version per rule date marker. Check replacement rules.
+provision:
+  jurisdiction: Idaho
+  activity: Survey examination sequence
+  actors:
+  - Survey applicants
+  trigger: Professional licensure by examination
+  exemptions: []
+  effective: 2025-07-01
+  expires: null
+  binding: conditional

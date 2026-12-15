@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-LAW-02
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-02(9)(a)(1)–(6)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying and measurement
+finding: The definition frames surveying around boundary determinations using sciences including geodesy
+  and photogrammetry. Listed services include contour and fixed-object work, geodetic surveys, boundaries
+  and easements, subdivision, fixed works layout and monument work.
+classification: fact
+applicability: North Dakota · Interpreting services in the context of land boundary determinations
+exceptions: []
+locator: NDCC 43-19.1-02(9)(a)(1)–(6)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Do not detach the list from the opening boundary language. Resolve overlapping engineering work under
+  section 43-19.1-27.
+provision:
+  jurisdiction: North Dakota
+  activity: Surveying and measurement
+  actors:
+  - Land surveyors
+  trigger: Interpreting services in the context of land boundary determinations
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

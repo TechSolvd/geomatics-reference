@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-UT-C301
+author: codex-rockies
+status: pending
+title: Utah Code § 58-22-301
+publisher: Utah Legislature
+source_type: statute
+jurisdiction: Utah
+edition: Utah Code, section text with 1996 amendment history
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://le.utah.gov/xcode/Title58/Chapter22/C58-22-S301_1800010118000101.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: a5aafa16dbdf5b7f46bac51ea0113819ce9e0c3824393aff29854ed199b71395
+notes: Legislative HTML version. Publication date not established. Do not infer commencement from filename.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

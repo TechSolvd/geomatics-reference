@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WY-33-10
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-801(a)–(e)
+page: PDF 500–501
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Public record submissions
+finding: Covered engineering and surveying documents require professional preparation or responsible charge,
+  signature and seal. Electronic map submission is permitted under the Uniform Electronic Transactions
+  Act using recipient formatting.
+classification: legal
+applicability: Wyoming · Required filing or recording in covered public offices
+exceptions:
+- Check the oil and gas commission filing exception and state engineer rule authority for (a)(i). Version
+  date reflects amendments to the section, not introduction of electronic filing.
+locator: W.S. 33-29-801(a)–(e)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: Public record submissions
+  actors:
+  - Filers and professionals
+  trigger: Required filing or recording in covered public offices
+  exemptions:
+  - Check the oil and gas commission filing exception and state engineer rule authority for (a)(i). Version
+    date reflects amendments to the section, not introduction of electronic filing.
+  effective: 2017-07-01
+  expires: null
+  binding: conditional

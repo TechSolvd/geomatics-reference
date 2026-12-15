@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-UT-S603-01
+author: codex-rockies
+source: SRC-UT-S603
+section: § 58-22-603(2)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Survey seal limits
+finding: Sealing by a professional surveyor is limited to personally prepared material or qualifying staff
+  work supervised by a professional surveyor with responsibility assumed by the sealing surveyor or principal.
+classification: legal
+applicability: Utah · Applying a professional seal to listed deliverables
+exceptions: []
+locator: § 58-22-603(2)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Survey seal limits
+  actors:
+  - Professional land surveyors
+  trigger: Applying a professional seal to listed deliverables
+  exemptions: []
+  effective: 2025-05-07
+  expires: null
+  binding: conditional

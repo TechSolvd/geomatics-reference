@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CO-12-07
+author: codex-rockies
+source: SRC-CO-12
+section: § 12-120-302(7), 12-120-304
+page: 459, 461
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm practice and responsible charge
+finding: Entities cannot be licensed under part 3. Colorado practice or offers require a professional
+  land surveyor personally responsible for control and direction. Issued surveying reports, plats and
+  documents require the directly responsible surveyor’s seal and signature.
+classification: legal
+applicability: Colorado · Colorado surveying services by an entity
+exceptions: []
+locator: § 12-120-302(7), 12-120-304
+limitations:
+- Provision version from the statutory source history. Confirm applicable board rules.
+provision:
+  jurisdiction: Colorado
+  activity: Firm practice and responsible charge
+  actors:
+  - Entities and their surveyors
+  trigger: Colorado surveying services by an entity
+  exemptions: []
+  effective: 2019-10-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MT-RULES-01
+author: codex-high
+source: SRC-MT-RULES
+section: ARM 24.183.1110(1)(h), (k) and .1111(1)(d)
+page: PDF 47–49
+discipline: Land surveying
+subject_id: SUB-GIS
+subject: GIS and authoritative use in the 2022 copy
+finding: The board reading copy distinguishes authoritative parcel boundary mapping affecting rights and
+  qualifying accuracy-certified cadastral transformations from public-record transcription and maintenance
+  clearly outside authoritative representation.
+classification: fact
+applicability: Montana · Historical 2022 reading text only
+exceptions: []
+locator: ARM 24.183.1110(1)(h), (k) and .1111(1)(d)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Unofficial copy. Rule histories cite March 25, 2011. Confirm original register text, amendments and
+  current status before applying any exception.
+provision:
+  jurisdiction: Montana
+  activity: GIS and authoritative use in the 2022 copy
+  actors:
+  - Professional land surveyors
+  trigger: Historical 2022 reading text only
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

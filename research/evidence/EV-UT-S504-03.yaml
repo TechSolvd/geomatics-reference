@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-UT-S504-03
+author: codex-rockies
+source: SRC-UT-S504
+section: § 17-73-504(6)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Corner changes
+finding: When a surveyor finds or makes changes to section or quarter-section corners or accessories,
+  submit a change record including seal, business name and address to the county surveyor or designated
+  office within forty-five days of the corner visits.
+classification: legal
+applicability: Utah · Encountering or making listed corner changes
+exceptions: []
+locator: § 17-73-504(6)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Corner changes
+  actors:
+  - Surveyors
+  trigger: Encountering or making listed corner changes
+  exemptions: []
+  effective: 2026-05-06
+  expires: null
+  binding: conditional

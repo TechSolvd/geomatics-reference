@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KS-2004-01
+author: codex-high
+source: SRC-KS-2004
+section: K.S.A. 58-2004(a)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Closure submission
+finding: Submit the exterior location theory, monument locations and connecting bearings and distances,
+  exterior and interior closure calculations or acceptable equivalent electronic data and required recent
+  corner reports.
+classification: legal
+applicability: Kansas · Survey plats requiring county surveyor review
+exceptions: []
+locator: K.S.A. 58-2004(a)–(c)
+limitations:
+- Reports under §§ 58-2003 and 58-2011 must be prepared less than a year before submission. This is a
+  data requirement, not a numeric closure tolerance.
+provision:
+  jurisdiction: Kansas
+  activity: Closure submission
+  actors:
+  - Professional surveyors
+  trigger: Survey plats requiring county surveyor review
+  exemptions: []
+  effective: 2011-07-01
+  expires: null
+  binding: conditional

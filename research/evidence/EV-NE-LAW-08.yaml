@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NE-LAW-08
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC ch. 12 (K)(2)
+page: PDF 35
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Method-specific checks
+finding: When locating or establishing boundary points by radial methods, GPS or other acceptable technology,
+  use acceptable procedures to stay within applicable positional accuracy or tolerance limits.
+classification: legal
+applicability: Nebraska · Boundary point location or establishment
+exceptions: []
+locator: 234 NAC ch. 12 (K)(2)
+limitations:
+- Version effective date from board cover, not original enactment. Check subsequent rules. No independent
+  statistical test method inferred.
+provision:
+  jurisdiction: Nebraska
+  activity: Method-specific checks
+  actors:
+  - Land surveyors
+  trigger: Boundary point location or establishment
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: conditional

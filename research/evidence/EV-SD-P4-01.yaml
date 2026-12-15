@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-P4-01
+author: codex-prairie
+source: SRC-SD-P4
+section: SDCL 11-3-4
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plat certification
+finding: Chapter 11-3 plats require sealed surveyor certification of correctness and acknowledged owner
+  or authorized agent certification attached or endorsed and recorded with the plat in the proper county.
+classification: legal
+applicability: South Dakota · Townsite, addition or subdivision plat under chapter 11-3
+exceptions: []
+locator: SDCL 11-3-4
+limitations:
+- Provision date unresolved.
+- Check approvals and zoning separately.
+provision:
+  jurisdiction: South Dakota
+  activity: Plat certification
+  actors:
+  - Registered surveyors and owners
+  trigger: Townsite, addition or subdivision plat under chapter 11-3
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

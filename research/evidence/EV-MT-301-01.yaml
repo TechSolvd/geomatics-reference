@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MT-301-01
+author: codex-high
+source: SRC-MT-301
+section: MCA 37-67-301
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice and title
+finding: The statute requires licensure for practice or offers in public and private capacities and restricts
+  titles conveying professional status.
+classification: legal
+applicability: Montana · Engineering and surveying
+exceptions:
+- Apply § 37-67-103 and other applicable exceptions. No public employee exclusion inferred from employment
+  alone.
+locator: MCA 37-67-301
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Montana
+  activity: Practice and title
+  actors:
+  - Public and private practitioners
+  trigger: Engineering and surveying
+  exemptions:
+  - Apply § 37-67-103 and other applicable exceptions. No public employee exclusion inferred from employment
+    alone.
+  effective: null
+  expires: null
+  binding: unknown

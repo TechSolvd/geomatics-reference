@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CO-12-09
+author: codex-rockies
+source: SRC-CO-12
+section: § 12-120-312 and 12-120-313(1)
+page: 469–470
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Endorsement and examination
+finding: The endorsement path includes a board exam and Colorado law exam plus technical competence documentation.
+  Admission looks to licensure in good standing elsewhere with substantially equivalent current requirements
+  or satisfaction of then-existing Colorado requirements at original licensure.
+classification: legal
+applicability: Colorado · Endorsement and examination
+exceptions: []
+locator: § 12-120-312 and 12-120-313(1)
+limitations:
+- Date of reenacted § 313(1) under HB 26-1324. Confirm application of the alternative admission wording
+  with the board.
+provision:
+  jurisdiction: Colorado
+  activity: Endorsement and examination
+  actors:
+  - Survey applicants
+  trigger: Endorsement and examination
+  exemptions: []
+  effective: 2026-08-12
+  expires: null
+  binding: conditional

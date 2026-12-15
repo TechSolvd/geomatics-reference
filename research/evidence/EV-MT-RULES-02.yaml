@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MT-RULES-02
+author: codex-high
+source: SRC-MT-RULES
+section: ARM 24.183.1110(1)(m) and .1111(1)(o)
+page: PDF 47–48, 50
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Remote sensing products and control in the 2022 copy
+finding: The board copy lists ground control and quality proofing for authoritative photogrammetry or
+  remote sensing under surveyor charge, subject to exclusions. The exclusion lists remote sensing and
+  photogrammetric data and product operations, discussing existing control where accuracy is not critical
+  and specific map standards are unnecessary.
+classification: fact
+applicability: Montana · Historical 2022 reading text only
+exceptions: []
+locator: ARM 24.183.1110(1)(m) and .1111(1)(o)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Unofficial copy. Histories cite March 25, 2011. Resolve scope and current text before classifying certification,
+  control, acquisition or any deliverable.
+provision:
+  jurisdiction: Montana
+  activity: Remote sensing products and control in the 2022 copy
+  actors:
+  - Professional land surveyors
+  trigger: Historical 2022 reading text only
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

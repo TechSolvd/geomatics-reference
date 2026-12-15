@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-KS-2002
+author: codex-high
+status: pending
+title: K.S.A. 58-2002
+publisher: Kansas Office of Revisor of Statutes
+source_type: statute
+jurisdiction: Kansas
+edition: Kansas online statutes at access, history through 2011
+published: null
+effective: 2011-07-01
+accessed: 2026-12-15
+url: https://www.ksrevisor.gov/statutes/chapters/ch58/058_020_0002.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 6a5505a5f1650cde0eeaa61ede6996eed393d9c44744b898978c84731488963b
+notes: Date tracks the final session year and July 1 notation in the section history. Confirm subsequent
+  laws. Publication day unknown.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

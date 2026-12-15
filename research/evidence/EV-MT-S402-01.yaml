@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MT-S402-01
+author: codex-high
+source: SRC-MT-S402
+section: MCA 76-3-402(1)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Subdivision surveys and retracement
+finding: Subdivision surveys and plats under the section require registered surveyor involvement and compliant
+  filing. Aliquot division and line retracement follow US Bureau of Land Management instructions. Public
+  survey corner filing points to the state Corner Recordation Act.
+classification: legal
+applicability: Montana · Covered subdivisions after June 30, 1973
+exceptions: []
+locator: MCA 76-3-402(1)–(3)
+limitations:
+- Provision date unresolved.
+- No BLM publication title, edition or update mechanism established. Check § 76-3-406 and separate professional
+  limits on improvement plans.
+provision:
+  jurisdiction: Montana
+  activity: Subdivision surveys and retracement
+  actors:
+  - Professional land surveyors
+  trigger: Covered subdivisions after June 30, 1973
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

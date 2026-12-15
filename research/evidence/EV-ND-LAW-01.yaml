@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-LAW-01
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-02(4), (8)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering surveys
+finding: Professional engineering includes engineering surveys for engineered projects, including fixed
+  works layout. The survey definition excludes establishing property boundaries, rights-of-way and easements
+  and dependent or independent PLSS surveys and resurveys.
+classification: fact
+applicability: North Dakota · Survey support from conception through operation
+exceptions: []
+locator: NDCC 43-19.1-02(4), (8)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: North Dakota
+  activity: Engineering surveys
+  actors:
+  - Engineers
+  trigger: Survey support from conception through operation
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

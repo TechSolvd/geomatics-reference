@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-54-04
+author: codex-rockies
+source: SRC-ID-54
+section: § 54-1202(12)(a)(ii)9 and (b)(i)
+page: '3'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geographic information systems
+finding: The definition includes necessary data work for listed tasks but excludes mapping or GIS work
+  for nonauthoritative boundaries and nonauthoritative elevations.
+classification: fact
+applicability: Idaho · Mapping scope assessment
+exceptions: []
+locator: § 54-1202(12)(a)(ii)9 and (b)(i)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Legislature reading copy. Confirm effective date and amendments before applying.
+provision:
+  jurisdiction: Idaho
+  activity: Geographic information systems
+  actors:
+  - Mapping practitioners
+  trigger: Mapping scope assessment
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

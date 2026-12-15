@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WY-33-01
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-201(a)(vii)–(viii)
+page: PDF 484–486
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Professional services
+finding: Surveying for others includes boundary and land feature work, geometric measurements and creation
+  of maps, data and reports as a professional surveyor. Engineering covers services or creative work requiring
+  engineering expertise and includes listed offers, contracts and representations.
+classification: fact
+applicability: Wyoming · Services and offers for others within each definition
+exceptions: []
+locator: W.S. 33-29-201(a)(vii)–(viii)
+limitations:
+- Apply the professional capacity tests and check board-defined similar services before classifying data
+  acquisition.
+provision:
+  jurisdiction: Wyoming
+  activity: Professional services
+  actors:
+  - Engineers and surveyors
+  trigger: Services and offers for others within each definition
+  exemptions: []
+  effective: 2013-07-01
+  expires: null
+  binding: unknown

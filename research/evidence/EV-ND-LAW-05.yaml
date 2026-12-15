@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-LAW-05
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-16
+page: '6'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Interstate surveyor registration
+finding: An otherwise qualified applicant over eighteen needs a board-approved state-specific exam. The
+  prior-registration route requires the board to find the other jurisdiction’s qualifications at least
+  equivalent.
+classification: legal
+applicability: North Dakota · Qualifying with an existing registration
+exceptions: []
+locator: NDCC 43-19.1-16
+limitations:
+- Provision date unresolved.
+- Intern and legacy pathways are separate. Check general application conditions.
+provision:
+  jurisdiction: North Dakota
+  activity: Interstate surveyor registration
+  actors:
+  - Surveyor applicants
+  trigger: Qualifying with an existing registration
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

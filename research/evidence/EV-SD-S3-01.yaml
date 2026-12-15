@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S3-01
+author: codex-prairie
+source: SRC-SD-S3
+section: SDCL 36-18A-3, engineering and studies
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering studies
+finding: Engineering includes trained scientific services such as design and construction review. Engineering
+  studies exclude real-property surveys establishing boundaries, rights-of-way and boundary-related easement
+  exhibits and dependent or independent PLSS surveys or resurveys.
+classification: fact
+applicability: South Dakota · Assessing engineered project support
+exceptions: []
+locator: SDCL 36-18A-3, engineering and studies
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: South Dakota
+  activity: Engineering studies
+  actors:
+  - Engineers
+  trigger: Assessing engineered project support
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

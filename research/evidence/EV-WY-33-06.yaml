@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WY-33-06
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-201(a)(ii) and W.S. 33-29-602(a)
+page: PDF 484, 495–496
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Business entities
+finding: Register the entity, describe services and identify responsible professionals. Report changes
+  of responsible personnel within 30 days. Final § 801 filings require date, signature and seal. Entity
+  and personal responsibility continue.
+classification: legal
+applicability: Wyoming · Engineering or surveying through covered entities
+exceptions:
+- Sole proprietorships excluded from entity definition. Check the limited personnel exception in § 604(a)(iii).
+locator: W.S. 33-29-201(a)(ii) and W.S. 33-29-602(a)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: Business entities
+  actors:
+  - Business entities and practitioners
+  trigger: Engineering or surveying through covered entities
+  exemptions:
+  - Sole proprietorships excluded from entity definition. Check the limited personnel exception in § 604(a)(iii).
+  effective: 2013-07-01
+  expires: null
+  binding: conditional

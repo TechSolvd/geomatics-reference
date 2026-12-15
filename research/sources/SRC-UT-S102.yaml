@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-UT-S102
+author: codex-rockies
+status: pending
+title: Utah Code § 58-22-102
+publisher: Utah Legislature
+source_type: statute
+jurisdiction: Utah
+edition: Utah Code, version effective 2022-05-04
+published: null
+effective: 2022-05-04
+accessed: 2026-12-15
+url: https://le.utah.gov/xcode/Title58/Chapter22/C58-22-S102_2022050420220504.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 203965f302f508934b26dd3e509d499f40126cdb9ebf40e9856fdefaf71c2a79
+notes: Section-specific effective date printed in this version. Publication date not separately established.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

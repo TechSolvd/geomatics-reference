@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S45-1-01
+author: codex-prairie
+source: SRC-SD-S45-1
+section: SDCL 36-18A-45.1(1)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Digital authentication
+finding: Optional digital signing requires linked electronic authentication and a unique, verifiable signature
+  under sole licensee control invalidated by changes to document data.
+classification: legal
+applicability: South Dakota · Digitally signing and sealing work
+exceptions: []
+locator: SDCL 36-18A-45.1(1)–(4)
+limitations:
+- Provision date unresolved.
+- Review board-approved process presumption and transmitted file print requirements.
+provision:
+  jurisdiction: South Dakota
+  activity: Digital authentication
+  actors:
+  - Licensees
+  trigger: Digitally signing and sealing work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

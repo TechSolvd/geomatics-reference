@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-RULE-03
+author: codex-rockies
+source: SRC-ID-RULE
+section: IDAPA 24.32.01.200.07
+page: '10'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: State plane definition
+finding: The provision identifies NOAA and NGS as defining the state plane system and points to the division
+  website without specifying an edition.
+classification: fact
+applicability: Idaho · State plane use
+exceptions: []
+locator: IDAPA 24.32.01.200.07
+limitations:
+- Version per rule date marker. Check replacement rules.
+provision:
+  jurisdiction: Idaho
+  activity: State plane definition
+  actors:
+  - Coordinate users
+  trigger: State plane use
+  exemptions: []
+  effective: 2025-07-01
+  expires: null
+  binding: unknown

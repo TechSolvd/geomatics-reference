@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-PLAT-03
+author: codex-prairie
+source: SRC-ND-PLAT
+section: NDCC 40-50.1-02
+page: '2'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Sectional dimension discrepancy
+finding: For durable ferromagnetic exterior angle and curve monuments, the text pairs a minimum one-half
+  inch sectional dimension with 1.72 centimeters.
+classification: fact
+applicability: North Dakota · Outside boundary markers on covered plats
+exceptions: []
+locator: NDCC 40-50.1-02
+limitations:
+- Textual scope only. Commencement unresolved.
+- Discrepant printed equivalents. Resolve before use. Compare 47-20.1-10 only within its own scope.
+provision:
+  jurisdiction: North Dakota
+  activity: Sectional dimension discrepancy
+  actors:
+  - Land surveyors
+  trigger: Outside boundary markers on covered plats
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '0.5'
+  original: one-half
+  unit: inch
+  relation: '>='
+  measurement_type: Sectional dimension
+  conditions: Exterior angle and curve points
+conflicts:
+- EV-ND-CORNER-02

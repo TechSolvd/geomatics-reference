@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-ID-54
+author: codex-rockies
+status: pending
+title: Idaho Code Title 54, chapter 12
+publisher: Idaho Legislature
+source_type: statute
+jurisdiction: Idaho
+edition: Title 54, chapter 12 including 2026 amendments
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title54/T54CH12.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 1e1b4e0c9d6bb09128a5c108f291bd46e700b92b661d04ed39baaae3aac0a91c
+notes: Undated legislature reading copy. History identifies amendment years but precise dates and later
+  changes require confirmation.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

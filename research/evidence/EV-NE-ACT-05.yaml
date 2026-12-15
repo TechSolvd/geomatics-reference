@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NE-ACT-05
+author: codex-prairie
+source: SRC-NE-ACT
+section: Neb. Rev. Stat. § 81-8,126(1)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Employee and engineering exclusions
+finding: The Act excepts federal surveyors on employee duties and assistants employed by licensed professional
+  surveyors. A separate engineer and directly supervised worker clause addresses property corner or line
+  work and real-estate transfer descriptions, definitions or areas.
+classification: fact
+applicability: Nebraska · Assessing Act applicability
+exceptions: []
+locator: Neb. Rev. Stat. § 81-8,126(1)–(3)
+limitations:
+- Textual scope only. Commencement unresolved.
+- The clause joins two negative tests with ‘or’. Obtain legal interpretation before applying to mixed
+  tasks. No blanket engineering exemption assumed.
+provision:
+  jurisdiction: Nebraska
+  activity: Employee and engineering exclusions
+  actors:
+  - Federal employees, assistants and engineering practitioners
+  trigger: Assessing Act applicability
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

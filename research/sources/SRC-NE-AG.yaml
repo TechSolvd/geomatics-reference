@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-NE-AG
+author: codex-prairie
+status: pending
+title: Nebraska Attorney General Opinions related to Land Surveying, Opinion 82294
+publisher: Nebraska Attorney General via the State Board of Examiners for Land Surveyors
+source_type: agency
+jurisdiction: Nebraska
+edition: Opinion 82294 dated December 20, 1982
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://nbels.nebraska.gov/pdf/attorney_general_opinions_related_land_surveying_toc_docs.pdf
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: 4b6d5e8f8b36968c8f1353a2ff0e4fd93a65c52c65e949cf6d8f10754293c18b
+notes: Opinion date only, page of collected opinions has no established release date. Historical advice,
+  not legislation.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

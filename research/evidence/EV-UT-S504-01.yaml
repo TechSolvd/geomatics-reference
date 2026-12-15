@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-UT-S504-01
+author: codex-rockies
+source: SRC-UT-S504
+section: § 17-73-504(1), (8)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Boundary map filing
+finding: File the survey map with the county surveyor or designated office within ninety days of establishing
+  or reestablishing a boundary. The office files and indexes the public map. The provision also addresses
+  listed public bodies including federal and state agencies.
+classification: legal
+applicability: Utah · Boundary establishment or reestablishment
+exceptions: []
+locator: § 17-73-504(1), (8)
+limitations:
+- State text only. Federal applicability may require separate legal analysis.
+provision:
+  jurisdiction: Utah
+  activity: Boundary map filing
+  actors:
+  - Professional surveyors and named public entities
+  trigger: Boundary establishment or reestablishment
+  exemptions: []
+  effective: 2026-05-06
+  expires: null
+  binding: conditional

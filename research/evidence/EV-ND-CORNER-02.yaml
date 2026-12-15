@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-CORNER-02
+author: codex-prairie
+source: SRC-ND-CORNER
+section: NDCC 47-20.1-10
+page: '2'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Corner marker dimensions
+finding: For a durable ferromagnetic marker, the minimum sectional dimension is one-half inch, paired
+  here with 12.7 millimeters.
+classification: legal
+applicability: North Dakota · Registered surveyor establishing or rehabilitating corner markers
+exceptions: []
+locator: NDCC 47-20.1-10
+limitations:
+- Provision date unresolved.
+- Check length, cap and placement separately. Different parenthetical in 40-50.1-02. No automatic substitution.
+provision:
+  jurisdiction: North Dakota
+  activity: Corner marker dimensions
+  actors:
+  - Land surveyors
+  trigger: Registered surveyor establishing or rehabilitating corner markers
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '0.5'
+  original: one-half
+  unit: inch
+  relation: '>='
+  measurement_type: Sectional dimension
+  conditions: Corner establishment or rehabilitation
+conflicts:
+- EV-ND-PLAT-03

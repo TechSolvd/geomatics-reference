@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KS-REV-01
+author: codex-high
+source: SRC-KS-REV
+section: K.S.A. 74-7003(t)(1)(A)–(H), (2)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying and measurement products
+finding: The statutory scope includes photogrammetry, geodetic positioning, surface contours, property
+  and easement retracement, monuments, land division, construction layout and electronic data relating
+  to the enumerated activities.
+classification: fact
+applicability: Kansas · Professional measurement and information services and offers
+exceptions: []
+locator: K.S.A. 74-7003(t)(1)(A)–(H), (2)
+limitations:
+- Assess the delivered service, other disciplines and exceptions under §§ 74-7034 and 74-7035. The text
+  does not classify every GIS dataset or sensor operation.
+provision:
+  jurisdiction: Kansas
+  activity: Surveying and measurement products
+  actors:
+  - Professional surveyors
+  trigger: Professional measurement and information services and offers
+  exemptions: []
+  effective: 2015-07-01
+  expires: null
+  binding: unknown

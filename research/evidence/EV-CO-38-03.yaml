@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CO-38-03
+author: codex-rockies
+source: SRC-CO-38
+section: § 38-51-106(1)(b)–(f), (j)–(l)
+page: 1432–1434
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Land survey plat disclosures
+finding: Plat controls include measured dimensions, responsibility statement, bearing basis where applicable,
+  monument descriptions, signature and seal, conflicting boundary evidence and linear units. Include recorded
+  and apparent easements and rights of way with source when another performed the records research.
+classification: legal
+applicability: Colorado · Preparing land survey plats
+exceptions:
+- The client may request omission of easements and rights of way with a statement on the plat.
+locator: § 38-51-106(1)(b)–(f), (j)–(l)
+limitations:
+- Combined text includes 2007 amendments to (c) and (l). Consult earlier dates for individual clauses.
+provision:
+  jurisdiction: Colorado
+  activity: Land survey plat disclosures
+  actors:
+  - Professional surveyors
+  trigger: Preparing land survey plats
+  exemptions:
+  - The client may request omission of easements and rights of way with a statement on the plat.
+  effective: 2007-08-03
+  expires: null
+  binding: conditional

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MT-314-01
+author: codex-high
+source: SRC-MT-314
+section: MCA 37-67-314(1)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Professional documents
+finding: Licensees sign, date and seal technical or professional documents created in professional practice.
+  Expiry precludes signing, sealing and assuming responsible charge.
+classification: legal
+applicability: Montana · Engineering and surveying documents
+exceptions: []
+locator: MCA 37-67-314(1)–(4)
+limitations:
+- Distinguish discretionary acquisition language from the document duty. Confirm electronic procedures
+  separately.
+provision:
+  jurisdiction: Montana
+  activity: Professional documents
+  actors:
+  - Engineering and surveying licensees
+  trigger: Engineering and surveying documents
+  exemptions: []
+  effective: 2015-02-12
+  expires: null
+  binding: conditional

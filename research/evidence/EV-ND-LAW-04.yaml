@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-LAW-04
+author: codex-prairie
+source: SRC-ND-LAW
+section: NDCC 43-19.1-27(1)
+page: '9'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Overlapping scopes
+finding: Practice or offers require registration or exemption. Where work falls under both definitions,
+  the engineering or surveying professional practicing within that profession need not also register in
+  the other.
+classification: legal
+applicability: North Dakota · Classifying dual-scope work
+exceptions:
+- Check the specific chapter exemptions before applying.
+locator: NDCC 43-19.1-27(1)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: North Dakota
+  activity: Overlapping scopes
+  actors:
+  - Engineers and land surveyors
+  trigger: Classifying dual-scope work
+  exemptions:
+  - Check the specific chapter exemptions before applying.
+  effective: null
+  expires: null
+  binding: unknown

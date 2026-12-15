@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KS-2011-01
+author: codex-high
+source: SRC-KS-2011
+section: K.S.A. 58-2011(a)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Reference and restoration reports
+finding: A survey originating at a public survey corner or accessory triggers state historical society
+  and county reference reporting within 90 days of making references. Threatened disturbance calls for
+  reference points and reporting, inspection on completion, replacement if affected and a restoration
+  report within 90 days after completion even without damage.
+classification: legal
+applicability: Kansas · US public survey corner or accessory origin or likely alteration, removal, damage
+  or destruction
+exceptions:
+- Check county filing alternatives under (a), fees and authorization for electronic filing. The origin
+  and disturbance provisions have distinct triggers.
+locator: K.S.A. 58-2011(a)–(c)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kansas
+  activity: Reference and restoration reports
+  actors:
+  - Persons responsible for potentially damaging activity and land surveyors
+  trigger: US public survey corner or accessory origin or likely alteration, removal, damage or destruction
+  exemptions:
+  - Check county filing alternatives under (a), fees and authorization for electronic filing. The origin
+    and disturbance provisions have distinct triggers.
+  effective: 2025-07-01
+  expires: null
+  binding: conditional

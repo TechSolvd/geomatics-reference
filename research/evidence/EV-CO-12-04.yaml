@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CO-12-04
+author: codex-rockies
+source: SRC-CO-12
+section: § 12-120-302(1), (3), (5)(a)(X)–(XI)
+page: 458–459
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Geodetic surveys and project control
+finding: Survey practice includes geodetic work and basic engineering project control. The latter involves
+  markers on or near construction to support planned location, orientation, elevation and relation to
+  property, easement or right-of-way boundaries.
+classification: fact
+applicability: Colorado · Project control and geodetic positioning
+exceptions: []
+locator: § 12-120-302(1), (3), (5)(a)(X)–(XI)
+limitations:
+- Provision version from the statutory source history. Confirm applicable board rules.
+provision:
+  jurisdiction: Colorado
+  activity: Geodetic surveys and project control
+  actors:
+  - Survey and construction practitioners
+  trigger: Project control and geodetic positioning
+  exemptions: []
+  effective: 2019-10-01
+  expires: null
+  binding: unknown

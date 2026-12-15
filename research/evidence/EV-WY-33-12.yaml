@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WY-33-12
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-907–909
+page: PDF 503–504
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Rehabilitation and signatures
+finding: Where the public corner record is required, reconstruct or rehabilitate the monument and accessories
+  for reasonable durability and recovery. Records generally require a professional surveyor signature.
+  Filing for specified older corners is permissible.
+classification: legal
+applicability: Wyoming · Public survey corner record duties
+exceptions:
+- For federal or Wyoming state agencies the party chief making the survey may sign the certificate.
+locator: W.S. 33-29-907–909
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: Rehabilitation and signatures
+  actors:
+  - Professional land surveyors
+  trigger: Public survey corner record duties
+  exemptions:
+  - For federal or Wyoming state agencies the party chief making the survey may sign the certificate.
+  effective: 2013-07-01
+  expires: null
+  binding: conditional

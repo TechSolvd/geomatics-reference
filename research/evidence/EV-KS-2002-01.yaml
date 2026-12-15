@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KS-2002-01
+author: codex-high
+source: SRC-KS-2002
+section: K.S.A. 58-2002
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Public survey control
+finding: Monument US public survey corners and section centers before using them to control boundary location.
+classification: legal
+applicability: Kansas · Subdivision or other property boundary control using those points
+exceptions: []
+locator: K.S.A. 58-2002
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kansas
+  activity: Public survey control
+  actors:
+  - Professional surveyors
+  trigger: Subdivision or other property boundary control using those points
+  exemptions: []
+  effective: 2011-07-01
+  expires: null
+  binding: conditional

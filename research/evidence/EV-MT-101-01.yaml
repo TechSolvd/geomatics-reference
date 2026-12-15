@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MT-101-01
+author: codex-high
+source: SRC-MT-101
+section: MCA 37-67-101(8)(a)–(h)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying scope
+finding: The definition covers recovery and preservation of earlier survey evidence using boundary law,
+  measurement and coordinate work, feature location including areas and volumes, subdivision layout, monumentation
+  and preparation or perpetuation of maps, plats, field notes and descriptions.
+classification: fact
+applicability: Montana · Work requiring the stated specialized knowledge
+exceptions: []
+locator: MCA 37-67-101(8)(a)–(h)
+limitations:
+- Examine the actual service, including the fixed-work alignment language in (h). Technology alone does
+  not establish applicability.
+provision:
+  jurisdiction: Montana
+  activity: Surveying scope
+  actors:
+  - Professional land surveyors
+  trigger: Work requiring the stated specialized knowledge
+  exemptions: []
+  effective: 2015-02-12
+  expires: null
+  binding: unknown

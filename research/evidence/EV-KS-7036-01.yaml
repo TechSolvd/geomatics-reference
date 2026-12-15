@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KS-7036-01
+author: codex-high
+source: SRC-KS-7036
+section: K.S.A. 74-7036(a)–(b), (d)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Entity authorization
+finding: A covered firm obtains authorization before business, designates licensed active employee principals
+  in responsible charge and provides licensed supervision at each Kansas location. Renewal is biennial
+  and principal changes are reportable within 30 days of effect.
+classification: legal
+applicability: Kansas · Business entities organized for technical practice
+exceptions:
+- Construction-administration-only locations excepted from (a)(3). Check (a)(2) and (d) for personnel
+  and exclusively internal or affiliate services.
+locator: K.S.A. 74-7036(a)–(b), (d)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kansas
+  activity: Entity authorization
+  actors:
+  - Technical firms
+  trigger: Business entities organized for technical practice
+  exemptions:
+  - Construction-administration-only locations excepted from (a)(3). Check (a)(2) and (d) for personnel
+    and exclusively internal or affiliate services.
+  effective: 2014-07-01
+  expires: null
+  binding: conditional

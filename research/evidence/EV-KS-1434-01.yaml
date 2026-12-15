@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-KS-1434-01
+author: codex-high
+source: SRC-KS-1434
+section: K.S.A. 19-1434(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: New description or tract
+finding: The surveyor signing and sealing the plat is responsible for county recording within 90 days
+  after completion.
+classification: legal
+applicability: Kansas · Survey resulting in a new legal description or new tract
+exceptions:
+- County resolution can designate alternative archival filing outside subdivision plats. Check local procedure
+  and pre-recording review.
+locator: K.S.A. 19-1434(a)–(b)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kansas
+  activity: New description or tract
+  actors:
+  - Professional surveyors
+  trigger: Survey resulting in a new legal description or new tract
+  exemptions:
+  - County resolution can designate alternative archival filing outside subdivision plats. Check local
+    procedure and pre-recording review.
+  effective: 2011-07-01
+  expires: null
+  binding: conditional
