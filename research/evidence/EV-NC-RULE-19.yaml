@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NC-RULE-19
 author: codex-ridge
 source: SRC-NC-RULE
@@ -41,4 +41,9 @@ measurement:
     or geodetic control surveys.
   relation: <=
   dimensionality: 2D
-notes: Reopened after the review at 31bbf00 to clarify the locator or date. Excluded from synthesis.
+notes: Claude independently compared the cited version at 6ed9177. Limited to the identified passages.
+  Recheck current applicability.
+reviewer: claude-final02-evidence
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 681a9e286e500d874cbae0b6ff7d325cc98fb16a7cd59d337c91d67e598bd8e0

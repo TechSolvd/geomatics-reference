@@ -1,6 +1,6 @@
 # Research record EV-LA-RULE-05
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,14 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-delta
 
+## Reviewer
+
+    claude-final02-evidence
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    356784837cfdb3fdd35a62bbc0da9e6bdd44ec495386094d61b49cff2df7c859
+
 ## Notes
 
-    At 3627fcb Claude flagged a missing Class A example. Expanded to distinguish highly developed commercial property from Class B. Pending independent check of the revised summary.
+    Claude independently compared the cited version at 6ed9177. Limited to the identified passages. Recheck current applicability.
 
 ## Limitations
 
     [
-      "Use the full class definitions. Geographic labels alone may mislead."
+      "Use the full class definitions. Geographic labels alone may mislead.",
+      "August 20, 2024 dates the composite section under SRC-LA-DATE and SRC-LA-2024. Subsection B through B.4 was carried forward. Original commencement of those classes remains open."
     ]
 
 ## Replaces
@@ -34,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -50,7 +67,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Page
 
-    38
+    Printed page 38
 
 ## Discipline
 

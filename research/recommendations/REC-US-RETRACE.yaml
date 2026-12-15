@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-BOUNDARY
+subject: Retracement and conflicting evidence
+evidence:
+- EV-KY-KAR150-02
+- EV-AR-MIN-06
+- EV-GA-RULE7-01
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: REC-US-RETRACE
+classification: recommendation
+proposal: Keep a decision record for each disputed corner. Explain how documents, occupation and recovered
+  marks affect the chosen position and what remains unresolved.
+rationale: Kentucky and Arkansas both connect records and physical evidence. Kentucky includes occupation
+  and oral evidence. Arkansas documents controlling ties. Georgia calls for an explanation of irreconcilable
+  differences.
+applicability: Compare office research with field evidence before setting or accepting a corner.
+alternatives:
+- Use an annotated evidence diagram where it communicates competing lines more clearly than a narrative.
+jurisdiction_exceptions:
+- Original field notes, local law and the kind of survey affect the inquiry. These provisions do not supply
+  a universal priority among conflicting calls.
+pages:
+- practice/interstate-checks.md

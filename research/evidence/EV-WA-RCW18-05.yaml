@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WA-RCW18-05
 author: codex-pacific
 source: SRC-WA-RCW18
@@ -17,7 +17,7 @@ applicability: Washington · Engineering or surveying practice
 exceptions: []
 locator: RCW 18.43.130(6)(a)(i)–(ii)
 limitations:
-- Provision date unresolved.
+- Version date from SRC-WA-134, enrollment heading and § 11. Check subsequent rules and amendments.
 - Partial conditions only. Check remaining authorization provisions and entity type.
 provision:
   jurisdiction: Washington
@@ -26,7 +26,12 @@ provision:
   - Corporations
   trigger: Engineering or surveying practice
   exemptions: []
-  effective: null
+  effective: 2026-06-11
   expires: null
-  binding: unknown
-notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+  binding: conditional
+notes: Claude independently compared the cited version at 6ed9177. Limited to the identified passages.
+  Recheck current applicability.
+reviewer: claude-final02-evidence
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 5248d32e46e431f6005a0c4e42ff1989b3eb606c5c33ae12fb4459f8c0afeec6

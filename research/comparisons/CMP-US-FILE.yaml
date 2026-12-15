@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-PLAT
+subject: Certification and retention clocks
+evidence:
+- EV-MI-PLAT-02
+- EV-VA-RULE-12
+- EV-FL-R53-01
+- EV-GA-RULE7-12
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: CMP-US-FILE
+method: Separate the purpose of the plat, signer, retained material and event starting the retention period.
+analysis: Michigan addresses a final subdivision certificate. Virginia separates compilation from current
+  survey. Florida and Georgia each describe six years but start different clocks and identify different
+  material.
+disagreements:
+- Florida measures from creation. Georgia uses the more recent date shown. Determine local filing, sealing
+  and preservation duties independently. A common duration does not establish one disposal date.

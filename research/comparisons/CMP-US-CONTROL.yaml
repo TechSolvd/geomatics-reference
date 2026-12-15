@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-ACCURACY
+subject: Control checks and closure
+evidence:
+- EV-VA-RULE-04
+- EV-VA-RULE-07
+- EV-VA-RULE-05
+- EV-VA-RULE-08
+- EV-VA-RULE-10
+- EV-WA-WAC130-06
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: CMP-US-CONTROL
+method: Hold the angle count and perimeter fixed when comparing Virginia closed loop expressions. Evaluate
+  redundancy separately.
+analysis: For four angles the Virginia rural expression gives 40 arcseconds and the urban or suburban
+  expression gives 20. At 10,000 feet of perimeter the respective proportional allowances are 1 foot and
+  0.5 foot. The urban or suburban expressions are tighter for identical geometry. Washington addresses
+  blunder detection separately.
+disagreements:
+- This is a sensitivity calculation across classes, not permission to reclassify work. Neither closure
+  calculation demonstrates independent satellite observations or a point confidence region.

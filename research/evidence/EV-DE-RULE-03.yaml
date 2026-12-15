@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-RULE-03
+author: codex-capital
+source: SRC-DE-RULE
+section: 24 DE Admin. Code 2700 § 12.3.1
+page: '9'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Geodetic supervision
+finding: The supervision clause concerns geodetic work. The NGS coordinate and measurement standards clause
+  extends to all surveys subject to the client alternative.
+classification: legal
+applicability: Delaware · Geodetic supervision and separate standards clause for all surveys
+exceptions:
+- A client can request an alternative coordinate system or distance measurement. No supervision waiver
+  inferred.
+locator: 24 DE Admin. Code 2700 § 12.3.1
+limitations:
+- Provision date unresolved.
+- No particular NGS document or edition identified.
+provision:
+  jurisdiction: Delaware
+  activity: Geodetic supervision
+  actors:
+  - Land surveyors
+  trigger: Geodetic surveys including publication of horizontal and vertical values
+  exemptions:
+  - A client can request an alternative coordinate system or distance measurement. No supervision waiver
+    inferred.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry
+  different dates. Verify commencement and subsequent orders separately.

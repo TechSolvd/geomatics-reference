@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-REMOTE
+subject: Remote measurements and third-party layers
+evidence:
+- EV-VA-RULE-13
+- EV-MA-RULE6-01
+- EV-MT-RULES-02
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: REC-US-SENSORS
+classification: recommendation
+proposal: Keep sensor provenance, control decisions and evidence of independent checks with the delivered
+  surface. Identify who accepts each accuracy claim.
+rationale: Virginia addresses the statement accompanying covered products. Massachusetts connects due
+  care with independent checks on other providers. Montana distinguishes authoritative control and quality
+  proofing from specified exclusions.
+applicability: Trace acquisition, ground control, quality checks and the final accuracy representation
+  separately.
+alternatives:
+- An external check survey can supplement supplier documentation when the intended use warrants it.
+jurisdiction_exceptions:
+- None of these examples establishes a single license rule for a sensor operator. Confirm Montana exclusions
+  and the force of undated texts. A flight log alone cannot demonstrate independent testing.
+pages:
+- practice/interstate-checks.md

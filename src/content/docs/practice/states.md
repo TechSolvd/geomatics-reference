@@ -7,6 +7,8 @@ citations: []
 
 These pages cover selected provisions and editions examined in December 2026. Start with a question, then open the research record to check the actors, exceptions, dates and limitations. The [decision archive](/research/) also lists candidates held back from the pages. Silence on an activity leaves its status open. See also the [Plains and Mountain state references](/practice/plains-and-mountain/).
 
+Browse the [interstate comparison table](/research/#interstate) or follow the [consolidation study](/practice/interstate/).
+
 ## Mid-Atlantic and Southeast
 
 - [Delaware](/practice/mid-atlantic-and-southeast/de/) — Aerial control and satellite positioning
@@ -65,4 +67,4 @@ These pages cover selected provisions and editions examined in December 2026. St
 
 ## Earlier pilot studies
 
-South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). Interstate synthesis awaits all six regional reviews.
+South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). The interstate study is a draft awaiting professional review.
