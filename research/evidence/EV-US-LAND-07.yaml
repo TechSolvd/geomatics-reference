@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: verified
+id: EV-US-LAND-07
+source: SRC-US-LAND-BLM
+section: Cadastral Tools, 2009 Manual and Errata entries
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUND
+subject: Federal manual edition
+finding: The BLM inventory identifies the 2009 manual as the ninth and most recent edition in a series
+  used for original surveys and resurveys of public lands. The listing also identifies a separate set
+  of corrections.
+classification: fact
+applicability: United States · Agency catalogue as accessed December 15, 2026.
+exceptions: []
+locator: Cadastral Tools, 2009 Manual and Errata entries
+limitations:
+- Verify the controlling edition and corrections for each job. The inventory cannot establish the text
+  of an individual instruction.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: a81164b4210b6a96566b731f526a8b35f3683258654d6d891ae2cc5da1cea12a

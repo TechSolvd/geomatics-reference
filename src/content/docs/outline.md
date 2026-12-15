@@ -5,21 +5,21 @@ citations: []
 kind: information
 ---
 
-The planned chapters below will open as verified material becomes available.
+Use the chapters for practical decisions and the [research library](/research/) to inspect the supporting records. The [progress page](/research/progress/) tracks coverage and unresolved questions.
 
 ## Foundations
 
 1. Introduction and guiding principles
 2. History of land surveying, instruments, units, land systems and practices
-3. Professional practice and regulatory framework
+3. [Professional practice and regulatory framework](/practice/)
 4. Survey mathematics and measurement science
-5. Geodesy and coordinate reference systems
+5. [Geodesy and coordinate reference systems](/chapters/height-transfer/)
 
 ## Survey design and field practice
 
-6. Survey control
+6. [Survey control](/chapters/height-transfer/#design-the-check-before-observing)
 7. Instrumentation and calibration
-8. Boundary and cadastral surveying
+8. [Boundary and cadastral surveying](/chapters/retracement/)
 9. Topographic and engineering surveying
 10. Construction surveying
 11. Field data collection
@@ -43,6 +43,6 @@ The planned chapters below will open as verified material becomes available.
 ## Reference collections
 
 22. [Federal regulatory references](/federal/)
-23. State regulatory references
+23. [State regulatory references](/practice/states/)
 24. Professional and industry standards
 25. Technical references

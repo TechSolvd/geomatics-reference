@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: EV-US-GEO-NCAT-01
+author: codex-west
+status: verified
+source: SRC-US-GEO-NCAT
+section: NCAT API introductory paragraph, VERTCON and regional coverage
+page: null
+discipline: Land surveying
+subject_id: SUB-CONTROL
+subject: Vertical transformation coverage
+finding: NGS describes VERTCON 3.0 in NCAT for orthometric height transformations with local error estimates.
+  Transformation coverage stops at the supported area boundaries.
+classification: fact
+applicability: United States · Published NGS Coordinate Conversion and Transformation Tool (NCAT) API
+  description.
+exceptions: []
+locator: NCAT API introductory paragraph, VERTCON and regional coverage
+limitations:
+- Confirm the actual grid, region, datum pair and software version. A local estimate alone cannot establish
+  project accuracy.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 4d089276cfa2536608537f9a4ed55f644f0fec75926746cc5ba28fb7d4345f40

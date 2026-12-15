@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-GEO-FAQ
+author: codex-west
+status: verified
+title: New Datums Frequently Asked Questions
+publisher: NOAA National Geodetic Survey
+source_type: agency
+jurisdiction: United States
+edition: Agency web guidance retrieved December 15, 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://geodesy.noaa.gov/datums/newdatums/FAQNewDatums.shtml
+rights: Federal agency text. Credit NOAA NGS. Use original paraphrases only. Exclude images, logos and
+  third-party material.
+sharing: excerpt-only
+digest: 77b30a1a55ef561fa4ca9d85a99b95cb4129590368ca952f9b2c842db1501f5b
+limitations:
+- Limited to the agency description and cited version.
+notes: No exact publication or legal commencement date established. Verify subsequent versions before
+  reliance. Claude checked the selected original at f761cad6d8. Limited to the cited text and edition.
+  Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+review_digest: 0cebb0d8a451eca09856afbb6e075f3530854be53e5b8f349a66d30ff8c3889f

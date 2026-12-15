@@ -34,14 +34,84 @@ export default defineConfig({
       components: { MarkdownContent: "./src/components/ManualContent.astro" },
       sidebar: [
         { label: "Guiding principles", link: "/" },
-        { label: "Publication outline", slug: "outline" },
+        { label: "Publication outline", link: "/outline/" },
         {
-          label: "Research",
+          label: "Technical chapters",
+          items: [{ autogenerate: { directory: "chapters" } }],
+        },
+        {
+          label: "Federal references",
+          items: [{ autogenerate: { directory: "federal" } }],
+        },
+        {
+          label: "State and District references",
           items: [
+            { label: "Practice and supervision", link: "/practice/" },
+            { label: "State reference index", link: "/practice/states/" },
+            { label: "Interstate comparisons", link: "/practice/interstate/" },
+            {
+              label: "Draft project checklist",
+              link: "/practice/interstate-checks/",
+            },
+            {
+              label: "Northeast",
+              collapsed: true,
+              items: [
+                { autogenerate: { directory: "practice/northeast" } },
+                {
+                  label: "Measurement and exemptions",
+                  link: "/practice/comparisons/",
+                },
+                { label: "Draft project checks", link: "/practice/checks/" },
+              ],
+            },
+            {
+              label: "Mid-Atlantic and Southeast",
+              collapsed: true,
+              items: [
+                {
+                  autogenerate: {
+                    directory: "practice/mid-atlantic-and-southeast",
+                  },
+                },
+              ],
+            },
+            {
+              label: "South Central",
+              collapsed: true,
+              items: [
+                { autogenerate: { directory: "practice/south-central" } },
+              ],
+            },
+            {
+              label: "Midwest",
+              collapsed: true,
+              items: [{ autogenerate: { directory: "practice/midwest" } }],
+            },
+            {
+              label: "Plains and Mountain",
+              collapsed: true,
+              items: [
+                { autogenerate: { directory: "practice/plains-and-mountain" } },
+              ],
+            },
+            {
+              label: "West and Pacific",
+              collapsed: true,
+              items: [
+                { autogenerate: { directory: "practice/west-and-pacific" } },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Research library",
+          items: [
+            { label: "Research progress", link: "/research/progress/" },
             { label: "Research index", link: "/research/" },
-            { label: "Methodology", slug: "research/methodology" },
-            { label: "Sources and citations", slug: "research/sources" },
-            { label: "Review and verification", slug: "research/review" },
+            { label: "Methodology", link: "/research/methodology/" },
+            { label: "Sources and citations", link: "/research/sources/" },
+            { label: "Review and verification", link: "/research/review/" },
           ],
         },
         {
@@ -66,24 +136,7 @@ export default defineConfig({
             },
           ],
         },
-        {
-          label: "Regulatory framework",
-          items: [
-            { label: "Practice and supervision", link: "/practice/" },
-            { label: "Federal reference", link: "/federal/" },
-            { label: "State reference index", link: "/practice/states/" },
-            {
-              label: "Northeast",
-              items: [{ autogenerate: { directory: "practice/northeast" } }],
-            },
-            {
-              label: "Reading the comparisons",
-              link: "/practice/comparisons/",
-            },
-            { label: "Draft project checks", link: "/practice/checks/" },
-          ],
-        },
-        { label: "Disclaimer", slug: "disclaimer" },
+        { label: "Disclaimer", link: "/disclaimer/" },
       ],
     }),
   ],

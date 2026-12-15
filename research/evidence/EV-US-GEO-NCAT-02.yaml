@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+id: EV-US-GEO-NCAT-02
+author: codex-west
+status: verified
+source: SRC-US-GEO-NCAT
+section: NCAT API introductory note on height inputs
+page: null
+discipline: Land surveying
+subject_id: SUB-CONTROL
+subject: Height types
+finding: The documented NCAT interface transforms heights within a single type. Orthometric and ellipsoidal
+  heights can each be inputs, but this interface does not switch between the types.
+classification: fact
+applicability: United States · Height inputs in the cited NCAT API documentation.
+exceptions: []
+locator: NCAT API introductory note on height inputs
+limitations:
+- Check current service capabilities and obtain a separately justified method for a change of height type.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03b
+notes: Claude checked the selected original at f761cad6d8. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: e5c086e4bdc14f9802b639e77af146f433ed1415d087b25926bd160e8ecc28b0

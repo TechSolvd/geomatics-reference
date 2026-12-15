@@ -47,6 +47,26 @@ def check(root, paths, rendered=False):
                 raise ValueError(f"{path}: broken link {link}")
 
 
+def check_sidebar(root):
+    """Keep the Celestia sidebar complete as new studies and chapters arrive."""
+    home = (root / "index.html").read_text(encoding="utf-8")
+    _, marker, sidebar = home.partition('id="celestia-sidebar-nav"')
+    if not marker:
+        raise ValueError("missing manual sidebar")
+    page = Links()
+    page.feed(sidebar.split("</nav>", 1)[0])
+    routes = {"/research/progress/"}
+    for section in ("practice", "federal", "chapters"):
+        routes.update(
+            "/" + path.parent.relative_to(root).as_posix() + "/"
+            for path in (root / section).rglob("index.html")
+        )
+    missing = routes.difference(page.urls)
+    if missing:
+        raise ValueError(f"missing sidebar routes: {sorted(missing)}")
+
+
 if __name__ == "__main__":
     check(Path("."), [*Path(".").glob("*.md"), *Path("docs").rglob("*.md")])
     check(Path("dist"), Path("dist").rglob("*.html"), True)
+    check_sidebar(Path("dist"))
