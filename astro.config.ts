@@ -3,7 +3,27 @@ import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import celestia from "starlight-theme-celestia";
 
+const site = process.env.SITE_URL || undefined;
+if (
+  process.env.VERCEL_ENV === "production" &&
+  (!site || process.env.MANUAL_RELEASE !== "1")
+) {
+  throw new Error("Production requires SITE_URL and the release build");
+}
+if (site) {
+  const url = new URL(site);
+  if (
+    url.protocol !== "https:" ||
+    (site !== url.origin && site !== url.origin + "/")
+  ) {
+    throw new Error(
+      "SITE_URL must be an HTTPS origin without credentials, path, query or fragment",
+    );
+  }
+}
+
 export default defineConfig({
+  site,
   integrations: [
     {
       name: "validated-research",

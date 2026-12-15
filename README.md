@@ -47,3 +47,7 @@ The [public research index](src/content/docs/research/index.mdx) and [methodolog
 ## Coordinated assignments
 
 Codex delegates bounded packages, integrates findings, invokes independent Claude review and manages the task PR through CI. See [permissions](AGENTS.md#agent-authority), [execution procedure](CONTRIBUTING.md#coordinator-procedure) and [ADR 0003](docs/adr/0003-coordination.md). Professional approval, merge and publication remain human decisions.
+
+## Vercel
+
+Follow the [Vercel setup and release checks](docs/vercel.md) to configure static Git previews, the production origin and validated releases from main.
