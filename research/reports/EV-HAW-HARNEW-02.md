@@ -1,6 +1,6 @@
 # Research record EV-HAW-HARNEW-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-islands
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    bf639f0d20d3d53cf37eb61b888b6bd158b0b67b43ca0f13d5b26946835d2ef2
+
+## Notes
+
+    Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

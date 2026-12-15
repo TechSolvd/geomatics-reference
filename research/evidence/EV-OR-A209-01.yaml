@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OR-A209-01
 author: codex-pacific
 source: SRC-OR-A209
@@ -29,3 +29,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: e14fdf5359674fe88ff7acd93f9f488bd94dbc7c16e841c755c13e19813c0c69

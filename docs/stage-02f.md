@@ -8,14 +8,14 @@ Counts cover new records only. Existing pilot evidence and sources retain their 
 
 | Jurisdiction | New sources | Verified findings | Pending findings |
 | ------------ | ----------: | ----------------: | ---------------: |
-| Alaska       |           2 |                 0 |               16 |
-| Arizona      |          13 |                 0 |               16 |
-| California   |           2 |                 0 |               16 |
-| Hawaii       |          10 |                 0 |               16 |
-| Nevada       |           2 |                 0 |               19 |
-| New Mexico   |           2 |                 0 |               18 |
-| Oregon       |           3 |                 0 |               15 |
-| Washington   |           5 |                 0 |               18 |
+| Alaska       |           2 |                 3 |               13 |
+| Arizona      |          13 |                 3 |               13 |
+| California   |           2 |                 4 |               12 |
+| Hawaii       |          10 |                10 |                6 |
+| Nevada       |           2 |                10 |                9 |
+| New Mexico   |           2 |                 9 |                9 |
+| Oregon       |           3 |                15 |                0 |
+| Washington   |           5 |                11 |                7 |
 
 ## Arizona, New Mexico and Nevada
 
@@ -154,3 +154,5 @@ Keep the county access question in EV-AZ-AGO-01 separate from boundary establish
 ## Verification history
 
 At 3ae08c3 Claude checked 134 findings against 39 original selections. The coordinator corrected the Washington filing exception, source locators and misconduct citation, limited the Arizona responsibility language to the board condition and narrowed Oregon amendment warnings. Washington’s in-house corporate employee exception in RCW 18.43.130(3) remains a separate inquiry. The New Mexico table extraction covers only the urban positional entry. Other classes, traverse closure and improvement location rows await reconciliation of the class reference. Hawaii’s guide was matched on complete visible text after raw bytes changed. The selections cannot corroborate whole-document negative searches.
+
+At 6f474ba Claude distinguished advisory and historical descriptions, dated provisions and textual findings from undated legal candidates. The coordinator checked PDF pages for Alaska and Washington separately, corrected the pending Arizona examination outcome and distinguished full-time employment from charge in Nevada. The two New Mexico recording records, the New Mexico class reference and Washington federal cross-reference remain pending.

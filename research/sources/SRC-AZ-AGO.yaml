@@ -1,5 +1,5 @@
 schema_version: '2'
-status: pending
+status: verified
 id: SRC-AZ-AGO
 author: codex-cases
 clearance: public
@@ -16,6 +16,11 @@ rights: Official advisory interpretation. Attribute issuer. Paraphrase only and 
 sharing: public
 digest: 422a964d766f866741af6702454672e2e229dca3e3bb457d4cca0f385a003b62
 url: https://www.azag.gov/sites/default/files/2025-06/I22-006.pdf
-notes: Advisory text. No statutory commencement assigned.
+notes: Advisory text. No statutory commencement assigned. Claude checked selected original passages at
+  6f474bae. Limited to the cited edition and scope.
 limitations:
 - Attorney General opinion. No subsequent history or present reliance established.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 236ea08e4683a06f0a1ef3abfd65f546054740e9afbebff3fd2288c97bcfd236

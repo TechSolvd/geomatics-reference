@@ -36,3 +36,5 @@ measurement:
   measurement_type: Tabulated positional accuracy
   conditions: Urban column in 12.8.2.16(B)
   survey_class: Urban
+notes: Claude checked selected original passages at 6f474bae. Applicability unresolved. Excluded from
+  synthesis.

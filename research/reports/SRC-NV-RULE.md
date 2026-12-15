@@ -1,6 +1,6 @@
 # Research record SRC-NV-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-desert
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    35812a5d9dfa5b469b55c79bb56f5e5fb0e6e007a65b063006a59bbc7323ef08
+
 ## Notes
 
-    Website revision timestamp does not date provisions. Amendment dates by section. Verify regulatory register for any subsequent changes.
+    Website revision timestamp does not date provisions. Amendment dates by section. Verify regulatory register for any subsequent changes. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

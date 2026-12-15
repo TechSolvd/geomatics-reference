@@ -1,6 +1,6 @@
 # Research record SRC-AZ-AGO
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-cases
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    236ea08e4683a06f0a1ef3abfd65f546054740e9afbebff3fd2288c97bcfd236
+
 ## Notes
 
-    Advisory text. No statutory commencement assigned.
+    Advisory text. No statutory commencement assigned. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

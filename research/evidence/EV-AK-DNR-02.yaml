@@ -5,7 +5,7 @@ id: EV-AK-DNR-02
 author: codex-islands
 source: SRC-AK-DNR
 section: 11 AAC 53.100, .110(1)
-page: PDF 2, 6
+page: PDF 2
 discipline: Land surveying
 subject_id: SUB-ACCURACY
 subject: Class I survey accuracy
@@ -44,3 +44,4 @@ measurement:
   conditions: State land subject to 11 AAC 53.100. Control surveys including geodetic extensions for cadastral
     surveys under official protraction diagrams
   statistic: Reciprocal accuracy denominator. No closure or confidence interpretation assumed.
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

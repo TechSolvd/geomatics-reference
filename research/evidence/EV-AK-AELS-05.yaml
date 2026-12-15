@@ -5,7 +5,7 @@ id: EV-AK-AELS-05
 author: codex-islands
 source: SRC-AK-AELS
 section: AS 08.48.331(a)(3)–(5), .341(24)
-page: PDF 10, 12
+page: PDF 10, 13
 discipline: Land surveying
 subject_id: SUB-EXEMPT
 subject: Government, employee and consultant distinctions
@@ -28,3 +28,4 @@ provision:
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

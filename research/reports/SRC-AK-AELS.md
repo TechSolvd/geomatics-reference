@@ -1,6 +1,6 @@
 # Research record SRC-AK-AELS
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-islands
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    26a19fe981b7e314596f2f961b9222f29ac8c95ef37b9d49a399754e5e60c624
+
 ## Notes
 
-    Official publications control. Use AS 08.48 and 12 AAC 36 passages only. Revision stamp, not publication date. Commencement dates vary.
+    Official publications control. Use AS 08.48 and 12 AAC 36 passages only. Revision stamp, not publication date. Commencement dates vary. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

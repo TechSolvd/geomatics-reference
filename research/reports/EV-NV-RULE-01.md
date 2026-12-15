@@ -1,6 +1,6 @@
 # Research record EV-NV-RULE-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-desert
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a1f89ef422e16b88d87d0561464e7e744dec1f1f4a5c41ed565217686177c551
+
+## Notes
+
+    Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

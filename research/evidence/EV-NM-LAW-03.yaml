@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NM-LAW-03
 author: codex-desert
 source: SRC-NM-LAW
@@ -28,3 +28,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 1c02a2179d9e7bc61614abbe01f950d23bc7f8420554c7f338480390779b5ce2

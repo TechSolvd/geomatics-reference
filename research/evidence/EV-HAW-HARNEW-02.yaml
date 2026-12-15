@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HAW-HARNEW-02
 author: codex-islands
 source: SRC-HAW-HARNEW
@@ -31,3 +31,8 @@ provision:
   effective: 2023-09-22
   expires: null
   binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: bf639f0d20d3d53cf37eb61b888b6bd158b0b67b43ca0f13d5b26946835d2ef2

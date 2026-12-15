@@ -32,3 +32,5 @@ provision:
   binding: unknown
 conflicts:
 - EV-NM-MIN-04
+notes: Claude checked selected original passages at 6f474bae. Applicability unresolved. Excluded from
+  synthesis.

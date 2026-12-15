@@ -31,3 +31,5 @@ provision:
   binding: conditional
 conflicts:
 - EV-NM-LAW-10
+notes: Claude checked selected original passages at 6f474bae. Applicability unresolved. Excluded from
+  synthesis.

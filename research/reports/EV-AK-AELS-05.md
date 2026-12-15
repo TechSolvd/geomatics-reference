@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-islands
 
+## Notes
+
+    Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
@@ -46,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Page
 
-    PDF 10, 12
+    PDF 10, 13
 
 ## Discipline
 

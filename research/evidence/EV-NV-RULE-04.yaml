@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NV-RULE-04
 author: codex-desert
 source: SRC-NV-RULE
@@ -39,3 +39,8 @@ measurement:
   confidence: not less than 95 percent
   conditions: See 625.740 title survey override
   survey_class: Rural land boundary
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 1419f28aa475b57f53ad0a3bf20bdada04d8abe505d1c774d556c7290e9f1ffd

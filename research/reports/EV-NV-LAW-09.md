@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-desert
 
+## Notes
+
+    Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
@@ -59,7 +63,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    A covered business must employ a full-time professional in the corresponding field with work under full-time responsible charge. Charge involves independent direction and control. If the sole such employee leaves, replace within thirty days.
+    A covered business must employ a full-time professional in the corresponding field with work under a full-time employee of the business placed in responsible charge in that profession. Charge involves independent direction and control. If the sole such employee leaves, replace within thirty days.
 
 ## Classification
 

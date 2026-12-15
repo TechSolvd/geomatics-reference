@@ -1,5 +1,5 @@
 schema_version: '2'
-status: pending
+status: verified
 id: EV-AZ-AGO-01
 source: SRC-AZ-AGO
 author: codex-cases
@@ -20,4 +20,9 @@ locator: I22-006, pp. 1 and 5
 limitations:
 - Check subsequent changes to § 11-831. No conclusion on other county approvals, subdivisions, private
   contracts or boundary work.
-notes: Advisory interpretation only. No judicial holding or general permission for unlicensed work.
+notes: Advisory interpretation only. No judicial holding or general permission for unlicensed work. Claude
+  checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 7615a71f54732e3c7bddab8d4059b5ca6deeddcb50500954a8a6ed9224b70e56

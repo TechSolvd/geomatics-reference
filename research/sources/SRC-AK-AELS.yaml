@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-AK-AELS
 author: codex-islands
-status: pending
+status: verified
 title: Alaska AELS statutes and regulations
 publisher: Alaska Department of Commerce, Community, and Economic Development
 source_type: statute
@@ -17,6 +17,11 @@ rights: © State of Alaska. Only public operative statutory and regulatory provi
 sharing: public
 digest: 2231353635f25836ab7e4bc4a5ff13a46a5b4d2fb96cc9bd27a81339d934f527
 notes: Official publications control. Use AS 08.48 and 12 AAC 36 passages only. Revision stamp, not publication
-  date. Commencement dates vary.
+  date. Commencement dates vary. Claude checked selected original passages at 6f474bae. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 26a19fe981b7e314596f2f961b9222f29ac8c95ef37b9d49a399754e5e60c624

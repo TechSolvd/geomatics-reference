@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-HAW-MAP
 author: codex-islands
-status: pending
+status: verified
 title: Land Court & File Plan Mapping Guide
 publisher: Hawaii Department of Accounting and General Services
 source_type: agency
@@ -16,6 +16,11 @@ rights: Hawaii Department of Accounting and General Services. Attribute and para
   to brief factual extracts.
 sharing: excerpt-only
 digest: 92e116883c44323b20b83c4bb5ce8005e52752b2284cb3b9e1be2c470015d69c
-notes: Administrative guidance only. No commencement inferred or publication date known.
+notes: Administrative guidance only. No commencement inferred or publication date known. Claude checked
+  selected original passages at 6f474bae. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 0a288623f45819468256458e10f923b95a648ebf30bb2ebf19d411b34d1362ca

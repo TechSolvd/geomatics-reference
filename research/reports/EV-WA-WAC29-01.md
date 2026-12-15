@@ -18,11 +18,15 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-pacific
 
+## Notes
+
+    Claude checked selected original passages at 6f474bae. Applicability unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
       "Textual scope only. Commencement unresolved.",
-      "Rule effective 2010-01-23 cites (6), now corporate language in SRC-WA-RCW18. Federal text appears at (4). Confirm reconciliation before reliance."
+      "Rule effective 2010-01-23 cites (6), now corporate language in SRC-WA-RCW18. On combined chapter page 12 the federal text appears at (4). Confirm reconciliation before reliance."
     ]
 
 ## Replaces

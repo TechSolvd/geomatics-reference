@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-OR-A92
 author: codex-pacific
-status: pending
+status: verified
 title: Oregon Revised Statutes, Chapter 92
 publisher: Oregon Legislative Assembly
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: c731721048cfd5d84ba96e78f46ce41c87f867e5ef47157b0a0d9f5cd5d28192
 notes: Historical benchmark only. Current HTML unavailable for broker extraction. Check current ORS and
-  later session laws before reliance.
+  later session laws before reliance. Claude checked selected original passages at 6f474bae. Limited to
+  the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 58834f049d4a8762f2c2b64a07ae46a8917c5d71780ba6de568148bad9b25227

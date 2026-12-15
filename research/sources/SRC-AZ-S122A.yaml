@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-AZ-S122A
 author: codex-desert
-status: pending
+status: verified
 title: A.R.S. § 32-122.01
 publisher: Arizona Legislature
 source_type: statute
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: ae2b5f8ae84f5570a6700ff8f04dfe2d9e1ddcf2d3fc2ad0deb63e3dc80216b6
 notes: No publication or provision commencement date established from this section. Consult session laws.
+  Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: c2badb7816f138e01ca31127189fd621593a732f6c605af035d8f1d1d300fcca

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-HAW-ACT
 author: codex-islands
-status: pending
+status: verified
 title: 2026 Governor message 1164, signed law
 publisher: Hawaii Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 8778e4a7304a9712025a68a4126b4535d7dda08565c9ea2f6209c264811caacb
 notes: Approval and effect date per §§ 4–6 and governor message. Publication date unresolved. Relevant
-  surveyor text restated. No inference of first enactment.
+  surveyor text restated. No inference of first enactment. Claude checked selected original passages at
+  6f474bae. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 39a837b867fa6568b4e8b9487c752504e17d744349c10ea522f37bfb3be42f53

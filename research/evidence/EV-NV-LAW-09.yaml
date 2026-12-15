@@ -10,7 +10,7 @@ discipline: Land surveying
 subject_id: SUB-FIRM
 subject: Business staffing
 finding: A covered business must employ a full-time professional in the corresponding field with work
-  under full-time responsible charge. Charge involves independent direction and control. If the sole such
+  under a full-time employee of the business placed in responsible charge in that profession. Charge involves independent direction and control. If the sole such
   employee leaves, replace within thirty days.
 classification: legal
 applicability: Nevada · Offering or performing covered professional work
@@ -31,3 +31,4 @@ provision:
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

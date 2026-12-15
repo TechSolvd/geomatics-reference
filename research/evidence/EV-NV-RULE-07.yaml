@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NV-RULE-07
 author: codex-desert
 source: SRC-NV-RULE
@@ -28,3 +28,8 @@ provision:
   effective: 1997-11-14
   expires: null
   binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 00cfff66d69834c753c2a4032fcf7f5552054283cc4055fc44edc56320b6bfee

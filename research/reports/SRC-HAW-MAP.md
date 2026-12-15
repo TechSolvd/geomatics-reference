@@ -1,6 +1,6 @@
 # Research record SRC-HAW-MAP
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-islands
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    0a288623f45819468256458e10f923b95a648ebf30bb2ebf19d411b34d1362ca
+
 ## Notes
 
-    Administrative guidance only. No commencement inferred or publication date known.
+    Administrative guidance only. No commencement inferred or publication date known. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

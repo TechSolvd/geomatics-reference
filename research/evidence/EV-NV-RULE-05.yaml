@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NV-RULE-05
 author: codex-desert
 source: SRC-NV-RULE
@@ -37,3 +37,8 @@ measurement:
   confidence: not less than 95 percent
   conditions: Land boundary survey vertical component
   survey_class: Land boundary
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 8b90dc1ca3b86c18fc660f96d9dd5ec303108c27f8427d5481e7656ec7c124ee

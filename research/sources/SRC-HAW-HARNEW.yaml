@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-HAW-HARNEW
 author: codex-islands
-status: pending
+status: verified
 title: Amendments to HAR 16-115
 publisher: Hawaii Department of Commerce and Consumer Affairs
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 554c88b590302be00e56b51fb5f39cfe6bca82bdebac9eacd4c61d72e5ae6298
 notes: DCCA unofficial copy. Individual section histories distinguish amendment and compilation. Publication
-  date unknown. Confirm later rulemaking.
+  date unknown. Confirm later rulemaking. Claude checked selected original passages at 6f474bae. Limited
+  to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 4223e6300cc17e521e5ffddac0eaf84e7175ba426980ad4d7a5a2cf430e03ee1

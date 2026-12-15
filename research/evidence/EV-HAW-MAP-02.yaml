@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HAW-MAP-02
 author: codex-islands
 source: SRC-HAW-MAP
@@ -34,3 +34,8 @@ measurement:
   unit: ft
   measurement_type: Mathematical closure
   conditions: Advisory Land Court map guidance for easements
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: d9e5f1066caacc538d9dd83c46b8a883082b5c107367370356db85f951fea230

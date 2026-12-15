@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HAW-L1-03
 author: codex-islands
 source: SRC-HAW-L1
@@ -31,3 +31,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: c839e4d175b4e3e9853b34029a7d21216e8e005c9decf33ad1882214ac5f5574

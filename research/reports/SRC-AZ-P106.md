@@ -1,6 +1,6 @@
 # Research record SRC-AZ-P106
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-desert
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a7770491dd471137db4226481c11a9029294619bfa58f3b8b9d9c03b773e7f83
+
 ## Notes
 
-    No publication or provision commencement date established from this section. Consult session laws.
+    No publication or provision commencement date established from this section. Consult session laws. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

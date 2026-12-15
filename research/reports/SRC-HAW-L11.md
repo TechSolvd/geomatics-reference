@@ -1,6 +1,6 @@
 # Research record SRC-HAW-L11
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-islands
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    712c9fcf53c7d19d7d3e9b322b320a018a33910707018b09dff1adcf769186af
+
 ## Notes
 
-    Chapter amendments given by year. Exact commencement of selected language and publication date unresolved. Read with 2026 Act 64.
+    Chapter amendments given by year. Exact commencement of selected language and publication date unresolved. Read with 2026 Act 64. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

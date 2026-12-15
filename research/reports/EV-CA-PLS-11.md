@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-pacific
 
+## Notes
+
+    Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [

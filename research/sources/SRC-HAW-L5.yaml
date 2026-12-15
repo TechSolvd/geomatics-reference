@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-HAW-L5
 author: codex-islands
-status: pending
+status: verified
 title: Hawaii Revised Statutes § 464-5
 publisher: Hawaii Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: a531760df00c33dfa6715efd584e6a7bb92c07866859de050859c52ed777e9b1
 notes: Chapter amendments given by year. Exact commencement of selected language and publication date
-  unresolved. Read with 2026 Act 64.
+  unresolved. Read with 2026 Act 64. Claude checked selected original passages at 6f474bae. Limited to
+  the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: fe114218fd88d490a188ef0811c7a60864e3f286413b91887ce3541cef931146

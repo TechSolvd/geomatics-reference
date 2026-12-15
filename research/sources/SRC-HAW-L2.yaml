@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-HAW-L2
 author: codex-islands
-status: pending
+status: verified
 title: Hawaii Revised Statutes § 464-2
 publisher: Hawaii Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: dad114f921bc51a255e46c3d3dfaf273d74c0e45db2fd92663567f5a13d69804
 notes: Chapter amendments given by year. Exact commencement of selected language and publication date
-  unresolved. Read with 2026 Act 64.
+  unresolved. Read with 2026 Act 64. Claude checked selected original passages at 6f474bae. Limited to
+  the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 881a565c9faaa240fe1fb7ef8b59ee66b25cb5bada331e23687453a69c0b0db1

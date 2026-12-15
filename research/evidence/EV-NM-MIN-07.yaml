@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NM-MIN-07
 author: codex-desert
 source: SRC-NM-MIN
@@ -29,3 +29,8 @@ provision:
   effective: 2016-07-24
   expires: null
   binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 5db38225a6fbf43a2009118a61cd1e4256da4c5b0a17d2708963c093ddd9e483

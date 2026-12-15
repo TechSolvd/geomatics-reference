@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-WP-POSITION
+subject_id: SUB-ACCURACY
+subject: Document the accuracy quantity
+evidence:
+- EV-NV-RULE-02
+- EV-NV-RULE-05
+- EV-WA-WAC130-02
+- EV-WA-WAC130-03
+- EV-OR-A92-02
+- EV-HAW-MAP-01
+- EV-HAW-MAP-02
+classification: recommendation
+proposal: Label each reported figure with the measured quantity, dimension, test, confidence if specified
+  and applicable class. Preserve separate results for different tests.
+rationale: A small closure value alone says little about a different test.
+applicability: Planning boundary quality checks
+alternatives:
+- Use separate calculation records for each test.
+jurisdiction_exceptions:
+- Check the local class and map type. Keep advisory and historical values out of current legal determinations.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/west-and-pacific/checks.md

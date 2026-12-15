@@ -1,6 +1,6 @@
 # Research record EV-AZ-AGO-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-cases
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    7615a71f54732e3c7bddab8d4059b5ca6deeddcb50500954a8a6ed9224b70e56
+
 ## Notes
 
-    Advisory interpretation only. No judicial holding or general permission for unlicensed work.
+    Advisory interpretation only. No judicial holding or general permission for unlicensed work. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

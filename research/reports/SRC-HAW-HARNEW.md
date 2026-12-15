@@ -1,6 +1,6 @@
 # Research record SRC-HAW-HARNEW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-islands
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    4223e6300cc17e521e5ffddac0eaf84e7175ba426980ad4d7a5a2cf430e03ee1
+
 ## Notes
 
-    DCCA unofficial copy. Individual section histories distinguish amendment and compilation. Publication date unknown. Confirm later rulemaking.
+    DCCA unofficial copy. Individual section histories distinguish amendment and compilation. Publication date unknown. Confirm later rulemaking. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

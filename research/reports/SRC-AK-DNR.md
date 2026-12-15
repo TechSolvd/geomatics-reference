@@ -1,6 +1,6 @@
 # Research record SRC-AK-DNR
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-islands
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    578a1db732d2d4b00f09c4694a41348a169563c093ba0cf6612c5cfba868ef7b
+
 ## Notes
 
-    Publication date and currency unresolved. Verify current rules and municipal requirements before reliance.
+    Publication date and currency unresolved. Verify current rules and municipal requirements before reliance. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

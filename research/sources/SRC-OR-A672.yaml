@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-OR-A672
 author: codex-pacific
-status: pending
+status: verified
 title: Oregon Revised Statutes, Chapter 672
 publisher: Oregon Legislative Assembly
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 54a89de1273e82a6f24ea163286d78a57481b703423423cf1f656264427d84f8
 notes: Historical benchmark only. Current HTML unavailable for broker extraction. Check current ORS and
-  later session laws before reliance.
+  later session laws before reliance. Claude checked selected original passages at 6f474bae. Limited to
+  the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 2bbed021eea7d68d4aee02bf2d0c8d535e4c6b7b206d264b84d4993c86c0d8de

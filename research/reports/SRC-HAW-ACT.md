@@ -1,6 +1,6 @@
 # Research record SRC-HAW-ACT
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-islands
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    39a837b867fa6568b4e8b9487c752504e17d744349c10ea522f37bfb3be42f53
+
 ## Notes
 
-    Approval and effect date per §§ 4–6 and governor message. Publication date unresolved. Relevant surveyor text restated. No inference of first enactment.
+    Approval and effect date per §§ 4–6 and governor message. Publication date unresolved. Relevant surveyor text restated. No inference of first enactment. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

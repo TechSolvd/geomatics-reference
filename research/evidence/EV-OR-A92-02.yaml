@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OR-A92-02
 author: codex-pacific
 source: SRC-OR-A92
@@ -36,3 +36,8 @@ measurement:
   relation: <=
   conditions: Fixed term only. Use the greater of this and 1/10000 of plat distance.
   survey_class: Subdivision or partition
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: b76df89e314db1eb736f9043800c38b7e4dcea1910495cdfdf664094c58aa467

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WA-WAC130-07
 author: codex-pacific
 source: SRC-WA-WAC130
@@ -28,3 +28,8 @@ provision:
   effective: 2018-09-13
   expires: null
   binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 630a3d01e4d75fdf4bbbd322bb85745ab1a8263409b50622a47d5035b2a0da5c

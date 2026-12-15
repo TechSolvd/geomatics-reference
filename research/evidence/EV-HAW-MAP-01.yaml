@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HAW-MAP-01
 author: codex-islands
 source: SRC-HAW-MAP
@@ -37,3 +37,8 @@ measurement:
   measurement_type: Mathematical closure
   conditions: Advisory Land Court map guidance for newly created lots. Guide excepts cases where the original
     lot fails that closure.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 2ccd8d3d8d9dea6330d583f63a6aa9558f2d09e69bb7d390c6a3ebdc8d383b85

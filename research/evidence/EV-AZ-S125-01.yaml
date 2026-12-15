@@ -10,8 +10,8 @@ discipline: Land surveying
 subject_id: SUB-SEAL
 subject: Document sealing
 finding: Where board rules require seals, plans, specifications, plats and reports by registrants or their
-  bona fide employees issue under the registrant’s seal. Under that same board condition the registrant remains responsible for documents
-  signed, stamped or sealed.
+  bona fide employees issue under the registrant’s seal. Under that same board condition the registrant
+  remains responsible for documents signed, stamped or sealed.
 classification: legal
 applicability: Arizona · Issuing covered professional documents
 exceptions: []
@@ -29,3 +29,4 @@ provision:
   effective: null
   expires: null
   binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

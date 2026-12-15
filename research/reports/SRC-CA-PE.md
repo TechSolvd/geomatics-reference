@@ -1,6 +1,6 @@
 # Research record SRC-CA-PE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-pacific
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    480c148b25af4fdc3a1b4ea8e36232caad68ed465ce92fab5c70521e79618dfb
+
 ## Notes
 
-    Board consolidation including 2025 amendments. Default amendment date 2026-01-01 does not date each clause. Check later acts.
+    Board consolidation including 2025 amendments. Default amendment date 2026-01-01 does not date each clause. Check later acts. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

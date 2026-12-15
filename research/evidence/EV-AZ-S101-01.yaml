@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-AZ-S101-01
 author: codex-desert
 source: SRC-AZ-S101
@@ -27,3 +27,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 8321fc96784c82aa676953f26065026deffb4287754e4e03ebff85fece3c33e5

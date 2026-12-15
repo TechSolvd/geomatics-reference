@@ -1,6 +1,6 @@
 # Research record SRC-NM-MIN
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-desert
 
+## Reviewer
+
+    claude-stage02f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    797033100646faa311271afb31c11e872765c4c30e3619258a5bab1d1611ab3a
+
 ## Notes
 
-    Publication date unknown. Individual section amendment dates differ. Use the board version incorporating 2022 amendments to sections 7 and 9.
+    Publication date unknown. Individual section amendment dates differ. Use the board version incorporating 2022 amendments to sections 7 and 9. Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

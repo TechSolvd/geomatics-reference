@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-CA-PLS-01
 author: codex-pacific
 source: SRC-CA-PLS
@@ -27,3 +27,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 4181249e5d02da0a39ca37933721a9bff906ae4a3be2cbafc74199ef31d0a9fd

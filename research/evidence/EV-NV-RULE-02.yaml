@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NV-RULE-02
 author: codex-desert
 source: SRC-NV-RULE
@@ -39,3 +39,8 @@ measurement:
   confidence: not less than 95 percent
   conditions: See 625.740 title survey override
   survey_class: Urban land boundary
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 2a1c3afe192972f36f910b8dae84f947abe3e6bb869d86a399d82b15872203ae

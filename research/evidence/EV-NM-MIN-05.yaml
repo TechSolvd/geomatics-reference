@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NM-MIN-05
 author: codex-desert
 source: SRC-NM-MIN
@@ -38,3 +38,8 @@ measurement:
   statistic: ninety percent of points tested
   conditions: Contour survey unless otherwise stated
   dimensionality: Vertical
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 7ed2073144297affc663e7259409a4b3b5d0e17094422b5abd64dc7e737b222e

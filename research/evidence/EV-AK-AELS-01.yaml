@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-AK-AELS-01
 author: codex-islands
 source: SRC-AK-AELS
@@ -28,3 +28,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 8ffbb8ae9a7b1f836ed83e00b5c3bf71b1bed68b166df005d7bc4ca2e8f49387
