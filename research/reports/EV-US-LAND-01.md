@@ -71,7 +71,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Exceptions
 
     [
-      "The opening allows limited departures for specified reservation lines, earlier surveys or patents and navigable rivers where impracticable. Section 770 separately addresses regulatory departures."
+      "The opening allows limited departures for specified reservation lines, tracts surveyed or patented before May 18, 1796, and navigable rivers where impracticable. Section 770 separately addresses regulatory departures."
     ]
 
 ## Locator
