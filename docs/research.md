@@ -12,7 +12,7 @@ Use one UTF-8 YAML mapping per file in the matching collection under [research](
 
 Record the official publisher, canonical URL, version, actual access date, publication and effective dates and rights. Use explicit null for unknown or inapplicable nullable values and explain why in notes. Do not infer commencement from publication or treat retrieval as evidence of current force. Record repeal, transition and supersession in notes with successor IDs. Preserve prior editions through Git history and reassess every dependent record and page on change.
 
-Record rights holder, applicable terms, permitted use and attribution in rights. Default to citation and original paraphrase when permission is uncertain. Verify permission separately for quotation, figures, tables, adaptations, provider processing and redistribution. Keep licensed documents, scans and raw captures outside tracked content. Never bypass access controls. A paywall or inaccessible edition is a verification blocker. Route licensing questions to the maintainer. No project-wide reuse license is granted here.
+Record rights holder, applicable terms, permitted use and attribution in rights. Default to citation and original paraphrase when permission is uncertain. Verify permission separately for quotation, figures, tables, adaptations, provider processing and redistribution. Keep licensed documents, scans and raw captures outside tracked content. Never bypass access controls. A paywall or inaccessible edition blocks verification of dependent claims. Use a permitted alternative or defer them. Refer any required change to licensing policy to the maintainer. No project-wide reuse license is granted here.
 
 ## 3. Extract evidence
 
@@ -23,6 +23,10 @@ Choose fact, historical, practice, standard or legal. Legal denotes a candidate 
 ## 4. Verify independently
 
 Codex reconciles delegated records, checks coverage and initiates Claude review of the exact integrated revision under the [agent workflow](../AGENTS.md). For each authority, obtain fresh source material independently through the trusted broker, confirm the edition and digest, and include enough permitted original context to examine qualifications and exceptions. An author's summary, inaccessible original or incomplete packet cannot establish verification. Record missing access and retain pending status.
+
+For a temporary access gap, record the affected IDs, search scope, attempts, candidate alternatives and next check in the coverage ledger, subject to disclosure limits. Mark the package blocked in the plan without routine escalation. Check whether an official alternative covers the same provision, date and jurisdiction. Register distinct editions separately and reopen affected evidence. A summary or a different edition cannot stand in for the missing original.
+
+If the issue persists, preserve the pending branch, task, plan, all receipts and unresolved findings. Split only genuinely independent work onto a separate branch from the approved baseline. Give it a distinct bounded task and plan, cross-reference both scopes and document what remains deferred. Exclude every dependent claim, comparison, recommendation and publication change that needs the inaccessible source. Include every changed file, supporting record and authorized original for the new scope. Revalidate and obtain fresh independent approval of that exact revision. Never narrow an existing review, split to escape findings, or count a partial delivery as completion of deferred work.
 
 Record the task, reviewed revision, covered record IDs, actual sources examined, findings and investigator dispositions. Keep raw review history private. Preserve cleared verification findings, disagreements, limitations and reasons for rejected interpretations in the canonical research records. Identify Claude as an agent. Human technical approval and editorial proof review remain separate.
 

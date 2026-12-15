@@ -20,6 +20,10 @@ LIMIT = 20 * 1024 * 1024
 CACHE = Path(".local-sources")
 
 
+class SourceUnavailable(ValueError):
+    """The approved publisher could not supply usable bytes within broker limits."""
+
+
 class ManualExtract(Model):
     author: Identity
     method: Text
@@ -76,13 +80,16 @@ def download(url, host, address):
         )
         status, _, mime = result.stdout.decode("latin1").partition("\n")
         if result.returncode or status != "200":
-            raise ValueError(
+            # Keep local write, TLS and tool failures separate from absent content.
+            if result.returncode not in (0, 7, 18, 22, 28, 52, 55, 56, 63):
+                raise OSError("broker transport or local tool failure")
+            raise SourceUnavailable(
                 f"retrieval failed (HTTP {status[:3]}, curl {result.returncode})"
             )
         with body.open("rb") as stream:
             data = stream.read(LIMIT + 1)
         if not data or len(data) > LIMIT:
-            raise ValueError("empty or oversized response")
+            raise SourceUnavailable("empty or oversized response")
         return data, mime
 
 
@@ -151,7 +158,13 @@ def fetch(source):
         "outcome": "failed",
     }
     try:
-        address = socket.gethostbyname(host)
+        try:
+            address = socket.gethostbyname(host)
+        except socket.gaierror as exc:
+            # A temporary resolver failure is infrastructure, not an absent name.
+            if exc.errno != socket.EAI_NONAME:
+                raise
+            raise SourceUnavailable("publisher lookup failed") from None
         ip = ipaddress.ip_address(address)
         if not ip.is_global or ip.is_multicast:
             raise ValueError("Expected a public address")

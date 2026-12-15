@@ -18,7 +18,7 @@ from scripts.agent import git, launch, snapshot
 from scripts.excerpts import Selection, excerpt
 from scripts.public_guard import inspect_file
 from scripts.research import TYPES, Model, Source, Text, dependencies, read_yaml
-from scripts.source import fetch
+from scripts.source import SourceUnavailable, fetch
 
 Identifier = Annotated[str, Field(pattern=r"^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$")]
 
@@ -44,6 +44,10 @@ class Resolution(Model):
     id: Identifier
     decision: Literal["fixed", "rejected", "deferred"]
     evidence: Text
+
+
+class MissingOriginal(ValueError):
+    """Only a validated record ID may leave the retrieval boundary."""
 
 
 def originals(files, authorized, selections=None):
@@ -85,13 +89,21 @@ def originals(files, authorized, selections=None):
             or (source.sharing == "excerpt-only" and key not in selections)
         ):
             raise ValueError("source cannot be independently shared")
-        folder = fetch(source)
+        try:
+            folder = fetch(source)
+        except SourceUnavailable:
+            raise MissingOriginal(key) from None
         raw = (folder / "original").read_bytes()
         meta = json.loads(
             (folder / "retrieval.jsonl").read_text(encoding="utf-8").splitlines()[-1]
         )
         if hashlib.sha256(raw).hexdigest() != meta["sha256"]:
             raise ValueError("changed retrieval")
+        if meta["sha256"] == source.digest and meta["extraction"] in (
+            "decoding-failed",
+            "unsupported-encoding",
+        ):
+            raise MissingOriginal(key)
         if key in selections:
             original = excerpt(folder, source, raw, meta, selections[key])
         elif meta["sha256"] == source.digest and meta["extraction"] in (
@@ -171,31 +183,28 @@ Return only a JSON object matching this schema. Echo the exact task and full rev
 
 
 def next_cycle(history, revision, limit, decisions):
-    previous = next((x for x in reversed(history) if x["status"] == "completed"), None)
-    if (
-        len(history)
-        - 1
-        - next(
-            (
-                index
-                for index, entry in reversed(list(enumerate(history)))
-                if entry["status"] == "completed"
-            ),
-            -1,
-        )
-        >= 3
-    ):
-        raise ValueError("escalate repeated provider failures")
+    # A source outage neither spends nor restores provider attempts. Older
+    # unclassified failures still count. Only a completed review ends the streak.
+    previous = None
+    failures = 0
+    for attempt in reversed(history):
+        if attempt["status"] == "completed":
+            previous = attempt
+            break
+        if attempt.get("failure_kind") not in ("source_access", "preflight"):
+            failures += 1
+    if failures >= 3:
+        raise ValueError("task stopped after repeated provider failures")
     if not previous:
         if decisions:
             raise ValueError("no prior findings")
         return 0, None
     if previous["disposition"] == "blocked":
-        raise ValueError("escalate blocked review")
+        raise ValueError("task stopped by blocked review")
     if previous["revision"] == revision:
         raise ValueError("revision already reviewed")
     if previous["cycle"] >= limit:
-        raise ValueError("escalate remediation limit")
+        raise ValueError("task stopped at remediation limit")
     if sorted(x["id"] for x in previous["findings"]) != sorted(x.id for x in decisions):
         raise ValueError("investigate every prior finding")
     return previous["cycle"] + 1, previous
@@ -244,28 +253,37 @@ def run(args, folder):
         args.decisions.read_bytes() if args.decisions else b"[]"
     )
     cycle, prior = next_cycle(history, revision, args.limit, decisions)
-    removed = {}
+    # A file introduced only on a failed candidate can still be removed.
+    # Retain its deletion in scope, subject to the same canonical-record guard.
+    bases = set()
+    predecessors = set()
     if args.base:
-        base = git("rev-parse", "--verify", "--end-of-options", args.base + "^{commit}")
-        removed[base] = removals(base, revision)
-    if prior:
-        for base in [*prior.get("removed", {}), prior["revision"]]:
-            removed[base] = removals(base, revision)
-    scope = set(target["files"]).union(*removed.values())
-    if prior:
+        bases.add(
+            git("rev-parse", "--verify", "--end-of-options", args.base + "^{commit}")
+        )
+    for entry in reversed(history):
+        bases.update(entry.get("removed", {}))
+        if entry["revision"] != revision:
+            predecessors.add(entry["revision"])
+        if entry is prior:
+            break
+    for previous in sorted(predecessors):
         subprocess.run(
             [
                 "git",
                 "--no-replace-objects",
                 "merge-base",
                 "--is-ancestor",
-                prior["revision"],
+                previous,
                 revision,
             ],
             check=True,
         )
-        if not set(prior["scope"]) <= scope:
-            raise ValueError("review scope narrowed")
+    removed = {base: removals(base, revision) for base in sorted(bases | predecessors)}
+    scope = set(target["files"]).union(*removed.values())
+    # A failed first transfer must not allow the next attempt to drop files.
+    if any(not set(entry["scope"]) <= scope for entry in history):
+        raise ValueError("review scope narrowed")
     attempt = folder / f"attempt-{len(history) + 1:04}.json"
     log = {
         "task": task,
@@ -335,10 +353,12 @@ def run(args, folder):
         }
         raw = launch(args.image, "claude", payload, structured=True)
         log.update(parse(raw, task, revision, packets), status="completed")
+    except MissingOriginal as exc:
+        log.update(failure_kind="source_access", source_id=exc.args[0])
     except (
         yaml.YAMLError,
         ValueError,
-        KeyError,
+        LookupError,
         TypeError,
         AttributeError,
         OSError,
@@ -346,6 +366,12 @@ def run(args, folder):
     ) as exc:
         # Never persist raw provider output, credentials, prompts or source material.
         log["error"] = type(exc).__name__
+        log["failure_kind"] = (
+            "infrastructure"
+            if "input_digest" in log
+            or isinstance(exc, (OSError, subprocess.SubprocessError))
+            else "preflight"
+        )
     log["finished"] = datetime.now(UTC).isoformat()
     with attempt.open("x", encoding="utf-8") as stream:
         json.dump(log, stream, indent=2)
