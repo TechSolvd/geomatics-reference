@@ -4,7 +4,7 @@ status: pending
 id: EV-WA-RCW58-01
 author: codex-pacific
 source: SRC-WA-RCW58
-section: RCW 58.09.040(1)–(2), 58.09.090(1)
+section: RCW 58.09.040(1)–(2), 58.09.090(1)–(2)
 page: 2, 4–5
 discipline: Land surveying
 subject_id: SUB-RECORDS
@@ -17,8 +17,8 @@ applicability: Washington · Establishing, reestablishing or restoring a corner 
   GLO corner
 exceptions:
 - See .090 for specific public, preliminary, subdivision and discrepancy-free retracement exceptions.
-  A separate ninety-day record covers specified GLO corner replacement or restoration under .040(2).
-locator: RCW 58.09.040(1)–(2), 58.09.090(1)
+  Section .090(2) calls for a corner information record under .040(2) even for those exempt surveys. A separate ninety-day record covers specified GLO corner replacement or restoration under .040(2).
+locator: RCW 58.09.040(1)–(2), 58.09.090(1)–(2)
 limitations:
 - Provision date unresolved.
 provision:
@@ -29,7 +29,7 @@ provision:
   trigger: Establishing, reestablishing or restoring a corner between ownerships or a GLO corner
   exemptions:
   - See .090 for specific public, preliminary, subdivision and discrepancy-free retracement exceptions.
-    A separate ninety-day record covers specified GLO corner replacement or restoration under .040(2).
+    Section .090(2) calls for a corner information record under .040(2) even for those exempt surveys. A separate ninety-day record covers specified GLO corner replacement or restoration under .040(2).
   effective: null
   expires: null
   binding: unknown

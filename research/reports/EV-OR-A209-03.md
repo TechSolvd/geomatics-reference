@@ -22,7 +22,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     [
       "Textual scope only. Commencement unresolved.",
-      "Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions."
+      "Historical text only. Check later amendments to the cited plat or survey provision before use."
     ]
 
 ## Replaces

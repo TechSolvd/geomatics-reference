@@ -43,7 +43,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    WAC 196-29-200(1), (3) and RCW 18.43.130(4)
+    WAC 196-29-200(1), (3)
 
 ## Page
 
@@ -93,7 +93,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    WAC 196-29-200(1), (3) and RCW 18.43.130(4)
+    WAC 196-29-200(1), (3)
 
 ## Conflicts
 

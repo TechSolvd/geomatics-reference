@@ -42,7 +42,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    RCW 58.09.040(1)–(2), 58.09.090(1)
+    RCW 58.09.040(1)–(2), 58.09.090(1)–(2)
 
 ## Page
 
@@ -75,7 +75,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Exceptions
 
     [
-      "See .090 for specific public, preliminary, subdivision and discrepancy-free retracement exceptions. A separate ninety-day record covers specified GLO corner replacement or restoration under .040(2)."
+      "See .090 for specific public, preliminary, subdivision and discrepancy-free retracement exceptions. Section .090(2) calls for a corner information record under .040(2) even for those exempt surveys. A separate ninety-day record covers specified GLO corner replacement or restoration under .040(2)."
     ]
 
 ## Provision
@@ -88,7 +88,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "Establishing, reestablishing or restoring a corner between ownerships or a GLO corner",
       "exemptions": [
-        "See .090 for specific public, preliminary, subdivision and discrepancy-free retracement exceptions. A separate ninety-day record covers specified GLO corner replacement or restoration under .040(2)."
+        "See .090 for specific public, preliminary, subdivision and discrepancy-free retracement exceptions. Section .090(2) calls for a corner information record under .040(2) even for those exempt surveys. A separate ninety-day record covers specified GLO corner replacement or restoration under .040(2)."
       ],
       "incorporated": [],
       "binding": "unknown"
@@ -96,7 +96,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    RCW 58.09.040(1)–(2), 58.09.090(1)
+    RCW 58.09.040(1)–(2), 58.09.090(1)–(2)
 
 ## Conflicts
 

@@ -42,7 +42,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    WAC 196-29-110(1)–(4)
+    WAC 196-29-110 opening paragraph and (1)–(4)
 
 ## Page
 
@@ -97,7 +97,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    WAC 196-29-110(1)–(4)
+    WAC 196-29-110 opening paragraph and (1)–(4)
 
 ## Conflicts
 

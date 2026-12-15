@@ -4,7 +4,7 @@ status: pending
 id: EV-WA-WAC29-02
 author: codex-pacific
 source: SRC-WA-WAC29
-section: WAC 196-29-110(1)–(4)
+section: WAC 196-29-110 opening paragraph and (1)–(4)
 page: '1'
 discipline: Land surveying
 subject_id: SUB-BOUNDARY
@@ -17,7 +17,7 @@ applicability: Washington · Boundary marking between existing corners
 exceptions:
 - Survey filing exception where both corners meet the specific survey or land corner record criteria in
   (4).
-locator: WAC 196-29-110(1)–(4)
+locator: WAC 196-29-110 opening paragraph and (1)–(4)
 limitations:
 - Limited to the identified version and activity. Check later amendments.
 provision:
