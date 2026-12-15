@@ -3,3 +3,16 @@ www.ncleg.gov
 statutes.capitol.texas.gov
 www.asprs.org
 www.loc.gov
+community.asprs.org
+tcss.legis.texas.gov
+pels.texas.gov
+www.glo.texas.gov
+www.ncbels.org
+www.nist.gov
+my.asprs.org
+geodesy.noaa.gov
+www.fs.usda.gov
+ncleg.gov
+az.blm.gov
+www.ntc.blm.gov
+www.gutenberg.org
