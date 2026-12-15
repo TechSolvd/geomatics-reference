@@ -13,19 +13,20 @@ finding: The maximum relative corner tolerance within one survey for the listed 
   lots or parcels is 0.25 foot.
 classification: legal
 applicability: Georgia · Suburban subdivision interior blocks or suburban lots or parcels
-exceptions:
-- Check closer tolerances on narrow dimensions.
+exceptions: []
 locator: 180-7-.03(a)2
 limitations:
-- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+- Replacement version date from SRC-GA-HIST. The excerpt does not reproduce the entire subsequent history.
+  Confirm later amendments before reliance.
+- Separate corner provisions apply. The narrow-dimension clause is under rural item (a)3(ii). Check scope
+  before applying it elsewhere.
 provision:
   jurisdiction: Georgia
   activity: Corner positional tolerance
   actors:
   - Land surveyors
   trigger: Suburban subdivision interior blocks or suburban lots or parcels
-  exemptions:
-  - Check closer tolerances on narrow dimensions.
+  exemptions: []
   effective: 2008-03-16
   expires: null
   binding: conditional

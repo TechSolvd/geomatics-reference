@@ -21,7 +21,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance."
+      "Replacement version date from SRC-GA-HIST. The excerpt does not reproduce the entire subsequent history. Confirm later amendments before reliance.",
+      "Separate corner provisions apply. The narrow-dimension clause is under rural item (a)3(ii). Check scope before applying it elsewhere."
     ]
 
 ## Replaces
@@ -70,9 +71,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Exceptions
 
-    [
-      "Check closer tolerances on narrow dimensions."
-    ]
+    []
 
 ## Measurement
 
@@ -96,9 +95,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
         "Land surveyors"
       ],
       "trigger": "Suburban subdivision interior blocks or suburban lots or parcels",
-      "exemptions": [
-        "Check closer tolerances on narrow dimensions."
-      ],
+      "exemptions": [],
       "effective": "2008-03-16",
       "incorporated": [],
       "binding": "conditional"

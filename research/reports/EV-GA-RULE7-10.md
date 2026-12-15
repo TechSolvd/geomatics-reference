@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance."
+      "Replacement version date from SRC-GA-HIST. The excerpt does not reproduce the entire subsequent history. Confirm later amendments before reliance."
     ]
 
 ## Replaces

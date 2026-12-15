@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Coordinator inspected strikeouts and insertions in the original HTML. Four is struck, five and or more are inserted, and the old cohort language is struck. Plain text alone loses those distinctions. Seek Board confirmation before reliance.
+    Coordinator inspected the HTML strikeouts and insertions. The bachelor route retains two years but changes supervision and cohort language. The associate and secondary edits insert five and nine respectively and remove the earlier splits. Flattened text loses deletion boundaries. Obtain Board confirmation before use.
 
 ## Limitations
 
@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The session law substitutes at least five years of progressive practical experience under a practicing professional land surveyor for the split experience test in the approved surveying technology associate degree route.
+    Reading the 2022 insertions and deletions, the bachelor or equivalent, surveying technology associate and secondary pathways specify at least two, five and nine years respectively of progressive practical experience under a practicing professional land surveyor. The older examination cohort divisions are struck.
 
 ## Classification
 
@@ -82,9 +82,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "jurisdiction": "North Carolina",
       "activity": "Surveyor licensure",
       "actors": [
-        "Applicants with a Board-approved surveying technology associate degree"
+        "Applicants in the specified bachelor, associate or secondary paths"
       ],
-      "trigger": "Licensure application under the cited associate pathway",
+      "trigger": "Application under one of the three specified education pathways",
       "exemptions": [],
       "effective": "2022-07-01",
       "incorporated": [],
@@ -93,7 +93,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    S.L. 2022-1 §1(b), G.S. 89C-13(b)(1a)b and §1(g)
+    S.L. 2022-1 § 1(b), G.S. 89C-13(b)(1a)a, b and d, and § 1(g)
 
 ## Conflicts
 

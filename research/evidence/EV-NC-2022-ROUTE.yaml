@@ -9,28 +9,30 @@ page: null
 discipline: Land surveying
 subject_id: SUB-LICENSE
 subject: Licensure and entry
-finding: The session law substitutes at least five years of progressive practical experience under a practicing
-  professional land surveyor for the split experience test in the approved surveying technology associate
-  degree route.
+finding: Reading the 2022 insertions and deletions, the bachelor or equivalent, surveying technology associate
+  and secondary pathways specify at least two, five and nine years respectively of progressive practical
+  experience under a practicing professional land surveyor. The older examination cohort divisions are
+  struck.
 classification: legal
 applicability: North Carolina · applications on or after July 1, 2022 under this enactment. The consolidated
   reading differs.
 exceptions: []
-locator: S.L. 2022-1 §1(b), G.S. 89C-13(b)(1a)b and §1(g)
+locator: S.L. 2022-1 § 1(b), G.S. 89C-13(b)(1a)a, b and d, and § 1(g)
 limitations:
 - The application of this text after subsequent amendments remains unresolved. Other entry conditions
   and examinations remain separate.
-notes: Coordinator inspected strikeouts and insertions in the original HTML. Four is struck, five and
-  or more are inserted, and the old cohort language is struck. Plain text alone loses those distinctions.
-  Seek Board confirmation before reliance.
+notes: Coordinator inspected the HTML strikeouts and insertions. The bachelor route retains two years
+  but changes supervision and cohort language. The associate and secondary edits insert five and nine
+  respectively and remove the earlier splits. Flattened text loses deletion boundaries. Obtain Board confirmation
+  before use.
 conflicts:
 - EV-NC-LAW-07
 provision:
   jurisdiction: North Carolina
   actors:
-  - Applicants with a Board-approved surveying technology associate degree
+  - Applicants in the specified bachelor, associate or secondary paths
   activity: Surveyor licensure
-  trigger: Licensure application under the cited associate pathway
+  trigger: Application under one of the three specified education pathways
   exemptions: []
   effective: 2022-07-01
   expires: null

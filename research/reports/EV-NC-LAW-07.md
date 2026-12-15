@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis. The online compilation displays the former cohort split. S.L. 2022-1 §1(b), (g) conflicts with that reading for the associate route. S.L. 2026-41 §38A.1(b) names (b)(1), not (b)(1a). Do not use these figures to advise applicants.
+    Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis. The online compilation displays the former cohort split. S.L. 2022-1 §1(b), (g) conflicts with that reading across all three routes, including the treatment of supervised experience. S.L. 2026-41 §38A.1(b) names (b)(1), not (b)(1a). Do not use these figures to advise applicants.
 
 ## Limitations
 
@@ -63,7 +63,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The online compilation displays the earlier exam-cohort split for bachelor, associate and secondary routes alongside examination requirements. Its associate route differs from the 2022 enactment.
+    The online compilation displays the earlier exam-cohort split for bachelor, associate and secondary routes alongside examination requirements. The 2022 enactment changes cohort language for all three. The displayed figures cannot be assumed current.
 
 ## Classification
 

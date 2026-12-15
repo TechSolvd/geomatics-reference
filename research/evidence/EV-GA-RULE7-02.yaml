@@ -12,21 +12,20 @@ subject: Horizontal survey accuracy
 finding: The opening accuracy ratio for urban or suburban angle and distance measurement is at least 1:10,000.
 classification: legal
 applicability: Georgia · Urban or suburban property surveys
-exceptions:
-- Subject to separate relative corner tolerances. Check heightened rural and narrow-parcel cases. Rural
-  compass retracement of original compass work still calls for nonmagnetic reduction to meet closure.
+exceptions: []
 locator: 180-7-.03, opening and (a)
 limitations:
-- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+- Replacement version date from SRC-GA-HIST. The excerpt does not reproduce the entire subsequent history.
+  Confirm later amendments before reliance.
+- Separate corner provisions apply. The narrow-dimension clause is under rural item (a)3(ii). Check scope
+  before applying it elsewhere.
 provision:
   jurisdiction: Georgia
   activity: Horizontal survey accuracy
   actors:
   - Land surveyors
   trigger: Urban or suburban property surveys
-  exemptions:
-  - Subject to separate relative corner tolerances. Check heightened rural and narrow-parcel cases. Rural
-    compass retracement of original compass work still calls for nonmagnetic reduction to meet closure.
+  exemptions: []
   effective: 2008-03-16
   expires: null
   binding: conditional
