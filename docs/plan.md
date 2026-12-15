@@ -43,3 +43,7 @@ Expansion beyond the pilot requires a separate scope decision. Use the [publicat
 ## Nationwide research
 
 See the [Stage 02 assignments and coverage contract](stage-02.md) for regional work, scope limits and pilot follow-up.
+
+## Federal research
+
+See the [Stage 03 ledger](stage-03.md) for the first federal investigations and open questions.

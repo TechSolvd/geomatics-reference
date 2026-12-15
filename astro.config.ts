@@ -70,6 +70,7 @@ export default defineConfig({
           label: "Regulatory framework",
           items: [
             { label: "Practice and supervision", link: "/practice/" },
+            { label: "Federal reference", link: "/federal/" },
             { label: "State reference index", link: "/practice/states/" },
             {
               label: "Northeast",

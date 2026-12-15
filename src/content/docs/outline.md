@@ -42,7 +42,7 @@ The planned chapters below will open as verified material becomes available.
 
 ## Reference collections
 
-22. Federal regulatory references
+22. [Federal regulatory references](/federal/)
 23. State regulatory references
 24. Professional and industry standards
 25. Technical references
