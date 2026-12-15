@@ -569,6 +569,7 @@ class Publication(unittest.TestCase):
         self.assertFalse((self.root / "dist/sitemap-index.xml").exists())
         site = f"https://{domain}"
         self.assertNotIn(site, html)
+        self.assertNotIn("<vercel-analytics", html)
         self.assertIn("release build", build(False, False, VERCEL_ENV="production"))
         for invalid in ("", "example.org/unexpected"):
             self.assertIn(
@@ -583,6 +584,7 @@ class Publication(unittest.TestCase):
             site + "/observation/", (self.root / "dist/sitemap-0.xml").read_text()
         )
         draft_html = (self.root / "dist/observation/index.html").read_text()
+        self.assertEqual(draft_html.count("<vercel-analytics"), 1)
         self.assertIn(f'rel="canonical" href="{site}/observation/"', draft_html)
         self.assertIn("No technical approval", draft_html)
         self.assertIn(f"/blob/{oid}/research/evidence/EV-HISTORY.yaml", draft_html)
@@ -597,6 +599,7 @@ class Publication(unittest.TestCase):
             self.assertIn("Section 1, page 2", html)
             self.assertIn("2001-01-02", html)
         index = (self.root / "dist/research/index.html").read_text()
+        self.assertEqual(index.count("<vercel-analytics"), 1)
         for keyword in ("Simulated TX", "Training", "SUB-INTERVAL"):
             self.assertIn(keyword, index)
         for route in ("src/pages/guidance.md", "public/bypass.html"):
