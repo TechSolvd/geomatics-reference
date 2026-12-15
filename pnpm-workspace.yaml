@@ -1,0 +1,2 @@
+overrides:
+  '@astrojs/starlight>@astrojs/mdx': '~8.1.0'

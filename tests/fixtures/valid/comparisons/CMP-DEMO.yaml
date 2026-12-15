@@ -1,0 +1,19 @@
+schema_version: '2'
+id: CMP-DEMO
+author: analyst
+subject: Observation intervals
+evidence:
+- EV-DEMO
+method: Examine the exercise conditions and compare timing methods.
+analysis: A single synthetic example cannot establish a general interval.
+disagreements: []
+status: approved
+reviewer: specialist
+reviewed_on: 2001-01-03
+notes: Simulated method check
+clearance: public
+reviewer_kind: professional
+review_digest: 666a83a0657140e6a0c047781247e9f8e539f12a3c2f4d3005f520bf730261bf
+limitations:
+- Synthetic test only
+subject_id: SUB-INTERVAL

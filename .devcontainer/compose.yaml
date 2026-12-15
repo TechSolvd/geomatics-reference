@@ -1,0 +1,29 @@
+x-base: &base
+  image: ${COMPOSE_PROJECT_NAME}-dev:local
+  pull_policy: never
+  init: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  working_dir: /workspace
+
+services:
+  development:
+    <<: *base
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+      args:
+        USER_UID: ${DEV_UID:-1000}
+        USER_GID: ${DEV_GID:-1000}
+    volumes:
+      - ..:/workspace
+      - /workspace/.venv
+      - /workspace/node_modules
+
+  verify:
+    <<: *base
+    profiles: [checks]
+    network_mode: none
+    volumes:
+      - ..:/input:ro
+    command: ["bash", "/input/scripts/verify.sh"]

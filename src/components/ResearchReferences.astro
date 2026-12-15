@@ -1,0 +1,22 @@
+---
+import {catalog,trail} from "../catalog";
+interface Props { ids:string[]; }
+const entries=trail(Astro.props.ids);
+---
+<section aria-label="Research references">
+<h2>Research references</h2>
+<p>{catalog.revision ? "Records pinned to "+catalog.revision : "Local preview · records from this build"}</p>
+{entries.map(item=><article id={"ref-"+item.id}>
+<h3>{item.id} · {item.title ?? item.subject ?? "Publication review"}</h3>
+{item.url && <p><a href={item.url}>Original source · {item.publisher}</a> · Edition {item.edition ?? "unknown"}</p>}
+{item.locator && <p>{item.source} · {item.locator}</p>}
+{item.conflicts?.map(id => {
+  const decision = catalog.entries[id]!;
+  return <p>Conflicting finding · <a href={decision.report}>{id}</a> · {decision.status} {decision.reviewed_on}</p>;
+})}
+<p>{item.status} · {item.reviewer_kind ?? "no reviewer"} {item.reviewed_on} {item.editorial_status && <> · Editorial review {item.editorial_status} {item.edited_on}</>}</p>
+{item.limitations.length>0 && <p>Limitations · {item.limitations.join(" · ")}</p>}
+<p><a href={item.record}>Research record</a> · <a href={item.report}>Decision report</a>{item.history && <> · <a href={item.history}>Revision history</a></>}</p>
+</article>)}
+</section>
+<style>article{border-top:1px solid var(--sl-color-gray-5);padding-block:.75rem;overflow-wrap:anywhere}article h3{font-size:1.1rem}article p{margin-top:.35rem}</style>
