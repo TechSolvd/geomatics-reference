@@ -84,7 +84,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "jurisdiction": "Mississippi",
       "activity": "Staff and federal exceptions",
       "actors": [
-        "Employees and subordinates"
+        "Employees and subordinates",
+        "United States government officers and employees performing federal engineering or surveying work in Mississippi"
       ],
       "trigger": "Qualifying delegated or federal work",
       "exemptions": [

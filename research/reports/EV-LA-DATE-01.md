@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Textual scope only. Commencement unresolved.",
+      "Dates pertain to different rules.",
       "Chronology only. Multiple dates prevent assigning a single date. Check historical notes and the register for each provision."
     ]
 
@@ -59,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The board lists amendments effective August 20, 2024 for §§ 2905, 2910 and 2913, April 20, 2025 for § 2907, July 1, 2026 for § 911 and October 20, 2026 for § 105.
+    The board lists amendments effective August 20, 2024 for §§ 2905, 2910 and 2913, April 20, 2025 for §§ 909 and 2907, July 1, 2026 for § 911 and October 20, 2026 for § 105.
 
 ## Classification
 

@@ -66,7 +66,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The rule distinguishes clearly ascertainable easements needing no metes and bounds that do not bisect or protrude as described. It identifies blanket easements and qualifying recorded-subdivision cases.
+    An easement depiction by a person registered or licensed under the Surveying Act follows all Board rules unless the area is clear without metes and bounds and the easement neither bisects nor protrudes into the tract as specified. Subsection (b) identifies blanket and qualifying recorded-subdivision cases meeting the exception.
 
 ## Classification
 

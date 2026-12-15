@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Textual scope only. Commencement unresolved.",
+      "Two dates reported without allocation to individual provisions.",
       "Register dates alone do not allocate provisions. Do not rely on the as-introduced description."
     ]
 
