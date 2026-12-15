@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-ID-SUR
 author: codex-rockies
-status: pending
+status: verified
 title: Idaho Code title 55, chapter 19
 publisher: Idaho Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 896231e03f1d260147980474f325d70e670e60b24e2938845581868bb1c9c60c
 notes: Undated legislature reading copy. History identifies amendment years but precise dates and later
-  changes require confirmation.
+  changes require confirmation. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 9f9bd61fbb6bb42da0e6bcd69ba46991a54a64bc7e0d071c20bed21c81d21428

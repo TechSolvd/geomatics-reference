@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-CO-12-06
 author: codex-rockies
 source: SRC-CO-12
@@ -28,3 +28,8 @@ provision:
   effective: 2019-10-01
   expires: null
   binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 29dad36723411217e24cad96bfad854bc42bf13966eed43e604e024dc235ddfd

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-ID-54-05
 author: codex-rockies
 source: SRC-ID-54
@@ -32,3 +32,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: be9e42cea082236419d5890fa8dabb8a56d8baa77fcb333944528c0ae75a7b98

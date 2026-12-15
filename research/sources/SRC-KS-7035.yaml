@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-KS-7035
 author: codex-high
-status: pending
+status: verified
 title: K.S.A. 74-7035
 publisher: Kansas Office of Revisor of Statutes
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: db9dd11ccd9d0b7a0e6db73d221cd66908046234a99c5b5e57674194bd908df5
 notes: Date tracks the final session year and July 1 notation in the section history. Confirm subsequent
-  laws. Publication day unknown.
+  laws. Publication day unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 4ff3abe58f5a67a938dc575934d0977121d512bf54b75356c85f14210bbe727e

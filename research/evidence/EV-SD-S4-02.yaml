@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-SD-S4-02
 author: codex-prairie
 source: SRC-SD-S4
@@ -28,3 +28,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 44fed56e6c2643bb473be0ed4027458701a41d90c95c36789448f51ab02bb4d4

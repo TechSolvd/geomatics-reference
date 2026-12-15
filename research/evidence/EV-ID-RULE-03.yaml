@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-ID-RULE-03
 author: codex-rockies
 source: SRC-ID-RULE
@@ -27,3 +27,8 @@ provision:
   effective: 2025-07-01
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: e5fe4f13607f228368114e062f091a1fa916db59245fb7b62a5ae06c68e65372

@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-PM-CORNERS
+subject_id: SUB-MONUMENT
+subject: Track corner events separately
+evidence:
+- EV-CO-38-06
+- EV-UT-S504-01
+- EV-KS-2002-01
+- EV-NE-LAW-04
+classification: recommendation
+proposal: Log the evidence search, monument condition, control use and filing decision separately. Record
+  the applicable date and recipient for each triggered filing.
+rationale: Different actions can trigger different checks.
+applicability: Boundary projects using public corners
+alternatives:
+- Use a field log with separate county filing reminders.
+jurisdiction_exceptions:
+- Review existing records and check the local trigger before calculating time.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/plains-and-mountain/checks.md

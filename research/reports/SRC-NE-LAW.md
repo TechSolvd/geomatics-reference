@@ -1,6 +1,6 @@
 # Research record SRC-NE-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-prairie
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    baf14f923ab62f17c2f888e02b9224e75e4ea5130be454d81000ea69b842b6b7
+
 ## Notes
 
-    Edition effective date on cover, publication date unknown. Check later amendments. Flattened Appendix I requires visual review before interpreting any row.
+    Edition effective date on cover, publication date unknown. Check later amendments. Flattened Appendix I requires visual review before interpreting any row. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

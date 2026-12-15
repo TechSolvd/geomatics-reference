@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-UT-C505
 author: codex-rockies
-status: pending
+status: verified
 title: Utah Code § 17-73-505
 publisher: Utah Legislature
 source_type: statute
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: be5fc455f010fe271db7ac40f0a6a98d166e19a4082f2c73120a0fbb6c8ec1bb
 notes: Legislative HTML version. Publication date not established. Do not infer commencement from filename.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 2c68fcff0cf0892b6479da1d9a9dab2c6ef13507c7da98c5e515ebb90a89178e

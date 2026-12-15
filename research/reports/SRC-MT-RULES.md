@@ -1,6 +1,6 @@
 # Research record SRC-MT-RULES
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-high
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    903920f69428c9801eb4b196c81cdcf1748f19d0b2b6f3fee91cc0d0741da662
+
 ## Notes
 
-    Expressly unofficial. Montana Administrative Register controls. Historical leads only. No common publication or effective date. Check current ARM numbering and amendments.
+    Expressly unofficial. Montana Administrative Register controls. Historical leads only. No common publication or effective date. Check current ARM numbering and amendments. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

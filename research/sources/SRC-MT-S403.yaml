@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MT-S403
 author: codex-high
-status: pending
+status: verified
 title: Montana Code Annotated § 76-3-403
 publisher: Montana Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 1b5fce7f0b8bd36232a75d2cd377add15b6cd46d3b85d85e8da5f757c0465033
 notes: HTML bytes vary. Recheck the entire visible text. Printed code prevails. Publication date unknown.
-  Commencement not established by amendment year alone.
+  Commencement not established by amendment year alone. Claude checked selected original passages at 4fb5aa3d.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: ca4da77c319fb636825c24efea08a5b75d4caedb7eaf230e5a6e39f4aaab24b2

@@ -1,6 +1,6 @@
 # Research record EV-ND-LAW-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-prairie
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    bb2a2f658d8f04b9e27592f87696fbae105f6caf4d1da5944ac7443443e242eb
+
+## Notes
+
+    Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-WY-33
 author: codex-high
-status: pending
+status: verified
 title: Wyoming Statutes, Title 33
 publisher: Wyoming Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 7afd55b8bb0b2c0013bebbb03d6974c203ed1c70f2657dbe40a97cb607fa56ca
 notes: Undated compilation. No common commencement date. Dates track selected session law versions. Reconfirm
-  currency, later acts and applicable rules.
+  currency, later acts and applicable rules. Claude checked selected original passages at 4fb5aa3d. Limited
+  to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 647a33a587460e2153de0abf3fbed5f132ed0439b753edd9787ca5b539b75f66

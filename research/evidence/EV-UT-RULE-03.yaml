@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-UT-RULE-03
 author: codex-rockies
 source: SRC-UT-RULE
@@ -30,3 +30,8 @@ provision:
   effective: 2017-08-21
   expires: null
   binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 352251044599d5f80c6a35131699117c99c1ef965327872fdc692e1682e872da

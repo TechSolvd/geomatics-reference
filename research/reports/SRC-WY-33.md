@@ -1,6 +1,6 @@
 # Research record SRC-WY-33
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-high
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    647a33a587460e2153de0abf3fbed5f132ed0439b753edd9787ca5b539b75f66
+
 ## Notes
 
-    Undated compilation. No common commencement date. Dates track selected session law versions. Reconfirm currency, later acts and applicable rules.
+    Undated compilation. No common commencement date. Dates track selected session law versions. Reconfirm currency, later acts and applicable rules. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

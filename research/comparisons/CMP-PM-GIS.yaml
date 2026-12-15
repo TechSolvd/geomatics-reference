@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: CMP-PM-GIS
+subject: Data operation and intended authority
+subject_id: SUB-TECH
+evidence:
+- EV-ND-LAW-03
+- EV-SD-S4-02
+- EV-ID-54-04
+- EV-CO-38-01
+- EV-MT-RULES-02
+method: Trace each operation to a purpose, a claimed level of authority and the listed activities.
+analysis: The Dakota definitions connect data operations to different lists. Idaho distinguishes nonauthoritative
+  products. Colorado addresses a GIS land position. The historical Montana copy addresses control and
+  product accuracy.
+disagreements:
+- Textual comparisons only. Some commencement dates remain unresolved and historical rules cannot establish
+  a current exception.
+limitations:
+- Selected versions only. Confirm current scope, local classifications and intervening rules.

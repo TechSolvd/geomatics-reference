@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-prairie
 
+## Notes
+
+    Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [
@@ -83,7 +87,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "actors": [
         "Land surveyors"
       ],
-      "trigger": "Filing the official survey record for a covered section 81-8,109(2)(a)–(c) survey",
+      "trigger": "Covered section 81-8,109(2)(a)–(c) surveys including lot splits, ALTA and NSPS land title surveys, irregular tract surveys and surveys referencing the US Public Land Survey System",
       "exemptions": [
         "Reasonable-cause extension by the filing office. Check special city filing choices and final paragraph exclusions."
       ],

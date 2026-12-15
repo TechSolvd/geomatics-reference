@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-UT-C301
 author: codex-rockies
-status: pending
+status: verified
 title: Utah Code § 58-22-301
 publisher: Utah Legislature
 source_type: statute
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: a5aafa16dbdf5b7f46bac51ea0113819ce9e0c3824393aff29854ed199b71395
 notes: Legislative HTML version. Publication date not established. Do not infer commencement from filename.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: b9c4da1e8eaa9cd2ac2b789099499b62612c19a222befadf50c8457ed22688f2

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-UT-S102-02
 author: codex-rockies
 source: SRC-UT-S102
@@ -28,3 +28,8 @@ provision:
   effective: 2022-05-04
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 7b1b943352de62b08224026f6d620ce6a14608bea56a71019269a5206ad3a4fb

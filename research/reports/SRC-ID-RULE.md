@@ -1,6 +1,6 @@
 # Research record SRC-ID-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-rockies
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    407b31f6d42e0f9dce21bc2acb136a0f4371d455363ccaf9ef40970637e9d3be
+
 ## Notes
 
-    Use dates printed after each provision. Check the latest bulletin and replacement rules. No single publication or chapter effective date confirmed.
+    Use dates printed after each provision. Check the latest bulletin and replacement rules. No single publication or chapter effective date confirmed. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

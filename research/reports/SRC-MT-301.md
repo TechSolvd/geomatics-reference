@@ -1,6 +1,6 @@
 # Research record SRC-MT-301
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-high
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    4f22694179297d2db8ca5b10440c2e457b550fe5e667515a875a6353a96d2c93
+
 ## Notes
 
-    HTML bytes vary. Recheck the entire visible text. Printed code prevails. Publication date unknown. Commencement not established by amendment year alone.
+    HTML bytes vary. Recheck the entire visible text. Printed code prevails. Publication date unknown. Commencement not established by amendment year alone. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

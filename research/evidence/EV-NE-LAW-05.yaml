@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NE-LAW-05
 author: codex-prairie
 source: SRC-NE-LAW
@@ -28,3 +28,8 @@ provision:
   effective: 2022-09-28
   expires: null
   binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 49090e649a9998b748f3c4b3f5d756a55c5e0a3ab83234dfef379e3054b5c19d

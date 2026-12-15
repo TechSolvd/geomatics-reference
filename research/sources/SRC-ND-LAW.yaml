@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-ND-LAW
 author: codex-prairie
-status: pending
+status: verified
 title: North Dakota Century Code 43-19.1
 publisher: North Dakota Legislative Branch
 source_type: statute
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 3b591ba85ef99e9774f2b36447766e51857320de00096843c9a6e50e83543215
 notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 9965008ef940b064b225ea38f67bab0c6a4c0b22113515af470b7035f83849fc

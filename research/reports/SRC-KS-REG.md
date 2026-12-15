@@ -1,6 +1,6 @@
 # Research record SRC-KS-REG
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-high
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    954569cdc83ed49df95ce96686b79e96aafa055c8808063abba34e32d14a2653
+
 ## Notes
 
-    Promulgated amendment. Check for superseding regulations. The incorporated document itself is outside this record.
+    Promulgated amendment. Check for superseding regulations. The incorporated document itself is outside this record. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

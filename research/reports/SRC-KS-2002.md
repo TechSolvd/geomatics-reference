@@ -1,6 +1,6 @@
 # Research record SRC-KS-2002
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-high
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b0a77bbfef15b2be1e878902da1af81d7eeb85ba42f1fc5aad00bf9ac999ea35
+
 ## Notes
 
-    Date tracks the final session year and July 1 notation in the section history. Confirm subsequent laws. Publication day unknown.
+    Date tracks the final session year and July 1 notation in the section history. Confirm subsequent laws. Publication day unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-KS-REG
 author: codex-high
-status: pending
+status: verified
 title: K.A.R. 66-12-1, Minimum standards for the practice of professional surveying
 publisher: Kansas Secretary of State
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 8d728059e8b8bdbb1e9b6a98bfb052cf9b3955ec3d3e1b51cee9ceae861a87f4
 notes: Promulgated amendment. Check for superseding regulations. The incorporated document itself is outside
-  this record.
+  this record. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and
+  scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 954569cdc83ed49df95ce96686b79e96aafa055c8808063abba34e32d14a2653

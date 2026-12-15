@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MT-101-01
 author: codex-high
 source: SRC-MT-101
@@ -29,3 +29,8 @@ provision:
   effective: 2015-02-12
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: eea5d2f3399c5a377ab4abc4a2f99ba3f110d87645de5b93e474dc64daee2a62

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-SD-S9
 author: codex-prairie
-status: pending
+status: verified
 title: SDCL 36-18A-9
 publisher: South Dakota Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 0c8def8cb8e95672502b813a42d7d6578921e1235634b11a81a1948c9ca4af4b
 notes: Session history identifies enactment or amendment leads but does not establish operative dates.
-  Exact publication date unknown.
+  Exact publication date unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 0fac7d959c6033d3760544821c09925eadf7b797cd5e76acb2fffbe09eeec82f

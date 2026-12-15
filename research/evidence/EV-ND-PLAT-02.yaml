@@ -35,3 +35,4 @@ measurement:
   measurement_type: Rounding increment
   conditions: Lot distance on plat
   procedure: Round to nearest increment
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

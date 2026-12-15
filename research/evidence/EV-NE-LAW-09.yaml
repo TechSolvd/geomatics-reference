@@ -39,3 +39,5 @@ measurement:
   survey_class: Land survey
 conflicts:
 - EV-NE-LAW-07
+notes: Claude checked selected original passages at 4fb5aa3d. Applicability unresolved. Excluded from
+  synthesis.

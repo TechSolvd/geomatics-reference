@@ -35,3 +35,5 @@ provision:
   effective: 2025-11-06
   expires: null
   binding: conditional
+notes: Claude checked selected original passages at 4fb5aa3d. Applicability unresolved. Excluded from
+  synthesis.

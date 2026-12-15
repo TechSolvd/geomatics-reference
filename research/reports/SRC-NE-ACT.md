@@ -1,6 +1,6 @@
 # Research record SRC-NE-ACT
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-prairie
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b9f7a1c3767fbb9fd6bdc237f83ce6610a914e738fc82186c5d381b142da0d08
+
 ## Notes
 
-    Board compilation date only. Publication and individual provision dates unresolved. Check intervening laws.
+    Board compilation date only. Publication and individual provision dates unresolved. Check intervening laws. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

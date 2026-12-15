@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-WY-18
 author: codex-high
-status: pending
+status: verified
 title: 2018 Wyoming Session Laws, Chapter 107
 publisher: Wyoming Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 674bbbd1f61b9a032a28f6d4a7ff44ba41a34dc4bf014d2ce207e8f516e41339
 notes: Date specified in the act. Publication date unknown. Plain text loses legislative editing marks.
-  Use the compilation to read amended provisions.
+  Use the compilation to read amended provisions. Claude checked selected original passages at 4fb5aa3d.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f029bf2cdf76e4bf364789875614d22ae3d4c4d08afbefbf0105f83e7024947c

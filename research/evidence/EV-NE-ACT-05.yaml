@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NE-ACT-05
 author: codex-prairie
 source: SRC-NE-ACT
@@ -31,3 +31,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 1ed73a803e9d8c89225d94d11344f8c4eff1b09296d65e6b6d0474512d5ff9b0

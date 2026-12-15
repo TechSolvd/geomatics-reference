@@ -37,3 +37,5 @@ measurement:
   conditions: Exterior angle and curve points
 conflicts:
 - EV-ND-CORNER-02
+notes: Claude checked selected original passages at 4fb5aa3d. Applicability unresolved. Excluded from
+  synthesis.

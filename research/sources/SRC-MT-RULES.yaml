@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MT-RULES
 author: codex-high
-status: pending
+status: verified
 title: Administrative Rules of Montana, chapter 183, board reading copy
 publisher: Montana Board of Professional Engineers and Professional Land Surveyors
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 6a2847395875f89b8f3237a55b2fe22f24357aa094e9252bbb979c2088dd5fd8
 notes: Expressly unofficial. Montana Administrative Register controls. Historical leads only. No common
-  publication or effective date. Check current ARM numbering and amendments.
+  publication or effective date. Check current ARM numbering and amendments. Claude checked selected original
+  passages at 4fb5aa3d. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 903920f69428c9801eb4b196c81cdcf1748f19d0b2b6f3fee91cc0d0741da662

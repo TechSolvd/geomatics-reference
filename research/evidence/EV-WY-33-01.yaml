@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WY-33-01
 author: codex-high
 source: SRC-WY-33
@@ -29,3 +29,8 @@ provision:
   effective: 2013-07-01
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 49f2bea5bb67c9695700c9865de42625b77beb9a81c3f4b5f83fc5d2e05de12e

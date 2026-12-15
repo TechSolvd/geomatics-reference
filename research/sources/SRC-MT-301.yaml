@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-MT-301
 author: codex-high
-status: pending
+status: verified
 title: Montana Code Annotated § 37-67-301
 publisher: Montana Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 516acfce0db65405bd8d11ba2a19fa516e6858c45cf36dd1fe85aa39835cde4a
 notes: HTML bytes vary. Recheck the entire visible text. Printed code prevails. Publication date unknown.
-  Commencement not established by amendment year alone.
+  Commencement not established by amendment year alone. Claude checked selected original passages at 4fb5aa3d.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 4f22694179297d2db8ca5b10440c2e457b550fe5e667515a875a6353a96d2c93

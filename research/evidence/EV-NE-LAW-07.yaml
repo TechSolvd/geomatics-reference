@@ -41,3 +41,5 @@ measurement:
   procedure: Apply the complete tolerance expression, subject to Appendix I review
 conflicts:
 - EV-NE-LAW-09
+notes: Claude checked selected original passages at 4fb5aa3d. Applicability unresolved. Excluded from
+  synthesis.

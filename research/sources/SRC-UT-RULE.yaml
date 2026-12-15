@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-UT-RULE
 author: codex-rockies
-status: pending
+status: verified
 title: R156-22
 publisher: Utah Office of Administrative Rules
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 2d5ebde6bc1684347d7a1d49e12daadbd96ba1e5f94f54fde87a79f253289157
 notes: State marks this version current. Check subsequent law against older cross-references, particularly
-  § 58-22-302. Publication date unknown.
+  § 58-22-302. Publication date unknown. Claude checked selected original passages at 4fb5aa3d. Limited
+  to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 35fc4fbc6d6861f55b8c6014daf48fd91c72fa335fad3a947f92800697b2aba7

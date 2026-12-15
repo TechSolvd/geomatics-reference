@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-ND-CORNER
 author: codex-prairie
-status: pending
+status: verified
 title: North Dakota Century Code 47-20.1
 publisher: North Dakota Legislative Branch
 source_type: statute
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 87a045a43a41bf27eeb5ddb34692553ead6a532493c9a0ffa8d0280fa843e197
 notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 057db330aa714137fe73bd003e6dee779bd7bba4f8f77e29fd9ee0a692d5a9ac

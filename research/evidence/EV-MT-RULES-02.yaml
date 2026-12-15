@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MT-RULES-02
 author: codex-high
 source: SRC-MT-RULES
@@ -31,3 +31,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 4e2a4484f2d835ab4fe393d8c561640c5921798ed465ff9eb3489ba8049fbc1f

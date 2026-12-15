@@ -8,15 +8,15 @@ Counts cover new records only. Existing pilot evidence and sources retain their 
 
 | Jurisdiction | New sources | Verified findings | Pending findings |
 | ------------ | ----------: | ----------------: | ---------------: |
-| Colorado     |           2 |                 0 |               16 |
-| Idaho        |           3 |                 0 |               17 |
-| Kansas       |          15 |                 0 |               16 |
-| Montana      |          12 |                 0 |               15 |
-| Nebraska     |           4 |                 0 |               18 |
-| North Dakota |           4 |                 0 |               16 |
-| South Dakota |          16 |                 0 |               18 |
-| Utah         |           8 |                 0 |               17 |
-| Wyoming      |           4 |                 0 |               15 |
+| Colorado     |           2 |                16 |                0 |
+| Idaho        |           3 |                 8 |                9 |
+| Kansas       |          15 |                16 |                0 |
+| Montana      |          12 |                11 |                4 |
+| Nebraska     |           4 |                12 |                6 |
+| North Dakota |           4 |                 4 |               12 |
+| South Dakota |          16 |                 3 |               15 |
+| Utah         |           8 |                15 |                2 |
+| Wyoming      |           4 |                15 |                0 |
 
 ## Kansas, Montana, Wyoming
 
@@ -89,7 +89,7 @@ The [Century Code](https://ndlegis.gov/prod/cencode/t43c19-1.pdf) supplies a tra
 Section pages provide session-law history. Exact effective dates remain unresolved. The [current rule route](https://sdlegislature.gov/Rules/Administrative/20%3A38%3A37) led to UTF-16 responses outside automated extraction for 20:38:37 and its sections 05 and 06. The [board compilation](https://dlr.sd.gov/btp/documents/blue_book.pdf) dates its rules to December 2020. Treat corner records, markers and continuing duties on exempt projects there as leads only. Check the [judicial lead on original boundaries](https://ujs.sd.gov/media/bhseevzd/28808p0g3zf1.pdf) before drawing interpretive conclusions.
 
 - **7.1 Practice** — EV-SD-S8-01, EV-SD-S29-01 and EV-SD-S35-01 cover licensure, entry and comity. EV-SD-S9-01 addresses different public employment conditions. Read EV-SD-S47-01 separately from EV-SD-S48-01 and EV-SD-S50-01. Resolve office versus entity charge before relying on an occasional licensee. Temporary practice and current ethics incomplete.
-- **7.2 Boundary** — EV-SD-L6-01, EV-SD-L7-01 and EV-SD-L8-01 address resurvey authority, doubtful evidence and impartial chainmen. Do not reject historical marks solely on an apparent precision discrepancy. EV-SD-P4-01 addresses certification. Check corner recovery and local filing requirements separately.
+- **7.2 Boundary** — EV-SD-L6-01, EV-SD-L7-01 and EV-SD-L8-01 address resurvey authority, doubtful evidence and impartial chainmen. The project charter separately cautions against rejecting historical marks solely because of modern precision. EV-SD-P4-01 addresses certification. Check corner recovery and local filing requirements separately.
 - **7.3 Measurement** — EV-SD-L9-01 concerns meridian and variation records. Angular closure, horizontal and vertical criteria, relative precision and testing remain incomplete.
 - **7.4 Construction** — EV-SD-S3-01 and EV-SD-S4-01 address engineering studies, boundary and alignment scope. EV-SD-S9-02 concerns particular supervised functions. Staking, machine control and quantity services need project review.
 - **7.5 Photogrammetry** — No explicit photogrammetry or ASPRS term located in SDCL 36-18A-3, -4, -8 or -9. Check products under EV-SD-S4-01. Image acquisition and certification unresolved.
@@ -170,3 +170,5 @@ Nebraska results included legislative amendment commentary. Distinguish a propos
 ## Verification history
 
 Claude read 68 original selections at c03d021. The coordinator clarified both negative conditions in the Nebraska engineering exception and the separate Utah filing consequences. Utah § 17-73-505 prints November 6, 2025. Its filename includes both 20251106 and 20251206. Check for a subsequent version before use. The historical Montana text reports March 25, 2011 in both rule histories. Its current force remains open. Keep both North Dakota metric entries and both Nebraska positional entries pending. The flattened Nebraska table still needs a visual row check.
+
+At 4fb5aa3 Claude confirmed the corrected text and distinguished descriptions of printed material from dated legal provisions. The coordinator expanded the pending Nebraska filing trigger, attributed the historical precision caution to project policy and excluded the unresolved Utah corner date and both conflicting pairs from comparisons. Full negative searches and the table layout are outside the reviewed selections.

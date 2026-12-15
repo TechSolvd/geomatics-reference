@@ -37,3 +37,5 @@ measurement:
   conditions: Corner establishment or rehabilitation
 conflicts:
 - EV-ND-PLAT-03
+notes: Claude checked selected original passages at 4fb5aa3d. Applicability unresolved. Excluded from
+  synthesis.

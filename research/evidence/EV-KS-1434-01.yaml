@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-KS-1434-01
 author: codex-high
 source: SRC-KS-1434
@@ -31,3 +31,8 @@ provision:
   effective: 2011-07-01
   expires: null
   binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 37c2d53b79c755ca0d15f24809c9c541188aabff2a10636433203e09e3e99348

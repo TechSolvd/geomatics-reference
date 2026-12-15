@@ -1,6 +1,6 @@
 # Research record SRC-UT-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-rockies
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    35fc4fbc6d6861f55b8c6014daf48fd91c72fa335fad3a947f92800697b2aba7
+
 ## Notes
 
-    State marks this version current. Check subsequent law against older cross-references, particularly § 58-22-302. Publication date unknown.
+    State marks this version current. Check subsequent law against older cross-references, particularly § 58-22-302. Publication date unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

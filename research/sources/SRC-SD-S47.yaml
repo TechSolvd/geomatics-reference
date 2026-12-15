@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-SD-S47
 author: codex-prairie
-status: pending
+status: verified
 title: SDCL 36-18A-47
 publisher: South Dakota Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: a76da9972515627b3194456df055924dedd21f36f8d1faabf5016a642be35604
 notes: Session history identifies enactment or amendment leads but does not establish operative dates.
-  Exact publication date unknown.
+  Exact publication date unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 3a251f20ec4323b7df17d006908d5eb12930f629703cd9c4768024c2c10affce

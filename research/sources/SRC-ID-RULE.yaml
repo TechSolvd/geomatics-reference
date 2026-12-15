@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-ID-RULE
 author: codex-rockies
-status: pending
+status: verified
 title: IDAPA 24.32.01
 publisher: Idaho Office of the Administrative Rules Coordinator
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 58165dce95678e520e57b57274b4ad2eb9da25c222592adb678c67c383be43a1
 notes: Use dates printed after each provision. Check the latest bulletin and replacement rules. No single
-  publication or chapter effective date confirmed.
+  publication or chapter effective date confirmed. Claude checked selected original passages at 4fb5aa3d.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 407b31f6d42e0f9dce21bc2acb136a0f4371d455363ccaf9ef40970637e9d3be

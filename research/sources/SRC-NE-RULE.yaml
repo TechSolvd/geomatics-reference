@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-NE-RULE
 author: codex-prairie
-status: pending
+status: verified
 title: Nebraska E&A Regulation Act Handbook
 publisher: Nebraska Board of Engineers and Architects
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: f3cab45f8467decdf234c8510e4e795812bd8666f3bffd0852cedcb7fade3e07
 notes: Published July 2026, exact date unknown. LB 1212 date not imputed to individual provisions. Statute
-  excerpts only.
+  excerpts only. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and
+  scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 10d0da48379d984de15ad2aa02c0d3d9b54fd859c217021376d08127f73a0dc5

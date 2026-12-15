@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-UT-S302
 author: codex-rockies
-status: pending
+status: verified
 title: Utah Code § 58-22-302
 publisher: Utah Legislature
 source_type: statute
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 15a64b920675ecff4ca9b05405713e4a5e33ea320e578479dba9da3a47265bee
 notes: Section-specific effective date printed in this version. Publication date not separately established.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 8259e35f2e3f31ab6f2b6a1b2015b301f50271c5783f625118a7f6f12a0eea82

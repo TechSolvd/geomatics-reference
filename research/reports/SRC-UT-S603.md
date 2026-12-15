@@ -1,6 +1,6 @@
 # Research record SRC-UT-S603
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-rockies
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    cc215b2ad9e0f27f5d1fed4ebbe728ac8753d47aaafd8610e7e8cbb0285330a3
+
 ## Notes
 
-    Section-specific effective date printed in this version. Publication date not separately established.
+    Section-specific effective date printed in this version. Publication date not separately established. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

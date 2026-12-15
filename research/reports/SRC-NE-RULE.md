@@ -1,6 +1,6 @@
 # Research record SRC-NE-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-prairie
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    10d0da48379d984de15ad2aa02c0d3d9b54fd859c217021376d08127f73a0dc5
+
 ## Notes
 
-    Published July 2026, exact date unknown. LB 1212 date not imputed to individual provisions. Statute excerpts only.
+    Published July 2026, exact date unknown. LB 1212 date not imputed to individual provisions. Statute excerpts only. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

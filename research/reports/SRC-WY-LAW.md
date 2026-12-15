@@ -1,6 +1,6 @@
 # Research record SRC-WY-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-high
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    dd2bb64acffa47ac5cf19962dc6b7006293dda8052f1f0b4de7399c8416dd920
+
 ## Notes
 
-    Date specified in the act. Publication date unknown. Plain text loses legislative editing marks. Use the compilation to read amended provisions.
+    Date specified in the act. Publication date unknown. Plain text loses legislative editing marks. Use the compilation to read amended provisions. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

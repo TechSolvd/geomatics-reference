@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-UT-S603
 author: codex-rockies
-status: pending
+status: verified
 title: Utah Code § 58-22-603
 publisher: Utah Legislature
 source_type: statute
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: cf256936722893b98356b07c41115ee8f583f0ea685a73e267985f1e945ffcbc
 notes: Section-specific effective date printed in this version. Publication date not separately established.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: cc215b2ad9e0f27f5d1fed4ebbe728ac8753d47aaafd8610e7e8cbb0285330a3

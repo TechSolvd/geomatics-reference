@@ -1,6 +1,6 @@
 # Research record SRC-MT-101
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-high
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    7eabe18f3a7032c1b9e01c12d726fa297bb6d5f9c10724ad0fb30479d0eacd99
+
 ## Notes
 
-    HTML bytes vary. Recheck the entire visible text. Printed code prevails. Publication date unknown. Version follows history and 2015 chapter 4 § 18.
+    HTML bytes vary. Recheck the entire visible text. Printed code prevails. Publication date unknown. Version follows history and 2015 chapter 4 § 18. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

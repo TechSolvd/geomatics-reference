@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WY-18-01
 author: codex-high
 source: SRC-WY-18
@@ -28,3 +28,8 @@ provision:
   effective: 2018-07-01
   expires: null
   binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 5b7c39c193a074cd027d19e847da481e761cd5e55a1735d8677db502fb6c4376

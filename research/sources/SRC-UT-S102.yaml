@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-UT-S102
 author: codex-rockies
-status: pending
+status: verified
 title: Utah Code § 58-22-102
 publisher: Utah Legislature
 source_type: statute
@@ -17,5 +17,10 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 203965f302f508934b26dd3e509d499f40126cdb9ebf40e9856fdefaf71c2a79
 notes: Section-specific effective date printed in this version. Publication date not separately established.
+  Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 744e62d0c223b521294e9514597c371331799a794f9b4634ff40af2fd0f557be

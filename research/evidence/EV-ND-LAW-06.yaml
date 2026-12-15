@@ -28,3 +28,4 @@ provision:
   effective: null
   expires: 2028-06-30
   binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

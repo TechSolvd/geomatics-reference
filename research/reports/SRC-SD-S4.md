@@ -1,6 +1,6 @@
 # Research record SRC-SD-S4
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-prairie
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    70c767143d17de651926977fda3b9f432b2206f58c11ea1105350f7bb2f62b10
+
 ## Notes
 
-    Session history identifies enactment or amendment leads but does not establish operative dates. Exact publication date unknown.
+    Session history identifies enactment or amendment leads but does not establish operative dates. Exact publication date unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

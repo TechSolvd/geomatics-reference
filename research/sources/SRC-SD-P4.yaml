@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-SD-P4
 author: codex-prairie
-status: pending
+status: verified
 title: SDCL 11-3-4
 publisher: South Dakota Legislature
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: b54da9295a3c38ed87f8f8a7acfb8c409e8b46ee7e1dcfad9036384ebf1ff00f
 notes: Session history identifies enactment or amendment leads but does not establish operative dates.
-  Exact publication date unknown.
+  Exact publication date unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 2a5bccd4919c9dc1ea72af3116ecee07418f46f9da47942f5f818507e729d422

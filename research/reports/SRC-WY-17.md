@@ -1,6 +1,6 @@
 # Research record SRC-WY-17
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-high
 
+## Reviewer
+
+    claude-stage02e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    41a2ef2f1044bcc3058b1d1d9c27f6b2fd0c163e7c7bc75ca1f8ca212d2d3289
+
 ## Notes
 
-    Date specified in the act. Publication date unknown. Plain text loses legislative editing marks. Use the compilation to read amended provisions.
+    Date specified in the act. Publication date unknown. Plain text loses legislative editing marks. Use the compilation to read amended provisions. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
