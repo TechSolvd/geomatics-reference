@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+id: REC-FED-SURFACE
+author: codex-coordinator
+status: draft
+subject_id: SUB-ACCURACY
+subject: Define the deliverable under test
+evidence:
+- EV-US-3DEP-LBS13-03
+- EV-US-3DEP-FSWI-01
+- EV-US-3DEP-FSND-01
+classification: recommendation
+proposal: A county receives a point cloud and a terrain grid. Its design team will sample the grid along
+  a drainage route. Start the test plan by naming that grid, its version, the area of interest and the
+  decisions the elevations will support. Find the acceptance clause in the award. Record its edition,
+  surface, land cover, statistic, unit and pass criterion. If the project also calls for a point test,
+  keep its results separate. A good result on a point surface leaves grid interpolation unchecked.
+rationale: A classified point set and a finished grid can differ at the same location.
+applicability: Acceptance planning for an elevation delivery.
+alternatives:
+- Prepare separate test plans for the point set and the grid.
+jurisdiction_exceptions:
+- Check the award and applicable amendments. Historical procedures illustrate distinctions only.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/lidar-checks.md

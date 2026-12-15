@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-US-3DEP-LBS13
 author: codex-west
-status: pending
+status: verified
 title: Lidar Base Specification
 publisher: U.S. Geological Survey
 source_type: standard
@@ -13,11 +13,16 @@ effective: null
 accessed: 2026-12-15
 url: https://pubs.usgs.gov/tm/11b4/pdf/tm11-B4.pdf
 rights: Federal agency publication. Attribute USGS. Only original summaries and citations for publication.
-  Limit review to agency text and discrete facts. Exclude external standards, third-party content
-  and illustrations.
+  Limit review to agency text and discrete facts. Exclude external standards, third-party content and
+  illustrations.
 sharing: excerpt-only
 digest: 1a81b77affaa9231efc3fdfc252bbb5b5fea108d2a47993f3406092b4973639c
 limitations:
 - Historical edition. Exclude from statements of current 3DEP acceptance.
-notes: Month precision only. No adoption date assigned. Earlier agency specification retained for
-  historical comparison.
+notes: Month precision only. No adoption date assigned. Earlier agency specification retained for historical
+  comparison. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition.
+  Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+review_digest: 5fe2e7ce22ade4c803419b0644a9d4f61d0850043565bf9f57d5569562d812b9

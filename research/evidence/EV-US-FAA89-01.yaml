@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FAA89-01
 author: codex-coordinator
-status: pending
+status: verified
 source: SRC-US-FAA89
 section: 14 CFR §§ 89.101, 89.105 and 89.120
 page: null
@@ -10,7 +10,8 @@ discipline: Land surveying
 subject_id: SUB-UAS
 subject: Remote identification scope
 finding: The operating subpart addresses remote identification separately and points to §§ 89.110 and
-  89.115 for the compliance routes. Section 89.105 states the operating restriction applies after September 16, 2023. This is a compliance threshold, separate from commencement.
+  89.115 for the compliance routes. Section 89.105 states the operating restriction applies after September
+  16, 2023. This is a compliance threshold, separate from commencement.
 classification: fact
 applicability: United States · Operations involving aircraft registered or subject to registration under
   Parts 47 or 48 and foreign civil unmanned aircraft in the US
@@ -33,3 +34,9 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: bb83c4fa376dc4da103037ea695f8af40e1ac8d7f4e0414649771a49316401ea

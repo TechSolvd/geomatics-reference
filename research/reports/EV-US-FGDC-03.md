@@ -1,6 +1,6 @@
 # Research record EV-US-FGDC-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b2e03e10c2615f1d04918e72ac781c1d9395d03fb1c429783abb2b38dba87834
+
+## Notes
+
+    Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

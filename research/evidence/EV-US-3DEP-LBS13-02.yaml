@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-US-3DEP-LBS13-02
 author: codex-west
 source: SRC-US-3DEP-LBS13
@@ -9,11 +9,17 @@ page: 11 (PDF 21)
 discipline: Remote sensing
 subject_id: SUB-ACCURACY
 subject: Checkpoint independence
-finding: Version 1.3 excluded acquisition calibration control from the independent checkpoint set
-  used to assess project vertical accuracy.
+finding: Version 1.3 excluded acquisition calibration control from the independent checkpoint set used
+  to assess project vertical accuracy.
 classification: historical
 applicability: United States · Vertical testing under the February 2018 edition.
 exceptions: []
 locator: Data Processing and Handling, Check Points, paragraph on calibration control
 limitations:
 - Additional distribution and observation provisions apply. No current sampling design established.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 851191366400ae5095a82baf8294f59ff444efe7dc54a5dd4d6b99b0a9cc45af

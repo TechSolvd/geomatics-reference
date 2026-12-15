@@ -28,8 +28,8 @@ The planned chapters below will open as verified material becomes available.
 ## Imaging and spatial analysis
 
 13. Photogrammetry
-14. LiDAR and laser scanning
-15. Remote sensing
+14. [LiDAR and laser scanning](/chapters/lidar-checks/) · [Federal elevation data](/federal/quality/)
+15. Remote sensing · [Federal projects, permits and flight rules](/federal/programs/)
 16. GIS
 17. Geomatics engineering
 

@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: EV-US-FGDC-04
 source: SRC-US-FGDC-NSSDA
 section: NSSDA § 3.2.2, including continuation on page 3-5
@@ -9,12 +9,13 @@ page: 3-4 to 3-5
 discipline: Land surveying
 subject_id: SUB-ACCURACY
 subject: Independent accuracy testing
-finding: For independent testing the NSSDA specifies at least 20 check points distributed to reflect
-  the area of interest and error distribution. Horizontal testing compares planimetric coordinates of well-defined points. Vertical testing compares elevations. Both tests use
-  corresponding points from a more accurate independent source.
+finding: For independent testing the NSSDA specifies at least 20 check points distributed to reflect the
+  area of interest and error distribution. Horizontal testing compares planimetric coordinates of well-defined
+  points. Vertical testing compares elevations. Both tests use corresponding points from a more accurate
+  independent source.
 classification: standard
-applicability: United States · NSSDA positional accuracy testing within the geographic extent chosen
-  by the producer.
+applicability: United States · NSSDA positional accuracy testing within the geographic extent chosen by
+  the producer.
 exceptions:
 - If fewer than twenty points can be identified for testing, the standard directs an alternative evaluation.
 locator: NSSDA § 3.2.2, including continuation on page 3-5
@@ -29,5 +30,11 @@ measurement:
   relation: '>='
   conditions: Independent positional accuracy test when enough check points can be identified. Distribute
     across the area of interest and error pattern.
-  methodology: Compare well-defined point positions horizontally or corresponding elevations vertically against an independent higher-accuracy
-    source.
+  methodology: Compare well-defined point positions horizontally or corresponding elevations vertically
+    against an independent higher-accuracy source.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 59148d646560c8209fbce233dfb86b8b2d90982d47517dd3546b15727b45ea2a

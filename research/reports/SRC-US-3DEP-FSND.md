@@ -1,6 +1,6 @@
 # Research record SRC-US-3DEP-FSND
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-west
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b0d7bb762fc4f85ab4c5acdf91eb2a4daa8486cd28f6cecad944c66ec2a81ec1
+
 ## Notes
 
-    Month precision on the fact sheet. No legal commencement assigned.
+    Month precision on the fact sheet. No legal commencement assigned. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

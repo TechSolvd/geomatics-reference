@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FAA107-01
 author: codex-coordinator
-status: pending
+status: verified
 source: SRC-US-FAA107
 section: 14 CFR § 107.1(a)–(b)
 page: null
@@ -29,8 +29,15 @@ provision:
   exemptions:
   - Air carrier operations.
   - Aircraft subject to 49 USC 44809.
-  - Operations elected under a PL 112-95 section 333 or 49 USC 44807 exemption unless otherwise specified in that exemption.
+  - Operations elected under a PL 112-95 section 333 or 49 USC 44807 exemption unless otherwise specified
+    in that exemption.
   - Operations elected under Part 91 with a small unmanned aircraft system issued an airworthiness certificate.
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: f9544576a19aeb210fcbf95f55e72c54da63a40986f6b5964169e3e75094f6a6

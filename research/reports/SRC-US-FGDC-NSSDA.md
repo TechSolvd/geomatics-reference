@@ -1,6 +1,6 @@
 # Research record SRC-US-FGDC-NSSDA
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    ff63f53d5f44890437583c69e747be69b37318ecab6dd11ff77b8bab905d479b
+
 ## Notes
 
-    Edition dated to year only. Verify applicable profile and any later adoption. No single legal commencement assigned.
+    Edition dated to year only. Verify applicable profile and any later adoption. No single legal commencement assigned. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

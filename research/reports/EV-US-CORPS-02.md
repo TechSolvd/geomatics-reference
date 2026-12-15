@@ -1,6 +1,6 @@
 # Research record EV-US-CORPS-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    69ca8d11a7f9a7479e662a5e658a61fcd4f2b1faa51bb3a9d0e1e39c07fcb7d6
+
+## Notes
+
+    Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-US-FAA89
 author: codex-coordinator
-status: pending
+status: verified
 title: 14 CFR Part 89 · Remote Identification of Unmanned Aircraft
 publisher: Federal Aviation Administration
 source_type: rule
@@ -16,6 +16,11 @@ rights: US federal regulatory text. Attribute the issuing agency and GPO edition
   and incorporated material.
 sharing: public
 digest: 17ae3748f74694d903ac842f608aff287ae85d380fb6df8f85cc9bf1f75f4d5e
-notes: Edition snapshot. Section histories and current applicability need separate checks.
+notes: Edition snapshot. Section histories and current applicability need separate checks. Claude checked
+  the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 limitations:
 - Check subsequent amendments, current acquisition deviations and the project instrument where applicable.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+review_digest: 1d9c9f921bb91de47d2340e3cae8fc5530450a4d0bac0d94e7545f642ab1db58

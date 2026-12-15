@@ -1,6 +1,6 @@
 # Research record SRC-US-FAA107
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    efa7360831b7e44ed1366826fc5d460a37dc33acc786b08778e1f7245c3f3025
+
 ## Notes
 
-    Edition snapshot. Section histories and current applicability need separate checks.
+    Edition snapshot. Section histories and current applicability need separate checks. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

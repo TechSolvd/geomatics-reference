@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: EV-US-FGDC-03
 source: SRC-US-FGDC-NSSDA
 section: NSSDA §§ 3.2.1 and 3.2.3
@@ -20,3 +20,9 @@ locator: NSSDA §§ 3.2.1 and 3.2.3
 limitations:
 - The reported confidence-level accuracy and the underlying RMSE are different quantities. Check conversion
   assumptions separately. Distinguish reporting statements from metadata field definitions.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: b2e03e10c2615f1d04918e72ac781c1d9395d03fb1c429783abb2b38dba87834

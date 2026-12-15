@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: REC-FED-RESERVE
+author: codex-coordinator
+status: draft
+subject_id: SUB-ACCURACY
+subject: Protect the independence of the check
+evidence:
+- EV-US-3DEP-LBS13-02
+- EV-US-FGDC-04
+classification: recommendation
+proposal: Map candidate checkpoints across the project and identify gaps before mobilization. Assign each
+  observation a role. Withhold the check set from calibration and adjustment and keep a log of every point
+  supplied to the processor. If a checkpoint helps diagnose and correct the product, record that change
+  of role. Plan a fresh test on independent positions. Explain which parts of the project the remaining
+  sample can represent.
+rationale: Control used for adjustment can conceal errors in an apparent check.
+applicability: Planning checkpoint locations and roles.
+alternatives:
+- Commission an independent reference survey.
+jurisdiction_exceptions:
+- Use the adopted edition for sample size and distribution.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/lidar-checks.md

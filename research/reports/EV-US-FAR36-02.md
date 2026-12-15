@@ -1,6 +1,6 @@
 # Research record EV-US-FAR36-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    45b50c5beb999133ba3bb74f2d8690f2fb6563fbcc04aa7a70c85ebddb72cfae
+
+## Notes
+
+    Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
+
 ## Limitations
 
     [
@@ -31,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

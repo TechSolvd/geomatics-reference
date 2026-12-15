@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FAA107-02
 author: codex-coordinator
-status: pending
+status: verified
 source: SRC-US-FAA107
 section: 14 CFR § 107.12(a)–(c)
 page: null
@@ -15,7 +15,9 @@ finding: The text distinguishes the pilot in command, with the small UAS rating 
 classification: fact
 applicability: United States · Part 107 operations
 exceptions:
-- Paragraph (c) allows the Administrator, consistent with international standards, to authorize an airman operating a civil foreign-registered small unmanned aircraft without the FAA-issued remote pilot certificate with small UAS rating.
+- Paragraph (c) allows the Administrator, consistent with international standards, to authorize an airman
+  operating a civil foreign-registered small unmanned aircraft without the FAA-issued remote pilot certificate
+  with small UAS rating.
 locator: 14 CFR § 107.12(a)–(c)
 limitations:
 - Remote pilot credentials do not resolve surveying licensure.
@@ -27,7 +29,14 @@ provision:
   - Remote pilot in command and person at the controls
   trigger: Part 107 operations
   exemptions:
-  - Conditional relief from the FAA-issued remote pilot certificate under § 107.12(c) for authorized civil foreign-registered small unmanned aircraft operations.
+  - Conditional relief from the FAA-issued remote pilot certificate under § 107.12(c) for authorized civil
+    foreign-registered small unmanned aircraft operations.
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 190aa6a40c9c0562c4b608d971d4ca0140d5fd05bc12060623997d971e7aca05

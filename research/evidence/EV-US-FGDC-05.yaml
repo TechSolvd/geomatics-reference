@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: EV-US-FGDC-05
 source: SRC-US-FGDC-META
 section: CSDGM §§ 2.4.1.1–2.4.1.2.2 and 2.4.2.1–2.4.2.2.2
@@ -19,3 +19,9 @@ locator: CSDGM §§ 2.4.1.1–2.4.1.2.2 and 2.4.2.1–2.4.2.2.2
 limitations:
 - Check element applicability and agency profile. Do not assume that a value in feet from an accuracy
   statement can be copied unchanged into a meter field.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 65f2b3fb2cd7006018a942f58cee08d8e6e8766b0d91f6d468361fe3994d777a

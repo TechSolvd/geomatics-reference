@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-CORPS-03
 author: codex-atlantic
-status: pending
+status: verified
 source: SRC-US-CORPS-329-12-24
 section: 33 CFR § 329.12(a)(1)–(2)
 page: '378'
@@ -18,8 +18,8 @@ exceptions:
 - Physical indicators of apparent shoreline are limited to estimates.
 locator: 33 CFR § 329.12(a)(1)–(2) · 378
 limitations:
-- Separate the seaward baseline inquiry. No inference about ownership, other regulatory programs or
-  a minimum field occupation.
+- Separate the seaward baseline inquiry. No inference about ownership, other regulatory programs or a
+  minimum field occupation.
 - July 2024 text only. Provision commencement, current effect and site-specific application unresolved.
 provision:
   jurisdiction: United States
@@ -37,7 +37,13 @@ measurement:
   measurement_type: Preferred tidal datum averaging period
   unit: years
   relation: '='
-  conditions: Preference only for the available tidal datum when precise determination is necessary.
-    No requirement to observe for this duration at each site.
+  conditions: Preference only for the available tidal datum when precise determination is necessary. No
+    requirement to observe for this duration at each site.
   statistic: Averaging period
   reference_frame: Available tidal datum
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: e8fe0be201ff826ced7ad1cda25006db7035c8624eda029f5ab8580f2a73fba7

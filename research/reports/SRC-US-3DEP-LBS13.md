@@ -1,6 +1,6 @@
 # Research record SRC-US-3DEP-LBS13
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-west
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    5fe2e7ce22ade4c803419b0644a9d4f61d0850043565bf9f57d5569562d812b9
+
 ## Notes
 
-    Month precision only. No adoption date assigned. Earlier agency specification retained for historical comparison.
+    Month precision only. No adoption date assigned. Earlier agency specification retained for historical comparison. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

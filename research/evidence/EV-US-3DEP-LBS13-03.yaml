@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-US-3DEP-LBS13-03
 author: codex-west
 source: SRC-US-3DEP-LBS13
@@ -10,14 +10,19 @@ page: 11 (PDF 21)
 discipline: Remote sensing
 subject_id: SUB-ACCURACY
 subject: Absolute accuracy test surfaces
-finding: For nonvegetated point data, version 1.3 compared checkpoints in clear open areas with a
-  triangulated surface built from single returns there. The elevation model tests used the final
-  bare-earth surface.
+finding: For nonvegetated point data, version 1.3 compared checkpoints in clear open areas with a triangulated
+  surface built from single returns there. The elevation model tests used the final bare-earth surface.
 classification: historical
 applicability: United States · Absolute vertical assessment under the February 2018 edition.
 exceptions: []
 locator: Data Processing and Handling, Absolute Vertical Accuracy, paragraph beginning with unclassified
   point data
 limitations:
-- Keep the point and elevation model tests separate. Check later editions before reuse. No external
-  standard evaluated.
+- Keep the point and elevation model tests separate. Check later editions before reuse. No external standard
+  evaluated.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: cc74ecd2033baeb6a22337931e6dcbf1ed62f9f4650c61d07615c60066555a6b

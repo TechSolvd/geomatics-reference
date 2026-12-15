@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FAR36-01
 author: codex-coordinator
-status: pending
+status: verified
 source: SRC-US-FAR36
 section: 48 CFR 36.600, 36.601-1 and 36.601-4(a)(4), (b)
 page: null
@@ -30,3 +30,9 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: ec72b6539bd667538905ba5c37a5d4365bcd365ad2645439590033f28c6dae06

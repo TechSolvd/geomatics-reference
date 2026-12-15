@@ -1,6 +1,6 @@
 # Research record SRC-US-CORPS-325-1-24
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-atlantic
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    26ffa5a475fe0d9c48c8f93e91ed1792c23ef802913a2250b93b1d602898491b
+
 ## Notes
 
-    Revision date only. Publication and commencement dates unresolved.
+    Revision date only. Publication and commencement dates unresolved. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

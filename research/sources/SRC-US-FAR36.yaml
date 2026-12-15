@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-US-FAR36
 author: codex-coordinator
-status: pending
+status: verified
 title: 48 CFR Part 36 · Construction and Architect-Engineer Contracts
 publisher: Department of Defense, General Services Administration and National Aeronautics and Space Administration
 source_type: rule
@@ -16,6 +16,11 @@ rights: US federal regulatory text. Attribute the issuing agency and GPO edition
   and incorporated material.
 sharing: public
 digest: fca4513d7bfb7989fb9e97cb7cad2c894a1910a7903cdd266b7c99760129db59
-notes: Edition snapshot. Section histories and current applicability need separate checks.
+notes: Edition snapshot. Section histories and current applicability need separate checks. Claude checked
+  the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 limitations:
 - Check subsequent amendments, current acquisition deviations and the project instrument where applicable.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+review_digest: 1ef358607f84a1c55f5c900c8ff0fe1e3fb8861d810011f281f480b605845e25

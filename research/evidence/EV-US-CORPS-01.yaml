@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-CORPS-01
 author: codex-atlantic
-status: pending
+status: verified
 source: SRC-US-CORPS-325-1-24
 section: 33 CFR § 325.1(c), (d)(1)
 page: '330'
@@ -15,8 +15,8 @@ finding: The text calls for drawings, sketches or plans as needed for public not
 classification: fact
 applicability: United States · Application for an individual Department of the Army permit.
 exceptions:
-- Certain general permits dispense with the application form but may require notification. District
-  and division engineers may request specific information case by case.
+- Certain general permits dispense with the application form but may require notification. District and
+  division engineers may request specific information case by case.
 locator: 33 CFR § 325.1(c), (d)(1) · 330
 limitations:
 - Separate later engineering submissions and project survey specifications from the public notice threshold.
@@ -31,3 +31,9 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: d76c01bc9f5b1bcbf19ee335540e6a3d1f99082100305f521904c4fdf0ff9cff

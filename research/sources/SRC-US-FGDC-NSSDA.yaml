@@ -1,7 +1,7 @@
 schema_version: '2'
 clearance: public
 author: codex-central
-status: pending
+status: verified
 id: SRC-US-FGDC-NSSDA
 title: Geospatial Positioning Accuracy Standards, Part 3, National Standard for Spatial Data Accuracy
 publisher: Federal Geographic Data Committee
@@ -17,7 +17,12 @@ rights: Federal Geographic Data Committee. FGDC lists this 1998 standard as unre
   standards, tables and graphics.
 sharing: public
 digest: 60af974675053c07b82d37dc4e45672f7c8a21003866298eda173015caefd93c
-notes: Edition dated to year only. Verify applicable profile and any later adoption. No single legal
-  commencement assigned.
+notes: Edition dated to year only. Verify applicable profile and any later adoption. No single legal commencement
+  assigned. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition.
+  Confirm current applicability.
 limitations:
 - Check agency and project adoption separately. No inference of current legal force.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+review_digest: ff63f53d5f44890437583c69e747be69b37318ecab6dd11ff77b8bab905d479b

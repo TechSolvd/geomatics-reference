@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-FHWA172-01
 author: codex-coordinator
-status: pending
+status: verified
 source: SRC-US-FHWA172
 section: 23 CFR §§ 172.1 and 172.3, Engineering and design related services
 page: null
@@ -35,3 +35,9 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 8d9e777f68f49c84f142d12877f69d915006f4b75b54774fdc5e7b6a039781e9

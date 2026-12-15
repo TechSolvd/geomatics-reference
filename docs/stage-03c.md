@@ -1,6 +1,6 @@
 # Stage 03C · Federal programs and procurement
 
-This search separates federal aviation rules, procurement conditions, agency programs and project acceptance tests. The edition and applicability of each provision remain essential. The following leads require independent verification before reliance.
+This search separates federal aviation rules, procurement conditions, agency programs and project acceptance tests. The edition and applicability of each provision remain essential. Separate the verified selections from the outstanding leads below.
 
 ## Corps permit records and tidal limits
 
@@ -27,3 +27,7 @@ On December 15, 2026 the search covered 3DEP quality levels, acquisition conditi
 Discovery identified a possible discrepancy in the quality level 2 aggregate nominal pulse spacing. Recheck 0.70 m under Nominal Pulse Spacing against 0.71 m in table 1 and obtain any agency clarification. Neither number is eligible for guidance from this search. Verify the contracted edition, any task-specific amendments and applicable checkpoint and error definitions before comparison.
 
 The USGS Publications Warehouse supplied three distinct originals. EV-US-3DEP-FSWI-01 identifies a program summary and edition reference. EV-US-3DEP-FSND-01 records the agency overview statistic without inferring a current surface acceptance test. EV-US-3DEP-LBS13-01 through EV-US-3DEP-LBS13-03 cover historical collection capability, independent checkpoints and test surfaces only. Version 1.3 cannot establish the terms of a 2025 or later project. The review selections exclude external standards, tables and figures.
+
+## Independent evidence review
+
+Claude compared 23 observations with 12 original selections at 201f0fd, 9e01012, c50d89d and eee25b6. Review clarified procurement exclusions and prior approval, aircraft and pilot exceptions, timing and visibility, metadata standards, horizontal test points, the Corps survey condition and the distinction between return capability and delivery. The final evidence review found no material defects. Full visible text matched where HTML markup varied. Receipt history, discovery leads, state adoption and report rendering lie outside the automated comparison of federal passages. This is neither professional approval nor a decision about current law.

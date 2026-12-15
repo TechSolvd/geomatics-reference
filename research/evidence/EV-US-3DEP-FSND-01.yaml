@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-US-3DEP-FSND-01
 author: codex-west
 source: SRC-US-3DEP-FSND
@@ -16,8 +16,8 @@ applicability: United States · USGS 2026 North Dakota overview of program cover
 exceptions: []
 locator: High-Quality Data and Products, opening sentence
 limitations:
-- The summary leaves the surface, land cover, checkpoint design and uncertainty model unresolved.
-  Check the project specification before use.
+- The summary leaves the surface, land cover, checkpoint design and uncertainty model unresolved. Check
+  the project specification before use.
 measurement:
   value: '10'
   original: '10'
@@ -27,3 +27,9 @@ measurement:
   statistic: RMSEz
   dimensionality: Vertical
   conditions: Program overview for 3DEP lidar. No project acceptance inference.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 7e0737ab16bdf0236f5ce1c3b59b47fc4ea3ecdcb07b8eb8893e84e304077d27

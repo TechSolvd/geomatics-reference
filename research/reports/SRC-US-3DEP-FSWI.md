@@ -1,6 +1,6 @@
 # Research record SRC-US-3DEP-FSWI
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-west
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    2b292594a32236c0e22d6a24f5ff9c1099828d1ea9ee7d4a4233d34a7cf92ef2
+
 ## Notes
 
-    First posting date. Program overview only, without a legal effective date.
+    First posting date. Program overview only, without a legal effective date. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

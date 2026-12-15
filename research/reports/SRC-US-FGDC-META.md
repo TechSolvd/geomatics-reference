@@ -1,6 +1,6 @@
 # Research record SRC-US-FGDC-META
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    08b5ecc232899f90ebd595225b18be244bba812e536dfb18c45861b0ef1d9e31
+
 ## Notes
 
-    Revision month only. Verify agency profile and later standards separately. No single legal commencement assigned.
+    Revision month only. Verify agency profile and later standards separately. No single legal commencement assigned. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

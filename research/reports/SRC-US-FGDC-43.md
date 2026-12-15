@@ -1,6 +1,6 @@
 # Research record SRC-US-FGDC-43
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-central
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    444a6fa25e701ba2b9215f61b440d2897a51023bc69be7a876301e630df46578
+
 ## Notes
 
-    Edition year only. No common commencement across provisions. Check enactments and later amendments.
+    Edition year only. No common commencement across provisions. Check enactments and later amendments. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 # Research record SRC-US-FHWA172
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-coordinator
 
+## Reviewer
+
+    claude-stage03c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    7cefc48e49e8f37dfaf2a53b41138ce0da11d274115a310bb012adb8dbfffa6e
+
 ## Notes
 
-    Edition snapshot. Section histories and current applicability need separate checks.
+    Edition snapshot. Section histories and current applicability need separate checks. Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

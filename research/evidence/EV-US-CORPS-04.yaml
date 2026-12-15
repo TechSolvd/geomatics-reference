@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: EV-US-CORPS-04
 author: codex-atlantic
-status: pending
+status: verified
 source: SRC-US-CORPS-329-12-24
 section: 33 CFR § 329.12(a)(2) and (b)
 page: '378'
@@ -29,3 +29,9 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: ee000fbfb388d46aa772594aae9a93f14cd377d3fb802656bfc7fedc03d2f27f
