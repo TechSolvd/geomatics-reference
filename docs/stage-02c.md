@@ -14,7 +14,7 @@ Counts cover new records only. Existing pilot evidence and sources retain their 
 | Louisiana    |           4 |                16 |                4 |
 | Mississippi  |           4 |                24 |                0 |
 | Oklahoma     |          11 |                16 |                7 |
-| Tennessee    |           6 |                13 |                0 |
+| Tennessee    |           6 |                12 |                1 |
 | Texas        |           3 |                19 |                0 |
 
 ## Kentucky, Arkansas, Louisiana
@@ -166,3 +166,5 @@ Unrecorded measurement rows include Oklahoma (B)–(E), Kentucky relative positi
 At 0fe34c1 Claude checked 40 originals, including the Board notice. The coordinator clarified the Texas default for easement depictions, the Mississippi federal actors and two date qualifications. Additional unrecorded exceptions include Alabama § 34-11-14(4) on transportation or utility work and Oklahoma § 475.22(5) on coordination for a purchaser. Investigate their full conditions before reliance. Full-text negative searches and leads at LAC 46:LXI.2907.F.4 and Texas § 1071.254(a)(4)(D) were outside the selected passages. The broker checks deterministic report rendering separately from the automated evidence review.
 
 Claude approved the corrected evidence at 3627fcb after comparing all 150 findings with selections from 40 originals. The Louisiana class summary was held for a clarification about highly developed commercial properties. The coordinator checked the Mississippi Senate summary cover date separately. Automated checks cover only the selected versions and passages. The final PR review covers the integrated draft and subsequent adjustments.
+
+At cc1fc03 Claude confirmed the revised Louisiana summary. The coordinator retained its pending status and reopened EV-TN-CH-03 to distinguish effectiveness from enactment. In EV-AR-MIN-01 “Urban” follows the table label. Section 1.2(A) includes municipalities of 500 or more and also commercial and industrial sites, condominiums, townhouses, residential subdivisions, apartments and other multiunit residential lot developments. Check all categories before assigning a class.

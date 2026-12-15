@@ -1,6 +1,6 @@
 ---
 title: Louisiana
-description: What does the layout establish?. Selected editions only. Check local applicability and amendments.
+description: What does the layout establish? Selected editions only. Check local applicability and amendments.
 kind: educational-draft
 citations:
   - EV-LA-RULE-01

@@ -1,6 +1,6 @@
 # Research record EV-TN-CH-03
 
-Disposition **verified**
+Disposition **pending**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,25 +18,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
-## Reviewer
-
-    claude-stage02c
-
-## Reviewer kind
-
-    agent
-
-## Reviewed on
-
-    2026-12-15
-
-## Review digest
-
-    7e7dcd81bd2e39b3ba293b06e159266d512eba3509a63da0ec6cdbf62f24f1c4
-
 ## Notes
 
-    Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+    Reopened after review of cc1fc03. The listed effective date does not establish enactment.
 
 ## Limitations
 
@@ -50,7 +34,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    verified
+    pending
 
 ## Id
 
@@ -82,7 +66,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The July 2026 enactment abstract describes a Class A misdemeanor for intentional movement, alteration, destruction or removal of a monument known or reasonably knowable to be a property corner, historic surveying or geodetic control monument.
+    The legislative abstract listing a July 1, 2026 effective date describes a Class A misdemeanor for intentional movement, alteration, destruction or removal of a monument known or reasonably knowable to be a property corner, historic surveying or geodetic control monument.
 
 ## Classification
 

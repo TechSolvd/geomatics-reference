@@ -1,6 +1,6 @@
 ---
 title: Texas
-description: Who certifies the plat?. Selected editions only. Check local applicability and amendments.
+description: Who certifies the plat? Selected editions only. Check local applicability and amendments.
 kind: educational-draft
 citations:
   - EV-TX-COUNTY-01
