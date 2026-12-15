@@ -16,14 +16,16 @@ Start with the [publication outline](/outline/) for practical chapters. Use the 
 
 The [interstate study](/practice/interstate/) excludes unresolved conflicts. North Carolina licensing routes, North Dakota monument units, Nebraska precision criteria and New Mexico filing triggers still need reconciliation. Delaware rule dates and two Kansas retrievals also need follow-up. Completion describes the research scope. It cannot establish current law or professional approval.
 
-## Current work · Stage 03
+## Stage 03 · Federal consolidation
+
+The three federal batches cover 27 sources and 47 observations. Their independent checks apply to selected passages and editions. Follow-up work remains open on amendment dates, agency services, source access and contract-specific application.
 
 - [Elevation records, control and units](/federal/) opened the federal review. The annual regulatory text leaves provision dates and local applicability open.
 - [Public lands and geodetic services](/federal/land-control/) covers survey authority, datum handling, leveling checks and [certificate roles](/federal/certificates/). Verify the applicable form edition and project instructions.
 - [Programs, procurement and flight rules](/federal/programs/) and [accuracy and metadata](/federal/quality/) cover separate project decisions. The current USGS specification and Corps survey manuals remain open retrieval gaps.
 - The [tidal crossing exercise](/chapters/tidal-crossing/) connects five draft comparisons across the three federal batches. Review each project’s governing documents before applying it. The [lidar delivery chapter](/chapters/lidar-checks/) illustrates how to separate a product test from a program summary.
 
-## Next · Stage 04
+## Next investigation · Stage 04
 
 Reconstruct instruments, units and field procedures by period. Distinguish field observations from later reductions and transcription. The historical pilot remains the starting point.
 

@@ -44,3 +44,11 @@ The [tidal crossing exercise](../src/content/docs/chapters/tidal-crossing.md) se
 Keep annual-edition commencement, form clearance, modernized datum services, full BLM instructions, current Corps manuals, contracted USGS editions and actual metadata profiles open for follow-up. Check amendments and the applicable award before project reliance. Historical investigations should start with the original instructions, field record and unit in force for the work.
 
 The coordinator checked failed retrieval receipts for www.publications.usace.army.mil, www.mvn.usace.army.mil, www.sam.usace.army.mil and usace.contentdm.oclc.org. The receipts identify the unsuccessful requests. The investigator reported the HTTP codes. These hosts are absent from the delivered list. The scoped Corps findings rely on GovInfo.
+
+For this cross-subject comparison, SUB-BOUNDARY includes regulatory limits such as the Corps mean high water line as well as boundary practice. SUB-BOUND covers the underlying public land survey authorities and instructions. A shared search key does not make two lines equivalent.
+
+Check 33 CFR §§ 325.1 and 329.12 against the latest available annual edition and intervening amendments before project use. The 2024 selections remain dated examples because the later paths redirected outside the broker’s retrieval policy.
+
+### Consolidation review
+
+Claude compared 47 observations with independently retrieved selections from 27 originals at 2212c11. The review prompted explicit links to airspace and coastal records, a clearer distinction between input defaults and output units, and a comparison of test samples and reporting conventions. The recheck at 3665784 confirmed the revisions. Automated passage checks and deterministic rendering checks serve separate purposes. Neither establishes current law or professional approval.
