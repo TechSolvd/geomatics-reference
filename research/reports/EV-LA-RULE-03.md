@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Textual scope only. Commencement unresolved.",
+      "Section amendment date per SRC-LA-DATE, April 20, 2025 list. May repromulgation effects unexamined.",
       "Check all examinations, character, references, application conditions and alternative military routes. April 2025 amendment repromulgated in May."
     ]
 
@@ -87,6 +87,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "General application routes in A",
       "exemptions": [],
+      "effective": "2025-04-20",
       "incorporated": [],
       "binding": "unknown"
     }

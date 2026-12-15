@@ -46,7 +46,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Page
 
-    2–3
+    2
 
 ## Discipline
 

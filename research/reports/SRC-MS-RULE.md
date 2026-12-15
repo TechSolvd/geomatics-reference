@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Effective date on cover, concatenated with next page number in raw extraction. No separate publication date established. Check the permanent rules before reliance.
+    Effective date on cover, concatenated with next page number in raw extraction. No separate publication date established. Check the permanent rules before reliance. The Board labels the linked revision temporary in SRC-MS-STATUS, Rules & Regulations link and preceding sentence. The PDF cover supplies the date.
 
 ## Limitations
 
@@ -42,7 +42,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Title
 
-    Temporary Rules, Title 30, Part 901
+    Rules and Regulations, Title 30, Part 901
 
 ## Publisher
 
@@ -58,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Edition
 
-    October 7, 2026 temporary revision, effective October 16, 2026
+    October 7, 2026 revision, effective October 16, 2026
 
 ## Effective
 

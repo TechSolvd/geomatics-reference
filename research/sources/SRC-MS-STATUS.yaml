@@ -1,0 +1,22 @@
+schema_version: '2'
+id: SRC-MS-STATUS
+clearance: public
+author: codex-check
+status: pending
+title: Rules & Regulations
+source_type: agency
+publisher: Mississippi Board of Licensure for Professional Engineers and Surveyors
+jurisdiction: Mississippi
+edition: Board index accessed December 15, 2026
+effective: null
+published: null
+accessed: 2026-12-15
+url: https://www.pepls.ms.gov/rules-regulations
+rights: Official public notice. Attribute the Board. Only the brief status statement
+  for independent verification. Paraphrase publicly.
+sharing: excerpt-only
+digest: 3ff260dd088f0e2ddd393e8ba78c13ea4b8bb24f56e7f3c4be635eefd632e235
+notes: Undated index. Use for the status of the linked rules only. No independent
+  commencement for a web index.
+limitations:
+- Check successor filings and expiry before use.

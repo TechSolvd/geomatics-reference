@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-plains
 
+## Notes
+
+    Stage 02C extended the pilot reading to the selected passages on pages 95–101. See the page field for this provision.
+
 ## Limitations
 
     [

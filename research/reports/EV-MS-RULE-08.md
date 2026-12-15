@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Notes
+
+    Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link.
+
 ## Limitations
 
     [
