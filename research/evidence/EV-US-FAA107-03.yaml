@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FAA107-03
+author: codex-coordinator
+status: verified
+source: SRC-US-FAA107
+section: 14 CFR §§ 107.41, 107.200 and 107.205(h)
+page: null
+discipline: Land surveying
+subject_id: SUB-UAS
+subject: Airspace authorization
+finding: The section specifies prior air traffic control authorization for the covered airspace.
+classification: fact
+applicability: United States · Part 107 operation in Class B, C or D or within the lateral boundaries
+  of airport-designated surface Class E airspace
+exceptions:
+- An issued waiver can permit a specified deviation within its terms.
+locator: 14 CFR §§ 107.41, 107.200 and 107.205(h)
+limitations:
+- Other restrictions, site access, pilot qualifications and current airspace status remain separate.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Airspace authorization
+  actors:
+  - Small UAS operator
+  trigger: Part 107 operation in Class B, C or D or within the lateral boundaries of airport-designated
+    surface Class E airspace
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 7ab2b795071d7e4ace100a45f546d5b1a567128514ed54cbfc62a7d765c57e27

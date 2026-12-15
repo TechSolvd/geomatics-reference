@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FHWA172-02
+author: codex-coordinator
+status: verified
+source: SRC-US-FHWA172
+section: 23 CFR § 172.7(a)(1)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-PROCUREMENT
+subject: Consultant selection
+finding: The default method is qualifications-based competitive negotiation. The alternatives include
+  qualifying small purchases and limited noncompetitive procurement.
+classification: fact
+applicability: United States · Covered engineering and design services with Federal-aid highway program
+  funds
+exceptions:
+- Noncompetitive grounds include a single available source, qualifying emergency or inadequate competition
+  after solicitation. The contracting agency submits justification to FHWA and obtains its approval before
+  using this method.
+locator: 23 CFR § 172.7(a)(1)–(3)
+limitations:
+- No threshold, automatic exception or project approval inferred.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Consultant selection
+  actors:
+  - Contracting agencies
+  trigger: Covered engineering and design services with Federal-aid highway program funds
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: f016d1105dea0ef4f67d10fa3e40eedc963bd7d7c1b2640796af362a5bfd3ede

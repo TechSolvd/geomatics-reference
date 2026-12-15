@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: verified
+id: EV-US-FGDC-02
+source: SRC-US-FGDC-NSSDA
+section: NSSDA §§ 3.1.2–3.1.3
+page: 3-1
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Federal positional accuracy reporting scope
+finding: The 1998 NSSDA addresses reporting for fully georeferenced maps and digital geospatial data produced,
+  revised or disseminated by or for the federal government. It leaves acceptance thresholds to application
+  and product specifications.
+classification: standard
+applicability: United States · Reporting context stated in the 1998 standard.
+exceptions:
+- Existing or legacy material may also use the specified standard under which it was evaluated.
+locator: NSSDA §§ 3.1.2–3.1.3
+limitations:
+- Confirm current agency and contract requirements. The standard’s scope alone cannot establish legal
+  adoption.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 64fc4c85e03e81a8965a5d228d7855b35c225b5c20142d5186091482dcb6f50c

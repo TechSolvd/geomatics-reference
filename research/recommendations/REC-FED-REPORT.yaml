@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+id: REC-FED-REPORT
+author: codex-coordinator
+status: draft
+subject_id: SUB-ACCURACY
+subject: Deliver a result someone else can reproduce
+evidence:
+- EV-US-FGDC-02
+- EV-US-FGDC-03
+- EV-US-FGDC-05
+classification: recommendation
+proposal: For each checkpoint retain the reference elevation, sampled elevation, sign convention and residual.
+  Document how the crew matched positions and handled rejected observations. Give the test surface and
+  reference system alongside the statistic. Keep the calculated error statistic, any confidence conversion
+  and the acceptance decision in separate fields. Identify the method and units in the metadata so a later
+  user can recover the calculation and judge suitability for another purpose.
+rationale: Reporting conventions and contract acceptance answer separate questions.
+applicability: Reporting an elevation comparison.
+alternatives:
+- Provide a traceable test appendix linked from the metadata.
+jurisdiction_exceptions:
+- Confirm the applicable metadata profile and unit definitions.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/lidar-checks.md

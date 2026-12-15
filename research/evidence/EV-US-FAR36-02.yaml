@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FAR36-02
+author: codex-coordinator
+status: verified
+source: SRC-US-FAR36
+section: 48 CFR 36.601-3(b)–(d) and 36.601-4(a)(3)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-PROCUREMENT
+subject: Mapping acquisition route
+finding: The provision groups mapping connected with specified real-property activities under 36.601.
+  It directs qualifying other mapping to Parts 13, 14 and 15, distinguishing connection, incidental work
+  and traditional architect-engineer treatment.
+classification: fact
+applicability: United States · Classifying mapping services for a federal acquisition
+exceptions:
+- Mixed scopes need a separate assessment of dominant licensed performance or approval.
+locator: 48 CFR 36.601-3(b)–(d) and 36.601-4(a)(3)–(4)
+limitations:
+- The name of the software or deliverable cannot resolve this classification.
+- Edition text only. Check commencement, intervening rules and actual project instruments before reliance.
+provision:
+  jurisdiction: United States
+  activity: Mapping acquisition route
+  actors:
+  - Federal contracting officers
+  trigger: Classifying mapping services for a federal acquisition
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 45b50c5beb999133ba3bb74f2d8690f2fb6563fbcc04aa7a70c85ebddb72cfae

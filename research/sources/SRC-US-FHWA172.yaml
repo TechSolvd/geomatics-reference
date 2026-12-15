@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-FHWA172
+author: codex-coordinator
+status: verified
+title: 23 CFR Part 172 · Procurement, Management, and Administration of Engineering and Design Related
+  Services
+publisher: Federal Highway Administration
+source_type: rule
+jurisdiction: United States
+edition: April 1, 2025 annual edition
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/xhtml/CFR-2025-title23-vol1-part172.html
+rights: US federal regulatory text. Attribute the issuing agency and GPO edition. Exclude linked works
+  and incorporated material.
+sharing: public
+digest: bd17adfdc5384a6c35d6d45a294e2ad0fe759bbabb8f31e14fc5e6d3c400bfac
+notes: Edition snapshot. Section histories and current applicability need separate checks. Claude checked
+  the selected original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
+limitations:
+- Check subsequent amendments, current acquisition deviations and the project instrument where applicable.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+review_digest: 7cefc48e49e8f37dfaf2a53b41138ce0da11d274115a310bb012adb8dbfffa6e

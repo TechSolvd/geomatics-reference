@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-US-3DEP-FSWI-01
+author: codex-west
+source: SRC-US-3DEP-FSWI
+section: Introduction, second paragraph on baseline lidar
+page: null
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Baseline quality and edition
+finding: The Wisconsin program overview describes baseline 3DEP lidar at quality level 2 or better and
+  specifies compliance with Lidar Base Specification 2025 revision A or newer as a baseline requirement.
+classification: fact
+applicability: United States · USGS 2026 Wisconsin overview of 3DEP baseline products.
+exceptions: []
+locator: Introduction, second paragraph on baseline lidar
+limitations:
+- Verify the actual task order and edition. A program overview cannot resolve detailed testing criteria.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+notes: Claude checked the selected original at eee25b62dc. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 85d45770541437dca76584e7ff2a52bd4d4333b35beb74ef6f10efe86cb4d6cb

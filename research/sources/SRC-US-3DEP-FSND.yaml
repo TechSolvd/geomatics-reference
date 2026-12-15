@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-3DEP-FSND
+author: codex-west
+status: verified
+title: The 3D Elevation Program—Supporting North Dakota’s Economy
+publisher: U.S. Geological Survey
+source_type: agency
+jurisdiction: United States
+edition: USGS Fact Sheet 2026–3006, June 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://pubs.usgs.gov/fs/2026/3006/fs20263006.pdf
+rights: Federal agency publication. Attribute USGS. Only original summaries and citations for publication.
+  Limit review to agency text and discrete facts. Exclude external standards, third-party content and
+  illustrations.
+sharing: excerpt-only
+digest: a6dc7ecf74b7324a53740a1e1eab47f832aba56be39937ff4c41c4a69bcb36db
+limitations:
+- Check project-specific terms, corrections and later revisions.
+notes: Month precision on the fact sheet. No legal commencement assigned. Claude checked the selected
+  original at eee25b62dc. Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage03c
+review_digest: b0d7bb762fc4f85ab4c5acdf91eb2a4daa8486cd28f6cecad944c66ec2a81ec1

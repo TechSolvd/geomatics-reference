@@ -20,7 +20,8 @@ The [interstate study](/practice/interstate/) excludes unresolved conflicts. Nor
 
 - [Elevation records, control and units](/federal/) opened the federal review. The annual regulatory text leaves provision dates and local applicability open.
 - [Public lands and geodetic services](/federal/land-control/) covers survey authority, datum handling, leveling checks and [certificate roles](/federal/certificates/). Verify the applicable form edition and project instructions.
-- Program specifications, procurement, flight rules and metadata are the next comparison subjects. Agency acceptance criteria and contract terms need separate checks.
+- [Programs, procurement and flight rules](/federal/programs/) and [accuracy and metadata](/federal/quality/) cover separate project decisions. The current USGS specification and Corps survey manuals remain open retrieval gaps.
+- Federal consolidation is in progress. The [lidar delivery chapter](/chapters/lidar-checks/) illustrates how to separate a product test from a program summary.
 
 ## Next · Stage 04
 
