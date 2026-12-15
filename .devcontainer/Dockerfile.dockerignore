@@ -1,0 +1,6 @@
+**
+!mise.toml
+!package.json
+!pnpm*.yaml
+!pyproject.toml
+!uv.lock

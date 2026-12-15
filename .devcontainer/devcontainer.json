@@ -1,0 +1,10 @@
+{
+    "name": "Survey & Geomatics Reference",
+    "dockerComposeFile": "compose.yaml",
+    "service": "development",
+    "workspaceFolder": "/workspace",
+    "remoteUser": "developer",
+    "updateRemoteUserUID": false,
+    "overrideCommand": false,
+    "shutdownAction": "stopCompose"
+}

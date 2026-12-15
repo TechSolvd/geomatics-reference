@@ -1,0 +1,22 @@
+schema_version: "1"
+id: EV-DEMO
+author: researcher
+source: SRC-DEMO
+section: "1"
+page: "2"
+discipline: Training
+subject: Observation intervals
+finding: The simulated exercise uses a ten second interval.
+classification: regulation-maybe
+applicability: Simulator only
+exceptions: []
+measurement:
+  value: 10
+  unit: s
+  relation: "="
+  conditions: During simulation
+locator: Section 1, page 2
+status: verified
+reviewer: verifier
+reviewed_on: 2001-01-02
+notes: Simulated locator and unit check

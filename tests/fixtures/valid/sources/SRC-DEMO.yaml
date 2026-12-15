@@ -1,0 +1,17 @@
+schema_version: "1"
+id: SRC-DEMO
+author: researcher
+title: Fictional field exercise
+publisher: Example institute
+source_type: standard
+jurisdiction: Training site
+edition: "A"
+published: 2000-01-01
+effective: null
+accessed: 2001-01-01
+url: https://example.invalid/exercise
+rights: Synthetic test material
+status: verified
+reviewer: verifier
+reviewed_on: 2001-01-02
+notes: Simulated edition check

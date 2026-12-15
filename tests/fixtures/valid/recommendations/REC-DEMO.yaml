@@ -1,0 +1,17 @@
+schema_version: "1"
+id: REC-DEMO
+author: consolidator
+subject: Simulator setup
+proposal: Record the interval in seconds.
+classification: recommendation
+rationale: Facilitates comparison with the exercise.
+evidence: [EV-DEMO]
+applicability: Training only
+limitations: [No field application]
+alternatives: [Preserve timestamps]
+jurisdiction_exceptions: []
+status: approved
+reviewer: technical-editor
+reviewed_on: 2001-01-03
+notes: Simulated review of scope and alternatives
+pages: [exercise.md]
