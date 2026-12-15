@@ -41,6 +41,8 @@ esac
 
 export MISE_TRUSTED_CONFIG_PATHS="$PWD"
 export MISE_OVERRIDE_CONFIG_FILENAMES=mise.toml
+# Keep mise exec on the named build tools, ahead of any platform shims.
+export MISE_EXEC_AUTO_INSTALL=false MISE_ACTIVATE_AGGRESSIVE=true
 "$mise" install node python uv just npm:pnpm npm:sfw
 "$mise" exec -- just install
 "$mise" exec -- just "$target"

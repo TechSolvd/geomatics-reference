@@ -8,6 +8,40 @@ import tempfile
 import unittest
 
 
+class Bootstrap(unittest.TestCase):
+    def test_rejects_unsupported_architecture_and_bad_checksums(self):
+        script = Path("scripts/vercel-install.sh").resolve()
+        for arch in ("unsupported", "x86_64", "aarch64"):
+            with self.subTest(arch=arch), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                for command, body in {
+                    "uname": f"echo {arch}",
+                    "curl": "echo invalid > mise.tar.gz",
+                    "tar": "touch extracted",
+                }.items():
+                    executable = root / command
+                    executable.write_text("#!/bin/bash\n" + body + "\n")
+                    executable.chmod(0o700)
+                result = subprocess.run(
+                    ["bash", script],
+                    env=os.environ
+                    | {"PATH": temp + os.pathsep + os.environ["PATH"], "LC_ALL": "C"},
+                    cwd=root,
+                    capture_output=True,
+                    text=True,
+                )
+                self.assertNotEqual(result.returncode, 0)
+                self.assertFalse((root / ".generated/extracted").exists())
+                if arch == "unsupported":
+                    self.assertIn(
+                        "Unsupported Vercel build architecture", result.stderr
+                    )
+                    self.assertFalse((root / ".generated").exists())
+                else:
+                    self.assertTrue((root / ".generated/mise.tar.gz").is_file())
+                    self.assertIn("FAILED", result.stdout)
+
+
 class Deployment(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
@@ -51,6 +85,8 @@ class Deployment(unittest.TestCase):
         mise.parent.mkdir(parents=True)
         mise.write_text("""#!/bin/bash
 set -eu
+test "$MISE_EXEC_AUTO_INSTALL" = false
+test "$MISE_ACTIVATE_AGGRESSIVE" = true
 case "$*" in
     'install node python uv just npm:pnpm npm:sfw') ;;
     'exec -- just install') touch .installed ;;
