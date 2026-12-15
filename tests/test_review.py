@@ -14,6 +14,7 @@ import yaml
 from scripts.agent import launch
 from scripts.research import read_yaml
 from scripts.review import Resolution, next_cycle, originals, parse, run
+from scripts.source import SourceUnavailable
 
 OID = "a" * 64
 BASE = "c" * 64
@@ -127,8 +128,8 @@ class Independent(unittest.TestCase):
             ]
             self.assertEqual(run(args, folder), 3)
             self.assertEqual(
-                json.loads((folder / "attempt-0001.json").read_text())["status"],
-                "failed",
+                json.loads((folder / "attempt-0001.json").read_text())["failure_kind"],
+                "infrastructure",
             )
             self.assertEqual(run(args, folder), 2)
             with self.assertRaisesRegex(ValueError, "already reviewed"):
@@ -179,8 +180,93 @@ class Independent(unittest.TestCase):
             self.assertEqual(run(args, Path(tmp)), 3)
             result = json.loads((Path(tmp) / "attempt-0001.json").read_text())
             self.assertEqual(result["status"], "failed")
+            self.assertEqual(result["failure_kind"], "preflight")
             self.assertIn("Error", result["error"])
             provider.assert_not_called()
+
+    def test_unavailable_source_retains_scope_and_attempts(self):
+        key = "SRC-DEMO"
+        name = f"research/sources/{key}.yaml"
+        raw = b"Original fixture"
+        digest = hashlib.sha256(raw).hexdigest()
+        record = read_yaml(
+            Path("tests/fixtures/valid/sources/SRC-DEMO.yaml").read_text()
+        )
+        files = {name: yaml.safe_dump(record | {"digest": digest}), "A": "other"}
+        args = Namespace(
+            task="R1",
+            revision=OID,
+            role="research",
+            paths=list(files),
+            limit=3,
+            criteria="Audit",
+            decisions=None,
+            image="trusted",
+            source=[key],
+            base=None,
+        )
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch(
+                "scripts.review.git",
+                side_effect=lambda *a: BASE if a[0] == "rev-parse" else "",
+            ),
+            patch(
+                "scripts.review.snapshot",
+                return_value={"revision": OID, "files": files},
+            ),
+            patch(
+                "scripts.review.fetch",
+                side_effect=SourceUnavailable("https://example.invalid/private"),
+            ) as broker,
+            patch("scripts.review.launch") as provider,
+        ):
+            folder = Path(tmp)
+            for i in range(1, 5):
+                self.assertEqual(run(args, folder), 3)
+                text = (folder / f"attempt-{i:04}.json").read_text()
+                self.assertNotIn("example.invalid", text)
+                log = json.loads(text)
+                self.assertEqual(log["failure_kind"], "source_access")
+                self.assertEqual(log["source_id"], key)
+                self.assertEqual(log["cycle"], 0)
+                self.assertEqual(log["status"], "failed")
+                self.assertEqual(log["disposition"], "blocked")
+            with (
+                patch.dict(files, {"A": "other"}, clear=True),
+                self.assertRaisesRegex(ValueError, "scope narrowed"),
+            ):
+                run(args, folder)
+            args.source = []
+            self.assertEqual(run(args, folder), 3)
+            self.assertEqual(broker.call_count, 4)
+            provider.assert_not_called()
+            args.source = [key]
+            broker.side_effect = None
+            broker.return_value = folder
+            (folder / "original").write_bytes(raw)
+            (folder / "retrieval.jsonl").write_text(
+                json.dumps(
+                    {"sha256": digest, "encoding": "utf-8", "extraction": "plain-text"}
+                )
+            )
+            provider.return_value = envelope(RESPONSE | {"examined_sources": [key]})
+            self.assertEqual(run(args, folder), 0)
+            outcome = json.loads((folder / "attempt-0006.json").read_text())
+            self.assertEqual(outcome["cycle"], 0)
+            self.assertEqual(outcome["source_digests"], {key: digest})
+            self.assertEqual(provider.call_count, 1)
+
+    def test_access_does_not_reset_provider_or_legacy_failures(self):
+        old = {"status": "failed", "error": "ValueError"}
+        access = {"status": "failed", "failure_kind": "source_access"}
+        infra = {"status": "failed", "failure_kind": "infrastructure"}
+        self.assertEqual(
+            next_cycle([infra, access, old, access], OID, 3, []), (0, None)
+        )
+        for history in ([old] * 3, [infra, access, old, access, infra], [infra] * 3):
+            with self.assertRaisesRegex(ValueError, "provider failures"):
+                next_cycle(history, OID, 3, [])
 
     def test_bound(self):
         history = [
@@ -194,11 +280,13 @@ class Independent(unittest.TestCase):
         ]
         decisions = [Resolution(id="H1", decision="rejected", evidence="test proof")]
         self.assertEqual(next_cycle(history, "new", 3, decisions)[0], 3)
+        history += [{"status": "failed", "failure_kind": "source_access"}] * 4
+        self.assertEqual(next_cycle(history, "new", 3, decisions)[0], 3)
         history[0]["cycle"] = 3
         with self.assertRaisesRegex(ValueError, "limit"):
             next_cycle(history, "new", 3, decisions)
         history[0]["disposition"] = "blocked"
-        with self.assertRaisesRegex(ValueError, "escalate blocked"):
+        with self.assertRaisesRegex(ValueError, "blocked review"):
             next_cycle(history, "new", 3, decisions)
 
     def test_independent_original_required(self):
