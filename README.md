@@ -30,7 +30,7 @@ just verify
 just container
 ```
 
-Use `just shell` for an ephemeral development shell or attach your editor to the running container. Run `just stop` when finished. The image contains locked dependencies. Rebuild after manifest, lockfile or tool changes. Stop and recreate running containers to pick up new mounts. Local services do not deploy anything.
+Use `just shell` for an ephemeral development shell or attach your editor to the running container. Run `just stop` when finished. Application dependencies use lockfiles. The image still downloads a mise installer and rotating Debian packages. Audit and keep the trusted reviewer image separate from candidate builds. Rebuild after manifest, lockfile or tool changes. Stop and recreate running containers to pick up new mounts. Local services do not deploy anything.
 
 ## Find the working material
 
@@ -43,3 +43,7 @@ Use `just shell` for an ephemeral development shell or attach your editor to the
 The [public research index](src/content/docs/research/index.mdx) and [methodology](src/content/docs/research/methodology.md) explain the decision trail. The production register contains no pilot findings. The static site keeps hand-authored guidance separate from generated record views. Fixtures stay in tests.
 
 [ADR 0002](docs/adr/0002-transparency.md) defines version 2 and the trusted review workflow. See the [finding dispositions](docs/review-ed311b1.md) and [licensing proposal](docs/licensing.md). Use the host virtual environment for hooks and reviewer commands. Normal builds are previews. Only `just release-build` generates GitHub evidence links after checking a fetched main revision.
+
+## Coordinated assignments
+
+Codex delegates bounded packages, integrates findings, invokes independent Claude review and manages the task PR through CI. See [permissions](AGENTS.md#agent-authority), [execution procedure](CONTRIBUTING.md#coordinator-procedure) and [ADR 0003](docs/adr/0003-coordination.md). Professional approval, merge and publication remain human decisions.

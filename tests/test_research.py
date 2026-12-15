@@ -144,8 +144,92 @@ class Publication(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "reciprocal"):
             self.check()
         self.change("EV-OTHER", conflicts=["EV-DEMO"])
+        for status in ("disputed", "verified"):
+            self.change("EV-OTHER", status=status)
+            self.sign_synthetic()
+            with self.assertRaisesRegex(ValueError, "CMP-DEMO: unresolved conflict"):
+                self.check()
+        for status in ("superseded", "rejected"):
+            self.change("EV-OTHER", status=status)
+            self.sign_synthetic()
+            self.check()
+        self.change("EV-OTHER", notes="Revised rationale")
+        data = records(self.data)
+        self.change("EV-OTHER", review_digest=review_digest(data["EV-OTHER"], data))
+        with self.assertRaisesRegex(ValueError, "stale review"):
+            self.check()
+
+        # Direct approvals must work the same way without a comparison.
+        self.change("EV-OTHER", status="disputed")
+        self.change("REC-DEMO", comparisons=[])
+        shutil.rmtree(self.data / "comparisons")
+        shutil.rmtree(self.data / "publications")
+        self.sign_synthetic()
+        with self.assertRaisesRegex(ValueError, "REC-DEMO: unresolved conflict"):
+            self.check()
+        shutil.rmtree(self.data / "recommendations")
+        shutil.copytree(FIX / "valid/publications", self.data / "publications")
+        self.change("PUB-DEMO", citations=["EV-DEMO"])
+        self.sign_synthetic()
+        with self.assertRaisesRegex(ValueError, "PUB-DEMO: unresolved conflict"):
+            self.check()
+
+    def test_authority(self):
+        self.change("SRC-DEMO", source_type="study")
+        with self.assertRaisesRegex(ValueError, "standard source"):
+            self.check()
+        self.change("SRC-DEMO", source_type="supplement")
+        self.change("EV-DEMO", classification="practice")
+        self.sign_synthetic()
+        with self.assertRaisesRegex(ValueError, "comparison requires primary"):
+            self.check()
+        for folder in ("evidence", "sources"):
+            old = next((self.data / folder).glob("*-DEMO.yaml"))
+            old.with_name(old.name.replace("DEMO", "OTHER")).write_text(
+                old.read_text().replace("-DEMO", "-OTHER")
+            )
+        self.change("SRC-DEMO", source_type="standard")
+        self.change("EV-DEMO", classification="standard")
+        self.change("CMP-DEMO", evidence=["EV-DEMO", "EV-OTHER"])
         self.sign_synthetic()
         self.check()
+        self.change("REC-DEMO", evidence=["EV-OTHER"], comparisons=[])
+        self.sign_synthetic()
+        with self.assertRaisesRegex(ValueError, "REC-DEMO: supplementary evidence"):
+            self.check()
+        self.change("PUB-DEMO", citations=["EV-OTHER"])
+        self.sign_synthetic()
+        with self.assertRaisesRegex(ValueError, "PUB-DEMO: supplementary evidence"):
+            self.check()
+
+    def test_headings_and_single_label(self):
+        path = self.docs / "exercise.md"
+        text = path.read_text()
+        path.write_text(text.replace("**Industry", "## Timing methods\n\n**Industry"))
+        self.change("PUB-DEMO", content_digest=page_digest(*read_page(path)))
+        self.sign_synthetic()
+        self.check()
+        for heading in (
+            "EV-DEMO",
+            "&#69;V-DEMO",
+            "**Verified fact**",
+            "Reviewed recommendation",
+            "[Link](/)",
+            "*Emphasis*",
+        ):
+            path.write_text(text.replace("**Industry", f"## {heading}\n\n**Industry"))
+            with (
+                self.subTest(heading=heading),
+                self.assertRaisesRegex(ValueError, "headings"),
+            ):
+                self.check()
+        path.write_text(
+            text.replace(
+                "The simulator", "Another statement. **Verified fact** The simulator"
+            )
+        )
+        with self.assertRaisesRegex(ValueError, "one strong claim label"):
+            self.check()
 
     def test_precision(self):
         measurement = self.check()["EV-DEMO"].measurement
@@ -315,7 +399,8 @@ class Publication(unittest.TestCase):
             "origin",
             "https://github.com/TechSolvd/geomatics-reference.git",
         )
-        git("add", "research", "src")
+        (self.root/".gitignore").write_text(Path(".gitignore").read_text()+"\n.venv\n")
+        git("add", ".")
         git(
             "-c",
             "user.name=Fixture",
@@ -359,6 +444,17 @@ class Publication(unittest.TestCase):
         index = (self.root / "dist/research/index.html").read_text()
         for keyword in ("Simulated TX", "Training", "SUB-INTERVAL"):
             self.assertIn(keyword, index)
+        for route in ("src/pages/guidance.md","public/bypass.html"):
+            unsafe=self.root/route
+            unsafe.parent.mkdir(exist_ok=True)
+            unsafe.write_text("Undeclared content")
+            self.assertIn("unreviewed route", build(False, False))
+            unsafe.unlink()
+        renderer=self.root/"src/components/ManualContent.astro"
+        original=renderer.read_text()
+        renderer.write_text(original+"\n")
+        self.assertIn("differ from pinned",build(True,False))
+        renderer.write_text(original)
         file = self.data / "sources/SRC-SC.yaml"
         file.write_text(file.read_text() + "\n")
         self.assertIn("differ from pinned", build(True, False))

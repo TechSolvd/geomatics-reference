@@ -91,3 +91,18 @@ digests:
 
 release-build:
     MANUAL_RELEASE=1 just build
+
+# The active Codex session dispatches the returned ready assignments.
+stage +args:
+    uv run --offline --no-sync python -m scripts.stage "$@"
+
+# Run only from the independent trusted launcher checkout.
+review +args:
+    uv run --offline --no-sync python -m scripts.review "{{ project }}-dev:local" "$@"
+
+deliver +args:
+    uv run --offline --no-sync python -m scripts.delivery "$@"
+
+# Host entry point for a new assignment. Never run from an untrusted candidate.
+coordinate task:
+    codex --sandbox workspace-write --ask-for-approval on-request --enable multi_agent_v2 "Act as the primary coordinator under AGENTS.md. Complete all applicable assignment, independent review, remediation and PR gates for: $1"

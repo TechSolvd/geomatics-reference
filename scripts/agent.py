@@ -117,12 +117,16 @@ def inspect_container(info, provider, image, command):
         raise ValueError("unsafe container configuration")
 
 
-def launch(tag, provider, payload=None, *, login=False):
+def launch(tag, provider, payload=None, *, login=False, structured=False):
     if not login and not payload:
         raise ValueError("missing snapshot")
+    if structured and (provider != "claude" or login):
+        raise ValueError("structured reviews require Claude print mode")
     image = output("docker", "image", "inspect", "--format", "{{.Id}}", tag)
     subprocess.run(["scripts/volume.sh", provider, image], check=True)
     command = (LOGIN if login else COMMAND)[provider]
+    if structured:
+        command = [*command, "--output-format", "json"]
     extra = ["-t"] if login else []
     if provider == "claude":
         extra += ["-e", "HOME=/claude-state", "-e", "CLAUDE_CODE_DISABLE_AUTO_MEMORY=1"]
@@ -151,7 +155,10 @@ def launch(tag, provider, payload=None, *, login=False):
         inspect_container(
             json.loads(output("docker", "inspect", cid))[0], provider, image, command
         )
-        subprocess.run(["docker", "start", "-ai", cid], input=payload, check=True)
+        opts = {"capture_output": True, "timeout": 600} if structured else {}
+        return subprocess.run(
+            ["docker", "start", "-ai", cid], input=payload, check=True, **opts
+        ).stdout
     finally:
         subprocess.run(
             ["docker", "rm", "-f", cid], check=True, stdout=subprocess.DEVNULL

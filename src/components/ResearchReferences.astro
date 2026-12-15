@@ -10,6 +10,10 @@ const entries=trail(Astro.props.ids);
 <h3>{item.id} · {item.title ?? item.subject ?? "Publication review"}</h3>
 {item.url && <p><a href={item.url}>Original source · {item.publisher}</a> · Edition {item.edition ?? "unknown"}</p>}
 {item.locator && <p>{item.source} · {item.locator}</p>}
+{item.conflicts?.map(id => {
+  const decision = catalog.entries[id]!;
+  return <p>Conflicting finding · <a href={decision.report}>{id}</a> · {decision.status} {decision.reviewed_on}</p>;
+})}
 <p>{item.status} · {item.reviewer_kind ?? "no reviewer"} {item.reviewed_on} {item.editorial_status && <> · Editorial review {item.editorial_status} {item.edited_on}</>}</p>
 {item.limitations.length>0 && <p>Limitations · {item.limitations.join(" · ")}</p>}
 <p><a href={item.record}>Research record</a> · <a href={item.report}>Decision report</a>{item.history && <> · <a href={item.history}>Revision history</a></>}</p>

@@ -37,10 +37,10 @@ class Controls(unittest.TestCase):
 
             self.assertEqual(run("git", "init", "-b", "main"), 0)
             self.assertNotEqual(run(hooks / "pre-commit"), 0)
-            self.assertEqual(run("git", "switch", "-c", "docs/pilot"), 0)
+            self.assertEqual(run("git", "switch", "-c", "research/pilot"), 0)
             self.assertEqual(run(hooks / "pre-commit"), 0)
             msg = Path(folder) / "msg"
             msg.write_text("bad subject")
             self.assertNotEqual(run(hooks / "commit-msg", msg), 0)
-            msg.write_text("docs: register pilot")
+            msg.write_text("research(pilot): register source")
             self.assertEqual(run(hooks / "commit-msg", msg), 0)

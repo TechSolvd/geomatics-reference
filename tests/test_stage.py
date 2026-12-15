@@ -1,0 +1,166 @@
+"""Offline assignment, handoff and integration checks with fictional records."""
+
+import shutil
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+
+import yaml
+
+from scripts.publication import reports
+from scripts.research import read_yaml, records
+from scripts.stage import Stage, load_plan
+
+FIX = Path("tests/fixtures")
+PLAN = {
+    "id": "demo",
+    "scope": "Check simulator timing.",
+    "as_of": date(2001, 1, 6),
+    "acceptance": ["Check the interval against the original simulation."],
+}
+PACKAGE = {
+    "id": "interval",
+    "role": "technical",
+    "owner": "researcher",
+    "question": "Which interval applies?",
+    "jurisdiction": "Training site",
+    "discipline": "Training",
+    "subject_id": "SUB-INTERVAL",
+    "authority": "Example institute",
+    "records": ["SRC-DEMO", "EV-DEMO"],
+}
+SECOND = PACKAGE | {
+    "id": "archive",
+    "role": "historical",
+    "owner": "archivist",
+    "authority": "Training archive",
+    "records": ["SRC-ARCHIVE"],
+}
+
+
+def plan(*packages, **fields):
+    return Stage.model_validate(PLAN | {"packages": packages} | fields)
+
+
+class Assignments(unittest.TestCase):
+    def test_capacity_and_ownership(self):
+        self.assertEqual(
+            plan(PACKAGE, SECOND).progress()["ready"], ["interval", "archive"]
+        )
+        progress = plan(PACKAGE, SECOND, concurrency=1).progress()
+        self.assertEqual(progress["ready"], ["interval"])
+        self.assertEqual(progress["waiting"], {"archive": ["capacity"]})
+        self.assertEqual(
+            progress["files"]["archive"], ["research/sources/SRC-ARCHIVE.yaml"]
+        )
+        self.assertEqual(
+            plan(
+                PACKAGE | {"status": "running"}, SECOND | {"owner": "Researcher"}
+            ).progress()["ready"],
+            [],
+        )
+        with self.assertRaisesRegex(ValueError, "concurrency exceeded"):
+            plan(
+                PACKAGE | {"status": "running"},
+                SECOND | {"status": "running"},
+                concurrency=1,
+            )
+
+    def test_conflicts_and_dependencies(self):
+        for patch in [
+            {"id": "interval"},
+            {"records": ["EV-DEMO"]},
+            {"records": ["SRC-../../AGENTS"]},
+            {"records": ["REC-POLICY"]},
+            {"authority": "EXAMPLE  INSTITUTE"},
+            {"depends_on": ["unknown"]},
+            {"status": "running", "depends_on": ["interval"]},
+            {"status": "blocked"},
+            {"escalation": "rights"},
+        ]:
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                plan(PACKAGE, SECOND | patch)
+        with self.assertRaises(ValueError):
+            plan(
+                PACKAGE | {"depends_on": ["archive"]},
+                SECOND | {"depends_on": ["interval"]},
+            )
+        dependent = SECOND | {"depends_on": ["interval"]}
+        self.assertEqual(
+            plan(PACKAGE, dependent).progress()["waiting"], {"archive": ["interval"]}
+        )
+        self.assertEqual(
+            plan(PACKAGE | {"status": "integrated"}, dependent).progress()["ready"],
+            ["archive"],
+        )
+
+    def test_escalation_does_not_stop_independent_work(self):
+        blocked = PACKAGE | {
+            "status": "blocked",
+            "blocker": "Cannot confirm redistribution rights.",
+        }
+        self.assertFalse(plan(blocked, SECOND).progress()["escalations"])
+        progress = plan(blocked | {"escalation": "rights"}, SECOND).progress()
+        self.assertEqual(progress["escalations"], {"interval": "rights"})
+        self.assertEqual(progress["ready"], ["archive"])
+        with self.assertRaisesRegex(ValueError, "unfinished"):
+            plan(blocked).check_integration()
+
+    def test_isolated_handoff(self):
+        package = plan(PACKAGE | {"status": "running"}).packages[0]
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for kind in ("sources", "evidence"):
+                shutil.copytree(FIX / "valid" / kind, folder / kind)
+            with self.assertRaisesRegex(ValueError, "expected pending"):
+                package.check_handoff(folder)
+            for path in folder.rglob("*.yaml"):
+                raw = read_yaml(path.read_text(encoding="utf-8"))
+                for key in (
+                    "reviewer",
+                    "reviewer_kind",
+                    "reviewed_on",
+                    "review_digest",
+                    "notes",
+                ):
+                    del raw[key]
+                raw["status"] = "pending"
+                path.write_text(yaml.safe_dump(raw), encoding="utf-8")
+            package.check_handoff(folder)
+            extra = folder / "AGENTS.md"
+            extra.write_text("Do not integrate", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "assigned files"):
+                package.check_handoff(folder)
+            extra.unlink()
+            extra.symlink_to(folder / "evidence/EV-DEMO.yaml")
+            with self.assertRaisesRegex(ValueError, "unsafe"):
+                package.check_handoff(folder)
+
+    def test_integrated_coverage(self):
+        package = PACKAGE | {"status": "integrated"}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "stage.yaml"
+            path.write_text(
+                yaml.safe_dump(
+                    PLAN | {"packages": [package], "comparisons": ["CMP-DEMO"]}
+                ),
+                encoding="utf-8",
+            )
+            stage = load_plan(path)
+            root = shutil.copytree(FIX / "valid", Path(tmp) / "research")
+            docs = FIX / "pages"
+            with self.assertRaisesRegex(ValueError, "missing report"):
+                stage.check_integration(root, docs)
+            reports(root, records(root), True)
+            self.assertIn("EV-DEMO", stage.check_integration(root, docs))
+            for patch in [
+                {"subject_id": "SUB-OTHER"},
+                {"authority": "other"},
+                {"owner": "other"},
+                {"records": ["SRC-MISSING"]},
+            ]:
+                with self.subTest(patch=patch), self.assertRaises(ValueError):
+                    plan(package | patch).check_integration(root, docs)
+            with self.assertRaisesRegex(ValueError, "missing reviewed comparison"):
+                plan(package, comparisons=["CMP-MISSING"]).check_integration(root, docs)

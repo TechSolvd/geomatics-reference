@@ -57,6 +57,19 @@ def reports(root, data, write=False):
         raise ValueError("orphan report")
 
 
+def check_routes():
+    # Starlight owns the content tree. Additional publishing surfaces need review.
+    allowed = {"src/pages/records/[file].ts", "public/favicon.svg"}
+    for root in (Path("src/pages"), Path("public")):
+        if root.is_symlink():
+            raise ValueError("unsafe route directory")
+        for path in root.rglob("*"):
+            if path.is_symlink() or (
+                not path.is_dir() and path.as_posix() not in allowed
+            ):
+                raise ValueError(f"unreviewed route or static asset: {path}")
+
+
 def release_revision():
     # Gitless builds and local branches intentionally use local record links.
     if os.environ.get("MANUAL_RELEASE") != "1":
@@ -71,18 +84,24 @@ def release_revision():
     oid = git("rev-parse", "--verify", "HEAD^{commit}").decode().strip()
     if oid != git("rev-parse", "--verify", "refs/remotes/origin/main").decode().strip():
         raise ValueError("release must match fetched origin/main")
-    roots = ["research", "src/content/docs"]
     tracked = set(
-        git("ls-tree", "-r", "--name-only", "-z", oid, "--", *roots)
-        .decode()
-        .split("\0")[:-1]
+        git("ls-tree", "-r", "--name-only", "-z", oid).decode().split("\0")[:-1]
     )
-    current = {
-        p.as_posix() for root in roots for p in Path(root).rglob("*") if p.is_file()
+    # Also catch ignored rendering inputs and hidden index flags.
+    inputs = {
+        p.as_posix()
+        for root in ("research", "src", "public", "scripts")
+        for p in Path(root).rglob("*")
+        if p.is_file() and "__pycache__" not in p.parts
     }
-    if current != tracked or any(
-        git("cat-file", "blob", f"{oid}:{name}") != Path(name).read_bytes()
-        for name in current
+    if (
+        git("status", "--porcelain", "--untracked-files=all")
+        or not inputs <= tracked
+        or any(
+            Path(name).is_symlink()
+            or git("cat-file", "blob", f"{oid}:{name}") != Path(name).read_bytes()
+            for name in tracked
+        )
     ):
         raise ValueError("release inputs differ from pinned commit")
     return oid
@@ -125,6 +144,7 @@ def main():
             if item.review_digest:
                 print(key, "review_digest", review_digest(item, data))
         return
+    check_routes()
     data = validate()
     reports(root, data, mode == "reports")
     if mode == "site":

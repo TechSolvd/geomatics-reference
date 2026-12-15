@@ -327,7 +327,50 @@ def review_digest(item, data):
         content["support"] = {
             key: review_digest(data[key], data) for key in dependencies(item)
         }
+        if isinstance(item, Evidence) and item.conflicts:
+            # Conflicts are reciprocal. Bind the other decision without recursing.
+            content["conflict_decisions"] = {
+                key: digest(
+                    data[key].model_dump(mode="json", exclude={"review_digest"})
+                )
+                for key in item.conflicts
+            }
     return digest(content)
+
+
+def primary_evidence(item, data):
+    return {
+        ref
+        for ref in item.evidence
+        if data[data[ref].source].source_type != "supplement"
+    }
+
+
+def check_approval(item, data):
+    """Only comparisons may use supplementary material alongside primary evidence."""
+    if isinstance(item, Comparison) and not primary_evidence(item, data):
+        raise ValueError(f"{item.id}: comparison requires primary support")
+    for ref in dependencies(item):
+        finding = data[ref]
+        if not isinstance(finding, Evidence):
+            continue
+        if (
+            not isinstance(item, Comparison)
+            and data[finding.source].source_type == "supplement"
+        ):
+            raise ValueError(
+                f"{item.id}: supplementary evidence cannot support a claim directly"
+            )
+        for conflict in finding.conflicts:
+            decision = data[conflict]
+            if decision.status not in ("rejected", "superseded") or not decision.notes:
+                raise ValueError(
+                    f"{item.id}: unresolved conflict between {ref} and {conflict}"
+                )
+            if decision.reviewed_on > item.reviewed_on:
+                raise ValueError(
+                    f"{item.id}: approval predates conflict decision {conflict}"
+                )
 
 
 def check_graph(data):
@@ -350,6 +393,14 @@ def check_graph(data):
             for ref in item.conflicts:
                 if key not in require(ref, Evidence).conflicts:
                     raise ValueError(f"{key}: conflict must be reciprocal")
+            if (
+                item.classification == "standard"
+                and item.status == "verified"
+                and require(item.source, Source).source_type != "standard"
+            ):
+                raise ValueError(
+                    f"{key}: standard provision requires a standard source"
+                )
             if item.classification == "legal" and item.status == "verified":
                 provision = item.provision
                 if (
@@ -366,8 +417,7 @@ def check_graph(data):
                         raise ValueError("expected incorporated standard")
         if isinstance(item, Recommendation):
             for ref in item.comparisons:
-                if not set(require(ref, Comparison).evidence) <= set(item.evidence):
-                    raise ValueError("comparison support missing")
+                require(ref, Comparison)
             if item.status == "approved" and item.reviewer_kind != "professional":
                 raise ValueError("professional approval required")
         active = item.status in ("verified", "approved", "draft", "in-review")
@@ -411,6 +461,12 @@ def check_graph(data):
                 seen.add(ref)
                 chain.extend(require(ref, type(item)).replaces)
     for key, item in data.items():
+        if isinstance(item, Recommendation):
+            for ref in item.comparisons:
+                if not primary_evidence(data[ref], data) <= set(item.evidence):
+                    raise ValueError("comparison support missing")
+        if item.status == "approved":
+            check_approval(item, data)
         if item.review_digest and item.review_digest != review_digest(item, data):
             raise ValueError(f"{key}: stale review digest, reopen review")
 
@@ -462,7 +518,7 @@ def claims(name, body, page, data):
 
     tokens = MarkdownIt().parse(body)
     found = set()
-    for token in tokens:
+    for index, token in enumerate(tokens):
         if token.type in (
             "heading_open",
             "heading_close",
@@ -473,6 +529,19 @@ def claims(name, body, page, data):
         if token.type != "inline":
             raise ValueError(f"{name}: use plain claim paragraphs")
         text = token.content.strip()
+        children = token.children or []
+        if tokens[index - 1].type == "heading_open":
+            heading = " ".join("".join(t.content for t in children).casefold().split())
+            if (
+                not heading
+                or any(t.type != "text" for t in children)
+                or re.search(r"\b(?:src|ev|rec|cmp|pub)-[a-z0-9]", heading)
+                or any(label.casefold() in heading for label in LABELS.values())
+            ):
+                raise ValueError(
+                    f"{name}: headings must be plain and free of claim labels and IDs"
+                )
+            continue
         if token.children and any(
             x.type not in ("text", "strong_open", "strong_close", "softbreak")
             for x in token.children
@@ -483,6 +552,8 @@ def claims(name, body, page, data):
         )
         if not match or re.search(r"\b(?:EV|REC)-", match[2]):
             raise ValueError(f"{name}: each claim needs its own label and citation")
+        if sum(t.type == "strong_open" for t in children) != 1:
+            raise ValueError(f"{name}: exactly one strong claim label required")
         label, _, key = match.groups()
         item = data.get(key)
         if not isinstance(item, (Evidence, Recommendation)) or item.status not in (

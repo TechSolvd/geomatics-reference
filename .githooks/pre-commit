@@ -6,7 +6,7 @@ set -euo pipefail
 
 branch="$(git symbolic-ref --quiet --short HEAD || true)"
 
-pattern='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)/[a-z0-9]+(-[a-z0-9]+)*$'
+pattern='^(feat|research|fix|docs|style|refactor|perf|test|build|ci|chore|revert)/[a-z0-9]+(-[a-z0-9]+)*$'
 
 if ! [[ "$branch" =~ $pattern ]]; then
     echo "ERROR: Invalid branch name: $branch"

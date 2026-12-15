@@ -22,9 +22,13 @@ Choose fact, historical, practice, standard or legal. Legal denotes a candidate 
 
 ## 4. Verify independently
 
+Codex reconciles delegated records, checks coverage and initiates Claude review of the exact integrated revision under the [agent workflow](../AGENTS.md). For each authority, obtain fresh source material independently through the trusted broker, confirm the edition and digest, and include enough permitted original context to examine qualifications and exceptions. An author's summary, inaccessible original or incomplete packet cannot establish verification. Record missing access and retain pending status.
+
+Record the task, reviewed revision, covered record IDs, actual sources examined, findings and investigator dispositions. Keep raw review history private. Preserve cleared verification findings, disagreements, limitations and reasons for rejected interpretations in the canonical research records. Identify Claude as an agent. Human technical approval and editorial proof review remain separate.
+
 Start sources and evidence as pending. A second investigator opens the exact original independently and records reviewer, reviewed_on and notes describing the checks and discrepancies. Compare issuer, edition, locator, transcription, amendment history, effective period, applicability, authority, exceptions, units and calculations. For history reconstruct the period evidence and plausible precision. Verify the source before its evidence. Legal evidence requires an effective date and a statute or rule. For incorporated standards cite both the adoption provision and separate standard evidence.
 
-Mark verified only after resolution. Use disputed for unresolved contradictions and superseded for displaced material. Leave inaccessible material pending. Retain dissent and the decision trail. Reopen review on substantive edits, clear stale signatures and withdraw affected pages and recommendations together until rechecked. The maintainer must confirm distinct identities and review of the exact diff. A different string in a file is insufficient proof.
+Mark verified only after resolution. Use disputed for unresolved contradictions and superseded for displaced material. Leave inaccessible material pending. Retain dissent and the decision trail. Reopen review on substantive edits, clear stale signatures and withdraw affected pages and recommendations together until rechecked. Codex checks reviewer independence and revision binding. The maintainer confirms identities and qualifications before professional approval. A different string in a file is insufficient proof.
 
 ## 5. Compare
 
@@ -32,7 +36,7 @@ Run `just compare SUB-ID` using the assigned subject identifier. Preserve the ma
 
 ## 6. Draft recommendations
 
-Use only verified evidence. Propose a REC record as draft, then in-review. Explain intended use, rationale, supporting IDs, limitations, alternatives and jurisdiction-specific exceptions. The most stringent comparable value may be proposed only after demonstrating comparability, feasibility, uncertainty and benefit. A tighter number alone establishes none of these. Keep binding provisions separate from professional preferences. Leave pages empty until a page is ready.
+Only synthesize guidance within the assigned stage. Use verified evidence. Propose a REC record as draft, then in-review. Explain intended use, rationale, supporting IDs, limitations, alternatives and jurisdiction-specific exceptions. The most stringent comparable value may be proposed only after demonstrating comparability, feasibility, uncertainty and benefit. A tighter number alone establishes none of these. Keep binding provisions separate from professional preferences. Leave pages empty until a page is ready.
 
 ## 7. Technical review
 
@@ -64,3 +68,7 @@ The digest covers normalized version 2 fields including status, notes, attributi
 2. After the named investigators have performed their reviews, enter disposition details. Run `just digests` to display proposed digests for review, including new decisions with digest fields omitted. It never signs or edits records. Confirm each value with the reviewer and enter it in YAML. Schema checks cannot authenticate signatures, qualifications or the sequence of external decisions.
 3. Run `just reports`, stage the canonical records and generated Markdown together and run `just validate`. The public register includes negative results and limitations. Its contents never automatically become guidance.
 4. Perform the [release checks](../CONTRIBUTING.md) against the final revision. Require separate human publication authorization. Public readers can follow the [methodology](../src/content/docs/research/methodology.md) and [index](../src/content/docs/research/index.mdx).
+
+## Conflict and proof checks
+
+Record reciprocal conflicts before synthesis. A conflict partner must have a documented rejection or supersession by the approval date before the active finding can support approved synthesis or publication. Recompute dependent digests after a decision. Preserve supplementary evidence in mixed comparisons. Cite primary evidence directly for reviewed claims. A standard provision needs a standard source. Use plain headings for organization and a single strong classification label per claim paragraph.

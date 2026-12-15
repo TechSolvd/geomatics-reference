@@ -76,23 +76,85 @@ class Retrieval(unittest.TestCase):
             folder = fetch(self.source)
             text = folder / "extract.txt"
             self.assertEqual(text.read_text(), "Test & café")
+            auto_sha = hashlib.sha256(text.read_bytes()).hexdigest()
+            with self.assertRaises(ValueError):
+                packet(self.source, digest, auto_sha)
+            self.source.digest = digest
+            meta = packet(self.source, digest, auto_sha)["metadata"]
+            self.assertEqual(meta["extraction"], "html-text")
+            self.assertEqual(meta["automated_extract_sha256"], auto_sha)
             text.write_text("manual")
+            sha = hashlib.sha256(b"manual").hexdigest()
+            with self.assertRaisesRegex(ValueError, "manual.json"):
+                packet(self.source, digest, sha)
             fetch(self.source)
             self.assertEqual(text.read_text(), "manual")
-        sha = hashlib.sha256(b"manual").hexdigest()
-        with self.assertRaises(ValueError):
+        latest = json.loads((folder / "retrieval.jsonl").read_text().splitlines()[-1])
+        self.assertEqual(latest["automated_extract_sha256"], auto_sha)
+        with self.assertRaisesRegex(ValueError, "manual.json"):
             packet(self.source, digest, sha)
-        self.source.digest = digest
+        manual = {
+            "author": "test-transcriber",
+            "method": "Checked transcription",
+            "extract_sha256": sha,
+        }
+        (folder / "manual.json").write_text(json.dumps(manual))
         meta = packet(self.source, digest, sha)["metadata"]
         self.assertEqual(meta["final_url"], meta["original_url"])
         self.assertEqual(meta["size"], len(data))
-        self.assertEqual(meta["extraction"], "html-text")
+        self.assertEqual(meta["extraction"], "modified")
+        self.assertEqual(meta["automated_extraction"], "html-text")
+        self.assertEqual(meta["automated_extract_sha256"], auto_sha)
+        self.assertEqual(meta["manual"], manual)
         self.assertIn("retrieved", meta)
         with self.assertRaises(ValueError):
             packet(self.source, digest, "0" * 64)
         (folder / "original").write_bytes(b"altered")
         with self.assertRaises(ValueError):
             packet(self.source, digest, sha)
+
+    def test_manual_binary_extract(self):
+        from pydantic import HttpUrl
+
+        host = Path("docs/publishers.txt").read_text().splitlines()[0]
+        self.source.url = HttpUrl("https://" + host + "/example")
+        original = b"%PDF synthetic marker"
+        digest = hashlib.sha256(original).hexdigest()
+        self.source.digest = digest
+        with (
+            patch("socket.gethostbyname", return_value="8.8.8.8"),
+            patch(
+                "scripts.source.download", return_value=(original, "application/pdf")
+            ),
+        ):
+            folder = fetch(self.source)
+        self.assertFalse((folder / "extract.txt").exists())
+        manual_file = folder / "manual.json"
+        text = folder / "extract.txt"
+        text.write_bytes(b"transcribed")
+        sha = hashlib.sha256(text.read_bytes()).hexdigest()
+        for entry in [
+            {"author": "reader", "method": "", "extract_sha256": sha},
+            {"method": "manual reading", "extract_sha256": sha},
+            {
+                "author": "reader",
+                "method": "manual reading",
+                "extract_sha256": "a" * 64,
+            },
+        ]:
+            manual_file.write_text(json.dumps(entry))
+            with self.assertRaises(ValueError):
+                packet(self.source, digest, sha)
+        manual_file.write_text(
+            json.dumps(
+                {"author": "reader", "method": "manual reading", "extract_sha256": sha}
+            )
+        )
+        meta = packet(self.source, digest, sha)["metadata"]
+        self.assertEqual(meta["extraction"], "manual")
+        self.assertIsNone(meta["automated_extract_sha256"])
+        self.assertEqual(meta["automated_extraction"], "manual-required")
+        self.assertEqual(meta["manual"]["author"], "reader")
 
     def test_non_text(self):
         for data, kind in [

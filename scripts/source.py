@@ -14,10 +14,16 @@ from pathlib import Path
 
 from pydantic import TypeAdapter
 
-from scripts.research import Digest, SourceID, records
+from scripts.research import Digest, Identity, Model, SourceID, Text, records
 
 LIMIT = 20 * 1024 * 1024
 CACHE = Path(".local-sources")
+
+
+class ManualExtract(Model):
+    author: Identity
+    method: Text
+    extract_sha256: Digest
 
 
 class Extract(HTMLParser):
@@ -145,7 +151,11 @@ def fetch(source):
         data, mime = download(str(url), host, address)
         digest = hashlib.sha256(data).hexdigest()
         kind, encoding, method, text = extract(data, mime)
+        automatic = text.encode("utf-8") if text else None
         log.update(
+            automated_extract_sha256=hashlib.sha256(automatic).hexdigest()
+            if automatic
+            else None,
             content_type=kind,
             encoding=encoding,
             extraction=method,
@@ -156,7 +166,7 @@ def fetch(source):
         folder.mkdir(exist_ok=True)
         for name, content in [
             ("original", data),
-            ("extract.txt", text.encode() if text else None),
+            ("extract.txt", automatic),
         ]:
             target = safe(folder / name)
             if content and not target.exists():
@@ -197,25 +207,45 @@ def packet(source, digest, extract_digest):
         raise ValueError("extract digest mismatch")
     if not text.strip() or "\0" in text:
         raise ValueError("invalid text extract")
-    return {
-        "metadata": {
-            k: metadata[k]
-            for k in (
-                "id",
-                "sha256",
-                "size",
-                "outcome",
-                "original_url",
-                "final_url",
-                "retrieved",
-                "content_type",
-                "encoding",
-                "extraction",
-            )
-        },
-        "extract_sha256": hashlib.sha256(text.encode()).hexdigest(),
-        "text": text,
+    # Reproduce the automated bytes from the original, including for older
+    # retrievals where the log did not yet contain a separate extraction hash.
+    mime = metadata["content_type"]
+    if metadata["encoding"]:
+        mime += f"; charset={metadata['encoding']}"
+    _, _, method, generated = extract(original, mime)
+    automatic_hash = (
+        hashlib.sha256(generated.encode()).hexdigest() if generated else None
+    )
+    if metadata.get("automated_extract_sha256", automatic_hash) != automatic_hash:
+        raise ValueError("automated extraction digest mismatch")
+    provenance = {
+        k: metadata[k]
+        for k in (
+            "id",
+            "sha256",
+            "size",
+            "outcome",
+            "original_url",
+            "final_url",
+            "retrieved",
+            "content_type",
+            "encoding",
+        )
     }
+    provenance.update(extraction=method, automated_extract_sha256=automatic_hash)
+    if extract_digest != automatic_hash:
+        path = safe(folder / "manual.json")
+        if not path.is_file():
+            raise ValueError("modified or manual extract requires manual.json")
+        manual = ManualExtract.model_validate_json(path.read_bytes())
+        if manual.extract_sha256 != extract_digest:
+            raise ValueError("manual extraction digest mismatch")
+        provenance.update(
+            extraction="modified" if automatic_hash else "manual",
+            automated_extraction=method,
+            manual=manual.model_dump(),
+        )
+    return {"metadata": provenance, "extract_sha256": extract_digest, "text": text}
 
 
 if __name__ == "__main__":

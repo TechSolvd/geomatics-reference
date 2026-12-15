@@ -3,6 +3,7 @@ export interface Entry {
   id: string;
   path: string;
   support: string[];
+  conflicts?: string[];
   record: string;
   report: string;
   history: string | null;

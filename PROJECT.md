@@ -19,7 +19,7 @@ The [subject outline](src/content/docs/outline.md) defines the provisional scope
 
 ## Accountability
 
-The coordinator maintains coverage and assignments. Verifiers attest to evidence. Independent technical reviewers assess synthesis and page proofs. A human maintainer controls integration and release. Automation can reject incomplete submissions. It cannot certify legal meaning, identity, correctness or permission.
+Codex coordinates delivery from assignment through independent review and an unmerged pull request. Specialists return bounded findings. Claude independently examines the evidence and implementation. Codex investigates each finding and remains accountable for the integrated result. The [agent authority policy](AGENTS.md) reserves direction, architecture, professional approval, final merge and release for the human maintainer. Automation cannot certify legal meaning, identity, correctness or permission.
 
 ## Permanent public research record
 
