@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-FLOOD-EC
+author: codex-atlantic
+status: pending
+title: National Flood Insurance Program · Elevation Certificate and Instructions
+publisher: Federal Emergency Management Agency
+source_type: agency
+jurisdiction: United States
+edition: FEMA Form FF-206-FY-22-152 (10/22), printed expiration June 30, 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.fema.gov/sites/default/files/documents/fema_form-ff-206-fy-22-152.pdf
+rights: US agency text. Attribute FEMA and paraphrase the selected instructions or notice. Exclude third-party
+  material, graphics and completed forms.
+sharing: public
+digest: c720ef42a157eb92fcf1c95f435cc3759d7e2b051520e76c65a73b03b3648daa
+limitations:
+- No determination of currently authorized form, provision commencement or applicability to a particular
+  property.
+notes: Edition mark only. Publication day and commencement unconfirmed. Printed expiration predates
+  access. Check form acceptance separately from the validity of completed certificates.

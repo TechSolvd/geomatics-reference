@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: SRC-US-LAND-BLM
+title: Cadastral Tools
+publisher: Bureau of Land Management
+source_type: agency
+jurisdiction: United States
+edition: Online inventory accessed December 15, 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.blm.gov/programs/lands-and-realty/cadastral-survey/cadastral-tools
+rights: Federal text. Attribute the issuing agency. Exclude linked materials and third-party content.
+  Paraphrase only.
+sharing: excerpt-only
+digest: 4d7d7b821eb3aa93dc418fd2fb292d754ec9169a09af7be5dd5f3c8643aa2206
+notes: Undated agency listing. No common commencement. Check updated editions and corrections separately.
+limitations:
+- Federal text or inventory as cited. Confirm currency and project applicability before reliance.

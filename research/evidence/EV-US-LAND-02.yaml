@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-LAND-02
+source: SRC-US-LAND-43
+section: 43 USC § 752, opening and First
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUND
+subject: Returned survey corners
+finding: Section 752 treats corners marked in surveys returned by the Interior Secretary or a designated
+  agency as the corners of the sections or subdivisions they were intended to designate.
+classification: fact
+applicability: United States · Public land section and subdivision boundaries in the 2024 edition.
+exceptions:
+- The second clause addresses unmarked half-section and quarter-section corners separately.
+locator: 43 USC § 752, opening and First
+limitations:
+- Confirm identity and surviving evidence. An unmarked corner and a previously marked corner whose monument
+  is missing raise different questions. No restoration procedure inferred.

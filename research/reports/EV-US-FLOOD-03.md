@@ -1,0 +1,88 @@
+# Research record EV-US-FLOOD-03
+
+Disposition **pending**
+
+This report documents a research decision. Only reviewed manual pages provide guidance.
+
+[Canonical YAML](../evidence/EV-US-FLOOD-03.yaml)
+
+## Schema version
+
+    2
+
+## Clearance
+
+    public
+
+## Author
+
+    codex-atlantic
+
+## Limitations
+
+    [
+      "Distinguish use of existing documentation from personal survey work.",
+      "Edition-specific observation. Confirm current instructions, map, local requirements and state authority separately."
+    ]
+
+## Replaces
+
+    []
+
+## Status
+
+    pending
+
+## Id
+
+    EV-US-FLOOD-03
+
+## Source
+
+    SRC-US-FLOOD-EC
+
+## Section
+
+    Section G instructions, opening and G1
+
+## Page
+
+    14 (PDF 15)
+
+## Discipline
+
+    Land surveying
+
+## Subject id
+
+    SUB-RECORDS
+
+## Subject
+
+    Community official use of prior documentation
+
+## Finding
+
+    An authorized local official can use elevation data in Section C from documentation signed and sealed by a licensed land surveyor, engineer or architect with state authority to certify it. G1 calls for the source and date obtained in Section G comments.
+
+## Classification
+
+    fact
+
+## Applicability
+
+    United States · Form FF-206-FY-22-152 (10/22), official authorized by law or ordinance to administer the community floodplain ordinance, completing and signing Section G.
+
+## Exceptions
+
+    [
+      "An official also qualified as the certifying professional who performed the survey must also complete Section D."
+    ]
+
+## Locator
+
+    Section G instructions, opening and G1 · 14 (PDF 15)
+
+## Conflicts
+
+    []

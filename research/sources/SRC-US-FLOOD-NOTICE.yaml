@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-FLOOD-NOTICE
+author: codex-atlantic
+status: pending
+title: FEMA information collection notice for elevation and floodproofing certificates
+publisher: Federal Emergency Management Agency
+source_type: agency
+jurisdiction: United States
+edition: 91 FR 64160 · 2026-20497
+published: 2026-10-07
+effective: null
+accessed: 2026-12-15
+url: https://www.govinfo.gov/content/pkg/FR-2026-10-07/html/2026-20497.htm
+rights: US agency text. Attribute FEMA and paraphrase the selected instructions or notice. Exclude third-party
+  material, graphics and completed forms.
+sharing: public
+digest: 4f92dd75acfcf6b43a1702063453fbbcc344e681a0763141daa8c325b35c3259
+limitations:
+- No determination of currently authorized form, provision commencement or applicability to a particular
+  property.
+notes: No separate commencement established. Check OMB control 1660-0008 and the applicable community
+  instructions before reliance.

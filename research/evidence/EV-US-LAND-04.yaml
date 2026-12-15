@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-LAND-04
+source: SRC-US-LAND-PROGRAM
+section: MS-9600 § .06 A, C and D, release 9-368
+page: PDF 15
+discipline: Land surveying
+subject_id: SUB-BOUND
+subject: BLM instruction policy
+finding: The 2006 BLM program policy references the current edition of the survey instructions together
+  with BLM amendments and supplements.
+classification: fact
+applicability: United States · Cadastral survey policy for BLM personnel in release 9-368.
+exceptions:
+- Paragraph C separately addresses protection of bona fide rights.
+locator: MS-9600 § .06 A, C and D, release 9-368
+limitations:
+- Check subsequent directives and the edition applicable to the assignment. The 2006 policy identifies
+  no fixed 2009 edition and establishes no general state adoption.

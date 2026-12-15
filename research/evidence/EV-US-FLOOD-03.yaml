@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FLOOD-03
+author: codex-atlantic
+status: pending
+source: SRC-US-FLOOD-EC
+section: Section G instructions, opening and G1
+page: 14 (PDF 15)
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Community official use of prior documentation
+finding: An authorized local official can use elevation data in Section C from documentation signed
+  and sealed by a licensed land surveyor, engineer or architect with state authority to certify it.
+  G1 calls for the source and date obtained in Section G comments.
+classification: fact
+applicability: United States · Form FF-206-FY-22-152 (10/22), official authorized by law or ordinance
+  to administer the community floodplain ordinance, completing and signing Section G.
+exceptions:
+- An official also qualified as the certifying professional who performed the survey must also complete
+  Section D.
+locator: Section G instructions, opening and G1 · 14 (PDF 15)
+limitations:
+- Distinguish use of existing documentation from personal survey work.
+- Edition-specific observation. Confirm current instructions, map, local requirements and state authority
+  separately.

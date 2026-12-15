@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-LAND-03
+source: SRC-US-LAND-43
+section: 43 USC § 772, opening and proviso, contrasted with § 773
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUND
+subject: Federal resurvey discretion
+finding: Section 772 describes discretionary resurveys or retracements under the specified rectangular
+  system following full investigation where the Interior Secretary considers them essential to mark boundaries
+  of undisposed public lands. Its proviso protects bona fide rights and claims of affected claimants,
+  entrymen and owners.
+classification: fact
+applicability: United States · Federal authority described in the 2024 edition of § 772.
+exceptions:
+- Section 773 describes separate procedures involving applications and deposits.
+locator: 43 USC § 772, opening and proviso, contrasted with § 773
+limitations:
+- Check subsequent acts and the specific authority for the work. This provision alone cannot resolve
+  private title or authorize alteration of a boundary.

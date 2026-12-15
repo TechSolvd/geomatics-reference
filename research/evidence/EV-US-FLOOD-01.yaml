@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FLOOD-01
+author: codex-atlantic
+status: pending
+source: SRC-US-FLOOD-EC
+section: Instructions B11 and C2, including Section D comments
+page: 11–12 (PDF 12–13)
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Elevation Certificate vertical datum
+finding: The instructions identify the map datum in B11 and request the benchmark datum in C2. They
+  direct the preparer to report certificate elevations on the base flood elevation datum.
+classification: fact
+applicability: United States · Form FF-206-FY-22-152 (10/22), surveyed elevations where B9 supplies
+  a base flood elevation.
+exceptions:
+- When the field datum differs, show the conversion in Section D comments and identify the conversion
+  software.
+locator: Instructions B11 and C2, including Section D comments · 11–12 (PDF 12–13)
+limitations:
+- No universal vertical datum or approved transformation selected here.
+- Edition-specific observation. Confirm current instructions, map, local requirements and state authority
+  separately.

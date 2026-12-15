@@ -1,0 +1,81 @@
+# Research record SRC-US-GEO-FGCS
+
+Disposition **pending**
+
+This report documents a research decision. Only reviewed manual pages provide guidance.
+
+[Canonical YAML](../sources/SRC-US-GEO-FGCS.yaml)
+
+## Schema version
+
+    2
+
+## Clearance
+
+    public
+
+## Author
+
+    codex-west
+
+## Notes
+
+    Header identifies the version date. First publication and any legal adoption are separate questions.
+
+## Limitations
+
+    [
+      "Check revisions and supplemental NGS conditions for the intended submission."
+    ]
+
+## Replaces
+
+    []
+
+## Status
+
+    pending
+
+## Id
+
+    SRC-US-GEO-FGCS
+
+## Title
+
+    FGCS Specifications and Procedures to Incorporate Electronic Digital/Bar-Code Leveling Systems
+
+## Publisher
+
+    NOAA National Geodetic Survey
+
+## Source type
+
+    standard
+
+## Jurisdiction
+
+    United States
+
+## Edition
+
+    FGCSVERT version 4.1, May 27, 2004
+
+## Accessed
+
+    2026-12-15
+
+## Url
+
+    https://geodesy.noaa.gov/FGCS/tech_pub/Fgcsvert.v41.specs.pdf
+
+## Rights
+
+    Federal technical specification hosted by NOAA NGS. Attribute FGCS and NOAA. Limit review to government prose. Exclude tables, images and third-party material. Original paraphrase only.
+
+## Sharing
+
+    excerpt-only
+
+## Digest
+
+    940916b4e25491ea0ddad8778d8eba408f8a2a30ae6ee3e97d21caa731ecf205

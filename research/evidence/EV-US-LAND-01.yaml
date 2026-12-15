@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-LAND-01
+source: SRC-US-LAND-43
+section: 43 USC § 751, opening paragraph and Third, read with § 770
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUND
+subject: Original township surveys
+finding: The 2024 Code describes townships formed by true meridian lines and perpendicular crossings.
+  Section numbering starts in the northeast and alternates westward and eastward.
+classification: fact
+applicability: United States · Rectangular surveys of public lands under § 751.
+exceptions:
+- The opening allows limited departures for specified reservation lines, earlier surveys or patents and
+  navigable rivers where impracticable. Section 770 separately addresses regulatory departures.
+locator: 43 USC § 751, opening paragraph and Third, read with § 770
+limitations:
+- Reading of the cited edition only. Check special surveys, land status, applicable regulations and later
+  acts.

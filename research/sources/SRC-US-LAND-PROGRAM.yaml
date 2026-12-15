@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: SRC-US-LAND-PROGRAM
+title: Cadastral Survey Program Manual
+publisher: Bureau of Land Management
+source_type: agency
+jurisdiction: United States
+edition: MS-9600, release 9-368
+published: 2006-09-25
+effective: null
+accessed: 2026-12-15
+url: https://www.blm.gov/sites/blm.gov/files/uploads/mediacenter_blmpolicymanual9600.pdf
+rights: Federal text. Attribute the issuing agency. Exclude linked materials and third-party content.
+  Paraphrase only.
+sharing: excerpt-only
+digest: cd3c5f7a560b7a70b18144860567c1529ddf8ff3c6fa1eb0b2b113d80ffe6c50
+notes: Transmittal date. No separate commencement established. Check for subsequent directives.
+limitations:
+- Federal text or inventory as cited. Confirm currency and project applicability before reliance.

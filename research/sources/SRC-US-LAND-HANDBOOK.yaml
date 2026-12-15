@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: SRC-US-LAND-HANDBOOK
+title: Cadastral Survey Handbook
+publisher: Bureau of Land Management
+source_type: agency
+jurisdiction: United States
+edition: H-9600-1, release 9-404
+published: 2015-02-05
+effective: null
+accessed: 2026-12-15
+url: https://www.blm.gov/sites/blm.gov/files/H_9600_1.pdf
+rights: Federal text. Attribute the issuing agency. Exclude linked materials and third-party content.
+  Paraphrase only.
+sharing: excerpt-only
+digest: 6ca3330cab8ba54cddd270009e6d51cb0fe0ab715b1810848a5648515329e456
+notes: Transmittal date. No separate commencement established. Check for subsequent guidance.
+limitations:
+- Federal text or inventory as cited. Confirm currency and project applicability before reliance.

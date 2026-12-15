@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-central
+status: pending
+id: EV-US-LAND-05
+source: SRC-US-LAND-ERRATA
+section: Errata, entry 46 dated May 27, 2014, § 9-22, page 292, last paragraph, first sentence
+page: PDF 1
+discipline: Land surveying
+subject_id: SUB-BOUND
+subject: Order of survey descriptions
+finding: The BLM correction gives the usual writing order as corrective resurveys, dependent resurveys
+  and then new surveys. It places original surveys and independent resurveys in the last group.
+classification: fact
+applicability: United States · Published correction to the 2009 Manual for survey documentation.
+exceptions:
+- The last group also includes section subdivisions and surveys of tracts or other nonrectangular parcels.
+locator: Errata, entry 46 dated May 27, 2014, § 9-22, page 292, last paragraph, first sentence
+limitations:
+- Writing order alone cannot determine field sequence, priority of evidence or authority to resurvey.
+  The underlying manual exceeded the broker size limit.
