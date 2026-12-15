@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IL-GUIDE-02
+author: codex-lakes
+source: SRC-IL-GUIDE
+section: Practice of Land Surveying (e)(4)
+page: '8'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Boundary-dependent layout
+finding: The manual lists layout or staking of existing or proposed improvements whose location depends
+  on property, easement and right-of-way boundaries.
+classification: fact
+applicability: Illinois · Determining improvement location, alignment or elevation
+exceptions: []
+locator: Practice of Land Surveying (e)(4)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. No conclusion on other layout.
+provision:
+  jurisdiction: Illinois
+  activity: Boundary-dependent layout
+  actors:
+  - Layout practitioners
+  trigger: Determining improvement location, alignment or elevation
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: f8138f4ced9c54fa88d0418a7acd3b937a2685311fcdb01a7bb53edfed93d768

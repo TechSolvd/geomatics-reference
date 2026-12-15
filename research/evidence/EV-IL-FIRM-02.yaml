@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IL-FIRM-02
+author: codex-lakes
+source: SRC-IL-FIRM
+section: Professional Design Firm · Secretary of State authorization
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Business authorization
+finding: The registration page distinguishes general partnerships and sole proprietors from companies
+  directed to secure Secretary of State authorization before applying.
+classification: fact
+applicability: Illinois · Professional design firm application
+exceptions: []
+locator: Professional Design Firm · Secretary of State authorization
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Resolve against the broader authorization
+  statement in the PE FAQ. Check governing entity law.
+provision:
+  jurisdiction: Illinois
+  activity: Business authorization
+  actors:
+  - Companies
+  trigger: Professional design firm application
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: b5be51e5aead1ae00e6dc75d770c40e36a9e42d8a0cbb4ec0aaab1246ce8493b

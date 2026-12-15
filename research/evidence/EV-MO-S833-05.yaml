@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MO-S833-05
+author: codex-central
+source: SRC-MO-S833
+section: § 327.272(1)(8)–(9), (13), (2)
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Geodetic work
+finding: The list includes geodetic control monumentation and positioning, establishment of state plane
+  coordinates and astronomical azimuths, with conditional exclusivity under subsection 2.
+classification: fact
+applicability: Missouri · Control and orientation tasks
+exceptions: []
+locator: § 327.272(1)(8)–(9), (13), (2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Revisor lists 2016-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Geodetic work
+  actors:
+  - Geodetic practitioners
+  trigger: Control and orientation tasks
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 17ffe6a8ef1eff5feeaf8e1bcfc3510c4d9263b57623e5a3d77bc48dc4c81431

@@ -1,0 +1,41 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-355-03
+author: codex-central
+source: SRC-IA-355
+section: § 355.7(12) and § 355.7A(12)
+page: 5–6
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Unadjusted closure for individual parcel
+finding: Maximum unadjusted closure error for an individual parcel is one in five thousand.
+classification: legal
+applicability: Iowa · Parcel on a correction or division plat of survey or a retracement plat of an existing
+  recorded description. Do not use the retracement plat for division.
+exceptions: []
+locator: § 355.7(12) and § 355.7A(12)
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Unadjusted closure for individual parcel
+  actors:
+  - Surveyors
+  trigger: Parcel on a correction or division plat of survey or a retracement plat of an existing recorded
+    description. Do not use the retracement plat for division.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  measurement_type: Unadjusted closure
+  value: '5000'
+  original: one in five thousand
+  unit: ratio denominator
+  relation: '>='
+  statistic: Denominator of reciprocal closure error ratio
+  conditions: Parcel on a correction or division plat of survey or a retracement plat of an existing recorded
+    description. Do not use the retracement plat for division.
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

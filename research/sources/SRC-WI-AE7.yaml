@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-WI-AE7
+author: codex-north
+status: verified
+title: Wisconsin Administrative Code, A-E 7
+publisher: Wisconsin Legislative Reference Bureau
+source_type: rule
+jurisdiction: Wisconsin
+edition: Wisconsin Administrative Code, Register May 2025 No. 833
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://docs.legis.wisconsin.gov/code/admin_code/a_e/7.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 3893766387ce33ac6cd50b1efe12d7b56f9836efeeef26bb0400c469e6f9488e
+notes: No exact publication day identified. Effective dates follow section histories. The PDF extractor
+  substitutes characters for some quotation marks. Claude checked selected original passages at f92aec3e.
+  Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: e34345ccbcb7ade1d947429337409006461a0d631ad8d3d0afc3758a98efe0fc

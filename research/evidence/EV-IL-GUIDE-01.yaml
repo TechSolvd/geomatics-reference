@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IL-GUIDE-01
+author: codex-lakes
+source: SRC-IL-GUIDE
+section: Practice of Land Surveying (e)(3)
+page: '8'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Project topography
+finding: The manual distinguishes a knowledgeable licensed professional engineer’s topography for that
+  engineer’s own design from independently offered topographic surveying.
+classification: fact
+applicability: Illinois · Topography related to a specific design
+exceptions: []
+locator: Practice of Land Surveying (e)(3)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Check project limits and separate boundary
+  authorization.
+provision:
+  jurisdiction: Illinois
+  activity: Project topography
+  actors:
+  - Professional engineers
+  trigger: Topography related to a specific design
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: c4891c56501c823f89f9ac77f0d00576cab84d7d8551235a9b5004cf34ca7260

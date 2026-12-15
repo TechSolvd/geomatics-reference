@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MI-LAW-02
+author: codex-north
+source: SRC-MI-LAW
+section: MCL 339.2001(f)(ii)–(iv)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geodesy, land information systems and layout
+finding: Listed work includes geodetic positioning, use and management of land information systems through
+  establishment of datums, local coordinates and reference points, and engineering or architectural surveying
+  for infrastructure design and construction layout.
+classification: fact
+applicability: Michigan · Professional surveying definition
+exceptions: []
+locator: MCL 339.2001(f)(ii)–(iv)
+limitations:
+- No blanket inference about database work, equipment operators or every type of staking.
+provision:
+  jurisdiction: Michigan
+  activity: Geodesy, land information systems and layout
+  actors:
+  - Professional service providers
+  trigger: Professional surveying definition
+  exemptions: []
+  effective: 1998-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 26cd23e79b8e2f7ac3993dffb73f835a91df08617e4d56585717799856d6abb7

@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WI-AE7-03
+author: codex-north
+source: SRC-WI-AE7
+section: Wis. Admin. Code A-E 7.02(3), 7.025 and 7.05 introductory text, (7)–(8)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Reports and maps
+finding: Draw a property survey map unless filing a qualifying report identifying purpose, documents and
+  monument verification measurements. That report option presupposes an existing recorded or filed map
+  and no new monuments established during the survey. The map requires the controlling surveyor’s seal,
+  identity, address, signature and compliance and correctness statement.
+classification: legal
+applicability: Wisconsin · Covered property survey products
+exceptions: []
+locator: Wis. Admin. Code A-E 7.02(3), 7.025 and 7.05 introductory text, (7)–(8)
+limitations:
+- Date identifies amended 7.05(8). The report rule version dates to June 1, 2021. Check A-E 7.01 and filing
+  provisions.
+provision:
+  jurisdiction: Wisconsin
+  activity: Reports and maps
+  actors:
+  - Professional land surveyors
+  trigger: Covered property survey products
+  exemptions: []
+  effective: 2025-06-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 127187322ff832b74e3992ced14af40778a8c01a370b08913995e55850cf910f

@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WI-S443-05
+author: codex-north
+source: SRC-WI-S443
+section: Wis. Stat. § 443.134 and § 443.01(6s)(f)
+page: 2, 9
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Purpose-limited exception
+finding: Chapter 443 preserves use of photogrammetry and remote sensing and performance of topographic,
+  construction and geodetic surveying by persons without a surveying license for purposes other than the
+  specified boundary establishment or reestablishment.
+classification: legal
+applicability: Wisconsin · Examine purpose and connections to listed practices under § 443.01(6s)
+exceptions: []
+locator: Wis. Stat. § 443.134 and § 443.01(6s)(f)
+limitations:
+- Act 358 §§ 100, 126 and 154. Obtain interpretation where scope overlaps listed platting or map activities.
+  No release from separate engineering requirements inferred.
+provision:
+  jurisdiction: Wisconsin
+  activity: Purpose-limited exception
+  actors:
+  - Professional service providers
+  trigger: Examine purpose and connections to listed practices under § 443.01(6s)
+  exemptions: []
+  effective: 2014-08-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 75a6eb678580667a4be8e9ad1ea379d6ae720c435fd431ff1d4b3c8720cf8afa

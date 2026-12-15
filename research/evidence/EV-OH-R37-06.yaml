@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OH-R37-06
+author: codex-lakes
+source: SRC-OH-R37
+section: O.A.C. 4733-37-05(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Drawing delivery
+finding: Prepare a scale drawing of the retraced or newly established boundaries and supply the client
+  with a copy. Submit another to appropriate public agencies where filing is required.
+classification: legal
+applicability: Ohio · Retraced lines or new boundaries
+exceptions: []
+locator: O.A.C. 4733-37-05(A)–(B)
+limitations:
+- Local filing triggers and drawing content require separate review.
+provision:
+  jurisdiction: Ohio
+  activity: Drawing delivery
+  actors:
+  - Land surveyors
+  trigger: Retraced lines or new boundaries
+  exemptions: []
+  effective: 2022-07-27
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 834c0c6f5c5d458d84ce976d3c16756065c1b16846cf37e72c112a8137343f7d

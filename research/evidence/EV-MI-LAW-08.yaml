@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MI-LAW-08
+author: codex-north
+source: SRC-MI-LAW
+section: MCL 339.2012(1)(c), (e)
+page: '7'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Owner construction and proposals
+finding: The owner exception covers surveying tied to construction of a building on the owner’s property
+  for personal use where employees and the public generally lack access. A separate exception covers temporary
+  proposal presentation by out-of-state licensees.
+classification: legal
+applicability: Michigan · Only the stated activities
+exceptions: []
+locator: MCL 339.2012(1)(c), (e)
+limitations:
+- The proposal exception alone does not establish authority to execute a project.
+provision:
+  jurisdiction: Michigan
+  activity: Owner construction and proposals
+  actors:
+  - Eligible owners and out-of-state licensees
+  trigger: Only the stated activities
+  exemptions: []
+  effective: 2002-07-03
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 19922446be6297736dd18d5d235cc81edd91de5834c4f5d382cee39319dcf9b3

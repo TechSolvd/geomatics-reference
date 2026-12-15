@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-355-01
+author: codex-central
+source: SRC-IA-355
+section: § 355.2–355.4
+page: '2'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary research and recovery
+finding: The chapter names government agencies and practitioners. Boundary work requires gathering and
+  analyzing retracement data, locating and connecting relevant monuments in the field and reconciling
+  findings with the analysis and description.
+classification: legal
+applicability: Iowa · Boundary location including applicable chapter 650 provisions
+exceptions:
+- Mark corners unless monuments already exist. Separate federal applicability from professional licensure
+  exceptions.
+locator: § 355.2–355.4
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Boundary research and recovery
+  actors:
+  - Surveyors
+  trigger: Boundary location including applicable chapter 650 provisions
+  exemptions:
+  - Mark corners unless monuments already exist. Separate federal applicability from professional licensure
+    exceptions.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

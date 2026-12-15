@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-MI-LAW
+author: codex-north
+status: verified
+title: Occupational Code, Article 20
+publisher: Michigan Legislature
+source_type: statute
+jurisdiction: Michigan
+edition: Michigan Compiled Laws through PA 114 of 2026, rendered December 5
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-299-1980-20.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: c7b9d39ebc1ee3967ff8666b447cd7c538726186036f9299825362bff5857a3f
+notes: No common publication or commencement date. Section dates identify latest amendments in this reading
+  copy. Render timestamps may change independently of legislative amendments. Claude checked selected
+  original passages at f92aec3e. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: fdf03bf5e39ede8df33f1214502e03c35e4f00518153c3bb8911b2a95a3dd233

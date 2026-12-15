@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-542B-07
+author: codex-central
+source: SRC-IA-542B
+section: § 542B.16(2)–(5)
+page: 6–7
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Responsibility certification
+finding: Engineering and survey documents require a date, responsible licensee signature, certification
+  of performance or direct personal supervision and legible Iowa seal. Covered public authorities may
+  not record or approve noncompliant documents.
+classification: legal
+applicability: Iowa · Professional documents
+exceptions:
+- A contributor may sign or seal if the responsible licensee has signed and certified.
+locator: § 542B.16(2)–(5)
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Responsibility certification
+  actors:
+  - Licensees and listed public authorities
+  trigger: Professional documents
+  exemptions:
+  - A contributor may sign or seal if the responsible licensee has signed and certified.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

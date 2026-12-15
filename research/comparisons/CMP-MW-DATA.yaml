@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: CMP-MW-DATA
+subject: Data operations and survey purpose
+subject_id: SUB-TECH
+evidence:
+- EV-IA-542B-04
+- EV-IL-GUIDE-03
+- EV-MO-S833-03
+- EV-WI-S443-07
+method: Search both SUB-TECH and SUB-GIS. Separate links to named activities from actor or map exceptions.
+analysis: Iowa and Missouri connect electronic work to different lists. Illinois guidance distinguishes
+  data operations. Wisconsin identifies agency actors and a separate notice case.
+disagreements:
+- Agency guidance and texts with unresolved commencement support issue spotting only. No interstate GIS
+  exception inferred.
+limitations:
+- Selected versions only. Confirm current scope, local classifications and intervening rules.

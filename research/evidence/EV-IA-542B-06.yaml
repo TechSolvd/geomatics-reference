@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-542B-06
+author: codex-central
+source: SRC-IA-542B
+section: § 542B.14(1)(b), (2)–(3)
+page: 5–6
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor qualifications and temporary practice
+finding: The surveyor route lists graduation from a college course of at least two years, including mathematics, basic sciences and practical experience judged by the board to prepare the applicant for the examination,
+  a fundamentals exam, at least four additional years of acceptable practical experience, proficiency
+  testing and an Iowa law exam. The board cannot issue temporary professional land surveyor licenses.
+classification: legal
+applicability: Iowa · Professional survey licensure under the 2026 text
+exceptions:
+- The separate authority to provide for temporary permits by rule concerns engineering. The 2023 amendment
+  to subsection 1(b) applies to applications submitted on or after July 1, 2023. Check later amendments
+  and detailed rules.
+locator: § 542B.14(1)(b), (2)–(3)
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Surveyor qualifications and temporary practice
+  actors:
+  - Survey applicants
+  trigger: Professional survey licensure under the 2026 text
+  exemptions:
+  - The separate authority to provide for temporary permits by rule concerns engineering. The 2023 amendment
+    to subsection 1(b) applies to applications submitted on or after July 1, 2023. Check later amendments
+    and detailed rules.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

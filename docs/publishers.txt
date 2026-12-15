@@ -1,4 +1,15 @@
 www.scstatehouse.gov
+agriculture.mo.gov
+codes.ohio.gov
+docs.legis.wisconsin.gov
+documents.house.mo.gov
+idfpr.illinois.gov
+www.in.gov
+www.legis.iowa.gov
+www.legislature.mi.gov
+www.revisor.mn.gov
+www.senate.mo.gov
+www.supremecourt.ohio.gov
 www.ncleg.gov
 statutes.capitol.texas.gov
 adminrules.utah.gov

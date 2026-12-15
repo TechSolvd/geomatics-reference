@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IN-PE-05
+author: codex-lakes
+source: SRC-IN-PE
+section: 2011 compilation · IC 25-31-1-20(a)
+page: '11'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Subordinates
+finding: The 2011 compilation exempts the registrant’s employees and subordinates where practice excludes
+  responsible charge of design or supervision.
+classification: fact
+applicability: Indiana · Interpreting historical staff exemptions
+exceptions: []
+locator: 2011 compilation · IC 25-31-1-20(a)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical unofficial engineering text only. Check current IC 25-31 and IC 25-21.5 independently.
+provision:
+  jurisdiction: Indiana
+  activity: Subordinates
+  actors:
+  - Engineering staff
+  trigger: Interpreting historical staff exemptions
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 6b004c18130b018646e3fd9e28a2fb2dc983bd5a2aefc6d5ced588c49c519632

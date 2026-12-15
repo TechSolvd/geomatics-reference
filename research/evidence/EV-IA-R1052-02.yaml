@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IA-R1052-02
+author: codex-central
+source: SRC-IA-R1052
+section: 481—1052.5(3)–(7)
+page: '4'
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Professional staffing
+finding: Public offerings require licensed responsible charge. Firms presenting themselves as professional
+  engineering or surveying firms cannot rely solely on occasional consultants. Full-time service turns
+  on sustained effective direct supervision.
+classification: legal
+applicability: Iowa · Offering professional services to the public
+exceptions:
+- Distinguish restricted services, truthful project coordination and properly disclosed joint ventures.
+locator: 481—1052.5(3)–(7)
+limitations:
+- Rule history date. Editorial transfer from 193C on June 24, 2026. Check scheduled April 2029 rescission
+  and any replacement.
+provision:
+  jurisdiction: Iowa
+  activity: Professional staffing
+  actors:
+  - Business entities
+  trigger: Offering professional services to the public
+  exemptions:
+  - Distinguish restricted services, truthful project coordination and properly disclosed joint ventures.
+  effective: 2024-04-10
+  expires: 2029-04-10
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 62c011b40ce3f840cd7dc1b1ce339279815618f21bc94187d9a55be35969beb1

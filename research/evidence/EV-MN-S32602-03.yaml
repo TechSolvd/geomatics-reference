@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-S32602-03
+author: codex-north
+source: SRC-MN-S32602
+section: Minn. Stat. § 326.02, subd. 1
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Professional licensure
+finding: Licensure applies generally to practice and offers in public or private capacities, and protected
+  descriptions of engineers and land surveyors.
+classification: legal
+applicability: Minnesota · Engineering and surveying in Minnesota
+exceptions:
+- Qualified retirees may use the designation preceded by retired under specified prior licensure and nonrevocation
+  conditions. Check § 326.03 and other limitations.
+locator: Minn. Stat. § 326.02, subd. 1
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Minnesota
+  activity: Professional licensure
+  actors:
+  - Individuals, partners and agents
+  trigger: Engineering and surveying in Minnesota
+  exemptions:
+  - Qualified retirees may use the designation preceded by retired under specified prior licensure and
+    nonrevocation conditions. Check § 326.03 and other limitations.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

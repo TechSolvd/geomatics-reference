@@ -7,6 +7,19 @@ citations: []
 
 These pages cover selected provisions and editions examined in December 2026. Start with a question, then open the research record to check the actors, exceptions, dates and limitations. The [decision archive](/research/) also lists candidates held back from the pages. Silence on an activity leaves its status open. See also the [Plains and Mountain state references](/practice/plains-and-mountain/).
 
+## Midwest
+
+- [Illinois](/practice/midwest/il/) — Data operations in agency guidance
+- [Indiana](/practice/midwest/in/) — References for surveyor applications
+- [Iowa](/practice/midwest/ia/) — Geographic data tied to surveying
+- [Michigan](/practice/midwest/mi/) — Reading subdivision closure
+- [Minnesota](/practice/midwest/mn/) — Plat geometry
+- [Missouri](/practice/midwest/mo/) — Electronic data and property rights
+- [Ohio](/practice/midwest/oh/) — Boundary dimensions and engineering firm management
+- [Wisconsin](/practice/midwest/wi/) — Property survey maps and agency GIS work
+
+[Regional comparisons](/practice/midwest/comparisons/) · [Draft project checks](/practice/midwest/checks/)
+
 ## Northeast
 
 - [Connecticut](/practice/northeast/ct/) — Boundaries and the location of improvements

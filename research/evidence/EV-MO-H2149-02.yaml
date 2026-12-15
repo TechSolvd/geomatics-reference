@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-H2149-02
+author: codex-central
+source: SRC-MO-H2149
+section: § 327.314(2)(1)(a), (d), (2)–(3)
+page: 4–5
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Professional surveyor degree route
+finding: The route beginning January 1, 2024 includes high school graduation or equivalency, an approved
+  bachelor’s curriculum including at least fifteen approved surveying semester hours with six or more
+  in boundary surveying law, at least four years of satisfactory field and office experience under immediate
+  personal professional surveyor supervision, and required exams.
+classification: legal
+applicability: Missouri · Bachelor’s pathway
+exceptions:
+- Other coursework routes exist. Pre-2024 surveyor-in-training enrollees retain the requirements tied
+  to their enrollment.
+locator: § 327.314(2)(1)(a), (d), (2)–(3)
+limitations:
+- Provision date unresolved.
+- Revisor lists 2022-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Professional surveyor degree route
+  actors:
+  - Professional surveyor applicants
+  trigger: Bachelor’s pathway
+  exemptions:
+  - Other coursework routes exist. Pre-2024 surveyor-in-training enrollees retain the requirements tied
+    to their enrollment.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

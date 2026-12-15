@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OH-R37-03
+author: codex-lakes
+source: SRC-OH-R37
+section: O.A.C. 4733-37-03(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Monuments
+finding: Physically monument each corner and referenced control station. Where corner placement is impossible
+  or impracticable, set a reference monument and identify it on the plat and any new deed description.
+classification: legal
+applicability: Ohio · Boundary surveys
+exceptions: []
+locator: O.A.C. 4733-37-03(A)–(B)
+limitations:
+- See remaining paragraphs for specifications.
+provision:
+  jurisdiction: Ohio
+  activity: Monuments
+  actors:
+  - Land surveyors
+  trigger: Boundary surveys
+  exemptions: []
+  effective: 2022-07-27
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 13b0850ce3118f2295ad0e55d3817ef6254787eacc0c269eee900fd9eb13c683
