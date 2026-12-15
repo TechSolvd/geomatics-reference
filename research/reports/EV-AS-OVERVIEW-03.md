@@ -1,6 +1,6 @@
 # Research record EV-AS-OVERVIEW-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-as
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    7ebcc3e66d3efe93ba44f3eabe521f66d53d265c26b803d604a440f26723a8bf
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

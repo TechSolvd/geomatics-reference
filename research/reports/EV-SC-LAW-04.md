@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-sc
 
+## Notes
+
+    Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [

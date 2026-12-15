@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-SC-LAW-06
 author: codex-sc
 source: SRC-SC-LAW
@@ -27,3 +27,8 @@ provision:
   effective: 2016-06-03
   expires: null
   binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: bb0f98cdac3b4f5cdcc69b45adc1953036536d16d91dfe8171d273afec79b865
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

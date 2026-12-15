@@ -1,6 +1,6 @@
 # Research record SRC-TX-PUBLIC
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-tx
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e34ad4f3b13044290459cf7a8c11786e37788c111c5025871b7e8d859c0a9232
+
 ## Notes
 
-    Selected sections only. Dates indicate the cited section versions in the legislative history, not necessarily the first appearance of each subclause. No single publication date shown.
+    Selected sections only. Dates indicate the cited section versions in the legislative history, not necessarily the first appearance of each subclause. No single publication date shown. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: SRC-NC-2017
 title: North Carolina Session Law 2017-27
 publisher: North Carolina General Assembly
@@ -17,5 +17,10 @@ sharing: public
 digest: 710a096c7e19216b1f79466b1ccf63b1b6cfab7d42878652ed818385411331f5
 author: codex-nc
 notes: Commencement evidence for the cited amendments only. The consolidated code supplies the reading text.
+  Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 limitations:
 - No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 6756db2b23838cd4fed5c6970421b86cdc3158cecfa0fdb05f87927ccb889249

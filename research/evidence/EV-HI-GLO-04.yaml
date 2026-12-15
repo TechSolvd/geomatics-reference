@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-GLO-04
 author: codex-hi
 source: SRC-HI-GLO
@@ -18,3 +18,8 @@ exceptions: []
 locator: Diagram A instructions for T. 1 N., R. 1 W., points 2–4, pp. 21–22 (PDF 27–28)
 limitations:
 - A specific township check, not observed accuracy. The instructions also discuss length discrepancies.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: d4d4af7a10c8f78c30ff649fb4a02258ac4a9af2235efd81e0a3bf53bba396af
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

@@ -1,6 +1,6 @@
 # Research record EV-TX-VARA-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-tx
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    fec042c0721fc01f4a74b289ee74d5ee77ef7cc422330e3e56c7f3a0a100312f
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

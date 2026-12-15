@@ -1,6 +1,6 @@
 # Research record EV-HI-TEXT-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-hi
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    81fce72898ea4f9e07c2396c3c6578921bb94b387a70a8224e11ac0e7f25e856
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

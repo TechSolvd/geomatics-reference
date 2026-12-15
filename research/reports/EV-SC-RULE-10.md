@@ -1,6 +1,6 @@
 # Research record EV-SC-RULE-10
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-sc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a4cd800df6c56c3044e6d78e2bd321efb8571a73940d5c45bb5bdfce6725e75b
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

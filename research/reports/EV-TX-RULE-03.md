@@ -1,6 +1,6 @@
 # Research record EV-TX-RULE-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-tx
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e4a2cb0e4b7fc3487067055df08efbc1011309b08f16ef5ebef22477c45970e6
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

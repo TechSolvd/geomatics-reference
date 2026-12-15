@@ -1,0 +1,27 @@
+schema_version: '2'
+id: REC-REMOTE
+author: codex-coordinator
+clearance: public
+status: draft
+subject_id: SUB-REMOTE
+subject: Plan checkpoints around the accuracy claim
+evidence:
+- EV-AS-INDEX-01
+- EV-AS-NEWS-02
+- EV-AS-NEWS-03
+- EV-AS-NEWS-04
+- EV-AS-NEWS-05
+limitations:
+- Confirm the applicable standard, addenda and project terms before selecting thresholds.
+proposal: Reserve separate checkpoints for testing. Report horizontal and vertical results separately with
+  counts, distribution, survey uncertainty and vegetation conditions.
+classification: recommendation
+rationale: Checkpoint survey accuracy affects the result. A pooled value can hide differences between terrain
+  classes.
+applicability: Preliminary planning for aerial imagery, UAS and lidar.
+alternatives:
+- Document a reduced assessment with its limitations or collect additional checkpoints before claiming conformance.
+jurisdiction_exceptions:
+- Determine adoption separately for each contract and authority.
+pages:
+- pilots/proposals.md

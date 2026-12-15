@@ -1,6 +1,6 @@
 # Research record SRC-SC-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-sc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e18291514c62e203b996893346af0203a89e27c1aa915fbdeb60efcae8036a0f
+
 ## Notes
 
-    The code index at https://www.scstatehouse.gov/code/statmast allows copying code text and history. Consult the official printed volumes and intervening acts. Dates follow enactments for cited versions, including renumbering by Act 259 in 2016. Publication varies by provision.
+    The code index at https://www.scstatehouse.gov/code/statmast allows copying code text and history. Consult the official printed volumes and intervening acts. Dates follow enactments for cited versions, including renumbering by Act 259 in 2016. Publication varies by provision. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

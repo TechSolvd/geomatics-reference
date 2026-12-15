@@ -1,11 +1,11 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NC-RULE-01
 author: codex-nc
 source: SRC-NC-RULE
 section: 21 NCAC 56 .1603(1) angular closure
-page: null
+page: PDF 32–33
 discipline: Land surveying
 subject_id: SUB-ACCURACY
 subject: Boundary accuracy
@@ -36,3 +36,8 @@ measurement:
     Report preadjustment precision ratio or positional accuracy.
   relation: <=
   survey_class: AA
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: f95e5d746afe2b53e18c58a51e698be6f001c51ba81ea70b330c95ad960b6e01
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

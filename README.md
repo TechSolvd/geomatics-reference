@@ -4,7 +4,7 @@ A comprehensive, research-driven technical reference for land surveying, geodesy
 
 ## Survey & Geomatics Reference Manual
 
-The [charter](PROJECT.md) defines the scope and independence of this publication. The [outline](src/content/docs/outline.md) is provisional. The [disclaimer](src/content/docs/disclaimer.mdx) applies to all pages. Pilot research has not started.
+The [charter](PROJECT.md) defines the scope and independence of this publication. The [outline](src/content/docs/outline.md) is provisional. The [disclaimer](src/content/docs/disclaimer.mdx) applies to all pages. Stage 01 covers three jurisdictions, historical surveying and positional accuracy. See the [coverage ledger](docs/plan.md).
 
 ## Start locally
 
@@ -40,7 +40,7 @@ Use `just shell` for an ephemeral development shell or attach your editor to the
 - [Versioned schemas](scripts/research.py), [sample records](tests/fixtures/valid) and [example page](tests/fixtures/pages/exercise.md)
 - [Architectural decisions](docs/adr/0001-foundation.md)
 
-The [public research index](src/content/docs/research/index.mdx) and [methodology](src/content/docs/research/methodology.md) explain the decision trail. The production register contains no pilot findings. The static site keeps hand-authored guidance separate from generated record views. Fixtures stay in tests.
+The [public research index](src/content/docs/research/index.mdx) and [methodology](src/content/docs/research/methodology.md) explain the decision trail. The register includes checked observations and explicitly pending research. The static site keeps hand-authored guidance separate from generated record views. Fixtures stay in tests.
 
 [ADR 0002](docs/adr/0002-transparency.md) defines version 2 and the trusted review workflow. See the [finding dispositions](docs/review-ed311b1.md) and [licensing proposal](docs/licensing.md). Use the host virtual environment for hooks and reviewer commands. Normal builds are previews. Only `just release-build` generates GitHub evidence links after checking a fetched main revision.
 

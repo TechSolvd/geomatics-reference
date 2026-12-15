@@ -1,6 +1,6 @@
 # Research record EV-NC-LAW-06
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,10 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-nc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    ef49b6cac8b045dae7c14f1152c6ec30f8c802024ad611c3252ec8cdbe8f20c9
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
-      "Additional chapter requirements apply. The 2026 intern reference change is distinct from professional licensure."
+      "Additional chapter requirements apply. The 2026 intern reference change is distinct from professional licensure.",
+      "October 2026 dates this version of the amended text. Individual entry criteria can predate it."
     ]
 
 ## Replaces
@@ -30,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

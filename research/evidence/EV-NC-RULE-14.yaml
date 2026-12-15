@@ -1,11 +1,11 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NC-RULE-14
 author: codex-nc
 source: SRC-NC-RULE
 section: 21 NCAC 56 .1606(a)(3)
-page: null
+page: PDF 35
 discipline: Land surveying
 subject_id: SUB-TECH
 subject: Mapping and construction
@@ -30,3 +30,8 @@ provision:
   effective: 2014-08-01
   expires: null
   binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 535ae2e59e391529a495019a15b866ead18e1ec9a77b91225d9b7d4563203beb
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

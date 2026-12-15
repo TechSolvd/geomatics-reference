@@ -1,6 +1,6 @@
 # Research record EV-NC-RULE-12
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-nc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    85fc6ad150286e8c2619249207bcde439dd83541ea33a580a9d613963bc00563
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -43,6 +63,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Section
 
     21 NCAC 56 .1603(4) positional accuracy
+
+## Page
+
+    PDF 32–33
 
 ## Discipline
 

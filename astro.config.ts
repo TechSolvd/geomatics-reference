@@ -31,6 +31,28 @@ export default defineConfig({
             { label: "Review and verification", slug: "research/review" },
           ],
         },
+        {
+          label: "Stage 01 \u00b7 Pilot studies",
+          items: [
+            {
+              label: "Which tasks fall within surveying?",
+              link: "/pilots/practice/",
+            },
+            {
+              label: "Boundary checks and plat evidence",
+              link: "/pilots/boundary/",
+            },
+            { label: "Reading a chain survey", link: "/pilots/chains/" },
+            {
+              label: "Planning an aerial accuracy assessment",
+              link: "/pilots/mapping/",
+            },
+            {
+              label: "Four proposals for a project specification",
+              link: "/pilots/proposals/",
+            },
+          ],
+        },
         { label: "Disclaimer", slug: "disclaimer" },
       ],
     }),

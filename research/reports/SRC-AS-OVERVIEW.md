@@ -1,6 +1,6 @@
 # Research record SRC-AS-OVERVIEW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-as
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    c398beac6f70ac895e8ea5c814bf23327152b8e5545f419ec7ecfa149016da49
+
 ## Notes
 
-    © 2025 ASPRS. Public author overview, not the adopted text. No exact publication day shown. Use original paraphrases only. Check rights before provider processing.
+    © 2025 ASPRS. Public author overview, not the adopted text. No exact publication day shown. Use original paraphrases only. Check rights before provider processing. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -35,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

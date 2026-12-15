@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-NIST-01
 author: codex-hi
 source: SRC-HI-NIST
@@ -16,3 +16,8 @@ exceptions: []
 locator: Conversion table, rod and chain rows
 limitations:
 - Distinguish linear measures from the square rod.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: c03b60b6aad7d0ee2c0bc577a23ee02d2e7aefcc118eaaee91543abc83890da4
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

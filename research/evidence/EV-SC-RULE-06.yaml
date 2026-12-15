@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-SC-RULE-06
 author: codex-sc
 source: SRC-SC-RULE
@@ -37,3 +37,8 @@ measurement:
   conditions: Residential lots in closing, loan or mortgage surveys use the less restrictive of class requirements
     and maximum closure of 0.05 foot.
   relation: <=
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 65a610643677b386a18080161550257b844fa097b989621f44667d680d226f71
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

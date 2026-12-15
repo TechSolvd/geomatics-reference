@@ -1,6 +1,6 @@
 # Research record SRC-NC-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-nc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    fd44ad10f87bf6c3d81324c82174010dea8242c4d15b2c8ce6c5f73f1dae4886
+
 ## Notes
 
-    Board-hosted copy. The researcher also read section .1600 through the OAH web publication on December 15, 2026. Direct broker retrieval from OAH timed out. Independent review uses this Board snapshot only. Check later amendments and incorporated editions separately.
+    Board-hosted copy. The researcher also read section .1600 through the OAH web publication on December 15, 2026. Direct broker retrieval from OAH timed out. Independent review uses this Board snapshot only. Check later amendments and incorporated editions separately. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

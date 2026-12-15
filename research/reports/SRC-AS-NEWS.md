@@ -1,6 +1,6 @@
 # Research record SRC-AS-NEWS
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-as
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    fecdd8546fd44713b6334aa65b42989b92455ef8f73f94d24669f7c11fc7edd9
+
 ## Notes
 
-    Issuer announcement reproduced in an ASPRS community post. Distinguish adoption on June 24 from the June 28 announcement and the July posting. No automatic legal effect.
+    Issuer announcement reproduced in an ASPRS community post. Distinguish adoption on June 24 from the June 28 announcement and the July posting. No automatic legal effect. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -35,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

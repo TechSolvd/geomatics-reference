@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-GLO-03
 author: codex-hi
 source: SRC-HI-GLO
@@ -18,3 +18,8 @@ exceptions: []
 locator: Levelling the Chain and Plumbing the Pins, item 5, pp. 3–4 (PDF 9–10)
 limitations:
 - Departures introduce potential distance or endpoint errors. Magnitude requires site evidence.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 4af828af1e363feded4aad46cb5c120daf3e0dd858e2aef91b5cb8fa2991d3a0
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

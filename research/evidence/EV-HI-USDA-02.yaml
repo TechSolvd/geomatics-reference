@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-USDA-02
 author: codex-hi
 source: SRC-HI-USDA
@@ -23,3 +23,8 @@ measurement:
   measurement_type: Chain length
   conditions: A shared unit name can conceal different instrument lengths.
   relation: '='
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 49001e2597caba7d0f15bb4da6203698c4fa55b45ab6e0625ede540eb4132c24
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: SRC-NC-2026
 title: North Carolina Session Law 2026-41
 publisher: North Carolina General Assembly
@@ -17,5 +17,10 @@ sharing: public
 digest: a44598558a70f574492f2eef87abb3cdfd7624ef7e8ece3ccb55e3b6b6c1273d
 author: codex-nc
 notes: Commencement evidence for the cited amendments only. The consolidated code supplies the reading text.
+  Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 limitations:
 - No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: b70153e6b51a8f0c5837668e79a0f6bbf3b927f899c252a7c9202825ad6c642a

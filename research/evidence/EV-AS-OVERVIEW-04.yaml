@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-AS-OVERVIEW-04
 author: codex-as
 source: SRC-AS-OVERVIEW
@@ -18,3 +18,8 @@ exceptions: []
 locator: p. 250, Accuracy Assessment, condition 4
 limitations:
 - Do not infer vegetated counts or small-project conformance from this example.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 050225c8a66952131367aa1ae7b3fee3d2ead0631de61302b350667c64be8788
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

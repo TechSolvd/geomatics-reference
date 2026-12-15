@@ -1,6 +1,6 @@
 # Research record SRC-TX-VARA
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-tx
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    892808ab7c9650919b3e3fc36c17cbf048e5d557c031a4cd9f293e9526aee446
+
 ## Notes
 
-    Agency account of an archival item. No direct comparison with the original town survey. No legal commencement applies. Preserve attribution and omit the reproduced survey passage.
+    Agency account of an archival item. No direct comparison with the original town survey. No legal commencement applies. Preserve attribution and omit the reproduced survey passage. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

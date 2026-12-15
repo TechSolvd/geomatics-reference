@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: SRC-HI-TEXT
 title: Surveying and Levelling Instruments, Theoretically and Practically Described
 publisher: E. & F. N. Spon and W. F. Stanley & Co.
@@ -17,6 +17,11 @@ sharing: public
 digest: 02a8c8007f825fbdffc7b5ca4790d4cfac77d048ad8a731b7deea03d1d4fa0d1
 author: codex-hi
 notes: William Ford Stanley, Project Gutenberg eBook 63834. Public domain period text. Modern digital wrapper
-  excluded. Section references because transcription lacks print pagination.
+  excluded. Section references because transcription lacks print pagination. Stage01 at 922c278. Claude matched
+  original excerpts to the source. Bibliography checked separately.
 limitations:
 - No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 5ea4caee87395048ac202493be9567605836268df5804f681aca2274a1f33204

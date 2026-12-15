@@ -1,6 +1,6 @@
 # Research record SRC-NC-1998
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-nc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    34d3c623b08160381e364adbeb248c7a6522263e171c19de873b3b32e586ccda
+
 ## Notes
 
-    Commencement evidence for the cited amendments only. The consolidated code supplies the reading text.
+    Commencement evidence for the cited amendments only. The consolidated code supplies the reading text. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

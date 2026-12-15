@@ -1,6 +1,6 @@
 # Research record SRC-HI-TEXT
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-hi
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    5ea4caee87395048ac202493be9567605836268df5804f681aca2274a1f33204
+
 ## Notes
 
-    William Ford Stanley, Project Gutenberg eBook 63834. Public domain period text. Modern digital wrapper excluded. Section references because transcription lacks print pagination.
+    William Ford Stanley, Project Gutenberg eBook 63834. Public domain period text. Modern digital wrapper excluded. Section references because transcription lacks print pagination. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

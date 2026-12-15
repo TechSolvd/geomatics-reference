@@ -1,6 +1,6 @@
 # Research record SRC-SC-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-sc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    d795b991d8131a923975cd472dab2aac2335bfb1a833dd78b528f7d082ce0f48
+
 ## Notes
 
-    The regulation index at https://www.scstatehouse.gov/coderegs/statmast permits copying rule text, numbering and history. It identifies both issues 10 and 11 of volume 50 with October 23, 2026. Check subsequent registers. PDF page numbers count from one. Mathematical symbols degrade in extraction. Dates follow section amendment histories.
+    The regulation index at https://www.scstatehouse.gov/coderegs/statmast permits copying rule text, numbering and history. It identifies both issues 10 and 11 of volume 50 with October 23, 2026. Check subsequent registers. PDF page numbers count from one. Mathematical symbols degrade in extraction. Dates follow section amendment histories. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

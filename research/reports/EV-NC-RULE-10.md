@@ -1,6 +1,6 @@
 # Research record EV-NC-RULE-10
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-nc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    541f31bb9df4b91690889ab2d90dba5b4a955f04253585db2693bd30cac6ec08
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -43,6 +63,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Section
 
     21 NCAC 56 .1603(4) angular closure
+
+## Page
+
+    PDF 32–33
 
 ## Discipline
 

@@ -1,6 +1,6 @@
 # Research record EV-NC-RULE-15
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-nc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    7b2033e9ae8f12d9171f47bf49f22e5c417bd01e96fb0050b7cb6d4e280ec2b4
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -43,6 +63,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Section
 
     21 NCAC 56 .1608(a)
+
+## Page
+
+    PDF 37–38
 
 ## Discipline
 

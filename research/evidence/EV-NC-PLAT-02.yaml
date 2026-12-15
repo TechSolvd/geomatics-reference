@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NC-PLAT-02
 author: codex-nc
 source: SRC-NC-PLAT
@@ -29,3 +29,8 @@ provision:
   effective: 2017-07-01
   expires: null
   binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 4dbfaf01c3433bcdceedf963f4c206d4e9724ec8a71eba97df76972f5d8b6935
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

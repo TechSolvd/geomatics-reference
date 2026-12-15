@@ -1,6 +1,6 @@
 # Research record SRC-AS-INDEX
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-as
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b1cd1148cae38879ffa0153b1020c0e63d71b12f0b49d7248cebd9ddf4fa90c7
+
 ## Notes
 
-    Issuer catalogue listing. No catalogue publication date identified. This is metadata about a standard, not the full normative text.
+    Issuer catalogue listing. No catalogue publication date identified. This is metadata about a standard, not the full normative text. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -35,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

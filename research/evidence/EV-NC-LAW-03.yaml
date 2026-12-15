@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NC-LAW-03
 author: codex-nc
 source: SRC-NC-LAW
@@ -29,3 +29,8 @@ provision:
   effective: 2026-10-01
   expires: null
   binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: a005f9f0df2b2b2133bad97075688b0675ca2cf6c8f8f0e3e183f0d4bfea4eff
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

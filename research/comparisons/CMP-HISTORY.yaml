@@ -1,0 +1,35 @@
+schema_version: '2'
+id: CMP-HISTORY
+author: codex-coordinator
+clearance: public
+status: draft
+subject_id: SUB-HISTORY
+subject: Reconstructing historic evidence
+evidence:
+- EV-HI-GLO-01
+- EV-HI-GLO-03
+- EV-HI-GLO-04
+- EV-HI-1871-01
+- EV-HI-TEXT-02
+- EV-HI-TEXT-03
+- EV-HI-TEXT-04
+- EV-HI-NOAA-01
+- EV-HI-NOAA-02
+- EV-HI-NOAA-03
+- EV-TX-PUBLIC-03
+- EV-TX-PUBLIC-04
+- EV-TX-VARA-01
+- EV-TX-VARA-02
+- EV-TX-RULE-03
+limitations:
+- Contemporary fieldbooks, calibration records, adjacent calls and actual closure observations are needed for
+  a site-specific accuracy estimate.
+method: Separate instrumental errors, tally errors, meridian assumptions and acceptance of monuments. Contrast
+  written retracement instructions with observed case histories.
+analysis: The township trial-line check triggers retracing in one example. It supplies no empirical population
+  accuracy. Four Corners illustrates the difference between reference choice, an uncertain reconstruction and
+  modern coordinates of an accepted monument. In Texas the present coordinate-system vara cannot by itself
+  reconstruct the Mexican measure recorded in 1828.
+disagreements:
+- The Texas archival account gives inconsistent expressions for the earlier vara. Preserve both readings and
+  seek the original before selecting a conversion.

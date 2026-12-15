@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-NIST-02
 author: codex-hi
 source: SRC-HI-NIST
@@ -16,3 +16,8 @@ exceptions: []
 locator: Conversion table, link and mile rows
 limitations:
 - These relations use 66-foot chains.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 651d7737ca44745d3a31a75da4f4e7bd93bc658c016e05cbe4c06d65823aa876
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

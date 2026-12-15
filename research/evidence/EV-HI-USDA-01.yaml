@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-USDA-01
 author: codex-hi
 source: SRC-HI-USDA
@@ -23,3 +23,8 @@ measurement:
   measurement_type: Chain length
   conditions: Identify the chain convention before conversion.
   relation: '='
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 6c6d8419a024f2d0d7246cdfed416100506ff6def1b0e84d5d1afd415fc0e7aa
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

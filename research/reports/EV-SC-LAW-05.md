@@ -1,6 +1,6 @@
 # Research record EV-SC-LAW-05
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,10 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-sc
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    7875c1e1a368ee40ff86c7b2d41ac5e80f1e7847a95c9baabb2daf3b0c4e23c4
+
+## Notes
+
+    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+
 ## Limitations
 
     [
-      "Identify the authorizing federal law in each case."
+      "Identify the authorizing federal law in each case.",
+      "2016 dates clause (A)(4). Amendments in 2017 and 2018 concern other provisions."
     ]
 
 ## Replaces
@@ -30,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

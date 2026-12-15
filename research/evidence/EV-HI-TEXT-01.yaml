@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-TEXT-01
 author: codex-hi
 source: SRC-HI-TEXT
@@ -18,3 +18,8 @@ exceptions: []
 locator: § 720, Feet Chains
 limitations:
 - Confirm the actual chain and link convention rather than assuming a fixed link count.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 81fce72898ea4f9e07c2396c3c6578921bb94b387a70a8224e11ac0e7f25e856
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

@@ -1,11 +1,11 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NC-RULE-02
 author: codex-nc
 source: SRC-NC-RULE
 section: 21 NCAC 56 .1603(1) ratio of precision
-page: null
+page: PDF 32–33
 discipline: Land surveying
 subject_id: SUB-ACCURACY
 subject: Boundary accuracy
@@ -37,3 +37,8 @@ measurement:
   relation: '>='
   survey_class: AA
   statistic: Unadjusted precision ratio
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: bcc436ae00b0078e4a8e6faa3c962b48fcd9e3deccb3436fb35e135138e9f068
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-GLO-01
 author: codex-hi
 source: SRC-HI-GLO
@@ -18,3 +18,8 @@ exceptions: []
 locator: Of Measurements, Chaining, and Marking, item 1, p. 2 (PDF 8)
 limitations:
 - Ordinary compass use was allowed for subdivision and meanders when reliable.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 69ca47a29589befd3e204bed6b1ef0c55956da3677521028f7f9954e052a310f
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

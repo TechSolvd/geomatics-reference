@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-AS-OVERVIEW-05
 author: codex-as
 source: SRC-AS-OVERVIEW
@@ -18,3 +18,8 @@ exceptions: []
 locator: p. 251, Accuracy Reporting, list of statistics
 limitations:
 - Reporting a statistic alone does not establish conformity.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 08001022f10f57df19b9f74ff645b9de8873104342f03df9f3a1537fc3e5bc63
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

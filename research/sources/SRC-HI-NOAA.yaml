@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: SRC-HI-NOAA
 title: Why the Four Corners Monument is in Exactly the Right Place
 publisher: NOAA National Geodetic Survey
@@ -17,5 +17,10 @@ sharing: public
 digest: f53ab9e4dc7340cfb3260e0c7154c9ace8b7a790fab1e58a33493915cddf99c2
 author: codex-hi
 notes: Federal retrospective on one monument. No inference about other boundaries or historical survey methods.
+  Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 limitations:
 - No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: c22627d5140db396c4ec1b1f82a7a5d80924d586aa9a8be8dc9705cb36ed5704

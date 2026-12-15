@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: SRC-NC-1998
 title: North Carolina Session Law 1998-118
 publisher: North Carolina General Assembly
@@ -17,5 +17,10 @@ sharing: public
 digest: 230125442b9fcde8c132a4d529dee5fba15f80b9a14c57a86300ef357a260269
 author: codex-nc
 notes: Commencement evidence for the cited amendments only. The consolidated code supplies the reading text.
+  Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 limitations:
 - No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 34d3c623b08160381e364adbeb248c7a6522263e171c19de873b3b32e586ccda

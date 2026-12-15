@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HI-NIST-03
 author: codex-hi
 source: SRC-HI-NIST
@@ -16,3 +16,8 @@ exceptions: []
 locator: Conversion table, acre row
 limitations:
 - Use consistent underlying foot definitions.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 3bc875e1ebae121e3cf2c79e4d6eb357d2bb2d58bf079e1b4996ded51075c116
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

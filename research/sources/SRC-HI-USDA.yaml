@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: SRC-HI-USDA
 title: Chemical Control of Brush Regrowth on Fuel-Breaks
 publisher: USDA Forest Service
@@ -17,6 +17,11 @@ sharing: public
 digest: 46d9b6182b95e6af47dc5a0e7179d21d81f32ee14cfcdd8ee15cff6b2c6adefd
 author: codex-hi
 notes: Joint forestry report, selected unit facts from table 10 only. Its SI values are rounded. Preserve original
-  attribution and exclude reproductions.
+  attribution and exclude reproductions. Stage01 at 922c278. Claude matched original excerpts to the source.
+  Bibliography checked separately.
 limitations:
 - No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 3bc339a025f3a62db2e5c8ded871cfb5da3ad887bde0a9d570574d635d3d752f

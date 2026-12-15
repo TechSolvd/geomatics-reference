@@ -1,6 +1,6 @@
 # Research record SRC-HI-USDA
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-hi
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    3bc339a025f3a62db2e5c8ded871cfb5da3ad887bde0a9d570574d635d3d752f
+
 ## Notes
 
-    Joint forestry report, selected unit facts from table 10 only. Its SI values are rounded. Preserve original attribution and exclude reproductions.
+    Joint forestry report, selected unit facts from table 10 only. Its SI values are rounded. Preserve original attribution and exclude reproductions. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

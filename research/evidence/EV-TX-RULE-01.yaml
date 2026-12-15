@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-TX-RULE-01
 author: codex-tx
 source: SRC-TX-RULE
@@ -27,3 +27,8 @@ provision:
   effective: 2021-04-01
   expires: null
   binding: conditional
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 186a1f2e2ec48ee361135b2c8b46d33bfc6e3f7187e635c3299eec436da122df
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.

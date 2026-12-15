@@ -1,6 +1,6 @@
 # Research record SRC-HI-1871
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-hi
 
+## Reviewer
+
+    claude-stage01
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    ffb43e5ece7e80f907cbc024741de51a4de843daa53e343ffd7c445c3e2fc2e6
+
 ## Notes
 
-    Historical U.S. instructions. BLM-hosted digitization. Check OCR against page. Preserve attribution and avoid reproduction.
+    Historical U.S. instructions. BLM-hosted digitization. Check OCR against page. Preserve attribution and avoid reproduction. Short title corrected by visual inspection of PDF page 7, Washington, Government Printing Office, 1871. Stage01 at 922c278. Claude matched original excerpts to the source. Bibliography checked separately.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -42,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Title
 
-    Manual of Instructions for the Survey of the Public Lands of the United States
+    Instructions to the Surveyors General of Public Lands of the United States
 
 ## Publisher
 

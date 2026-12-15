@@ -1,0 +1,29 @@
+schema_version: '2'
+id: REC-HISTORY
+author: codex-coordinator
+clearance: public
+status: draft
+subject_id: SUB-HISTORY
+subject: Retain the original calls and competing reconstructions
+evidence:
+- EV-HI-GLO-02
+- EV-HI-GLO-03
+- EV-HI-TEXT-02
+- EV-HI-NOAA-01
+- EV-HI-NOAA-03
+- EV-TX-PUBLIC-03
+- EV-TX-PUBLIC-04
+- EV-TX-RULE-03
+limitations:
+- Resolve evidentiary weight through local professional judgment.
+proposal: Transcribe original units and bearings first. Test plausible instrument, meridian and slope assumptions
+  separately. Compare resulting positions with monument and record evidence.
+classification: recommendation
+rationale: A precise new position cannot identify a historical convention by itself.
+applicability: Historical reconstruction and retracement planning.
+alternatives:
+- Retain multiple scenarios and seek further documentary or field evidence.
+jurisdiction_exceptions:
+- Respect the scope of the Texas coordinate statute and local retracement law.
+pages:
+- pilots/proposals.md

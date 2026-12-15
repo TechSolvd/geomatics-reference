@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-SC-RULE-03
 author: codex-sc
 source: SRC-SC-RULE
@@ -38,3 +38,8 @@ measurement:
   relation: '>='
   survey_class: C
   statistic: Unadjusted precision ratio
+reviewer: claude-stage01
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 0f34294df1cc4718d23ea035a83cf3c60f8a966b95fb002417204d6ebae44e57
+notes: Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
