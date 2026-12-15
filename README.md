@@ -20,7 +20,7 @@ mise exec -- just dev
 
 With mise activated, use `just` directly. Open the local URL printed by Astro. Use `pnpm exec astro dev stop` if it starts detached. Run `just check` for the host suite or `just build` to validate research, build dist and check links.
 
-For a container-only toolchain use Docker Compose v2, Git, Python 3, Just 1.59 and the Dev Container CLI. Run the following from a trusted checkout.
+For container builds use Docker Compose v2, Git, Python 3, Just 1.59 and the Dev Container CLI. Run the following from a trusted checkout.
 
 ```sh
 just hooks
@@ -40,4 +40,6 @@ Use `just shell` for an ephemeral development shell or attach your editor to the
 - [Versioned schemas](scripts/research.py), [sample records](tests/fixtures/valid) and [example page](tests/fixtures/pages/exercise.md)
 - [Architectural decisions](docs/adr/0001-foundation.md)
 
-The research directory starts empty. Only manually authored pages in src/content/docs are published by the static build. Fixtures stay in tests.
+The [public research index](src/content/docs/research/index.mdx) and [methodology](src/content/docs/research/methodology.md) explain the decision trail. The production register contains no pilot findings. The static site keeps hand-authored guidance separate from generated record views. Fixtures stay in tests.
+
+[ADR 0002](docs/adr/0002-transparency.md) defines version 2 and the trusted review workflow. See the [finding dispositions](docs/review-ed311b1.md) and [licensing proposal](docs/licensing.md). Use the host virtual environment for hooks and reviewer commands. Normal builds are previews. Only `just release-build` generates GitHub evidence links after checking a fetched main revision.

@@ -2,6 +2,7 @@
 title: Publication outline
 description: Provisional subject hierarchy for the manual.
 citations: []
+kind: information
 ---
 
 The planned chapters below will open as verified material becomes available.

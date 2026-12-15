@@ -20,3 +20,9 @@ The [subject outline](src/content/docs/outline.md) defines the provisional scope
 ## Accountability
 
 The coordinator maintains coverage and assignments. Verifiers attest to evidence. Independent technical reviewers assess synthesis and page proofs. A human maintainer controls integration and release. Automation can reject incomplete submissions. It cannot certify legal meaning, identity, correctness or permission.
+
+## Permanent public research record
+
+Transparency and reproducibility are release requirements. Preserve every cleared source record, finding, disagreement, comparison, verification decision, limitation, rejection and retired recommendation in [research](research/) and Git history. Keep governance in [docs](docs/) and reviewed prose in [the manual](src/content/docs/). Generate public reports and indexes from those canonical records. Every substantive published claim must lead to its reviewed support, a commit-pinned record, the original authority and the page's technical and editorial decisions. Retain earlier decisions when the evidence changes.
+
+Publish only cleared original writing and authorized metadata. Exclude confidential or commercially restricted source material even from history, intermediate commits and fixtures. A declared reviewer role and a passing build cannot establish professional credentials. See [the transparency decision](docs/adr/0002-transparency.md) and [proposed licensing structure](docs/licensing.md).

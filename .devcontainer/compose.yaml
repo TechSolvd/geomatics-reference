@@ -31,32 +31,5 @@ services:
         for file in package.json uv.lock pyproject.toml mise.toml pnpm-lock.yaml pnpm-workspace.yaml; do
           cmp "$$file" "/input/$$file" || exit 1;
         done;
-        tar -C /input --exclude=.git --exclude=node_modules --exclude=.venv --exclude=.astro --exclude=dist --exclude=.worktrees --exclude=.local-sources --exclude=.env --exclude=".env.*" -cf - . | tar -xf -;
+        tar -C /input --exclude=.git --exclude=node_modules --exclude=.venv --exclude=.generated --exclude=.astro --exclude=dist --exclude=.worktrees --exclude=.local-sources --exclude=.env --exclude=".env.*" -cf - . | tar -xf -;
         just check'
-
-  codex:
-    <<: *base
-    profiles: [agents]
-    volumes:
-      - ${SNAPSHOT:-..}:/workspace:ro
-      - codex-state:/home/developer/.codex
-
-  claude:
-    <<: *base
-    profiles: [agents]
-    environment:
-      HOME: /claude-state
-      CLAUDE_CODE_DISABLE_AUTO_MEMORY: "1"
-      MISE_DATA_DIR: /home/developer/.local/share/mise
-      MISE_GLOBAL_CONFIG_FILE: /home/developer/.config/mise/config.toml
-    volumes:
-      - ${SNAPSHOT:-..}:/workspace:ro
-      - claude-state:/claude-state
-
-volumes:
-  codex-state:
-    external: true
-    name: agentic-codex
-  claude-state:
-    external: true
-    name: agentic-claude

@@ -1,0 +1,26 @@
+---
+import {catalog} from "../catalog";
+const all=Object.values(catalog.entries);
+const completed=all.filter(i=>i.source && i.status==="verified");
+const groups=["Jurisdiction","Discipline","Subject"].map(label=>{
+ const map=new Map<string,typeof all>();
+ for(const item of completed){
+  const key=label==="Jurisdiction"?catalog.entries[item.source!]!.jurisdiction!:label==="Discipline"?item.discipline!:item.subject_id!;
+  map.set(key,[...(map.get(key)??[]),item]);
+ }
+ return {label,rows:[...map].sort(([a],[b])=>a.localeCompare(b,"en"))};
+});
+---
+{!completed.length && <p>No verified findings have been released.</p>}
+{groups.map(group=><section><h2>{group.label}</h2>
+{group.rows.map(([key,items])=><details><summary>{key} ({items.length})</summary><ul>
+{items.map(item=><li><a href={"#"+item.id}>{item.subject} · {item.id}</a></li>)}
+</ul></details>)}</section>)}
+<h2>Decision archive</h2>
+<p><a href={catalog.base}>Repository</a> · <a href={catalog.base+"/commits/main/"}>Revision history</a></p>
+{all.map(item=><article id={item.id}>
+<h3>{item.id} · {item.subject ?? item.title ?? item.page}</h3>
+<p>{item.status} · {item.reviewer_kind} {item.reviewed_on} · <a href={item.report}>Report</a> · <a href={item.record}>YAML</a> {item.history && <a href={item.history}>History</a>}</p>
+{item.url && <p><a href={item.url}>{item.publisher} · {item.edition ?? "edition unknown"}</a></p>}
+{item.support.length>0 && <p>Supporting records {item.support.map(id=><a href={"#"+id}>{id} </a>)}</p>}
+</article>)}

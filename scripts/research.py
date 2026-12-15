@@ -1,4 +1,4 @@
-"""Version 1 exchange format and editorial release checks."""
+"""Version 2 exchange format and editorial release checks."""
 
 import re
 from datetime import date
@@ -7,7 +7,6 @@ from pathlib import Path
 from typing import Annotated, Literal, Self
 
 import yaml
-from markdown_it import MarkdownIt
 from pydantic import (
     BaseModel,
     ConfigDict,
@@ -36,29 +35,56 @@ def read_yaml(data):
 
 
 class Model(BaseModel):
-    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+    model_config = ConfigDict(
+        extra="forbid", allow_inf_nan=False, hide_input_in_errors=True
+    )
+
+
+Digest = Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]
+SubjectID = Annotated[str, Field(pattern=r"^SUB-[A-Z0-9]+(-[A-Z0-9]+)*$")]
+Identity = Annotated[
+    str,
+    StringConstraints(
+        strip_whitespace=True, pattern=r"^[a-zA-Z0-9][a-zA-Z0-9._@-]{1,100}$"
+    ),
+]
+ReviewDate = Annotated[date, Field(strict=True)]
 
 
 class Record(Model):
-    schema_version: Literal["1"]
-    author: Text
-    reviewer: Text | None = None
-    reviewed_on: date | None = None
+    schema_version: Literal["2"]
+    clearance: Literal["public"]
+    author: Identity
+    reviewer: Identity | None = None
+    reviewer_kind: Literal["agent", "human", "professional"] | None = None
+    reviewed_on: ReviewDate | None = None
+    review_digest: Digest | None = None
     notes: Text | None = None
+    limitations: list[Text]
+    replaces: list[Text] = []
 
     @model_validator(mode="after")
     def independent(self) -> Self:
+        signature = [
+            self.reviewer,
+            self.reviewer_kind,
+            self.reviewed_on,
+            self.review_digest,
+        ]
+        if self.status in ("pending", "draft", "in-review"):
+            if any(signature):
+                raise ValueError("clear stale review when reopening")
+        elif not (all(signature) and self.notes):
+            raise ValueError("missing review evidence or disposition notes")
         if self.reviewer and self.author.casefold() == self.reviewer.casefold():
             raise ValueError("self-review prohibited")
-        if self.status in ("verified", "approved") and not (
-            self.reviewer and self.reviewed_on and self.notes
-        ):
-            raise ValueError("missing review evidence")
+        if self.reviewed_on and self.reviewed_on > date.today():
+            raise ValueError("future review date")
         return self
 
 
 class Research(Record):
-    status: Literal["pending", "verified", "disputed", "superseded"]
+    status: Literal["pending", "verified", "disputed", "rejected", "superseded"]
 
 
 class Source(Research):
@@ -77,24 +103,76 @@ class Source(Research):
     ]
     jurisdiction: Text
     edition: Text | None
-    published: date | None
-    effective: date | None
-    accessed: date
+    published: ReviewDate | None
+    effective: ReviewDate | None
+    accessed: ReviewDate
     url: HttpUrl
     rights: Text
+    sharing: Literal["public", "metadata-only"]
+    digest: Digest | None
 
     @model_validator(mode="after")
     def public_url(self) -> Self:
-        if self.url.username or self.url.password:
-            raise ValueError("credentials prohibited in source URLs")
+        if (
+            self.url.username
+            or self.url.password
+            or self.url.query is not None
+            or self.url.fragment
+        ):
+            raise ValueError(
+                "use a canonical URL without credentials, query or fragment"
+            )
+        if (
+            self.accessed > date.today()
+            or self.reviewed_on
+            and self.reviewed_on < self.accessed
+        ):
+            raise ValueError("invalid source access date")
         return self
 
 
 class Measurement(Model):
-    value: Decimal
+    value: Annotated[
+        str,
+        Field(
+            strict=True,
+            pattern=r"^[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[Ee][+-]?[0-9]+)?$",
+        ),
+    ]
+    original: Text
+    measurement_type: Text
     unit: Text
     relation: Literal["<", "<=", "=", ">=", ">", "±"]
     conditions: Text
+    statistic: Text | None = None
+    confidence: Text | None = None
+    dimensionality: Text | None = None
+    reference_frame: Text | None = None
+    procedure: Text | None = None
+    survey_class: Text | None = None
+    methodology: Text | None = None
+
+    @property
+    def decimal(self) -> Decimal:
+        return Decimal(self.value)
+
+
+class Provision(Model):
+    jurisdiction: Text
+    activity: Text
+    actors: list[Text] = Field(min_length=1)
+    trigger: Text
+    exemptions: list[Text]
+    effective: ReviewDate | None
+    expires: ReviewDate | None
+    incorporated: list[SourceID] = []
+    binding: Literal["unknown", "binding", "advisory", "conditional"]
+
+    @model_validator(mode="after")
+    def period(self) -> Self:
+        if self.expires and self.effective and self.expires < self.effective:
+            raise ValueError("invalid effective period")
+        return self
 
 
 class Evidence(Research):
@@ -103,48 +181,110 @@ class Evidence(Research):
     section: Text | None
     page: Text | None
     discipline: Text
+    subject_id: SubjectID
     subject: Text
     finding: Text
     classification: Literal["fact", "legal", "standard", "practice", "historical"]
     applicability: Text
     exceptions: list[Text]
     measurement: Measurement | None = None
+    provision: Provision | None = None
     locator: Text
-    quotation: Text | None = None
     conflicts: list[EvidenceID] = []
 
 
-class Recommendation(Record):
-    id: RecommendationID
+class Synthesis(Record):
+    subject_id: SubjectID
     subject: Text
+    evidence: list[EvidenceID] = Field(min_length=1)
+    status: Literal[
+        "draft",
+        "in-review",
+        "approved",
+        "rejected",
+        "withdrawn",
+        "historical",
+        "superseded",
+    ]
+
+
+class Comparison(Synthesis):
+    id: Annotated[str, Field(pattern=r"^CMP-[A-Z0-9]+(-[A-Z0-9]+)*$")]
+    method: Text
+    analysis: Text
+    disagreements: list[Text]
+
+
+class Recommendation(Synthesis):
+    id: RecommendationID
     proposal: Text
     classification: Literal["recommendation", "alternative"]
     rationale: Text
-    evidence: list[EvidenceID] = Field(min_length=1)
     applicability: Text
-    limitations: list[Text]
     alternatives: list[Text]
     jurisdiction_exceptions: list[Text]
-    status: Literal["draft", "in-review", "approved", "withdrawn"]
+    comparisons: list[Text] = []
     pages: list[Text]
 
 
-class Page(BaseModel):
-    title: Text
-    description: Text
-    citations: list[EvidenceID | RecommendationID]
+class Proof(Record):
+    id: Annotated[str, Field(pattern=r"^PUB-[A-Z0-9]+(-[A-Z0-9]+)*$")]
+    page: Text
+    citations: list[EvidenceID | RecommendationID] = Field(min_length=1)
+    status: Literal["approved", "withdrawn", "rejected", "superseded"]
+    editorial_status: Literal["approved", "withdrawn", "rejected"]
+    editor: Identity
+    edited_on: ReviewDate
+    editorial_notes: Text
+    content_digest: Digest
+
+    @model_validator(mode="after")
+    def editorial(self) -> Self:
+        if self.editor.casefold() in {self.author.casefold(), self.reviewer.casefold()}:
+            raise ValueError("editor must be independent")
+        if self.edited_on > date.today() or self.edited_on < self.reviewed_on:
+            raise ValueError("invalid editorial date")
+        if self.status == "approved" and (
+            self.reviewer_kind != "professional" or self.editorial_status != "approved"
+        ):
+            raise ValueError("professional and editorial approval required")
+        return self
 
 
-def records(root):
+TYPES = {
+    "sources": Source,
+    "evidence": Evidence,
+    "recommendations": Recommendation,
+    "comparisons": Comparison,
+    "publications": Proof,
+}
+
+
+def records(root, *, preparing=False):
     result = {}
-    types = {"sources": Source, "evidence": Evidence, "recommendations": Recommendation}
     for path in sorted(root.rglob("*")):
-        if path.is_dir() or path.name == ".gitkeep":
+        if path.is_symlink():
+            raise ValueError("no links in research")
+        if path.is_dir():
+            continue
+        if (
+            path.parent.name == "reports"
+            and path.parent.parent == root
+            and path.suffix == ".md"
+        ):
+            continue
+        if path.name == ".gitkeep" and not path.stat().st_size:
             continue
         try:
             if path.suffix != ".yaml" or path.parent.parent != root:
                 raise ValueError("expected research/<collection>/<id>.yaml")
-            item = types[path.parent.name].model_validate(read_yaml(path.read_text()))
+            raw = read_yaml(path.read_text(encoding="utf-8"))
+            if preparing and isinstance(raw, dict):
+                if raw.get("status") not in ("pending", "draft", "in-review"):
+                    raw.setdefault("review_digest", "0" * 64)
+                if path.parent.name == "publications":
+                    raw.setdefault("content_digest", "0" * 64)
+            item = TYPES[path.parent.name].model_validate(raw)
             if item.id in result:
                 raise ValueError(f"duplicate ID {item.id}")
             if path.stem != item.id:
@@ -155,81 +295,265 @@ def records(root):
     return result
 
 
-def validate(root=Path("research"), docs=Path("src/content/docs")):
-    data = records(root)
-    pages = {}
-    for path in docs.rglob("*"):
-        if path.suffix not in (".md", ".mdx"):
-            continue
-        name = path.relative_to(docs).as_posix()
-        start, header, body = path.read_text().split("---", 2)
-        if start:
-            raise ValueError(f"{name}: missing frontmatter")
-        page = Page.model_validate(read_yaml(header))
-        mentioned = set(re.findall(r"\b(?:EV|REC)-[A-Z0-9]+(?:-[A-Z0-9]+)*\b", body))
-        if mentioned != set(page.citations):
-            raise ValueError(f"{name}: citation IDs disagree with body")
-        pages[name] = (page, body)
+def dependencies(item):
+    if isinstance(item, Evidence):
+        return [item.source, *(item.provision.incorporated if item.provision else [])]
+    if isinstance(item, Synthesis):
+        return [
+            *item.evidence,
+            *(item.comparisons if isinstance(item, Recommendation) else []),
+        ]
+    if isinstance(item, Proof):
+        return item.citations
+    return []
 
-    def lookup(key, owner):
-        if key not in data:
-            raise ValueError(f"{owner}: unknown reference {key}")
-        return data[key]
 
+def digest(value):
+    import hashlib
+    import json
+
+    return hashlib.sha256(
+        json.dumps(
+            value, sort_keys=True, ensure_ascii=False, separators=(",", ":")
+        ).encode()
+    ).hexdigest()
+
+
+def review_digest(item, data):
+    content = item.model_dump(
+        mode="json", exclude={"review_digest", "accessed", "pages"}
+    )
+    if item.status in ("verified", "approved"):
+        content["support"] = {
+            key: review_digest(data[key], data) for key in dependencies(item)
+        }
+    return digest(content)
+
+
+def check_graph(data):
     for key, item in data.items():
+
+        def require(ref, kind, key=key):
+            if not isinstance(data.get(ref), kind) or ref == key:
+                raise ValueError(f"{key}: unknown reference or wrong type {ref}")
+            return data[ref]
+
+        for ref in item.replaces:
+            if require(ref, type(item)).status not in (
+                "superseded",
+                "withdrawn",
+                "rejected",
+                "historical",
+            ):
+                raise ValueError(f"{key}: replacement requires retired predecessor")
         if isinstance(item, Evidence):
-            source = lookup(item.source, key)
-            for conflict in item.conflicts:
-                lookup(conflict, key)
-                if conflict == key:
-                    raise ValueError(f"{key}: self conflict")
-            if item.status == "verified":
-                if source.author.casefold() == item.reviewer.casefold():
-                    raise ValueError(f"{key}: source author cannot verify extraction")
-                if source.status != "verified":
-                    raise ValueError(f"{key}: unverified source")
-                if item.classification == "legal" and (
-                    not source.effective
-                    or source.source_type not in ("statute", "rule")
+            for ref in item.conflicts:
+                if key not in require(ref, Evidence).conflicts:
+                    raise ValueError(f"{key}: conflict must be reciprocal")
+            if item.classification == "legal" and item.status == "verified":
+                provision = item.provision
+                if (
+                    not provision
+                    or not provision.effective
+                    or provision.binding not in ("binding", "conditional")
+                    or require(item.source, Source).source_type
+                    not in ("statute", "rule")
                 ):
                     raise ValueError(f"{key}: missing dated legal authority")
+            if item.provision:
+                for ref in item.provision.incorporated:
+                    if require(ref, Source).source_type != "standard":
+                        raise ValueError("expected incorporated standard")
         if isinstance(item, Recommendation):
-            for ref in item.evidence:
-                evidence = lookup(ref, key)
-                if evidence.status != "verified":
-                    raise ValueError(f"{key}: unverified evidence {ref}")
-                if item.reviewer and item.reviewer.casefold() in {
-                    evidence.author.casefold(),
-                    data[evidence.source].author.casefold(),
-                }:
-                    raise ValueError(f"{key}: reviewer contributed underlying research")
-            for name in item.pages:
-                if name not in pages or key not in pages[name][0].citations:
-                    raise ValueError(f"{key}: missing page backlink {name}")
-
-    for name, (page, body) in pages.items():
-        if (
-            name not in {"index.md", "outline.md", "disclaimer.mdx"}
-            and not page.citations
-        ):
-            raise ValueError(f"{name}: uncited page")
-        links = {
-            token.attrGet("href")
-            for block in MarkdownIt().parse(body)
-            for token in block.children or []
-            if token.type == "link_open"
-        }
-        for key in page.citations:
-            item = lookup(key, name)
-            if item.status not in ("approved", "verified"):
-                raise ValueError(f"{name}: missing or unreviewed citation {key}")
-            if isinstance(item, Recommendation):
-                if name not in item.pages or not set(item.evidence) <= set(
-                    page.citations
+            for ref in item.comparisons:
+                if not set(require(ref, Comparison).evidence) <= set(item.evidence):
+                    raise ValueError("comparison support missing")
+            if item.status == "approved" and item.reviewer_kind != "professional":
+                raise ValueError("professional approval required")
+        active = item.status in ("verified", "approved", "draft", "in-review")
+        for ref in dependencies(item):
+            other = require(ref, Record)
+            if active and other.status not in ("verified", "approved"):
+                raise ValueError(f"{key}: unverified evidence or source {ref}")
+            if active and item.reviewed_on and other.reviewed_on > item.reviewed_on:
+                raise ValueError(f"{key}: review predates supporting review")
+            if active and isinstance(other, Evidence) and other.provision:
+                p = other.provision
+                if (
+                    p.effective
+                    and p.effective > date.today()
+                    or p.expires
+                    and p.expires < date.today()
                 ):
-                    raise ValueError(f"{name}: incomplete recommendation trail {key}")
-            elif str(data[item.source].url) not in links or item.locator not in body:
-                raise ValueError(f"{name}: missing source URL or locator for {key}")
+                    raise ValueError(f"{key}: inactive provision")
+        if active and item.reviewer:
+            pending = list(dependencies(item))
+            seen = set()
+            while pending:
+                ref = pending.pop()
+                if ref in seen:
+                    continue
+                seen.add(ref)
+                other = require(ref, Record)
+                reviewers = {item.reviewer.casefold()}
+                if isinstance(item, Proof):
+                    reviewers.add(item.editor.casefold())
+                if other.author.casefold() in reviewers:
+                    raise ValueError(f"{key}: reviewer contributed underlying research")
+                pending.extend(dependencies(other))
+        chain = list(item.replaces)
+        seen = set()
+        while chain:
+            ref = chain.pop()
+            if ref == key:
+                raise ValueError("replacement cycle")
+            if ref not in seen:
+                seen.add(ref)
+                chain.extend(require(ref, type(item)).replaces)
+    for key, item in data.items():
+        if item.review_digest and item.review_digest != review_digest(item, data):
+            raise ValueError(f"{key}: stale review digest, reopen review")
+
+
+INFO = {
+    "index.md",
+    "outline.md",
+    "disclaimer.mdx",
+    "research/index.mdx",
+    "research/methodology.md",
+    "research/sources.md",
+    "research/review.md",
+}
+LABELS = {
+    "fact": "Verified fact",
+    "legal": "Regulatory requirement",
+    "standard": "Industry standard provision",
+    "practice": "Professional practice",
+    "historical": "Historical practice",
+    "recommendation": "Reviewed recommendation",
+    "alternative": "Alternative method",
+}
+
+
+class Page(Model):
+    title: Text
+    description: Text
+    citations: list[EvidenceID | RecommendationID]
+    kind: Literal["information", "reviewed", "educational-draft", "proposal", "example"]
+    proof: Text | None = None
+
+
+def read_page(path):
+    text = path.read_text(encoding="utf-8")
+    match = re.match(
+        r"\A---[ \t]*\n(.*?)^---[ \t]*(?:\n|$)", text, re.MULTILINE | re.DOTALL
+    )
+    if not match:
+        raise ValueError(f"{path}: missing or malformed frontmatter")
+    return Page.model_validate(read_yaml(match[1])), text[match.end() :]
+
+
+def page_digest(page, body):
+    return digest([page.model_dump(), body.strip()])
+
+
+def claims(name, body, page, data):
+    from markdown_it import MarkdownIt
+
+    tokens = MarkdownIt().parse(body)
+    found = set()
+    for token in tokens:
+        if token.type in (
+            "heading_open",
+            "heading_close",
+            "paragraph_open",
+            "paragraph_close",
+        ):
+            continue
+        if token.type != "inline":
+            raise ValueError(f"{name}: use plain claim paragraphs")
+        text = token.content.strip()
+        if token.children and any(
+            x.type not in ("text", "strong_open", "strong_close", "softbreak")
+            for x in token.children
+        ):
+            raise ValueError(f"{name}: unsupported markup in claim")
+        match = re.fullmatch(
+            r"\*\*(.+?)\*\*\s+(.+?)\s+\(((?:EV|REC)-[A-Z0-9-]+)\)", text, re.DOTALL
+        )
+        if not match or re.search(r"\b(?:EV|REC)-", match[2]):
+            raise ValueError(f"{name}: each claim needs its own label and citation")
+        label, _, key = match.groups()
+        item = data.get(key)
+        if not isinstance(item, (Evidence, Recommendation)) or item.status not in (
+            "verified",
+            "approved",
+        ):
+            raise ValueError(f"{name}: missing or unreviewed citation {key}")
+        if label != LABELS[item.classification]:
+            raise ValueError(f"{name}: wrong claim classification")
+        if isinstance(item, Recommendation) and (
+            name not in item.pages or not set(item.evidence) <= set(page.citations)
+        ):
+            raise ValueError(f"{name}: incomplete recommendation trail")
+        found.add(key)
+    if not found or found != set(page.citations):
+        raise ValueError(f"{name}: citation IDs disagree with claims")
+
+
+def validate(root=Path("research"), docs=Path("src/content/docs")):
+    data = records(root)
+    check_graph(data)
+    pages = {}
+    for path in docs.rglob("*"):
+        if path.is_symlink():
+            raise ValueError(f"{path}: symlink")
+        if path.is_dir():
+            continue
+        name = path.relative_to(docs).as_posix()
+        if path.suffix not in (".md", ".mdx") or path.name.startswith("_"):
+            raise ValueError(f"{name}: unsupported content extension or hidden page")
+        page, body = read_page(path)
+        if page.kind in ("proposal", "educational-draft", "example") and (
+            path.suffix != ".md"
+            or re.search(
+                r"(?i)reviewed recommendation|verified fact|regulatory requirement|approved guidance",
+                body + " " + page.title,
+            )
+        ):
+            raise ValueError(f"{name}: unreviewed content must remain clearly labelled")
+        pages[name] = page
+        if page.kind == "reviewed":
+            if path.suffix != ".md":
+                raise ValueError("reviewed pages require Markdown")
+            claims(name, body, page, data)
+            proof = data.get(page.proof)
+            if (
+                not isinstance(proof, Proof)
+                or proof.status != "approved"
+                or proof.page != name
+                or proof.citations != page.citations
+                or proof.content_digest != page_digest(page, body)
+            ):
+                raise ValueError(f"{name}: missing or stale publication review")
+        elif (
+            (page.kind == "information") != (name in INFO)
+            or page.proof
+            or page.citations
+            or re.search(r"\b(?:EV|REC)-[A-Z0-9]", body)
+        ):
+            raise ValueError(f"{name}: unexpected review metadata or uncited page")
+    for item in data.values():
+        if (
+            isinstance(item, Proof)
+            and item.status == "approved"
+            and (item.page not in pages or item.id != pages[item.page].proof)
+        ):
+            raise ValueError("missing proof backlink")
+        if isinstance(item, Recommendation) and item.status == "approved":
+            for name in item.pages:
+                if name not in pages or item.id not in pages[name].citations:
+                    raise ValueError("missing page backlink")
     return data
 
 

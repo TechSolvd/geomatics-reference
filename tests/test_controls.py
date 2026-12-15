@@ -2,12 +2,10 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
 
 from scripts.compare import compare
 from scripts.links import check
 from scripts.research import records
-from scripts.source import Extract, fetch
 
 
 class Controls(unittest.TestCase):
@@ -24,28 +22,9 @@ class Controls(unittest.TestCase):
 
     def test_comparison(self):
         data = records(Path("tests/fixtures/valid"))
-        self.assertEqual(len(list(compare(data, "Observation intervals"))), 1)
+        self.assertEqual(len(list(compare(data, "SUB-INTERVAL"))), 1)
         data["EV-DEMO"].status = "disputed"
-        self.assertEqual(list(compare(data, "Observation intervals")), [])
-
-    def test_retrieval(self):
-        source = records(Path("tests/fixtures/valid"))["SRC-DEMO"]
-        with patch("socket.gethostbyname") as dns, patch("subprocess.run") as run:
-            with self.assertRaisesRegex(ValueError, "approved"):
-                fetch(source)
-            dns.assert_not_called()
-            with patch("pathlib.Path.read_text", return_value="example.invalid"):
-                dns.return_value = "127.0.0.1"
-                with self.assertRaisesRegex(ValueError, "public"):
-                    fetch(source)
-                run.assert_not_called()
-                dns.return_value = "8.8.8.8"
-                run.return_value.stdout = b"Redirect302"
-                with self.assertRaisesRegex(ValueError, "manually"):
-                    fetch(source)
-        parser = Extract()
-        parser.feed("<p>Test &amp; example</p>")
-        self.assertEqual(parser.lines, ["Test & example"])
+        self.assertEqual(list(compare(data, "SUB-INTERVAL")), [])
 
     def test_hooks(self):
         hooks = Path(".githooks").resolve()

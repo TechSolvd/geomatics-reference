@@ -1,24 +1,121 @@
-"""Retrieve one approved public HTTPS document, without redirects or credentials."""
+"""Public HTTPS retrieval. No redirects, proxy, credential or query support."""
 
 import hashlib
 import ipaddress
+import json
 import socket
 import subprocess
 import sys
+import tempfile
+from datetime import UTC, datetime
+from email.message import Message
 from html.parser import HTMLParser
 from pathlib import Path
 
-from scripts.research import Source, records
+from pydantic import TypeAdapter
+
+from scripts.research import Digest, SourceID, records
+
+LIMIT = 20 * 1024 * 1024
+CACHE = Path(".local-sources")
 
 
 class Extract(HTMLParser):
     def __init__(self):
         super().__init__()
         self.lines = []
+        self.hidden = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style"):
+            self.hidden = True
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style"):
+            self.hidden = False
 
     def handle_data(self, data):
-        if data.strip():
+        if not self.hidden and data.strip():
             self.lines.append(data.strip())
+
+
+def download(url, host, address):
+    with tempfile.TemporaryDirectory() as tmp:
+        body = Path(tmp) / "body"
+        result = subprocess.run(
+            [
+                "curl",
+                "-q",
+                "--silent",
+                "--fail",
+                "--globoff",
+                "--noproxy",
+                "*",
+                "--proto",
+                "=https",
+                "--max-time",
+                "45",
+                "--max-filesize",
+                str(LIMIT),
+                "--resolve",
+                f"{host}:443:{address}",
+                "-o",
+                str(body),
+                "-w",
+                "%{http_code}\n%{content_type}",
+                url,
+            ],
+            check=False,
+            capture_output=True,
+        )
+        status, _, mime = result.stdout.decode("latin1").partition("\n")
+        if result.returncode or status != "200":
+            raise ValueError(
+                f"retrieval failed (HTTP {status[:3]}, curl {result.returncode})"
+            )
+        with body.open("rb") as stream:
+            data = stream.read(LIMIT + 1)
+        if not data or len(data) > LIMIT:
+            raise ValueError("empty or oversized response")
+        return data, mime
+
+
+def extract(data, mime):
+    header = Message()
+    header["Content-Type"] = mime
+    kind = header.get_content_type() if mime else "application/octet-stream"
+    charset = header.get_content_charset()
+    if (
+        kind not in ("text/plain", "text/html")
+        or b"\0" in data
+        or data.startswith(b"%PDF")
+    ):
+        return kind, charset, "manual-required", None
+    encoding = charset or "utf-8"
+    if encoding not in (
+        "utf-8",
+        "utf8",
+        "ascii",
+        "us-ascii",
+        "iso-8859-1",
+        "windows-1252",
+    ):
+        return kind, charset, "unsupported-encoding", None
+    try:
+        text = data.decode(encoding, errors="strict")
+    except UnicodeError:
+        return kind, encoding, "decoding-failed", None
+    if kind == "text/html":
+        parser = Extract()
+        parser.feed(text)
+        text = "\n".join(parser.lines)
+    return kind, encoding, "html-text" if kind == "text/html" else "plain-text", text
+
+
+def safe(path):
+    if path.resolve() != path.absolute():
+        raise ValueError("symlink in source cache")
+    return path
 
 
 def fetch(source):
@@ -27,55 +124,100 @@ def fetch(source):
     if (
         url.scheme != "https"
         or url.port != 443
-        or url.username
-        or url.password
-        or host not in Path("docs/publishers.txt").read_text().splitlines()
+        or host
+        not in Path("docs/publishers.txt").read_text(encoding="utf-8").splitlines()
     ):
         raise ValueError("Expected an approved HTTPS publisher")
-    address = socket.gethostbyname(host)
-    if not ipaddress.ip_address(address).is_global:
-        raise ValueError("Expected a public address")
-    response = subprocess.run(
-        [
-            "curl",
-            "-q",
-            "--silent",
-            "--show-error",
-            "--fail",
-            "--globoff",
-            "--noproxy",
-            "*",
-            "--proto",
-            "=https",
-            "--max-time",
-            "45",
-            "--max-filesize",
-            "20971520",
-            "--resolve",
-            f"{host}:443:{address}",
-            "-w",
-            "%{http_code}",
-            str(url),
-        ],
-        stdout=subprocess.PIPE,
-        check=True,
-    ).stdout
-    if response[-3:] != b"200":
-        raise ValueError("Check the official URL manually")
-    data = response[:-3]
-    digest = hashlib.sha256(data).hexdigest()
-    folder = Path(".local-sources") / source.id / digest
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / "original").write_bytes(data)
-    if not data.startswith(b"%PDF"):
-        parser = Extract()
-        parser.feed(data.decode("utf-8", errors="replace"))
-        (folder / "extract.txt").write_text("\n".join(parser.lines))
-    print(folder)
+    base = safe(CACHE / source.id)
+    base.mkdir(parents=True, exist_ok=True)
+    log = {
+        "id": source.id,
+        "original_url": str(url),
+        "final_url": str(url),
+        "retrieved": datetime.now(UTC).isoformat(),
+        "outcome": "failed",
+    }
+    try:
+        address = socket.gethostbyname(host)
+        ip = ipaddress.ip_address(address)
+        if not ip.is_global or ip.is_multicast:
+            raise ValueError("Expected a public address")
+        data, mime = download(str(url), host, address)
+        digest = hashlib.sha256(data).hexdigest()
+        kind, encoding, method, text = extract(data, mime)
+        log.update(
+            content_type=kind,
+            encoding=encoding,
+            extraction=method,
+            sha256=digest,
+            size=len(data),
+        )
+        folder = safe(base / digest)
+        folder.mkdir(exist_ok=True)
+        for name, content in [
+            ("original", data),
+            ("extract.txt", text.encode() if text else None),
+        ]:
+            target = safe(folder / name)
+            if content and not target.exists():
+                with target.open("xb") as f:
+                    f.write(content)
+        if (folder / "original").read_bytes() != data:
+            raise ValueError("cached original mismatch")
+        log["outcome"] = "success"
+        with safe(folder / "retrieval.jsonl").open("a", encoding="utf-8") as f:
+            f.write(json.dumps(log) + "\n")
+        return folder
+    finally:
+        with safe(base / "attempts.jsonl").open("a", encoding="utf-8") as f:
+            f.write(json.dumps(log) + "\n")
+
+
+def packet(source, digest, extract_digest):
+    TypeAdapter(Digest).validate_python(digest)
+    if source.digest != digest or source.sharing != "public":
+        raise ValueError("packet requires matching registered public source digest")
+    folder = CACHE / source.id / digest
+    original = safe(folder / "original").read_bytes()
+    metadata = json.loads(
+        safe(folder / "retrieval.jsonl").read_text(encoding="utf-8").splitlines()[-1]
+    )
+    if (
+        metadata["id"] != source.id
+        or metadata["sha256"] != digest
+        or metadata["size"] != len(original)
+        or metadata["outcome"] != "success"
+        or metadata["original_url"] != str(source.url)
+        or metadata["final_url"] != str(source.url)
+        or hashlib.sha256(original).hexdigest() != digest
+    ):
+        raise ValueError("packet provenance mismatch")
+    text = safe(folder / "extract.txt").read_bytes().decode("utf-8")
+    if hashlib.sha256(text.encode()).hexdigest() != extract_digest:
+        raise ValueError("extract digest mismatch")
+    if not text.strip() or "\0" in text:
+        raise ValueError("invalid text extract")
+    return {
+        "metadata": {
+            k: metadata[k]
+            for k in (
+                "id",
+                "sha256",
+                "size",
+                "outcome",
+                "original_url",
+                "final_url",
+                "retrieved",
+                "content_type",
+                "encoding",
+                "extraction",
+            )
+        },
+        "extract_sha256": hashlib.sha256(text.encode()).hexdigest(),
+        "text": text,
+    }
 
 
 if __name__ == "__main__":
-    source = records(Path("research"))[sys.argv[1]]
-    if not isinstance(source, Source):
-        sys.exit("Expected a source ID")
-    fetch(source)
+    key = TypeAdapter(SourceID).validate_python(sys.argv[1])
+    print(fetch(records(Path("research"))[key]))

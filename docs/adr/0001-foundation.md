@@ -19,3 +19,7 @@ Replace writable implementation clones, test writers and automatic import with r
 Reviewers inspect exact revisions and manually reconcile proposals. Verification uses disposable image storage for generated artifacts while the checkout stays read-only. Dependency acquisition needs a network during image construction. Rebuild on lock changes. MDX stays on the compatible 8.1 line for Starlight's Markdown parser peer. Recheck the peer graph on upgrades.
 
 The system cannot determine authority, detect every uncited sentence or authenticate a reviewer from YAML. Human review remains essential. Add a new numbered decision and a migration plan before breaking the exchange format.
+
+## Amendment
+
+[ADR 0002](0002-transparency.md) supersedes the archive mount, provider execution and version 1 publication details. Use a trusted launcher, inert selected blobs on standard input and independent, content-bound publication reviews. The offline check and static architecture remain in force.

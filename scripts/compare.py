@@ -11,12 +11,13 @@ def compare(data, subject):
         if (
             isinstance(record, Evidence)
             and record.status == "verified"
-            and record.subject.casefold() == subject.casefold()
+            and record.subject_id == subject.upper()
         ):
             source = data[record.source]
             yield {
                 "jurisdiction": source.jurisdiction,
                 "edition": source.edition,
+                "source_digest": source.digest,
                 "effective": source.effective,
                 **record.model_dump(mode="json"),
             }

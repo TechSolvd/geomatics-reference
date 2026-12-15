@@ -22,18 +22,18 @@ dev:
     pnpm dev
 
 format:
-    pnpm exec prettier --write '**/*.{md,mdx,ts}' --ignore-path .gitignore
+    pnpm exec prettier --write '**/*.{md,mdx,ts}' --ignore-path .gitignore '!research/reports/**'
 
 lint:
     uv run --offline --no-sync python -m scripts.config
-    pnpm exec prettier --check '**/*.{md,mdx,ts}' --ignore-path .gitignore
+    pnpm exec prettier --check '**/*.{md,mdx,ts}' --ignore-path .gitignore '!research/reports/**'
     shellcheck .githooks/* scripts/*.sh
     hadolint .devcontainer/Dockerfile
     actionlint .github/workflows/verify.yml
     zizmor --offline .github/workflows
 
 validate:
-    uv run --offline --no-sync python -m scripts.research
+    uv run --offline --no-sync python -m scripts.publication check
 
 test:
     uv run --offline --no-sync python -m unittest discover -s tests -v
@@ -56,16 +56,17 @@ versions:
     {{ run }} -T development bash -ec 'mise --version; just --version; uv --version; pnpm --version; sfw --version; codex --version; claude --version'
 
 verify: isolation
+    python3 -m scripts.public_guard --scan
     {{ run }} -T verify
 
 shell:
     {{ run }} development bash
 
-agent provider task:
-    scripts/agent.sh "$1" "$2" "{{ project }}"
+agent provider revision task +paths:
+    uv run --offline --no-sync python -m scripts.agent "{{ project }}-dev:local" "$@"
 
 login provider:
-    scripts/agent.sh "$1" --login "{{ project }}"
+    uv run --offline --no-sync python -m scripts.agent "{{ project }}-dev:local" "$1" --login
 
 container:
     COMPOSE_PROJECT_NAME={{ project }} devcontainer up --workspace-folder .
@@ -79,5 +80,14 @@ fetch id:
 compare subject:
     uv run --offline --no-sync python -m scripts.compare "$1"
 
-research provider source digest task:
-    scripts/agent.sh "$1" "$4" "{{ project }}" "$2" "$3"
+research provider revision source digest extract_digest task:
+    uv run --offline --no-sync python -m scripts.agent "{{ project }}-dev:local" "$1" "$2" "$6" "research/sources/$3.yaml" --packet "$3" "$4" "$5"
+
+reports:
+    uv run --offline --no-sync python -m scripts.publication reports
+
+digests:
+    uv run --offline --no-sync python -m scripts.publication digests
+
+release-build:
+    MANUAL_RELEASE=1 just build

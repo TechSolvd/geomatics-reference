@@ -17,3 +17,6 @@ if ! [[ "$branch" =~ $pattern ]]; then
     exit 1
 fi
 git diff --cached --check
+if ! git diff --cached --quiet; then
+    .venv/bin/python -m scripts.public_guard
+fi

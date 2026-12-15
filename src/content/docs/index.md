@@ -2,17 +2,21 @@
 title: Guiding principles
 description: How to read and adapt this independent reference.
 citations: []
+kind: information
 ---
 
 Use this manual to develop surveying, geomatics, engineering and construction standards suited to your work. This first edition is in preparation. The [outline](/outline/) shows the planned coverage. No regulatory conclusions have been published.
 
 ## Reading a claim
 
-- **Fact** describes an observation or documented practice.
-- **Requirement** identifies the authority, place, activity and date that make a provision applicable.
-- **Recommendation** explains a proposed approach, its limits and reasonable alternatives.
+- **Verified fact** and **professional practice** distinguish checked observations from customary methods.
+- **Regulatory requirement** identifies the authority, place, activity, conditions and effective period.
+- **Industry standard provision** describes an issuing body's specification. Binding adoption requires separate evidence.
+- **Historical practice** places evidence in its original context.
+- **Reviewed recommendation** and **alternative method** describe qualified professional choices.
+- **Draft educational material**, **proposed recommendation** and **illustrative example** carry no technical approval.
 
-Follow the evidence identifier and source link beside a claim to check the cited edition and passage. Confirm current applicability before adopting guidance.
+Follow the identifier at the end of each reviewed claim to its references. Explore the [research index](/research/) and [methodology](/research/methodology/). Confirm current applicability before adopting guidance.
 
 ## Evaluating older evidence
 

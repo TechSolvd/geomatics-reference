@@ -1,0 +1,21 @@
+schema_version: '2'
+id: PUB-DEMO
+author: writer
+status: approved
+reviewer: specialist
+reviewed_on: 2001-01-04
+editor: editor
+edited_on: 2001-01-05
+editorial_notes: Simulated copy check
+editorial_status: approved
+notes: Simulated technical review
+page: exercise.md
+citations:
+- EV-DEMO
+- REC-DEMO
+clearance: public
+reviewer_kind: professional
+review_digest: c8d3e5ce6b63bff0bfa87e2ef0fa51ab335a93bebd8bad43d551ec4a7df437a4
+limitations:
+- Synthetic test only
+content_digest: 8268ffec99b892c78e28e1f4e83d16b7a208111b09a05aebf9b5bb5d50419100

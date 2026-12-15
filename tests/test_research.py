@@ -1,12 +1,25 @@
+import os
 import shutil
 import subprocess
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 
 import yaml
 
-from scripts.research import Evidence, read_yaml, validate
+from scripts.publication import reports
+from scripts.research import (
+    LABELS,
+    Evidence,
+    Measurement,
+    page_digest,
+    read_page,
+    read_yaml,
+    records,
+    review_digest,
+    validate,
+)
 
 FIX = Path("tests/fixtures")
 
@@ -43,21 +56,38 @@ class Publication(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate ID"):
             self.check()
 
+    def sign_synthetic(self):
+        data = records(self.data)
+        for key, item in data.items():
+            if item.review_digest:
+                self.change(key, review_digest=review_digest(item, data))
+
     def test_blocked_transitions(self):
         for key, fields, reason in [
             ("EV", {"source": "SRC-UNKNOWN"}, "unknown reference"),
             ("EV", {"classification": "legal"}, "legal authority"),
             ("EV", {"reviewer": "Researcher"}, "self-review"),
-            ("EV", {"status": "disputed"}, "unverified evidence"),
-            ("SRC", {"status": "superseded"}, "unverified source"),
-            ("SRC", {"schema_version": "2"}, "schema_version"),
+            ("EV", {"status": "disputed"}, "unverified"),
+            ("EV", {"status": "rejected", "notes": None}, "missing review"),
+            ("SRC", {"status": "superseded"}, "unverified"),
+            ("SRC", {"schema_version": "1"}, "schema_version"),
             ("SRC", {"title": " "}, "title"),
+            ("SRC", {"reviewed_on": date(1999, 1, 1)}, "access date"),
+            ("SRC", {"accessed": date.max}, "access date"),
+            ("SRC", {"url": "https://example.invalid/?key=secret"}, "canonical URL"),
+            ("SRC", {"clearance": "restricted"}, "clearance"),
             ("REC", {"notes": None}, "missing review"),
             ("REC", {"classification": "legal"}, "classification"),
-            ("REC", {"status": "draft"}, "unreviewed"),
+            ("REC", {"status": "draft"}, "stale review"),
             ("REC", {"pages": []}, "incomplete"),
             ("REC", {"reviewer": "researcher"}, "contributed"),
             ("REC", {"evidence": []}, "evidence"),
+            ("PUB", {"reviewer_kind": "agent"}, "professional"),
+            ("PUB", {"editor": "writer"}, "independent"),
+            ("PUB", {"edited_on": date.max}, "editorial date"),
+            ("PUB", {"editorial_status": "rejected"}, "approval"),
+            ("EV", {"finding": "changed"}, "stale review"),
+            ("REC", {"proposal": "changed"}, "stale review"),
         ]:
             with self.subTest(fields=fields):
                 path = next(self.data.rglob(key + "-DEMO.yaml"))
@@ -67,27 +97,106 @@ class Publication(unittest.TestCase):
                     self.check()
                 path.write_bytes(original)
 
-    def test_missing_citation(self):
-        page = self.docs / "exercise.md"
-        page.write_text(page.read_text().replace("Section 1", "Section 3"))
-        with self.assertRaisesRegex(ValueError, "missing source"):
+    def test_digest_normalization_and_cascade(self):
+        self.change("SRC-DEMO", accessed=date(2001, 1, 2))
+        self.check()
+        self.change("EV-DEMO", finding="Changed source interpretation")
+        data = records(self.data)
+        self.change("EV-DEMO", review_digest=review_digest(data["EV-DEMO"], data))
+        with self.assertRaisesRegex(ValueError, "CMP-DEMO: stale"):
             self.check()
 
-    def test_wrong_link_target(self):
-        page = self.docs / "exercise.md"
-        page.write_text(
-            page.read_text().replace("invalid/exercise", "invalid/exercise-other")
+    def test_history(self):
+        (self.docs / "exercise.md").unlink()
+        for key, status in [
+            ("PUB", "withdrawn"),
+            ("REC", "withdrawn"),
+            ("CMP", "historical"),
+            ("EV", "superseded"),
+            ("SRC", "superseded"),
+        ]:
+            self.change(key + "-DEMO", status=status)
+        old = self.data / "sources/SRC-DEMO.yaml"
+        (old.parent / "SRC-NEW.yaml").write_text(
+            old.read_text()
+            .replace("SRC-DEMO", "SRC-NEW")
+            .replace("superseded", "verified")
+            + "replaces: [SRC-DEMO]\n"
         )
-        with self.assertRaisesRegex(ValueError, "missing source"):
+        self.sign_synthetic()
+        self.assertEqual(len(self.check()), 6)
+        self.change("EV-DEMO", status="rejected")
+        self.sign_synthetic()
+        self.check()
+        self.change("REC-DEMO", status="approved")
+        with self.assertRaisesRegex(ValueError, "unverified"):
             self.check()
+
+    def test_dispute(self):
+        self.change("EV-DEMO", conflicts=["EV-OTHER"])
+        old = self.data / "evidence/EV-DEMO.yaml"
+        (old.parent / "EV-OTHER.yaml").write_text(
+            old.read_text()
+            .replace("EV-DEMO", "EV-OTHER")
+            .replace("verified", "disputed")
+        )
+        self.change("EV-OTHER", conflicts=[])
+        with self.assertRaisesRegex(ValueError, "reciprocal"):
+            self.check()
+        self.change("EV-OTHER", conflicts=["EV-DEMO"])
+        self.sign_synthetic()
+        self.check()
+
+    def test_precision(self):
+        measurement = self.check()["EV-DEMO"].measurement
+        self.assertEqual(str(measurement.decimal), "10.00")
+        self.assertEqual(measurement.reference_frame, "simulator clock")
+        for value in ("0.050", "0.012345678901234567890123"):
+            raw = measurement.model_dump() | {"value": value}
+            self.assertEqual(str(Measurement.model_validate(raw).decimal), value)
+            with self.assertRaises(ValueError):
+                Measurement.model_validate(raw | read_yaml("value: " + value))
+
+    def test_pages(self):
+        path = self.docs / "exercise.md"
+        text = path.read_text()
+        path.write_text(text.replace("Synthetic exercise", "Synthetic --- exercise"))
+        self.assertIn("---", read_page(path)[0].title)
+        for content, reason in [
+            ("no header", "frontmatter"),
+            (text.replace("ten", "eleven"), "stale publication"),
+            (text.replace(" (EV-DEMO)", "") + "\n(EV-DEMO)", "each claim"),
+            (
+                text.replace("Industry standard provision", "Regulatory requirement"),
+                "classification",
+            ),
+            (text.replace("(EV-DEMO)", "(EV-UNKNOWN)"), "unreviewed"),
+            (text.replace("proof: PUB-DEMO", ""), "publication review"),
+        ]:
+            path.write_text(content)
+            with self.assertRaisesRegex(ValueError, reason):
+                self.check()
+        path.write_text(text)
+        for extension in ("markdown", "mdown", "mkdn", "mkd", "mdwn", "mdoc"):
+            other = path.with_suffix("." + extension)
+            other.write_text(text)
+            with self.assertRaisesRegex(ValueError, "extension"):
+                self.check()
+            other.unlink()
 
     def test_pending_work(self):
-        for file in (self.data / "recommendations").glob("*.yaml"):
-            file.unlink()
+        for folder in ("recommendations", "comparisons", "publications"):
+            shutil.rmtree(self.data / folder)
         (self.docs / "exercise.md").unlink()
-        for key in ["SRC-DEMO", "EV-DEMO"]:
+        for key in ("SRC-DEMO", "EV-DEMO"):
             self.change(
-                key, status="pending", reviewer=None, reviewed_on=None, notes=None
+                key,
+                status="pending",
+                reviewer=None,
+                reviewed_on=None,
+                reviewer_kind=None,
+                notes=None,
+                review_digest=None,
             )
         self.change("EV-DEMO", classification="legal")
         self.assertEqual(len(self.check()), 2)
@@ -95,45 +204,163 @@ class Publication(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unreviewed"):
             self.check()
 
+    def test_disclosure_and_reports(self):
+        data = self.check()
+        reports(self.data, data, True)
+        path = self.data / "reports/EV-DEMO.md"
+        self.assertIn("Simulated locator and unit check", path.read_text())
+        path.write_text("unapproved override")
+        with self.assertRaisesRegex(ValueError, "stale"):
+            reports(self.data, data)
+        self.change("EV-DEMO", quotation="restricted")
+        with self.assertRaisesRegex(ValueError, "quotation"):
+            self.check()
+
+    def test_proposal(self):
+        path = self.docs / "proposal.md"
+        path.write_text(
+            "---\ntitle: Proposal\ndescription: Draft\nkind: proposal\ncitations: []\n---\nIllustrative discussion"
+        )
+        self.check()
+        path.write_text(
+            path.read_text().replace(
+                "Illustrative discussion", "**Reviewed recommendation**"
+            )
+        )
+        with self.assertRaisesRegex(ValueError, "unreviewed"):
+            self.check()
+
     def test_pilot_publication(self):
-        # Exercise each authority type without attributing real claims to a publisher.
+        # Exercise publication with fictional inputs only.
         shutil.copytree(
             "src", self.root / "src", ignore=shutil.ignore_patterns("content")
         )
         content = self.root / "src/content/docs"
-        content.mkdir(parents=True)
-        for file in ["index.md", "outline.md", "disclaimer.mdx"]:
-            shutil.copy(Path("src/content/docs") / file, content)
-        combined = self.root / "combined"
+        shutil.copytree(
+            "src/content/docs", content, ignore=shutil.ignore_patterns("*.md", "*.mdx")
+        )
+        for name in [
+            "index.md",
+            "outline.md",
+            "disclaimer.mdx",
+            "research/index.mdx",
+            "research/methodology.md",
+            "research/sources.md",
+            "research/review.md",
+        ]:
+            shutil.copy(Path("src/content/docs") / name, content / name)
+        old = self.data.rename(self.root / "templates")
+        self.data.mkdir()
         for name in ["SC", "NC", "TX", "HISTORY", "ASPRS"]:
             kind, classification = {
                 "HISTORY": ("archive", "historical"),
                 "ASPRS": ("standard", "standard"),
             }.get(name, ("rule", "legal"))
-            self.change(
-                "SRC-DEMO",
-                jurisdiction=f"Simulated {name}",
-                source_type=kind,
-                effective="2000-02-01" if kind == "rule" else None,
-            )
-            self.change("EV-DEMO", classification=classification)
-            self.assertTrue(validate(self.data, self.docs))
-            for file in [*self.data.rglob("*-DEMO.yaml"), self.docs / "exercise.md"]:
+            for file in [*old.rglob("*.yaml"), self.docs / "exercise.md"]:
                 target = (
-                    content if file.suffix == ".md" else combined / file.parent.name
+                    content if file.suffix == ".md" else self.data / file.parent.name
                 ) / file.name.replace("DEMO", name).replace("exercise", name.lower())
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text(
                     file.read_text()
                     .replace("-DEMO", "-" + name)
                     .replace("exercise.md", name.lower() + ".md")
+                    .replace("Industry standard provision", LABELS[classification])
                 )
-        self.assertEqual(len(validate(combined, content)), 15)
+            self.change(
+                "SRC-" + name, jurisdiction="Simulated " + name, source_type=kind
+            )
+            self.change(
+                "EV-" + name,
+                classification=classification,
+                provision={
+                    "jurisdiction": name,
+                    "activity": "simulation",
+                    "actors": ["trainees"],
+                    "trigger": "exercise",
+                    "exemptions": [],
+                    "effective": date(2000, 5, 1),
+                    "expires": None,
+                    "binding": "binding",
+                }
+                if kind == "rule"
+                else None,
+            )
+            self.change(
+                "PUB-" + name,
+                content_digest=page_digest(
+                    *read_page(content / (name.lower() + ".md"))
+                ),
+            )
+        self.sign_synthetic()
+        data = validate(self.data, content)
+        self.assertEqual(len(data), 25)
+        self.assertEqual(data["EV-SC"].provision.effective, date(2000, 5, 1))
+        reports(self.data, data, True)
         for file in ["astro.config.ts", "tsconfig.json", "package.json"]:
             shutil.copy(file, self.root)
+        shutil.copytree("scripts", self.root / "scripts")
+        (self.root / ".venv").symlink_to(Path(".venv").resolve())
         shutil.copytree("node_modules", self.root / "node_modules", symlinks=True)
-        subprocess.run(["node_modules/.bin/astro", "build"], cwd=self.root, check=True)
+
+        def git(*args):
+            return subprocess.check_output(
+                ["git", *args], cwd=self.root, text=True
+            ).strip()
+
+        git("init", "-q", "-b", "main")
+        git(
+            "remote",
+            "add",
+            "origin",
+            "https://github.com/TechSolvd/geomatics-reference.git",
+        )
+        git("add", "research", "src")
+        git(
+            "-c",
+            "user.name=Fixture",
+            "-c",
+            "user.email=test@example.invalid",
+            "-c",
+            "commit.gpgsign=false",
+            "commit",
+            "-qm",
+            "test: fixture",
+        )
+        oid = git("rev-parse", "HEAD")
+        git("update-ref", "refs/remotes/origin/main", oid)
+
+        def build(release, ok=True):
+            result = subprocess.run(
+                ["node_modules/.bin/astro", "build"],
+                cwd=self.root,
+                check=False,
+                env=os.environ | {"MANUAL_RELEASE": str(int(release))},
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(result.returncode == 0, ok, result.stderr[-1000:])
+            return result.stderr
+
+        build(False)
+        html = (self.root / "dist/sc/index.html").read_text()
+        self.assertIn("/records/EV-SC.yaml", html)
+        self.assertTrue((self.root / "dist/records/EV-SC.yaml").exists())
+        self.assertNotIn("/blob/", html)
+        build(True)
         for name in ["SC", "NC", "TX", "HISTORY", "ASPRS"]:
             html = (self.root / f"dist/{name.lower()}/index.html").read_text()
-            self.assertIn(f"REC-{name}", html)
+            for prefix in ["EV", "REC", "CMP", "PUB", "SRC"]:
+                self.assertIn(f"/blob/{oid}/research/reports/{prefix}-{name}.md", html)
+            self.assertIn(f"/blob/{oid}/research/evidence/EV-{name}.yaml", html)
             self.assertIn("https://example.invalid/exercise", html)
+            self.assertIn("Section 1, page 2", html)
+            self.assertIn("2001-01-02", html)
+        index = (self.root / "dist/research/index.html").read_text()
+        for keyword in ("Simulated TX", "Training", "SUB-INTERVAL"):
+            self.assertIn(keyword, index)
+        file = self.data / "sources/SRC-SC.yaml"
+        file.write_text(file.read_text() + "\n")
+        self.assertIn("differ from pinned", build(True, False))
+        self.change("EV-SC", source="SRC-UNKNOWN")
+        self.assertIn("unknown reference", build(False, False))

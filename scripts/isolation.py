@@ -13,11 +13,6 @@ roles = {
         ("", "/workspace/node_modules", False),
     ],
     "verify": [(root, "/input", True)],
-    "codex": [
-        (root, "/workspace", True),
-        ("codex-state", "/home/developer/.codex", False),
-    ],
-    "claude": [(root, "/workspace", True), ("claude-state", "/claude-state", False)],
 }
 if set(config["services"]) != roles.keys():
     sys.exit("Unexpected services")
@@ -36,7 +31,3 @@ for role, mounts in roles.items():
         or service.get("security_opt") != ["no-new-privileges:true"]
     ):
         sys.exit(f"Unsafe {role} configuration")
-for provider in ("codex", "claude"):
-    volume = config["volumes"][provider + "-state"]
-    if not volume.get("external") or volume["name"] != "agentic-" + provider:
-        sys.exit("Unexpected authentication volume")

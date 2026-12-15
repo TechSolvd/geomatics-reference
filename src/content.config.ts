@@ -9,6 +9,8 @@ export const collections = {
     schema: docsSchema({
       extend: z.object({
         citations: z.array(z.string()),
+        kind: z.string(),
+        proof: z.string().optional(),
       }),
     }),
   }),

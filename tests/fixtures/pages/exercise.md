@@ -1,9 +1,11 @@
 ---
 title: Synthetic exercise
 description: Offline publication test only.
+kind: reviewed
+proof: PUB-DEMO
 citations: [EV-DEMO, REC-DEMO]
 ---
 
-**Example standard (EV-DEMO)** The simulator uses a ten second interval. See [Example institute, edition A, Section 1, page 2](https://example.invalid/exercise).
+**Industry standard provision** The simulator uses a ten second interval. (EV-DEMO)
 
-**Recommendation (REC-DEMO)** Record seconds for comparison or retain timestamps. This applies only to the simulator.
+**Reviewed recommendation** Record seconds for comparison or retain timestamps. This applies only to the simulator. (REC-DEMO)
