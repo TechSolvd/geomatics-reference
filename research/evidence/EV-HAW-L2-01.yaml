@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-L2-01
+author: codex-islands
+source: SRC-HAW-L2
+section: HRS § 464-2
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: License gate
+finding: The section ties engineering and land surveying practice in Hawaii to licensure under chapter
+  464.
+classification: legal
+applicability: Hawaii · Professional practice
+exceptions:
+- Express cross-references to §§ 464-3 and 464-5. Check project-specific exclusions separately.
+locator: HRS § 464-2
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Hawaii
+  activity: License gate
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Professional practice
+  exemptions:
+  - Express cross-references to §§ 464-3 and 464-5. Check project-specific exclusions separately.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

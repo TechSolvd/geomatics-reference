@@ -1,0 +1,44 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WA-WAC130-04
+author: codex-pacific
+source: SRC-WA-WAC130
+section: WAC 332-130-090(1)(a), (f), (2)(a)
+page: '11'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Traverse closure
+finding: City central and local business and industrial areas or Lambert grid traverses carry minimum
+  linear closure 1:10,000 after azimuth adjustment and maximum angular error 10 √n seconds where n counts
+  angles in the closed traverse.
+classification: legal
+applicability: Washington · Boundary field traverse assessment for the listed classes
+exceptions: []
+locator: WAC 332-130-090(1)(a), (f), (2)(a)
+limitations:
+- Higher precision expected where warranted. Check overlapping classes.
+provision:
+  jurisdiction: Washington
+  activity: Traverse closure
+  actors:
+  - Surveyors
+  trigger: Boundary field traverse assessment for the listed classes
+  exemptions: []
+  effective: 1990-04-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '10000'
+  original: 1:10,000
+  unit: ratio denominator
+  measurement_type: Linear closure
+  relation: '>='
+  conditions: Denominator of 1:n after azimuth adjustment.
+  survey_class: City central and local business and industrial areas or Lambert grid traverses
+  methodology: Field traverse
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: d8925fe213b64676a2f7dcfe127f5e42b7be3d18f31594ff816b170cfe5516f4

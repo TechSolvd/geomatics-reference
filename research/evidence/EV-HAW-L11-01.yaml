@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-L11-01
+author: codex-islands
+source: SRC-HAW-L11
+section: HRS § 464-11, final two paragraphs
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Public filing and land court
+finding: Covered plans, specifications, maps and reports prepared by or under licensed supervision require
+  the seal or stamp when filed with public officials. Land court filing of maps or surveys specifically
+  requires the licensed land surveyor seal.
+classification: legal
+applicability: Hawaii · Filing professional work
+exceptions: []
+locator: HRS § 464-11, final two paragraphs
+limitations:
+- Provision date unresolved.
+- Check current license status and separate authentication rules.
+provision:
+  jurisdiction: Hawaii
+  activity: Public filing and land court
+  actors:
+  - Licensed practitioners and filers
+  trigger: Filing professional work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

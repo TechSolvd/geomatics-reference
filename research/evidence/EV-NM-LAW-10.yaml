@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NM-LAW-10
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-28.2(A)
+page: '17'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Existing tract filing
+finding: The Act addresses recording an existing-tract boundary survey with the county clerk within sixty
+  calendar days of completion where no land division occurs.
+classification: legal
+applicability: New Mexico · Existing tracts of record without division
+exceptions:
+- Remonumentation as specified by board standards.
+locator: NMSA 1978 § 61-23-28.2(A)
+limitations:
+- Provision date unresolved.
+- Resolve overlap with 12.8.2.9(K) NMAC before applying. Different provisions for division surveys.
+provision:
+  jurisdiction: New Mexico
+  activity: Existing tract filing
+  actors:
+  - Land surveyors
+  trigger: Existing tracts of record without division
+  exemptions:
+  - Remonumentation as specified by board standards.
+  effective: null
+  expires: null
+  binding: unknown
+conflicts:
+- EV-NM-MIN-04
+notes: Claude checked selected original passages at 6f474bae. Applicability unresolved. Excluded from
+  synthesis.

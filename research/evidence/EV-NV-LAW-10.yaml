@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-LAW-10
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.340, 625.360
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Record of survey
+finding: For boundary or property work disclosing listed matters such as material discrepancies or evidence
+  supporting alternate positions, file with the county recorder within ninety days after establishing
+  points or lines.
+classification: legal
+applicability: Nevada · A disclosure listed in section 340
+exceptions:
+- A compliant chapter 278 final map recorded within 120 days after establishment removes the separate
+  record requirement.
+locator: NRS 625.340, 625.360
+limitations:
+- Provision date unresolved.
+- Check filing strategy before the earlier deadline.
+provision:
+  jurisdiction: Nevada
+  activity: Record of survey
+  actors:
+  - Land surveyors
+  trigger: A disclosure listed in section 340
+  exemptions:
+  - A compliant chapter 278 final map recorded within 120 days after establishment removes the separate
+    record requirement.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

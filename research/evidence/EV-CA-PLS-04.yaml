@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CA-PLS-04
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8726(a)(1)–(6)
+page: 5–6
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of practice
+finding: The definition covers civil fixed-work alignment or elevation, terrain or fixed-object positioning
+  by mathematics or photogrammetry, parcel, easement and right-of-way boundary work, subdivision surveys,
+  specified monument work, geodetic work and PLSS cadastral surveying.
+classification: fact
+applicability: California · Public or private work or offer
+exceptions: []
+locator: BPC § 8726(a)(1)–(6)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: California
+  activity: Scope of practice
+  actors:
+  - Surveyors
+  trigger: Public or private work or offer
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 28335007b6a98b1f790bb714e79dc7513024138061db037de210aca8e9267901

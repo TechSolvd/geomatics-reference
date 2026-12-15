@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-DNR-01
+author: codex-islands
+source: SRC-AK-DNR
+section: 11 AAC 53.100
+page: PDF 2
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: State land survey scope
+finding: Sections 100–260 set state land minima subject to local priority and waiver rules.
+classification: legal
+applicability: Alaska · State land subject to 11 AAC 53.100
+exceptions:
+- Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+  by law when warranted.
+locator: 11 AAC 53.100
+limitations:
+- Provision date unresolved.
+- DNR copy undated. Check current AAC and local authority before use.
+provision:
+  jurisdiction: Alaska
+  activity: State land survey scope
+  actors:
+  - Surveyors
+  trigger: State land subject to 11 AAC 53.100
+  exemptions:
+  - Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+    by law when warranted.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HAW-L5-01
+author: codex-islands
+source: SRC-HAW-L5
+section: HRS § 464-5, first paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Own-property survey work
+finding: A person may survey or hire someone to survey property the person owns or exclusively controls
+  or possesses under this limitation.
+classification: legal
+applicability: Hawaii · Survey of the specified property
+exceptions:
+- Common boundary work excluded. The public safety and health condition in the preceding clause concerns
+  other disciplines.
+locator: HRS § 464-5, first paragraph
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Hawaii
+  activity: Own-property survey work
+  actors:
+  - Owners or qualifying controllers or possessors
+  trigger: Survey of the specified property
+  exemptions:
+  - Common boundary work excluded. The public safety and health condition in the preceding clause concerns
+    other disciplines.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

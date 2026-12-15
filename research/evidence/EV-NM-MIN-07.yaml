@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NM-MIN-07
+author: codex-desert
+source: SRC-NM-MIN
+section: 12.8.2.16(A)(1), (4) NMAC
+page: '8'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: ASPRS reference
+finding: Field and photogrammetric topographic maps use project-specific horizontal and vertical requirements
+  meeting current ASPRS Positional Accuracy Standards for Digital Geospatial Data, including testing and
+  reporting. The prescribed map statement depends on independent higher-accuracy testing.
+classification: legal
+applicability: New Mexico · Topographic map production
+exceptions: []
+locator: 12.8.2.16(A)(1), (4) NMAC
+limitations:
+- Rule version date. Rolling wording. Determine the controlling edition, date and testing status separately.
+  Do not assume every map underwent independent testing.
+provision:
+  jurisdiction: New Mexico
+  activity: ASPRS reference
+  actors:
+  - Land surveyors
+  trigger: Topographic map production
+  exemptions: []
+  effective: 2016-07-24
+  expires: null
+  binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 5db38225a6fbf43a2009118a61cd1e4256da4c5b0a17d2708963c093ddd9e483

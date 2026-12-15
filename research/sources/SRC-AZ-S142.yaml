@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-AZ-S142
+author: codex-desert
+status: verified
+title: A.R.S. § 32-142
+publisher: Arizona Legislature
+source_type: statute
+jurisdiction: Arizona
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.azleg.gov/ars/32/00142.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: b8c2bf6042dc4cb9a100863939ead3c1d8ee9b2d46367760e1f5a4729d1fa7c2
+notes: No publication or provision commencement date established from this section. Consult session laws.
+  Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 1d57861d29baafa6ad86440e39228cf5ea28fc7b74b80379a21eb4d9fa6b341a

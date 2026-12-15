@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-WA-WAC29
+author: codex-pacific
+status: verified
+title: Washington Administrative Code, Chapter 196-29
+publisher: Washington State Legislature, Office of the Code Reviser
+source_type: rule
+jurisdiction: Washington
+edition: Certified 2023-02-20
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://lawfilesext.leg.wa.gov/law/wacpdf/WAC%20196%20%20TITLE/WAC%20196%20-%2029%20%20CHAPTER/WAC%20196%20-%2029%20%20COMBINEDCHAPTER.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: e57313d4f56145e90f7465443564a2bf5eb0c0d84f903dcf8b2abf1d0c4015a7
+notes: Certification of combined chapter. Use rule-specific effective dates where stated. Confirm later
+  amendments. Claude checked selected original passages at 6f474bae. Limited to the cited edition and
+  scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 64e9f8c2dc6b7079666598d4098694686c03ff0fa6d9f6c20303dabd848dd419

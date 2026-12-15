@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WA-RCW18-01
+author: codex-pacific
+source: SRC-WA-RCW18
+section: RCW 18.43.010, 18.43.040(3)
+page: 1–2, 6
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Registration and experience
+finding: The baseline applies to public and private surveying or engineering practice and offers. Survey
+  registration requires board-prescribed exams and eight or more years of qualifying broad progressive
+  experience. Approved surveying undergraduate degrees or equivalents count for four years, the undergraduate
+  ceiling.
+classification: legal
+applicability: Washington · Practice or offer and initial registration
+exceptions:
+- See RCW 18.43.130 for exceptions and .040(3)(b)(ii) for discretionary experience credits.
+locator: RCW 18.43.010, 18.43.040(3)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Washington
+  activity: Registration and experience
+  actors:
+  - Surveyors
+  trigger: Practice or offer and initial registration
+  exemptions:
+  - See RCW 18.43.130 for exceptions and .040(3)(b)(ii) for discretionary experience credits.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

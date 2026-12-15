@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NV-LAW-09
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.080, 625.407(1)–(2), (5)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Business staffing
+finding: A covered business must employ a full-time professional in the corresponding field with work
+  under a full-time employee of the business placed in responsible charge in that profession. Charge involves independent direction and control. If the sole such
+  employee leaves, replace within thirty days.
+classification: legal
+applicability: Nevada · Offering or performing covered professional work
+exceptions:
+- Check subsection 5 for engineering solely for own benefit.
+locator: NRS 625.080, 625.407(1)–(2), (5)
+limitations:
+- Provision date unresolved.
+- Do not infer permission to perform unsupervised work during replacement.
+provision:
+  jurisdiction: Nevada
+  activity: Business staffing
+  actors:
+  - Engineering and surveying businesses
+  trigger: Offering or performing covered professional work
+  exemptions:
+  - Check subsection 5 for engineering solely for own benefit.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude flagged wording at 6f474bae and confirmed the correction at d1e770bf. Commencement unresolved. Excluded from synthesis.

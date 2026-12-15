@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-AELS-05
+author: codex-islands
+source: SRC-AK-AELS
+section: AS 08.48.331(a)(3)–(5), .341(24)
+page: PDF 10, 13
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Government, employee and consultant distinctions
+finding: US officers and employees practicing as officially required and registrant employees or subordinates
+  directly supervised by a registrant have exemptions. Listed retained specialists need responsible charge
+  to remain with the specified principal or representative. Charge means direct control and personal supervision.
+classification: legal
+applicability: Alaska · Official federal work or specifically supervised professional services
+exceptions: []
+locator: AS 08.48.331(a)(3)–(5), .341(24)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Alaska
+  activity: Government, employee and consultant distinctions
+  actors:
+  - Federal personnel, subordinates and retained specialists
+  trigger: Official federal work or specifically supervised professional services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-06
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8727
+page: '7'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Limited purpose surveys
+finding: The exclusion for exclusively geological or exclusively landscaping work requires the corresponding
+  geology or landscape architecture authorization and excludes any property line determination.
+classification: legal
+applicability: California · Single-purpose surveys
+exceptions: []
+locator: BPC § 8727
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: California
+  activity: Limited purpose surveys
+  actors:
+  - Authorized geologists and landscape architects
+  trigger: Single-purpose surveys
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

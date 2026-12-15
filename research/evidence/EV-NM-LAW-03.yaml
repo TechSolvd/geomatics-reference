@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NM-LAW-03
+author: codex-desert
+source: SRC-NM-LAW
+section: NMSA 1978 § 61-23-3(Q)(4)–(5)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Design survey control
+finding: The surveying definition includes horizontal and vertical control underlying future design data,
+  including staking, layout, aerial mapping control and public works construction surveys. It also lists
+  preparation and preservation of field notes and other survey records.
+classification: fact
+applicability: New Mexico · Establishing future design control
+exceptions: []
+locator: NMSA 1978 § 61-23-3(Q)(4)–(5)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: New Mexico
+  activity: Design survey control
+  actors:
+  - Land surveyors
+  trigger: Establishing future design control
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 1c02a2179d9e7bc61614abbe01f950d23bc7f8420554c7f338480390779b5ce2

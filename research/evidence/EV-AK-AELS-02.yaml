@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AK-AELS-02
+author: codex-islands
+source: SRC-AK-AELS
+section: AS 08.48.341(16)
+page: PDF 12
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering surveys
+finding: Directing or performing engineering surveys and professional observation of construction appear
+  in the engineering definition alongside specialized design and planning services.
+classification: fact
+applicability: Alaska · Classifying engineering services
+exceptions: []
+locator: AS 08.48.341(16)
+limitations:
+- Textual scope only. Commencement unresolved.
+- No allocation of every mixed project task between licenses.
+provision:
+  jurisdiction: Alaska
+  activity: Engineering surveys
+  actors:
+  - Engineering providers
+  trigger: Classifying engineering services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: d6b555564fc63c5191f51e5ead06515ef3a3425b27996a0f4e4b8cc29d1c4299

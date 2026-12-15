@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-NV-RULE
+author: codex-desert
+status: verified
+title: Nevada Administrative Code Chapter 625
+publisher: Nevada Legislature
+source_type: rule
+jurisdiction: Nevada
+edition: Online chapter, revision displayed August 26, 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.leg.state.nv.us/nac/NAC-625.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: affd0fcf4b8fec985d966c66288c65dda8c80dc6bac1a41c720874c6b80a3c2d
+notes: Website revision timestamp does not date provisions. Amendment dates by section. Verify regulatory
+  register for any subsequent changes. Claude checked selected original passages at 6f474bae. Limited
+  to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 35812a5d9dfa5b469b55c79bb56f5e5fb0e6e007a65b063006a59bbc7323ef08

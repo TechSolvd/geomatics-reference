@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S125-01
+author: codex-desert
+source: SRC-AZ-S125
+section: A.R.S. § 32-125(B)–(C), (E)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Document sealing
+finding: Where board rules require seals, plans, specifications, plats and reports by registrants or their
+  bona fide employees issue under the registrant’s seal. Under that same board condition the registrant
+  remains responsible for documents signed, stamped or sealed.
+classification: legal
+applicability: Arizona · Issuing covered professional documents
+exceptions: []
+locator: A.R.S. § 32-125(B)–(C), (E)
+limitations:
+- Provision date unresolved.
+- Confirm board rules and credential status.
+provision:
+  jurisdiction: Arizona
+  activity: Document sealing
+  actors:
+  - Registrants
+  trigger: Issuing covered professional documents
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

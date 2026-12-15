@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-07
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8729(a)
+page: '7'
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Business control
+finding: For the listed business forms the Act requires a currently licensed owner, partner or officer
+  in charge and services by or under responsible charge of a land surveyor or qualifying civil engineer.
+classification: legal
+applicability: California · Providing surveying services
+exceptions: []
+locator: BPC § 8729(a)
+limitations:
+- Provision date unresolved.
+- Civil engineer here means licensed in California before 1982. Check naming, advertising and branch conditions
+  separately.
+provision:
+  jurisdiction: California
+  activity: Business control
+  actors:
+  - Businesses
+  trigger: Providing surveying services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

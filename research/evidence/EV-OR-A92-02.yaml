@@ -1,0 +1,43 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OR-A92-02
+author: codex-pacific
+source: SRC-OR-A92
+section: ORS 92.050(2)
+page: '8'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Monument measurement
+finding: In the 2023 edition, subdivision or partition plat surveys had to support measurements between
+  monuments within the greater of one-tenth of a foot or one ten-thousandth of the distance on the plat.
+classification: historical
+applicability: Oregon · 2023 archive only · Subdivision or partition plat
+exceptions: []
+locator: ORS 92.050(2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments to the cited plat or survey provision before use.
+provision:
+  jurisdiction: Oregon
+  activity: Monument measurement
+  actors:
+  - Professional land surveyors
+  trigger: 2023 archive only · Subdivision or partition plat
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '0.1'
+  original: one-tenth of a foot or one ten-thousandth of the distance
+  unit: foot
+  measurement_type: Intermonument measurement tolerance
+  relation: <=
+  conditions: Fixed term only. Use the greater of this and 1/10000 of plat distance.
+  survey_class: Subdivision or partition
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: b76df89e314db1eb736f9043800c38b7e4dcea1910495cdfdf664094c58aa467

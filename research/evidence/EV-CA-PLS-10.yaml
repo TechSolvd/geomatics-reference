@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-10
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8742(a)
+page: '11'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Qualification routes
+finding: Alternatives include the specified approved or accredited four-year surveying-emphasis curriculum
+  plus two years of experience, six years of experience, or civil engineering licensure plus two years
+  of experience. The first two specify a year each of responsible field and office training.
+classification: legal
+applicability: California · Education and broad progressive surveying experience satisfactory to board
+exceptions: []
+locator: BPC § 8742(a)
+limitations:
+- Provision date unresolved.
+- Check education credit under (b) and separate examination provisions.
+provision:
+  jurisdiction: California
+  activity: Qualification routes
+  actors:
+  - License applicants
+  trigger: Education and broad progressive surveying experience satisfactory to board
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NM-MIN-03
+author: codex-desert
+source: SRC-NM-MIN
+section: 12.8.2.9(G)–(H) NMAC
+page: '3'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Federal instructions
+finding: For tracts tied to United States public land surveys, apply the applicable BLM manual procedures
+  except accuracy and monumentation standards. Reference existing monuments and record preservation dimensions
+  before disturbing them.
+classification: legal
+applicability: New Mexico · Public land related boundaries
+exceptions: []
+locator: 12.8.2.9(G)–(H) NMAC
+limitations:
+- Rule version date. Manual edition unresolved. Check other restrictions on disturbance.
+provision:
+  jurisdiction: New Mexico
+  activity: Federal instructions
+  actors:
+  - Land surveyors
+  trigger: Public land related boundaries
+  exemptions: []
+  effective: 2022-03-12
+  expires: null
+  binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: edcc2b71dc09cf0d9dde084c8a66d22b91e77f5d7abf5e23fdd8b641b3293d08

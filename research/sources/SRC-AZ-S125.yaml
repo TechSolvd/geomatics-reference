@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-AZ-S125
+author: codex-desert
+status: verified
+title: A.R.S. § 32-125
+publisher: Arizona Legislature
+source_type: statute
+jurisdiction: Arizona
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.azleg.gov/ars/32/00125.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 7904b57080d732aa2355994299baec69651d01d991557e64c95e623e656ac6c1
+notes: No publication or provision commencement date established from this section. Consult session laws.
+  Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f84fea162f1428c02b0f4c35509410cd78cd51268adc6d044139992209eab092

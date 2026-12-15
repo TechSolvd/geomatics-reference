@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-HAW-L17
+author: codex-islands
+status: verified
+title: Hawaii Revised Statutes § 464-17
+publisher: Hawaii Legislature
+source_type: statute
+jurisdiction: Hawaii
+edition: HRS current online text, § 464-17
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0464/HRS_0464-0017.htm
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: e8df6d0da94dbc0ebd3070d7ac6f7bf2f0b179afef69507eb9461502b0241900
+notes: Chapter amendments given by year. Exact commencement of selected language and publication date
+  unresolved. Read with 2026 Act 64. Claude checked selected original passages at 6f474bae. Limited to
+  the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f7ca7915fdc6b604a1915653009feab48d7c94097108c884642b7f02d2735f83

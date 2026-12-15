@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-14
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC § 8771(a)–(b)
+page: '22'
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Monument perpetuation
+finding: Provide sufficient, durable and well-placed monuments for recovery. Locate and reference existing
+  listed controlling monuments under authorized direction before specified road, right-of-way or easement
+  work and file a corner record or record of survey with the county surveyor.
+classification: legal
+applicability: California · Monument setting or work affecting control
+exceptions: []
+locator: BPC § 8771(a)–(b)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: California
+  activity: Monument perpetuation
+  actors:
+  - Authorized survey practitioners
+  trigger: Monument setting or work affecting control
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

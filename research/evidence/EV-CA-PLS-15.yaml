@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-15
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC §§ 8775.1–8775.2
+page: '26'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Photogrammetric services
+finding: For services under this article, field surveys are reserved to registered civil engineers or
+  licensed land surveyors. Topographic mapping delineating property corners or boundaries requires civil
+  engineer or land surveyor attestation or certification. Licensed photogrammetric surveyors sign and
+  give certificate numbers on their work.
+classification: legal
+applicability: California · Services under the article
+exceptions: []
+locator: BPC §§ 8775.1–8775.2
+limitations:
+- Provision date unresolved.
+- Check scope of engineering authority separately.
+provision:
+  jurisdiction: California
+  activity: Photogrammetric services
+  actors:
+  - Qualified photogrammetric practitioners
+  trigger: Services under the article
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

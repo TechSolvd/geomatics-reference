@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NV-LAW-02
+author: codex-desert
+source: SRC-NV-LAW
+section: NRS 625.050(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: Engineering services using engineering principles and data for public welfare or safety can include
+  surveying and responsible construction supervision. The text separately excludes land surveying and
+  ordinary equipment operation or maintenance.
+classification: fact
+applicability: Nevada · Classifying project measurement services
+exceptions: []
+locator: NRS 625.050(1)–(2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Resolve overlaps against NRS 625.040 before classifying layout.
+provision:
+  jurisdiction: Nevada
+  activity: Engineering scope
+  actors:
+  - Engineers
+  trigger: Classifying project measurement services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 84a5e0d93a38c026340684de1ad59af3ec0a75445a609a33cf24bdb6e1d06131

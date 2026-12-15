@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-AK-AELS-01
+author: codex-islands
+source: SRC-AK-AELS
+section: AS 08.48.341(17)
+page: PDF 12
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Land survey practice
+finding: The definition reaches higher education teaching and specialized work on location and measurement,
+  including geodetic and cadastral boundary monumentation, subdivision planning, street topography and
+  grades, maps, plats, field notes and descriptions representing the surveys.
+classification: fact
+applicability: Alaska · Identifying services under AS 08.48
+exceptions: []
+locator: AS 08.48.341(17)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Alaska
+  activity: Land survey practice
+  actors:
+  - Survey providers
+  trigger: Identifying services under AS 08.48
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 8ffbb8ae9a7b1f836ed83e00b5c3bf71b1bed68b166df005d7bc4ca2e8f49387

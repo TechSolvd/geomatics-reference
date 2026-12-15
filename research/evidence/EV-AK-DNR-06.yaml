@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AK-DNR-06
+author: codex-islands
+source: SRC-AK-DNR
+section: 11 AAC 53.100, .230(a)–(b)
+page: PDF 2, 17
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Final plat filing
+finding: The final plat includes surveyor and notary seals. After division and applicable municipal approval
+  it goes to each affected recording district. The division keeps the signed plat with filing data.
+classification: legal
+applicability: Alaska · State land subject to 11 AAC 53.100 final plats
+exceptions:
+- Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+  by law when warranted.
+locator: 11 AAC 53.100, .230(a)–(b)
+limitations:
+- Provision date unresolved.
+- DNR copy undated. Check current AAC and local authority before use.
+provision:
+  jurisdiction: Alaska
+  activity: Final plat filing
+  actors:
+  - Surveyors
+  trigger: State land subject to 11 AAC 53.100 final plats
+  exemptions:
+  - Stricter municipal ordinances unless waived in the case. Director may waive provisions not required
+    by law when warranted.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

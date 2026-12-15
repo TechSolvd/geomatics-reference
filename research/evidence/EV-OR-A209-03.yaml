@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OR-A209-03
+author: codex-pacific
+source: SRC-OR-A209
+section: ORS 209.250(2)
+page: 6–7
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Evidence narrative
+finding: In the 2023 edition, the permanent map narrative explained survey purpose, line determination
+  and controlling deed, survey, monument, plat, road or other data. Separate narratives and maps cross-referenced
+  each other.
+classification: historical
+applicability: Oregon · 2023 archive only · Permanent survey map
+exceptions: []
+locator: ORS 209.250(2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments to the cited plat or survey provision before use.
+provision:
+  jurisdiction: Oregon
+  activity: Evidence narrative
+  actors:
+  - Professional land surveyors
+  trigger: 2023 archive only · Permanent survey map
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: ce6708ed956530b43744eb62a74850eb71677c941d27bf3fc826d83d27480759

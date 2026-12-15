@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OR-A672-05
+author: codex-pacific
+source: SRC-OR-A672
+section: ORS 672.025(3), 672.060(11)
+page: 5, 7
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Supervision limits
+finding: In the 2023 edition, survey work supervised by a registered surveyor or professional engineer
+  was exempt from registration within the supervisor’s own authority. Engineers without survey registration
+  could not establish, reestablish or restore boundaries, corners or monuments between lands not held
+  in common ownership or intended for conveyance.
+classification: historical
+applicability: Oregon · 2023 archive only · Supervised survey work
+exceptions: []
+locator: ORS 672.025(3), 672.060(11)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical text only. Check later amendments including 2025 c.624 §20 to ORS 672.060 before using exemptions.
+provision:
+  jurisdiction: Oregon
+  activity: Supervision limits
+  actors:
+  - Engineers and supervised workers
+  trigger: 2023 archive only · Supervised survey work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: d47516ecc52a1af4b724f9a58f10fcf28e4d1e8ace18e9914bd28f775ed7108a

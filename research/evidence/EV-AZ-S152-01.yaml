@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AZ-S152-01
+author: codex-desert
+source: SRC-AZ-S152
+section: A.R.S. § 32-152(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Changed construction plans
+finding: For required improvement or grading record documents showing construction changes, construction
+  supervision triggers field observation inputs alongside owner, contractor and public agency information.
+  Without that supervision the latter information remains the basis and field verification depends on
+  engagement.
+classification: legal
+applicability: Arizona · Preparing changed as-built or as-constructed plans
+exceptions: []
+locator: A.R.S. § 32-152(A)–(B)
+limitations:
+- Provision date unresolved.
+- Limited to construction phase services involving supervision of engineering structures. Does not resolve
+  a separate survey certification.
+provision:
+  jurisdiction: Arizona
+  activity: Changed construction plans
+  actors:
+  - Board registrants or certificate holders
+  trigger: Preparing changed as-built or as-constructed plans
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.

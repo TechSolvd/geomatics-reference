@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WA-WAC23-01
+author: codex-pacific
+source: SRC-WA-WAC23
+section: WAC 196-23-070(1)–(2)
+page: '3'
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Digital signature options
+finding: Handwritten identification or its scan must be permanently applied by the licensee directly over
+  the seal. Alternative digital authentication requires uniqueness, independent verification, exclusive
+  licensee control and invalidation upon any document change.
+classification: legal
+applicability: Washington · Signature under chapter 18.43 RCW or Title 196 WAC
+exceptions: []
+locator: WAC 196-23-070(1)–(2)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Washington
+  activity: Digital signature options
+  actors:
+  - Licensees
+  trigger: Signature under chapter 18.43 RCW or Title 196 WAC
+  exemptions: []
+  effective: 2018-12-03
+  expires: null
+  binding: conditional
+reviewer: claude-stage02f
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 6f474bae. Limited to the cited edition and scope.
+review_digest: 13582b215f7adab2c29495ba0442ab9d74476285c365ac4586a2052ea5373e3e

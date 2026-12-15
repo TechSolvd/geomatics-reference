@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CA-PLS-03
+author: codex-pacific
+source: SRC-CA-PLS
+section: BPC §§ 8725.1, 8726(b)–(c)
+page: 5–6
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Government surveying
+finding: State and listed local bodies must designate at least one authorized person in charge of professional
+  surveying. Covered government document review must be performed by or directly supervised by an authorized
+  practitioner.
+classification: legal
+applicability: California · Agency survey work or review
+exceptions:
+- Section 8726(b) protects listed agencies with an unregistered person in charge on January 1, 1986 until
+  replacement.
+locator: BPC §§ 8725.1, 8726(b)–(c)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: California
+  activity: Government surveying
+  actors:
+  - State and local agencies
+  trigger: Agency survey work or review
+  exemptions:
+  - Section 8726(b) protects listed agencies with an unregistered person in charge on January 1, 1986
+    until replacement.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
