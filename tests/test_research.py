@@ -8,6 +8,7 @@ from pathlib import Path
 
 import yaml
 
+from scripts.links import Links
 from scripts.publication import reports
 from scripts.research import (
     LABELS,
@@ -549,9 +550,12 @@ class Publication(unittest.TestCase):
 
         build(False)
         html = (self.root / "dist/sc/index.html").read_text()
-        self.assertIn("/records/EV-SC.yaml", html)
+        links = Links()
+        links.feed(html)
+        self.assertIn("/records/EV-SC.yaml", links.urls)
         self.assertTrue((self.root / "dist/records/EV-SC.yaml").exists())
-        self.assertNotIn("/blob/", html)
+        for url in links.urls:
+            self.assertNotIn("/blob/", url)
         build(True)
         draft_html = (self.root / "dist/observation/index.html").read_text()
         self.assertIn("No technical approval", draft_html)

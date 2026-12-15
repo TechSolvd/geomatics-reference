@@ -1,6 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
+import celestia from "starlight-theme-celestia";
 
 export default defineConfig({
   integrations: [
@@ -18,6 +19,8 @@ export default defineConfig({
     },
     starlight({
       title: "Survey & Geomatics Reference Manual",
+      plugins: [celestia()],
+      customCss: ["./src/styles/celestia.css"],
       components: { MarkdownContent: "./src/components/ManualContent.astro" },
       sidebar: [
         { label: "Guiding principles", link: "/" },

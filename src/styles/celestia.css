@@ -1,0 +1,4 @@
+/* Celestia sets inline visibility on the toggle even when the mobile menu is closed. */
+#starlight__sidebar .theme-toggle {
+  visibility: inherit !important;
+}
