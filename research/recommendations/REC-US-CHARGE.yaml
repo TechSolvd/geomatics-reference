@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-CHARGE
+subject: Who makes the final decision
+evidence:
+- EV-IA-542B-05
+- EV-MS-LAW-06
+- EV-WA-RCW18-04
+- EV-WA-RCW18-05
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: REC-US-CHARGE
+classification: recommendation
+proposal: Identify the person with authority to reject observations or revise conclusions. Record direction
+  during fieldwork and the decision at delivery.
+rationale: Direct control and personal supervision recur in the Iowa and Mississippi definitions. Washington
+  separates assistance from final decisions and addresses corporate delegation separately.
+applicability: Trace who directs observations, checks work and can change a deliverable.
+alternatives:
+- A signed field log and calculation review can document these decisions in place of a single project
+  register.
+jurisdiction_exceptions:
+- The employee provision depends on actual supervision and checking. A corporate resolution alone cannot
+  document that process.
+pages:
+- practice/interstate-checks.md

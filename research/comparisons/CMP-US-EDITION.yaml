@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-TECH
+subject: Fixed and moving standards references
+evidence:
+- EV-KS-REG-01
+- EV-NM-MIN-07
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: CMP-US-EDITION
+method: Read the adoption language, issuer, edition, applicable task and testing trigger together.
+analysis: Kansas identifies a particular society adoption date for boundary and mortgagee title work.
+  New Mexico uses current ASPRS language for topographic products. Those are different edition-selection
+  mechanisms.
+disagreements:
+- Confirm the governing edition at the project date, including amendment or transition rules. No technical
+  conformity finding follows without examining the actual applicable standard.

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-BOUNDARY
+subject: Retracement and conflicting evidence
+evidence:
+- EV-KY-KAR150-02
+- EV-AR-MIN-06
+- EV-GA-RULE7-01
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: CMP-US-RETRACE
+method: Compare office research with field evidence before setting or accepting a corner.
+analysis: Kentucky and Arkansas both connect records and physical evidence. Kentucky includes occupation
+  and oral evidence. Arkansas documents controlling ties. Georgia calls for an explanation of irreconcilable
+  differences.
+disagreements:
+- Original field notes, local law and the kind of survey affect the inquiry. These provisions do not supply
+  a universal priority among conflicting calls.

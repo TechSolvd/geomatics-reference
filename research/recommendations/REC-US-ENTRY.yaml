@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-LICENSE
+subject: Entry across state lines
+evidence:
+- EV-IA-R1049-01
+- EV-WA-RCW18-03
+- EV-MS-LAW-11
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: REC-US-ENTRY
+classification: recommendation
+proposal: Before offering services, record individual eligibility, local examinations, entity registration
+  and authority at each work location.
+rationale: Good standing is a shared checkpoint in Iowa and Washington. Iowa describes its own examination.
+  Washington gives the board discretion. Mississippi separately addresses who can direct firm practice.
+applicability: Compare individual applications separately from the entity offering the service.
+alternatives:
+- For a joint venture, use a separate responsibility schedule for each participant.
+jurisdiction_exceptions:
+- Do not transfer Iowa testing rules to Washington or assume an individual credential covers an entity.
+  Check the type of business and local office.
+pages:
+- practice/interstate-checks.md

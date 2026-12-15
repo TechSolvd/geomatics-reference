@@ -1,6 +1,6 @@
 # Research record EV-WA-RCW18-05
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,14 +18,30 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-pacific
 
+## Reviewer
+
+    claude-final02-evidence
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    5248d32e46e431f6005a0c4e42ff1989b3eb606c5c33ae12fb4459f8c0afeec6
+
 ## Notes
 
-    Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+    Claude independently compared the cited version at 6ed9177. Limited to the identified passages. Recheck current applicability.
 
 ## Limitations
 
     [
-      "Provision date unresolved.",
+      "Version date from SRC-WA-134, enrollment heading and § 11. Check subsequent rules and amendments.",
       "Partial conditions only. Check remaining authorization provisions and entity type."
     ]
 
@@ -35,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -91,8 +107,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "Engineering or surveying practice",
       "exemptions": [],
+      "effective": "2026-06-11",
       "incorporated": [],
-      "binding": "unknown"
+      "binding": "conditional"
     }
 
 ## Locator

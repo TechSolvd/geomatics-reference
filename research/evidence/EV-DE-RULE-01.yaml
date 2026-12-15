@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-RULE-01
+author: codex-capital
+source: SRC-DE-RULE
+section: 24 DE Admin. Code 2700 §§ 2.0, 12.13
+page: 1–2, 12
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Field oversight
+finding: Direct supervision includes daily crew contact for professional judgment on site attendance and
+  checks of both field and office assignments.
+classification: legal
+applicability: Delaware · Supervision of field and office personnel
+exceptions:
+- Continuous physical presence is not specified. Only a professional land surveyor makes the field determination.
+locator: 24 DE Admin. Code 2700 §§ 2.0, 12.13
+limitations:
+- Provision date unresolved.
+- Partial summary. Also check crew instructions about procedures, scope, materials and data.
+provision:
+  jurisdiction: Delaware
+  activity: Field oversight
+  actors:
+  - Land surveyors
+  trigger: Supervision of field and office personnel
+  exemptions:
+  - Continuous physical presence is not specified. Only a professional land surveyor makes the field determination.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry
+  different dates. Verify commencement and subsequent orders separately.

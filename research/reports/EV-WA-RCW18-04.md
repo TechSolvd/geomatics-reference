@@ -1,6 +1,6 @@
 # Research record EV-WA-RCW18-04
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,14 +18,30 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-pacific
 
+## Reviewer
+
+    claude-final02-evidence
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    2c2d3d27689d69bf1095ae518a234bfd53a6d7fa2509fff9634bf3dc90709551
+
 ## Notes
 
-    Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+    Claude independently compared the cited version at 6ed9177. Limited to the identified passages. Recheck current applicability.
 
 ## Limitations
 
     [
-      "Provision date unresolved."
+      "Version date from SRC-WA-134, enrollment heading and § 11. Check subsequent rules and amendments."
     ]
 
 ## Replaces
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -90,8 +106,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
       ],
       "trigger": "Assistance under statutory supervision",
       "exemptions": [],
+      "effective": "2026-06-11",
       "incorporated": [],
-      "binding": "unknown"
+      "binding": "conditional"
     }
 
 ## Locator

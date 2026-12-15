@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-TECH
+subject: Parcel layers and coordinate transformations
+evidence:
+- EV-WV-SURV-11
+- EV-WV-SURV-12
+- EV-MT-RULES-01
+limitations:
+- Selected editions only. Undated observations describe text alone. Recheck legal effect and local exceptions.
+  Professional review remains open.
+id: CMP-US-PARCEL
+method: Test whether a database edit transcribes records, changes geometry or asserts positional authority.
+analysis: West Virginia distinguishes graphical maintenance from authoritative boundary work. Montana
+  similarly distinguishes public-record transcription from certain accuracy-certified transformations.
+  The operation and intended reliance matter together.
+disagreements:
+- Public availability does not establish eligibility for either exclusion. Preserve the separate rights,
+  purpose and accuracy qualifications in each text.

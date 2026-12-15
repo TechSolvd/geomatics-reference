@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-FL-2017-01
 author: codex-south
 source: SRC-FL-2017
@@ -17,6 +17,7 @@ exceptions: []
 locator: Ch. 2017-85 §§ 2–3, 7, 40
 limitations:
 - Use consolidated text for wording. Extracted session law can combine deleted and inserted words.
+- Only the listed changes are covered. The act also affected other provisions.
 provision:
   jurisdiction: Florida
   activity: Florida amendment chronology
@@ -27,4 +28,9 @@ provision:
   effective: 2017-07-01
   expires: null
   binding: unknown
-notes: Reopened after the review at 31bbf00 to clarify the locator or date. Excluded from synthesis.
+notes: Claude independently compared the cited version at 6ed9177. Limited to the identified passages.
+  Recheck current applicability.
+reviewer: claude-final02-evidence
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: fc8791beb683c189691336e44a6cb5432cfa0ebb3f88a4fc93133270fc093df9

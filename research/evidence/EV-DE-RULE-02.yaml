@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-RULE-02
+author: codex-capital
+source: SRC-DE-RULE
+section: 24 DE Admin. Code 2700 §§ 12.3.1–12.3.3
+page: '9'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Survey foundation of GIS
+finding: The GIS and land information map clause specifies coordinates from an accurate survey by a Delaware
+  licensed professional land surveyor.
+classification: legal
+applicability: Delaware · LIS and GIS maps under horizontal control standards
+exceptions: []
+locator: 24 DE Admin. Code 2700 §§ 12.3.1–12.3.3
+limitations:
+- Provision date unresolved.
+- Interpret scope for existing and informational layers separately.
+provision:
+  jurisdiction: Delaware
+  activity: Survey foundation of GIS
+  actors:
+  - Land surveyors
+  trigger: LIS and GIS maps under horizontal control standards
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Restored from 3c06927. Claude checked the original at 6ed9177. Rule history and Attachment A carry
+  different dates. Verify commencement and subsequent orders separately.
