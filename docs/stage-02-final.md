@@ -26,6 +26,8 @@ The broker again obtained the original Delaware PDF matching the archived digest
 
 The original stage02final packet at 2fce0df stopped before provider review. Kansas Revisor pages for §§ 74-7034 and 74-7036 repeatedly returned access challenges. A [Board compilation](https://www.ksbtp.ks.gov/home/showpublisheddocument/404/638530906556830000) is a separate lead for future edition and rights review. Preserve the regional records and the failed receipt. The independent stage02national packet omits both statutes and dependent proposals. It uses Mississippi rail and entity examples. SRC-KS-REG was retrieved separately for adoption language.
 
+The integrated review at 7e99e26 confirmed the comparison arithmetic. It prompted a correction to Colorado commencement and a stale index note. Companion dates retain the earlier independent checks. At 3db3d3dd Claude checked SRC-GA-HIST for the Georgia provisions dated March 16, 2008 and December 18, 2023 and EV-WV-ACT-01 for June 6, 2024. At 3627fcb6 Claude checked SRC-MS-HISTORY for the April 6, 2026 signature. The synthesis packet checks the underlying practice text without renewing those companion checks.
+
 ## Comparing the regional findings
 
 The ten CMP-US studies and matching REC-US drafts use verified examples only. Compare task, actor, product, class, method, exception and edition before comparing numbers. For closed loops, hold geometry constant to isolate the tighter coefficient within the Virginia examples. The Maryland and New Mexico contour examples share a numerical cut under stated assumptions, with different checking conditions. The regional ellipse, point, traverse and closure studies retain their own statistical definitions. No single most stringent national threshold emerged.

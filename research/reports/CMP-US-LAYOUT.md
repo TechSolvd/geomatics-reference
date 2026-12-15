@@ -64,5 +64,5 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Disagreements
 
     [
-      "An exemption for staking cannot be extended automatically to control, conveyance, boundary adjustment or machine model design. The Idaho, Alabama and Colorado descriptions alone leave commencement open."
+      "An exemption for staking cannot be extended automatically to control, conveyance, boundary adjustment or machine model design. The Idaho and Alabama texts leave commencement open. The Colorado version dates to October 1, 2019. Confirm binding effect and board rules."
     ]

@@ -67,4 +67,4 @@ Browse the [interstate comparison table](/research/#interstate) or follow the [c
 
 ## Earlier pilot studies
 
-South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). Interstate synthesis awaits all six regional reviews.
+South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). The interstate study is a draft awaiting professional review.

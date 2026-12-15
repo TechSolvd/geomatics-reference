@@ -1,19 +1,28 @@
 ---
 import { catalog } from "../catalog";
 const all = Object.values(catalog.entries);
-const topics = [
+const topics: string[][] = [
   ["Practice", "SCOPE", "LICENSE", "CHARGE", "FIRM", "EXEMPT", "ETHICS", "REGISTER"],
   ["Boundary", "BOUNDARY", "MONUMENT"],
   ["Accuracy", "ACCURACY"],
   ["Mapping", "TECH", "GIS", "REMOTE"],
   ["Documents", "PLAT", "RECORDS", "SEAL", "STANDARDS"],
-] as const;
+  ["History", "HISTORY", "UNITS"],
+];
 const states = new Map<string,typeof all>();
 for(const row of all){
-  if(!row.source || !/^EV-(?:[A-Z]{2}|HAW)-/.test(row.id) || row.id.startsWith("EV-HI-")) continue;
+  if(!row.source) continue;
   const name = catalog.entries[row.source]!.jurisdiction!;
   if(["International","United Kingdom","United States"].includes(name)) continue;
   states.set(name,[...(states.get(name) ?? []),row]);
+}
+const tags = new Set(topics.flatMap(([, ...ids]) => ids));
+for(const rows of states.values()){
+  for(const item of rows){
+    if(item.status!=="verified") continue;
+    const id=item.subject_id!.replace(/^SUB-/, "");
+    if(!tags.has(id)){ topics.push([id,id]); tags.add(id); }
+  }
 }
 const studies = all.filter(row=>row.id.startsWith("CMP-US-") && row.status==="draft");
 ---
