@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+id: EV-US-NGS-LEVEL-01
+author: codex-west
+status: pending
+source: SRC-US-NGS-LEVEL
+section: Geodetic Leveling §§ 2–4
+page: null
+discipline: Land surveying
+subject_id: SUB-CONTROL
+subject: Vertical control connections
+finding: NGS describes a valid tie at each end of a line extending vertical control. Existing benchmarks
+  have published adjusted orthometric heights. The order and class affect eligibility and tie count.
+classification: fact
+applicability: United States · User-contributed geodetic leveling to extend vertical control.
+exceptions:
+- Single-mark resets have a separate procedure.
+locator: Geodetic Leveling §§ 2–4
+limitations:
+- Confirm applicable specifications, submission window and datum. No fixed tie count inferred.

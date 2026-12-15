@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: EV-US-FOOT-02
+author: codex-central
+status: pending
+source: SRC-US-FOOT
+section: 85 FR 62706, Implementation Summary and Actions
+page: '62706'
+discipline: Land surveying
+subject_id: SUB-UNITS
+subject: Legacy State Plane processing
+finding: NGS described continued U.S. survey foot support for legacy computations, including all 1927
+  State Plane zones and 1983 zones where specified. The notice excludes that unit from the modernized
+  National Spatial Reference System.
+classification: fact
+applicability: United States · Legacy processing policy announced in 2020.
+exceptions:
+- Support for legacy computations gives no basis to relabel an existing numeric coordinate.
+locator: 85 FR 62706, Implementation Summary and Actions
+limitations:
+- Verify actual service availability and the source unit for the particular dataset.

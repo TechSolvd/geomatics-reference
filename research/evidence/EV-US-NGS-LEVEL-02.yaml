@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+id: EV-US-NGS-LEVEL-02
+author: codex-west
+status: pending
+source: SRC-US-NGS-LEVEL
+section: Geodetic Leveling § 5, additional submission conditions
+page: null
+discipline: Land surveying
+subject_id: SUB-CONTROL
+subject: Separation of tie marks
+finding: The NGS submission guidance allows tie marks on different geological units or a linear separation
+  of at least 500 m.
+classification: fact
+applicability: United States · Distinct benchmarks used as ties for NGS submission.
+exceptions:
+- Different geological units provide the other route. Separate conditions apply after interruptions.
+locator: Geodetic Leveling § 5, additional submission conditions
+limitations:
+- This criterion does not set a positional error or spacing for all marks. Verify the applicable submission
+  regime.
+measurement:
+  value: '500'
+  original: 500m
+  unit: m
+  measurement_type: Linear separation
+  relation: '>='
+  conditions: Distance alternative for tie marks in the stated submission process.

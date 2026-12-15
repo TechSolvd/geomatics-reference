@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-FEMA59
+author: codex-coordinator
+status: pending
+title: 44 CFR § 59.22 · Prerequisites for the sale of flood insurance
+publisher: Federal Emergency Management Agency
+source_type: rule
+jurisdiction: United States
+edition: 2025 annual edition, revised October 1
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.govinfo.gov/content/pkg/CFR-2025-title44-vol1/pdf/CFR-2025-title44-vol1-sec59-22.pdf
+rights: US government text. Attribute the issuing agencies. Exclude adjacent notices, third-party works,
+  images and linked specifications. Original paraphrase.
+sharing: public
+digest: 53d6aac6ea62891df7656a78133fe7018cbf0beb17bf70c9e889dd395c40c896
+limitations:
+- No common provision commencement assigned. Verify amendments and transition dates separately.
+notes: Edition-specific research. Check subsequent action and applicable project instructions before reliance.

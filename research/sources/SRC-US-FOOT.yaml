@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-US-FOOT
+author: codex-coordinator
+status: pending
+title: Deprecation of the United States (U.S.) Survey Foot
+publisher: National Institute of Standards and Technology and National Oceanic and Atmospheric Administration
+source_type: agency
+jurisdiction: United States
+edition: Final determination, 85 FR 62698–62708
+published: 2020-10-05
+effective: null
+accessed: 2026-12-15
+url: https://www.govinfo.gov/content/pkg/FR-2020-10-05/pdf/2020-21902.pdf
+rights: US government text. Attribute the issuing agencies. Exclude adjacent notices, third-party works,
+  images and linked specifications. Original paraphrase.
+sharing: public
+digest: 5a1fbdd27151c9092962b4e3e46051beef9c3db96d83e4fec3e662c77e0b9ca9
+limitations:
+- No common provision commencement assigned. Verify amendments and transition dates separately.
+notes: Edition-specific research. Check subsequent action and applicable project instructions before reliance.
