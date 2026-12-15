@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MS-RULE-02
 author: codex-gulf
 source: SRC-MS-RULE
@@ -28,4 +28,9 @@ provision:
   effective: 2026-10-16
   expires: null
   binding: unknown
-notes: Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link.
+notes: Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link. Claude checked
+  selected original passages at 3627fcb6. Limited to the cited edition and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 01faac3906260a45ede571dc441cab59f89fc22e89d51e9e78da41493ec78cd9

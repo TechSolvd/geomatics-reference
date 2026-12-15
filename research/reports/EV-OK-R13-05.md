@@ -1,6 +1,6 @@
 # Research record EV-OK-R13-05
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-plains
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    b188b942f4951acd4f47a122bfed0ea0d9871da3af9b288c7ab5a245576e5546
+
+## Notes
+
+    Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

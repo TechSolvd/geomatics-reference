@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-TN-2023
 author: codex-gulf
-status: pending
+status: verified
 title: Tennessee Code Bill 2023 volume 1
 publisher: Tennessee General Assembly
 source_type: statute
@@ -17,6 +17,11 @@ rights: Tennessee public statutory text enacted through annual codification. Exc
 sharing: public
 digest: 47fd97aa4603770a8e9f92e23c4ecb63f6966372f66722a8b65d278e800050ea
 notes: Annual codification text. See SRC-TN-CH2023 for the reenactment. Provision commencement, later
-  changes and publication date unresolved.
+  changes and publication date unresolved. Claude checked selected original passages at 3627fcb6. Limited
+  to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 5c014ee8046bf1ee07bbd6fb1d46fd3b5dbdb5eb8fa7cc76f098799c3b14c5a1

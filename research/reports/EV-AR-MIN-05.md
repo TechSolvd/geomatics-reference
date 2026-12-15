@@ -1,6 +1,6 @@
 # Research record EV-AR-MIN-05
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-delta
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    edc6fc0ba3c1c426c244ef7e4b7e302ec378d07ef717d5b0c7e7303db5a62ce9
+
+## Notes
+
+    Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

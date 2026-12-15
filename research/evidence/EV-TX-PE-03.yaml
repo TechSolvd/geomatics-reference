@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-TX-PE-03
 author: codex-plains
 source: SRC-TX-PE
@@ -28,3 +28,8 @@ provision:
   effective: 2003-09-01
   expires: null
   binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: ad7843631a49e62c2d9d1c40f2117dd72a64f30d7f31723b4f94b46798f74e8b

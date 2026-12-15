@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-OK-R17
 author: codex-plains
-status: pending
+status: verified
 title: OAC 245:15-17-2
 publisher: Oklahoma State Board of Licensure for Professional Engineers and Surveyors
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: d461387ea68dd9290af19970a50d9cbaa5c3be57da8c1f0d36e75539738a09eb
 notes: Provision version dates per SRC-OK-INDEX and revised sections in SRC-OK-ORDER. No inference of
-  first enactment. Individual publication date unknown.
+  first enactment. Individual publication date unknown. Claude checked selected original passages at 3627fcb6.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 335e77dd8e9c8485b44860a064b88906b57eb1729403a9aff353f2894ae9dadc

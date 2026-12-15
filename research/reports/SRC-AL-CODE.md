@@ -1,6 +1,6 @@
 # Research record SRC-AL-CODE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    d15b88987eac27ecd0cfd59073e108f18595057a8c134f6968d354ab49b0fae7
+
 ## Notes
 
-    The title page identifies the chapter version only. The February 14, 2025 date applies to the separate administrative code. Section dates and publication date unconfirmed.
+    The title page identifies the chapter version only. The February 14, 2025 date applies to the separate administrative code. Section dates and publication date unconfirmed. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

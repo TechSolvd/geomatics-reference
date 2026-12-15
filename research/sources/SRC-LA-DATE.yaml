@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-LA-DATE
 author: codex-delta
-status: pending
+status: verified
 title: Recent Changes to the Rules
 publisher: Louisiana Professional Engineering and Land Surveying Board
 source_type: agency
@@ -16,6 +16,11 @@ rights: Louisiana board amendment listing. Limited factual index of section numb
   for verification, with attribution. No commentary, logos or other site content.
 sharing: excerpt-only
 digest: f0236ee9f81e8d085a681dd36b0b5f1323a82337bf34fa4e3068725a75aac47a
-notes: Date index only. No single publication or commencement date for all listed rules.
+notes: Date index only. No single publication or commencement date for all listed rules. Claude checked
+  selected original passages at 3627fcb6. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: a20e3c1bf122addfd117e43960b06a3a00c658babfa0d21292b7bd235b664ff3

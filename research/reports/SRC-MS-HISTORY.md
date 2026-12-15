@@ -1,6 +1,6 @@
 # Research record SRC-MS-HISTORY
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    81495221a80f4176dbc4cece7be0e6d39b469f7dfcb5f5052144aad8be44b059
+
 ## Notes
 
-    Session summary only. No single legal commencement. Use for signature and effective dates, not operative language.
+    Session summary only. No single legal commencement. Use for signature and effective dates, not operative language. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

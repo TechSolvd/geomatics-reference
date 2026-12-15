@@ -8,14 +8,14 @@ Counts cover new records only. Existing pilot evidence and sources retain their 
 
 | Jurisdiction | New sources | Verified findings | Pending findings |
 | ------------ | ----------: | ----------------: | ---------------: |
-| Alabama      |           1 |                 0 |               16 |
-| Arkansas     |           2 |                 0 |               17 |
-| Kentucky     |           7 |                 0 |               18 |
-| Louisiana    |           4 |                 0 |               20 |
-| Mississippi  |           4 |                 0 |               24 |
-| Oklahoma     |          11 |                 0 |               23 |
-| Tennessee    |           6 |                 0 |               13 |
-| Texas        |           3 |                 0 |               19 |
+| Alabama      |           1 |                 7 |                9 |
+| Arkansas     |           2 |                11 |                6 |
+| Kentucky     |           7 |                18 |                0 |
+| Louisiana    |           4 |                16 |                4 |
+| Mississippi  |           4 |                24 |                0 |
+| Oklahoma     |          11 |                16 |                7 |
+| Tennessee    |           6 |                13 |                0 |
+| Texas        |           3 |                19 |                0 |
 
 ## Kentucky, Arkansas, Louisiana
 
@@ -164,3 +164,5 @@ Claude examined 39 originals at 233102a. The temporary status of the Mississippi
 Unrecorded measurement rows include Oklahoma (B)–(E), Kentucky relative position, Kentucky and Mississippi angle and distance tests and Louisiana angular closure. Current Kentucky statute text and Tennessee’s current surveying definition, implementing standards and final PC 1039 text remain open. These gaps preclude a regional ranking.
 
 At 0fe34c1 Claude checked 40 originals, including the Board notice. The coordinator clarified the Texas default for easement depictions, the Mississippi federal actors and two date qualifications. Additional unrecorded exceptions include Alabama § 34-11-14(4) on transportation or utility work and Oklahoma § 475.22(5) on coordination for a purchaser. Investigate their full conditions before reliance. Full-text negative searches and leads at LAC 46:LXI.2907.F.4 and Texas § 1071.254(a)(4)(D) were outside the selected passages. The broker checks deterministic report rendering separately from the automated evidence review.
+
+Claude approved the corrected evidence at 3627fcb after comparing all 150 findings with selections from 40 originals. The Louisiana class summary was held for a clarification about highly developed commercial properties. The coordinator checked the Mississippi Senate summary cover date separately. Automated checks cover only the selected versions and passages. The final PR review covers the integrated draft and subsequent adjustments.

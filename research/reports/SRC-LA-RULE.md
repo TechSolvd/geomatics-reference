@@ -1,6 +1,6 @@
 # Research record SRC-LA-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-delta
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    387d59b6603fc787123d8d6c06ad11f7c529425b734d480f20657bcdc4137c5c
+
 ## Notes
 
-    No common exact date. Section dates refer to amendment histories and SRC-LA-DATE. Check later register issues and distinguish technical repromulgation from changes in effect.
+    No common exact date. Section dates refer to amendment histories and SRC-LA-DATE. Check later register issues and distinguish technical repromulgation from changes in effect. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-TX-RULE-08
 author: codex-plains
 source: SRC-TX-RULE
@@ -33,4 +33,9 @@ provision:
   expires: null
   binding: conditional
 notes: Stage 02C extended the pilot reading to the selected passages on pages 95–101. See the page field
-  for this provision.
+  for this provision. Claude checked selected original passages at 3627fcb6. Limited to the cited edition
+  and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f20c54e49486aca9d407d1d8eaed15d0861631c30816389bdab35d85d1e86acc

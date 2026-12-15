@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-AR-MIN-05
 author: codex-delta
 source: SRC-AR-MIN
@@ -33,3 +33,8 @@ provision:
   effective: 2020-08-07
   expires: null
   binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: edc6fc0ba3c1c426c244ef7e4b7e302ec378d07ef717d5b0c7e7303db5a62ce9

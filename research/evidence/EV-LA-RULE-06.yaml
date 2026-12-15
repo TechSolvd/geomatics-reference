@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-LA-RULE-06
 author: codex-delta
 source: SRC-LA-RULE
@@ -32,3 +32,8 @@ provision:
   effective: 2025-04-20
   expires: null
   binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 40f45100e8b7b3c58f45a6fb7ef91c5ef2df928bfa758a2345b64ea2bd733dd7

@@ -1,6 +1,6 @@
 # Research record SRC-MS-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    928c5da50145b9df4354094776004b56d88410a8fce37883b066426ab91ddbda
+
 ## Notes
 
-    Original transmitted text. Senate summary SRC-MS-HISTORY records signature on April 6, 2026 and the date in § 33. Publication date unconfirmed. Asterisks mark removed language.
+    Original transmitted text. Senate summary SRC-MS-HISTORY records signature on April 6, 2026 and the date in § 33. Publication date unconfirmed. Asterisks mark removed language. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

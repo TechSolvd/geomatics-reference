@@ -1,6 +1,6 @@
 # Research record SRC-TX-AG
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-plains
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    57735033ef12c1c3fc3336f934459771ebd80bf9a6acb074fb877a4708dbaef0
+
 ## Notes
 
-    Issue date. An advisory interpretation has no statutory effective date. Check subsequent amendments and case law.
+    Issue date. An advisory interpretation has no statutory effective date. Check subsequent amendments and case law. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

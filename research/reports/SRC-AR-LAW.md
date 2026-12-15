@@ -1,6 +1,6 @@
 # Research record SRC-AR-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-delta
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    81b60a5794d0b999a156e4ae118941e8e839027450167e7fe95556b36e498bca
+
 ## Notes
 
-    Board reading copy, including administrative rules and statutes of different dates. No single publication or effective date. Separate later amendments, including recodification, require confirmation.
+    Board reading copy, including administrative rules and statutes of different dates. No single publication or effective date. Separate later amendments, including recodification, require confirmation. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

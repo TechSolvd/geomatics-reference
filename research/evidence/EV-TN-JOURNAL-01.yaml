@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-TN-JOURNAL-01
 author: codex-gulf
 source: SRC-TN-JOURNAL
@@ -17,7 +17,8 @@ applicability: Tennessee · Tracing HB 2530 to PC 1039
 exceptions: []
 locator: HB 2530, Commerce Committee Amendment 1, §§ 5, 48–51, 63 and vote
 limitations:
-- The House substitute in § 63 distinguishes rulemaking on becoming law from July 1, 2026 for other purposes. Final chapter allocation unresolved.
+- The House substitute in § 63 distinguishes rulemaking on becoming law from July 1, 2026 for other purposes.
+  Final chapter allocation unresolved.
 - House action only. Not evidence that the substitute survived intact. The chapter list independently
   confirms enactment and dates only.
 provision:
@@ -30,3 +31,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 0ad6a1f701707f746f68fd42eedb59aff5e6cddf8bd0fbbac7d82de7c0972244

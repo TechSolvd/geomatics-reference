@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-OK-S11-12
 author: codex-plains
-status: pending
+status: verified
 title: 59 O.S. § 475.12b, professional surveyor and intern qualifications
 publisher: Oklahoma State Board of Licensure for Professional Engineers and Surveyors
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 493649560e4f9fa26039d0cfcae55b175b714b9e4de2c0b39819a377ec545211
 notes: Section page modification and the July 2026 compilation label do not date individual provisions.
-  Publication date unknown. Recheck subsequent acts.
+  Publication date unknown. Recheck subsequent acts. Claude checked selected original passages at 3627fcb6.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 1d749a55407d618c75b8c864eb1bf55e345d92282ec520b36bc244e8754bd405

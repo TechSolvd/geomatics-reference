@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-TN-2025
 author: codex-gulf
-status: pending
+status: verified
 title: Tennessee Code Bill 2025, volume 2
 publisher: Tennessee General Assembly
 source_type: statute
@@ -17,6 +17,11 @@ rights: Tennessee public statutory text enacted through annual codification. Exc
 sharing: public
 digest: 092ea73d7ceced02ea1df5ed5a77c1e5e588e87beb88578113d424498ccc733a
 notes: Annual codification text. See SRC-TN-CH2025 for reenactment. Publication and initial provision
-  dates unresolved. Check 2026 board reorganization.
+  dates unresolved. Check 2026 board reorganization. Claude checked selected original passages at 3627fcb6.
+  Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 261fe16705ee05cc06776111933e8aed04248533a232661a6f803395c8ac3d2a

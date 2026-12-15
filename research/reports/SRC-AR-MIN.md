@@ -1,6 +1,6 @@
 # Research record SRC-AR-MIN
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-delta
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    6f7efd993286d4ead71ee8ca763278cf2277265215a883eb6a09cc0b5b6c2596
+
 ## Notes
 
-    Effective date on cover. Publication date unresolved. Confirm intervening amendments and successor text under 15 CAR Part 281 before relying on this edition.
+    Effective date on cover. Publication date unresolved. Confirm intervening amendments and successor text under 15 CAR Part 281 before relying on this edition. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

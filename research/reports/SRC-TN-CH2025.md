@@ -1,6 +1,6 @@
 # Research record SRC-TN-CH2025
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    826ff70fbc6858cd66b9f92d1ad9c3e0606cefdebaa2fb6e8b8404b7bb90a482
+
 ## Notes
 
-    Public chapter abstracts only. Publication date not established. Track changes in 2026 separately.
+    Public chapter abstracts only. Publication date not established. Track changes in 2026 separately. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

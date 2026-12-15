@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-AR-MIN
 author: codex-delta
-status: pending
+status: verified
 title: Arkansas Standards of Practice for Property Boundary Surveys and Plats
 publisher: Division of Land Surveys, Arkansas Geographic Information Systems Office
 source_type: rule
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: 115e5f16afeb5c4a466bae26f3cfd1eaad834820dc3b502a4fbc97a0bf9cd62f
 notes: Effective date on cover. Publication date unresolved. Confirm intervening amendments and successor
-  text under 15 CAR Part 281 before relying on this edition.
+  text under 15 CAR Part 281 before relying on this edition. Claude checked selected original passages
+  at 3627fcb6. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 6f7efd993286d4ead71ee8ca763278cf2277265215a883eb6a09cc0b5b6c2596

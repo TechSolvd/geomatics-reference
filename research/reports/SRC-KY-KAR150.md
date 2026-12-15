@@ -1,6 +1,6 @@
 # Research record SRC-KY-KAR150
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-delta
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a86008181da1712a9def109e190ba529f7c0b79c045c4b7924af8bfafd89bc5a
+
 ## Notes
 
-    Current text as labelled at access. Rule dates follow the latest amendment, distinct from certification or expiration. Publication date unknown. A proposal is separately flagged. Recheck replacement or extension before application.
+    Current text as labelled at access. Rule dates follow the latest amendment, distinct from certification or expiration. Publication date unknown. A proposal is separately flagged. Recheck replacement or extension before application. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

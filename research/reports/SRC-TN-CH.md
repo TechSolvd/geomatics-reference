@@ -1,6 +1,6 @@
 # Research record SRC-TN-CH
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    6175fa9eead190acf5fb23b7bd04acae5709a6836158c85d4eb9e241b12f74ab
+
 ## Notes
 
-    Public chapter register only. The time stamp does not establish publication. PC 1039 lists two dates and a description as introduced. Verify final text separately.
+    Public chapter register only. The time stamp does not establish publication. PC 1039 lists two dates and a description as introduced. Verify final text separately. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 # Research record SRC-OK-S11-12
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-plains
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    1d749a55407d618c75b8c864eb1bf55e345d92282ec520b36bc244e8754bd405
+
 ## Notes
 
-    Section page modification and the July 2026 compilation label do not date individual provisions. Publication date unknown. Recheck subsequent acts.
+    Section page modification and the July 2026 compilation label do not date individual provisions. Publication date unknown. Recheck subsequent acts. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

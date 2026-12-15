@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-KY-KAR150-03
 author: codex-delta
 source: SRC-KY-KAR150
@@ -40,3 +40,8 @@ measurement:
   conditions: Urban boundary survey under § 7(4), loop or between control monuments
   survey_class: Urban
   statistic: Unadjusted closure ratio
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 470593a45536d74ac3201f4d3e243594381d1dfdb927937f34ea26d2189b5ae8

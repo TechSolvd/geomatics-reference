@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OK-R1-01
 author: codex-plains
 source: SRC-OK-R1
@@ -27,3 +27,8 @@ provision:
   effective: 2026-09-01
   expires: null
   binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 20ca7aa86721213a283688a5debafdb34ec1d9a73eb4fc741fba78d35c30c062

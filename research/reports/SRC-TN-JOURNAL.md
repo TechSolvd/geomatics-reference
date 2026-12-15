@@ -1,6 +1,6 @@
 # Research record SRC-TN-JOURNAL
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    2875162930c38048f0cfe9fb6b736cf280f237254b431d3b6b36fe090ec60701
+
 ## Notes
 
-    House legislative action only. Neither a final chapter nor confirmation of operative language. Separate publication date unknown.
+    House legislative action only. Neither a final chapter nor confirmation of operative language. Separate publication date unknown. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

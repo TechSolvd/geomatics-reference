@@ -1,6 +1,6 @@
 # Research record EV-TX-RULE-09
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-plains
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    1c6b8c011b4aa8dcdedfe7ce8cba28f4a48827a3574b53f36368da95011969af
+
 ## Notes
 
-    Stage 02C extended the pilot reading to the selected passages on pages 95–101. See the page field for this provision.
+    Stage 02C extended the pilot reading to the selected passages on pages 95–101. See the page field for this provision. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

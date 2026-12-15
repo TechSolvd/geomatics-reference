@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-OK-R13-04
 author: codex-plains
 source: SRC-OK-R13
@@ -40,3 +40,8 @@ measurement:
   conditions: Small high-density urban tracts with existing or planned zero lot line construction
   survey_class: Land or boundary
   procedure: See SRC-OK-R1 for measured versus adjusted position or a precise three-monument check.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 138be8b708cabb7f95ffe5d07e69a37543a5493d61841bc5ef099f4bdfc00016

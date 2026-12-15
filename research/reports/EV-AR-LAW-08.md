@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-delta
 
+## Notes
+
+    Claude checked selected original passages at 3627fcb6. Commencement unresolved. Excluded from synthesis.
+
 ## Limitations
 
     [

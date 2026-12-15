@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-TN-CH2025
 author: codex-gulf
-status: pending
+status: verified
 title: Tennessee public chapters 2025
 publisher: Tennessee General Assembly
 source_type: agency
@@ -17,5 +17,10 @@ rights: Tennessee General Assembly. Cite and paraphrase the official legislative
 sharing: excerpt-only
 digest: 8a81a340266570e00748d66ffcbd23eb5576e824515abe9b7362df7e93fceb97
 notes: Public chapter abstracts only. Publication date not established. Track changes in 2026 separately.
+  Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 826ff70fbc6858cd66b9f92d1ad9c3e0606cefdebaa2fb6e8b8404b7bb90a482

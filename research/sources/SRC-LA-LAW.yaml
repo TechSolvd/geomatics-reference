@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-LA-LAW
 author: codex-delta
-status: pending
+status: verified
 title: Louisiana Revised Statutes 37:681–703
 publisher: Louisiana Professional Engineering and Land Surveying Board
 source_type: statute
@@ -17,6 +17,11 @@ rights: Public legal text. Attribute the state. Paraphrase only. Exclude editori
 sharing: public
 digest: cb490b4920d155611996c21997543ff0964cdb3324361f95bf7706cb4073da39
 notes: Compilation has no single date. Section dates refer to versions in the histories. Verify later
-  acts independently.
+  acts independently. Claude checked selected original passages at 3627fcb6. Limited to the cited edition
+  and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 9b6f64b116c77cc6ec9e4ad5de4fb0503a2c5084edf977f916a44a6e7e84ab21

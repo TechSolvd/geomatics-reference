@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-KY-KAR150
 author: codex-delta
-status: pending
+status: verified
 title: 201 KAR 18:150. Standards of practice
 publisher: Kentucky Legislative Research Commission
 source_type: rule
@@ -18,6 +18,11 @@ sharing: public
 digest: 525b77deb659d82858cfd9133865a937bdbc0d47dc9a948ffa71483e2eff7a07
 notes: Current text as labelled at access. Rule dates follow the latest amendment, distinct from certification
   or expiration. Publication date unknown. A proposal is separately flagged. Recheck replacement or extension
-  before application.
+  before application. Claude checked selected original passages at 3627fcb6. Limited to the cited edition
+  and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: a86008181da1712a9def109e190ba529f7c0b79c045c4b7924af8bfafd89bc5a

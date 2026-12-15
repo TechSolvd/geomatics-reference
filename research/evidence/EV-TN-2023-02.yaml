@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-TN-2023-02
 author: codex-gulf
 source: SRC-TN-2023
@@ -31,3 +31,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: a96ef076d5229a16d04c36703e965c86cb6f3143cfeca2018cea6cac29f917fb

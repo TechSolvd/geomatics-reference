@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-SSC-CLOSURE
+subject_id: SUB-ACCURACY
+subject: Which test did the crew run?
+evidence:
+- EV-KY-KAR150-03
+- EV-LA-2024-03
+- EV-LA-2024-06
+- EV-MS-RULE-06
+- EV-OK-R13-03
+- EV-OK-R13-04
+- EV-AR-MIN-01
+classification: recommendation
+proposal: Record the property class, controlling edition, test quantity, units and adjustment stage with
+  the result. If an alternative test is permitted, explain why it fits the intended use and preserve the
+  supporting observations.
+rationale: The same ratio can occur in different classes. A positional option can change what needs to
+  be measured.
+applicability: Selecting and documenting a field and computation check.
+alternatives:
+- Keep separate test sheets for traverse and positional methods when both are useful.
+jurisdiction_exceptions:
+- Check the Oklahoma alternative and the Louisiana small-tract note. Recheck the temporary Mississippi
+  version.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/south-central/checks.md

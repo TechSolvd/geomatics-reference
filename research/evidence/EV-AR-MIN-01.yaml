@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-AR-MIN-01
 author: codex-delta
 source: SRC-AR-MIN
@@ -39,3 +39,8 @@ measurement:
   survey_class: A
   statistic: Maximum allowable positional tolerance
   dimensionality: 2D
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: cc001dbd63419c2e519371d797adcb1bd2a7e0a3c1d8986e83c033b09e6b6ca7

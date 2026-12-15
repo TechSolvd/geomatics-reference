@@ -1,6 +1,6 @@
 # Research record SRC-MS-STATUS
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-check
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    574dd00f15b8153115ef3b8ad3f76b8a236a211d5c073a97bb696b9f98583c4e
+
 ## Notes
 
-    Undated index. Use for the status of the linked rules only. No independent commencement for a web index.
+    Undated index. Use for the status of the linked rules only. No independent commencement for a web index. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

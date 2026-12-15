@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-TX-LAW-10
 author: codex-plains
 source: SRC-TX-LAW
@@ -27,3 +27,8 @@ provision:
   effective: 2003-06-01
   expires: null
   binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 743b46af5c2eff2e6257e704f758312349a3bf2d3d5cf8b41269d0d90562d503

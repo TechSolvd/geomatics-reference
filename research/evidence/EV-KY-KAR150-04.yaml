@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-KY-KAR150-04
 author: codex-delta
 source: SRC-KY-KAR150
@@ -40,3 +40,8 @@ measurement:
   conditions: Rural boundary survey under § 7(4), loop or between control monuments
   survey_class: Rural
   statistic: Unadjusted closure ratio
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 7cb3cb17468e9754728ba546d8b332f94fe80a62484d220ffbc446497365a19d

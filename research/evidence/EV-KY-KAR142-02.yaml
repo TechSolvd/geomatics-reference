@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-KY-KAR142-02
 author: codex-delta
 source: SRC-KY-KAR142
@@ -31,3 +31,8 @@ provision:
   effective: 2015-12-04
   expires: 2033-11-30
   binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 262be79b8470962b7e4190312b236eaec75561f497d6f98da694bcf7a757bda7

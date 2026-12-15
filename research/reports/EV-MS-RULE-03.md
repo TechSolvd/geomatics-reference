@@ -1,6 +1,6 @@
 # Research record EV-MS-RULE-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    2baffc1a74bbda6d83b3941f7e154138e167f85d3f7751e15d2b9f465f22017d
+
 ## Notes
 
-    Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link.
+    Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

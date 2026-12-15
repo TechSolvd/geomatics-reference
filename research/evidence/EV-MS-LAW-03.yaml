@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MS-LAW-03
 author: codex-gulf
 source: SRC-MS-LAW
@@ -29,3 +29,8 @@ provision:
   effective: 2026-07-01
   expires: null
   binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 117c14207b546d3caa82959d83d3fd8e42f17fe420bde99cb3daccbb326bf74b

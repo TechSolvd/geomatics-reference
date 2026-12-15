@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-AR-LAW-04
 author: codex-delta
 source: SRC-AR-LAW
@@ -29,3 +29,8 @@ provision:
   effective: 2017-01-01
   expires: null
   binding: conditional
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 6f8023783c1868f261413f85449a8e2eea61ec56a6d6dfd8b8c8a30019cc60c7

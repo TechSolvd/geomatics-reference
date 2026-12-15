@@ -1,6 +1,6 @@
 # Research record SRC-MS-RULE
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    a116c370895143158d60653b3707a0bed5296047ba6c0eb85545a52885112e3b
+
 ## Notes
 
-    Effective date on cover, concatenated with next page number in raw extraction. No separate publication date established. Check the permanent rules before reliance. The Board labels the linked revision temporary in SRC-MS-STATUS, Rules & Regulations link and preceding sentence. The PDF cover supplies the date.
+    Effective date on cover, concatenated with next page number in raw extraction. No separate publication date established. Check the permanent rules before reliance. The Board labels the linked revision temporary in SRC-MS-STATUS, Rules & Regulations link and preceding sentence. The PDF cover supplies the date. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

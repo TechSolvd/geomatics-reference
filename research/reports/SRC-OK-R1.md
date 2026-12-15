@@ -1,6 +1,6 @@
 # Research record SRC-OK-R1
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-plains
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    484ac5788885527ecc4cea0a6a4b60c9ab8eb4e354e4419d570d51e317c8f45a
+
 ## Notes
 
-    Provision version dates per SRC-OK-INDEX and revised sections in SRC-OK-ORDER. No inference of first enactment. Individual publication date unknown.
+    Provision version dates per SRC-OK-INDEX and revised sections in SRC-OK-ORDER. No inference of first enactment. Individual publication date unknown. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-MS-RULE-06
 author: codex-gulf
 source: SRC-MS-RULE
@@ -38,4 +38,9 @@ measurement:
   conditions: Extensively developed, expensive property requiring maximum accuracy
   statistic: Unadjusted closure ratio
   procedure: Conventional traverse loop or traverse between known control monuments
-notes: Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link.
+notes: Temporary status per SRC-MS-STATUS, Board notice immediately before the rules link. Claude checked
+  selected original passages at 3627fcb6. Limited to the cited edition and scope.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 31823dd954e09d3744aa49f39f7266972bebc4cb8286bc310c077f289180e3c2

@@ -1,6 +1,6 @@
 ---
 title: State reference index
-description: Northeast research, limits and links to selected state provisions.
+description: Regional research, limits and links to selected state provisions.
 kind: educational-draft
 citations: []
 ---
@@ -19,6 +19,19 @@ These pages cover selected provisions and editions examined in December 2026. St
 - [Rhode Island](/practice/northeast/ri/) — Source attribution, layout and field records
 - [Vermont](/practice/northeast/vt/) — Rights data, supervision and parcel records
 
+## South Central
+
+- [Alabama](/practice/south-central/al/) — Where engineering surveys stop
+- [Arkansas](/practice/south-central/ar/) — Reading a corner tolerance
+- [Kentucky](/practice/south-central/ky/) — Delegation and digital signatures
+- [Louisiana](/practice/south-central/la/) — What does the layout establish?
+- [Mississippi](/practice/south-central/ms/) — Supervision and geographic data
+- [Oklahoma](/practice/south-central/ok/) — Disagreement between surveys
+- [Tennessee](/practice/south-central/tn/) — How deed descriptions changed
+- [Texas](/practice/south-central/tx/) — Who certifies the plat?
+
+[Regional comparisons](/practice/south-central/comparisons/) · [Draft project checks](/practice/south-central/checks/)
+
 ## Earlier pilot studies
 
-South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). Their expanded reviews belong to later batches. Interstate synthesis awaits all six regional reviews.
+South Carolina, North Carolina and Texas appear in the [practice pilot](/pilots/practice/) and [boundary study](/pilots/boundary/). Interstate synthesis awaits all six regional reviews.

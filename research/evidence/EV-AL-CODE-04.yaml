@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-AL-CODE-04
 author: codex-gulf
 source: SRC-AL-CODE
@@ -30,3 +30,8 @@ provision:
   effective: null
   expires: null
   binding: unknown
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
+review_digest: 41dd65f88d8827fe3e8e8340d3f093c4388b3f5a568ab12abf8b10593dc2c2b0

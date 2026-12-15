@@ -2,7 +2,7 @@ schema_version: '2'
 clearance: public
 id: SRC-TN-CH2023
 author: codex-gulf
-status: pending
+status: verified
 title: Tennessee public chapters 2023
 publisher: Tennessee General Assembly
 source_type: agency
@@ -16,6 +16,11 @@ rights: Tennessee General Assembly. Cite and paraphrase the official legislative
   Restrict review to these public legislative entries.
 sharing: excerpt-only
 digest: 73ed6e41e52a5464978c48f1884642100fb3d55c91ca33d319c823c2f944e5f8
-notes: No single publication or commencement date assigned to the list. Codification action only.
+notes: No single publication or commencement date assigned to the list. Codification action only. Claude
+  checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 limitations:
 - Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02c
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 38c0779bdad173c09b8c426645def0f7cf432ae89004f4c898b202a20a13d78c

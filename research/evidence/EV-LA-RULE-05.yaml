@@ -9,10 +9,10 @@ page: '38'
 discipline: Land surveying
 subject_id: SUB-ACCURACY
 subject: Boundary survey classes
-finding: Property, route, DOTD right-of-way and mineral unitization surveys are listed. Class assignment
-  considers present use and client-disclosed development. A includes urban business districts, B other
-  high-accuracy commercial or higher priced residential areas, C other residential and suburban, D residual
-  properties.
+finding: Class assignment considers present use and disclosed development. Class A requires maximum accuracy
+  and includes urban business districts and highly developed commercial properties. Class B calls for
+  high accuracy and includes commercial and higher priced residential properties outside those areas.
+  Class C includes other residential and suburban areas. D covers the remainder.
 classification: legal
 applicability: Louisiana · Boundary surveys under chapter 29
 exceptions: []
@@ -29,3 +29,5 @@ provision:
   effective: 2024-08-20
   expires: null
   binding: conditional
+notes: At 3627fcb Claude flagged a missing Class A example. Expanded to distinguish highly developed commercial
+  property from Class B. Pending independent check of the revised summary.

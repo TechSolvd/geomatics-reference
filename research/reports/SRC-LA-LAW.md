@@ -1,6 +1,6 @@
 # Research record SRC-LA-LAW
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-delta
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    9b6f64b116c77cc6ec9e4ad5de4fb0503a2c5084edf977f916a44a6e7e84ab21
+
 ## Notes
 
-    Compilation has no single date. Section dates refer to versions in the histories. Verify later acts independently.
+    Compilation has no single date. Section dates refer to versions in the histories. Verify later acts independently. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 # Research record SRC-TN-2023
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-gulf
 
+## Reviewer
+
+    claude-stage02c
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    5c014ee8046bf1ee07bbd6fb1d46fd3b5dbdb5eb8fa7cc76f098799c3b14c5a1
+
 ## Notes
 
-    Annual codification text. See SRC-TN-CH2023 for the reenactment. Provision commencement, later changes and publication date unresolved.
+    Annual codification text. See SRC-TN-CH2023 for the reenactment. Provision commencement, later changes and publication date unresolved. Claude checked selected original passages at 3627fcb6. Limited to the cited edition and scope.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
