@@ -43,7 +43,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    Changes to the Rules, entries for §§ 105, 911, 2905, 2907, 2910 and 2913
+    Changes to the Rules, entries for §§ 105, 909, 911, 2905, 2907, 2910 and 2913
 
 ## Discipline
 
@@ -89,7 +89,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    Changes to the Rules, entries for §§ 105, 911, 2905, 2907, 2910 and 2913
+    Changes to the Rules, entries for §§ 105, 909, 911, 2905, 2907, 2910 and 2913
 
 ## Conflicts
 

@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Textual scope only. Commencement unresolved.",
+      "The House substitute in § 63 distinguishes rulemaking on becoming law from July 1, 2026 for other purposes. Final chapter allocation unresolved.",
       "House action only. Not evidence that the substitute survived intact. The chapter list independently confirms enactment and dates only."
     ]
 
