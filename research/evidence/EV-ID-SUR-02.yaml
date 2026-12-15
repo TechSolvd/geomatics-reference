@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-SUR-02
+author: codex-rockies
+source: SRC-ID-SUR
+section: § 55-1906(4)–(6), 55-1907
+page: '3'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Survey record controls
+finding: Record content includes certification, ties to at least two listed monuments and a narrative
+  explaining decisions, controlling evidence and, for vertical work, benchmarks, datum and methods. Idaho
+  system coordinates on specified maps and plats trigger control, adjustment, factor and convergence disclosures.
+classification: legal
+applicability: Idaho · Survey records and coordinate reporting
+exceptions:
+- Previously platted subdivisions of record need not tie to public land survey corner monuments. Local
+  government may require coordinates.
+locator: § 55-1906(4)–(6), 55-1907
+limitations:
+- Provision date unresolved.
+- Legislature reading copy. Confirm effective date and amendments before applying.
+provision:
+  jurisdiction: Idaho
+  activity: Survey record controls
+  actors:
+  - Surveyors
+  trigger: Survey records and coordinate reporting
+  exemptions:
+  - Previously platted subdivisions of record need not tie to public land survey corner monuments. Local
+    government may require coordinates.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

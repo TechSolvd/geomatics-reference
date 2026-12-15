@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CO-12-03
+author: codex-rockies
+source: SRC-CO-12
+section: § 12-120-302(5)(a)(I)–(V), (VII)–(IX)
+page: 458–459
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Land surveying scope
+finding: The definition connects mathematics, measurement and law with determining and preserving boundaries.
+  It includes public land system restoration, evaluating evidence, parcel area and elevation, subdivision,
+  associated street alignment and grades, monuments, easements and rights of way.
+classification: fact
+applicability: Colorado · Professional land surveying
+exceptions: []
+locator: § 12-120-302(5)(a)(I)–(V), (VII)–(IX)
+limitations:
+- Provision version from the statutory source history. Confirm applicable board rules.
+provision:
+  jurisdiction: Colorado
+  activity: Land surveying scope
+  actors:
+  - Survey practitioners
+  trigger: Professional land surveying
+  exemptions: []
+  effective: 2019-10-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 9248bc817340875fc74f3855fd73652836464243b47f2f4f36de51276480509b

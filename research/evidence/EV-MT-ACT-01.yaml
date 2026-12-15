@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MT-ACT-01
+author: codex-high
+source: SRC-MT-ACT
+section: 2015 Mont. Laws ch. 4, §§ 1–2, 7, 11–13 and 17–18
+page: PDF 89–98
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Professional practice rule dates
+finding: HB 63 amended definitions, exemptions, land surveyor comity and seals and included surveyor qualifications
+  and business authorization provisions. The act took effect upon passage and approval on February 12,
+  2015.
+classification: fact
+applicability: Montana · Chapter 4 changes only
+exceptions: []
+locator: 2015 Mont. Laws ch. 4, §§ 1–2, 7, 11–13 and 17–18
+limitations:
+- The codification instruction groups new provisions under Title 37, chapter 67, part 3. Check each current
+  section history for intervening changes.
+provision:
+  jurisdiction: Montana
+  activity: Professional practice rule dates
+  actors:
+  - Licensed professions and applicants
+  trigger: Chapter 4 changes only
+  exemptions: []
+  effective: 2015-02-12
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 32842c2a72b5a2587262261efa2f6b63573b327a2cf33114d844316f73b53e01

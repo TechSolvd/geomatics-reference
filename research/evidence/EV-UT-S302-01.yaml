@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-S302-01
+author: codex-rockies
+source: SRC-UT-S302
+section: § 58-22-302(3)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor application routes
+finding: Options include a qualifying associate-level program with at least six years of qualifying experience,
+  a qualifying bachelor’s route with at least four, high school or equivalent with at least ten, or a
+  US professional survey license or equivalent with at least a year of professional survey practice in
+  the US. Application, fee, approved exams and a meeting on request also apply.
+classification: legal
+applicability: Utah · Professional land surveyor application
+exceptions: []
+locator: § 58-22-302(3)
+limitations:
+- Confirm implementing rules for education and experience after the 2026 amendment. Distinguish subsection
+  (4) endorsement.
+provision:
+  jurisdiction: Utah
+  activity: Surveyor application routes
+  actors:
+  - Survey applicants
+  trigger: Professional land surveyor application
+  exemptions: []
+  effective: 2026-05-06
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: a8b7978bcb32c17fc1dba4a7654c170b1ee7b3bf3aeb1c586c56f5f229d0920b

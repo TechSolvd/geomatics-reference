@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-RULE-01
+author: codex-rockies
+source: SRC-UT-RULE
+section: R156-22-102(4), (15)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering survey limits and principal accountability
+finding: The rule covers engineering surveys supporting engineered projects from planning through operation
+  and describes the principal as personally accountable for specified projects.
+classification: fact
+applicability: Utah · Project surveys and organizational responsibility
+exceptions:
+- Engineering surveys exclude real property surveys establishing boundaries, rights of way, easements
+  or street alignment and dependent or independent public land system surveys and resurveys.
+locator: R156-22-102(4), (15)
+limitations:
+- Rule marked current. Reconcile older references with subsequent law before use.
+provision:
+  jurisdiction: Utah
+  activity: Engineering survey limits and principal accountability
+  actors:
+  - Engineering professionals and principals
+  trigger: Project surveys and organizational responsibility
+  exemptions:
+  - Engineering surveys exclude real property surveys establishing boundaries, rights of way, easements
+    or street alignment and dependent or independent public land system surveys and resurveys.
+  effective: 2017-08-21
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 82f0d79c4c0ffe1fff3f9c2845ca7f6bf2838a18557c6e6619e3bd2106f86061

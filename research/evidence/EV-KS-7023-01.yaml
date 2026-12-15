@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KS-7023-01
+author: codex-high
+source: SRC-KS-7023
+section: K.S.A. 74-7023(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Professional seal
+finding: A licensee obtains an authorized seal identifying the licensee and number and stamps professionally
+  signed documents during licensure. Expired or revoked credentials bar sealing until renewal or reissue.
+classification: legal
+applicability: Kansas · Documents signed in professional capacity
+exceptions: []
+locator: K.S.A. 74-7023(d)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kansas
+  activity: Professional seal
+  actors:
+  - Licensees
+  trigger: Documents signed in professional capacity
+  exemptions: []
+  effective: 2014-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 0d3f6ae0ea06c953ea5f1e9194658e64aa251a2835f72edf9ba8127e7516f242

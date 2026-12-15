@@ -1,0 +1,43 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NE-LAW-09
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC Appendix I, positional tolerance and positional accuracy row
+page: 34 (PDF 38)
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Monument accuracy expression
+finding: The table shows 0.1' + 100 PPM for maximum positional tolerance and positional accuracy of any
+  monument, listing closed traverse, radial or GPS.
+classification: fact
+applicability: Nebraska · Monument row in land survey accuracy chart
+exceptions: []
+locator: 234 NAC Appendix I, positional tolerance and positional accuracy row
+limitations:
+- Cover date of rule edition. Manually inspected original table. Flattened text loses row alignment. Require
+  independent visual confirmation. Check against chapter 12(K)(1) before use. Do not transfer confidence
+  assumptions.
+provision:
+  jurisdiction: Nebraska
+  activity: Monument accuracy expression
+  actors:
+  - Land surveyors
+  trigger: Monument row in land survey accuracy chart
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: unknown
+measurement:
+  value: '0.1'
+  original: 0.1'
+  unit: foot
+  measurement_type: Constant term of monument maximum
+  relation: <=
+  conditions: Full expression 0.1' + 100 PPM, closed traverse, radial or GPS
+  survey_class: Land survey
+conflicts:
+- EV-NE-LAW-07
+notes: Claude checked selected original passages at 4fb5aa3d. Applicability unresolved. Excluded from
+  synthesis.

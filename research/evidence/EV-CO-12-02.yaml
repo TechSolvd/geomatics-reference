@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CO-12-02
+author: codex-rockies
+source: SRC-CO-12
+section: § 12-120-301
+page: '457'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensing and titles
+finding: Individuals need licensure for practice and for titles or descriptions implying professional
+  land surveyor status.
+classification: legal
+applicability: Colorado · Practice or professional representation
+exceptions:
+- Part 3 exemptions apply.
+locator: § 12-120-301
+limitations:
+- Provision version from the statutory source history. Confirm applicable board rules.
+provision:
+  jurisdiction: Colorado
+  activity: Licensing and titles
+  actors:
+  - Individuals
+  trigger: Practice or professional representation
+  exemptions:
+  - Part 3 exemptions apply.
+  effective: 2019-10-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: b93d4c4edada8185e2f9cc4ec61944a08f95a961ce9c85b762bc1147459a82d3

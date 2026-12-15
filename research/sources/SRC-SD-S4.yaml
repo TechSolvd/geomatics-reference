@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-SD-S4
+author: codex-prairie
+status: verified
+title: SDCL 36-18A-4
+publisher: South Dakota Legislature
+source_type: statute
+jurisdiction: South Dakota
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://sdlegislature.gov/api/Statutes/36-18A-4.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: bea8da756bf4a31b49734d4adfe5bc9f62e9881ad20f00e0b5d8cd4f1884cc86
+notes: Session history identifies enactment or amendment leads but does not establish operative dates.
+  Exact publication date unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 70c767143d17de651926977fda3b9f432b2206f58c11ea1105350f7bb2f62b10

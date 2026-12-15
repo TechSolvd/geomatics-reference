@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-ID-RULE
+author: codex-rockies
+status: verified
+title: IDAPA 24.32.01
+publisher: Idaho Office of the Administrative Rules Coordinator
+source_type: rule
+jurisdiction: Idaho
+edition: Current rules compilation, provisions marked July 1, 2025
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://files.dfm.idaho.gov/dfm-admin-website/rules/current/24/243201.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 58165dce95678e520e57b57274b4ad2eb9da25c222592adb678c67c383be43a1
+notes: Use dates printed after each provision. Check the latest bulletin and replacement rules. No single
+  publication or chapter effective date confirmed. Claude checked selected original passages at 4fb5aa3d.
+  Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 407b31f6d42e0f9dce21bc2acb136a0f4371d455363ccaf9ef40970637e9d3be

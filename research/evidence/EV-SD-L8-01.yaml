@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-L8-01
+author: codex-prairie
+source: SRC-SD-L8
+section: SDCL 43-18-8
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Disputed lines
+finding: For disputed line or monument surveys or court-ordered surveys, chainmen must be disinterested
+  and approved and sworn by the surveyor to measure impartially.
+classification: legal
+applicability: South Dakota · Dispute or court order
+exceptions: []
+locator: SDCL 43-18-8
+limitations:
+- Provision date unresolved.
+- Modern crew equivalence requires interpretation.
+provision:
+  jurisdiction: South Dakota
+  activity: Disputed lines
+  actors:
+  - Surveyors and chainmen
+  trigger: Dispute or court order
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

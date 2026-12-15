@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-SD-S4-01
+author: codex-prairie
+source: SRC-SD-S4
+section: SDCL 36-18A-4(1)–(5)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying scope
+finding: The definition includes boundary and right-of-way work, subdivision, monuments, qualifying fixed
+  works alignment or elevation work, measured surface or object mapping and geodetic surveying.
+classification: fact
+applicability: South Dakota · Professional measurement, interpretation and survey products
+exceptions: []
+locator: SDCL 36-18A-4(1)–(5)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Read with the engineering studies definition for construction work.
+provision:
+  jurisdiction: South Dakota
+  activity: Surveying scope
+  actors:
+  - Land surveyors
+  trigger: Professional measurement, interpretation and survey products
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: f3cc607428feaea516f7e47b268393794f4d3ea23b446bcfe534a9df8411d153

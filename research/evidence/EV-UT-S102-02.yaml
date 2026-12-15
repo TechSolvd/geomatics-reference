@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-S102-02
+author: codex-rockies
+source: SRC-UT-S102
+section: § 58-22-102(11)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Professional land surveying
+finding: The definition links specialized scientific and legal knowledge to measurement and location for
+  areas and volumes, boundaries and control, and subdivision layout including street topography, alignment
+  and grades. It covers related records including field notes, maps, plats and descriptions.
+classification: fact
+applicability: Utah · Measurement and location for listed purposes
+exceptions: []
+locator: § 58-22-102(11)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Professional land surveying
+  actors:
+  - Survey practitioners
+  trigger: Measurement and location for listed purposes
+  exemptions: []
+  effective: 2022-05-04
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 7b1b943352de62b08224026f6d620ce6a14608bea56a71019269a5206ad3a4fb

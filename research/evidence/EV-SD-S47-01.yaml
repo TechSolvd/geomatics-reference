@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S47-01
+author: codex-prairie
+source: SRC-SD-S47
+section: SDCL 36-18A-47
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Office charge
+finding: An in-state office maintained to offer covered services needs a regularly employed, appropriately
+  licensed person in responsible charge with direct supervision and control.
+classification: legal
+applicability: South Dakota · Physically operating an in-state office
+exceptions:
+- For occasional, part-time or consulting licensees a physical-presence schedule must be publicly posted
+  at the office, filed and approved by the board.
+locator: SDCL 36-18A-47
+limitations:
+- Provision date unresolved.
+- Do not extend this office provision to the business entity designation in section 48.
+provision:
+  jurisdiction: South Dakota
+  activity: Office charge
+  actors:
+  - Professional offices
+  trigger: Physically operating an in-state office
+  exemptions:
+  - For occasional, part-time or consulting licensees a physical-presence schedule must be publicly posted
+    at the office, filed and approved by the board.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NE-ACT-03
+author: codex-prairie
+source: SRC-NE-ACT
+section: Neb. Rev. Stat. § 81-8,120
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Nonresident application
+finding: Nonresident surveyors licensed in another state apply with a fee, must pass at least a four-hour
+  examination including Nebraska practice and law, and file written consent to the specified local suits
+  before licensure.
+classification: legal
+applicability: Nebraska · Applying based on out-of-state licensure
+exceptions: []
+locator: Neb. Rev. Stat. § 81-8,120
+limitations:
+- Provision date unresolved.
+- Check additional exams and consent details.
+provision:
+  jurisdiction: Nebraska
+  activity: Nonresident application
+  actors:
+  - Nonresident surveyors
+  trigger: Applying based on out-of-state licensure
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

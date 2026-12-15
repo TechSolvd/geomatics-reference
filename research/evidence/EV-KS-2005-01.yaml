@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KS-2005-01
+author: codex-high
+source: SRC-KS-2005
+section: K.S.A. 58-2005(a), (b)(1), (4), (e)–(f)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: County review
+finding: County or designated surveyor review before recording addresses exterior closure and monumentation,
+  public survey corners, description and § 58-2011 compliance. Initial and amended review and delivery
+  limits are eight and three business days respectively from submission for review.
+classification: legal
+applicability: Kansas · Subdivision plats and survey plats requiring recording under § 19-1434
+exceptions:
+- County resolutions may add criteria or waive review outside subdivision, townhouse and condominium plats.
+  Check those special categories separately.
+locator: K.S.A. 58-2005(a), (b)(1), (4), (e)–(f)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Kansas
+  activity: County review
+  actors:
+  - County surveyor or designated reviewer
+  trigger: Subdivision plats and survey plats requiring recording under § 19-1434
+  exemptions:
+  - County resolutions may add criteria or waive review outside subdivision, townhouse and condominium
+    plats. Check those special categories separately.
+  effective: 2011-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 1e358d6902c17fd9ab1e543eddfd6ec4086bb1db5999ca1236d1b42a0848e504

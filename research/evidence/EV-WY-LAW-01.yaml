@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WY-LAW-01
+author: codex-high
+source: SRC-WY-LAW
+section: 2013 Wyo. Sess. Laws ch. 11 §§ 1, 3 and 7
+page: PDF 64–81
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Practice act chronology
+finding: The act created professional practice sections and reorganized corner provisions effective July
+  1, 2013.
+classification: fact
+applicability: Wyoming · Selected sections of chapter 29
+exceptions: []
+locator: 2013 Wyo. Sess. Laws ch. 11 §§ 1, 3 and 7
+limitations:
+- The extraction of the § 3 range shows 33-2-907. The specific amendment and current compilation identify
+  33-29-907. Check original typography if material.
+provision:
+  jurisdiction: Wyoming
+  activity: Practice act chronology
+  actors:
+  - Engineers and surveyors
+  trigger: Selected sections of chapter 29
+  exemptions: []
+  effective: 2013-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: cb9f5f845ca9b47916ba2d2d3f26254faa2e4616ba58baa7fe2d750fb4f14a29
