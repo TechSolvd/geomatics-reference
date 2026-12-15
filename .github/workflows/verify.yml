@@ -23,9 +23,15 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: python3 -m scripts.public_guard --scan --history "$BASE_SHA" "$HEAD_SHA"
-      - uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3 # v4.0.0
-        with:
-          just-version: 1.59.0
-      - run: just image
-      - run: just versions
-      - run: just verify
+      - name: Install pinned tools and dependencies
+        run: |
+          bash scripts/vercel-install.sh
+          export PATH="$PWD/.generated/mise/bin:$PATH"
+          mise trust mise.toml
+          mise install
+          mise exec -- just install
+      - name: Test and build Astro
+        run: |
+          python3 -m scripts.public_guard --scan
+          .generated/mise/bin/mise exec -- just check
+          test -s dist/index.html
