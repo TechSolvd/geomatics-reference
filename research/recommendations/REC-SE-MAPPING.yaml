@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: REC-SE-MAPPING
+subject_id: SUB-TECH
+subject: Describe each mapping step
+evidence:
+- EV-DE-TITLE24-03
+- EV-GA-LAW-02
+- EV-WV-SURV-11
+classification: recommendation
+proposal: Distinguish acquisition, control, boundary evaluation and accuracy certification in the scope.
+  Identify who reviews each intended use.
+rationale: A data product can support several different uses.
+applicability: Preliminary scope review
+alternatives:
+- Request separate professional reviews for control and parcel use.
+jurisdiction_exceptions:
+- Verify effective versions and applicable exemptions. Delaware board rules remain open.
+limitations:
+- Voluntary discussion draft. Verify local authority and document professional judgment.
+pages:
+- practice/mid-atlantic-and-southeast/checks.md

@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WV-SURV-01
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-3(ee)–(ff)(2), opening clauses
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Definition
+finding: The definition joins geometric measurements and related information with provision, use or development
+  into survey products such as maps, reports or data.
+classification: fact
+applicability: West Virginia · Professional services provided or offered
+exceptions: []
+locator: § 30-13A-3(ee)–(ff)(2), opening clauses
+limitations:
+- Textual scope only. Commencement unresolved.
+- See separate scientific activities, holding-out and exclusion provisions.
+provision:
+  jurisdiction: West Virginia
+  activity: Definition
+  actors:
+  - Survey service providers
+  trigger: Professional services provided or offered
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 5f3743497c33333649dbacf7345fcb467fea910995cd62be53d5a8277473deb4

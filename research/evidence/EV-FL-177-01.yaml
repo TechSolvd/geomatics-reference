@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-177-01
+author: codex-south
+source: SRC-FL-177
+section: § 177.061
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plats for recording
+finding: A professional surveyor and mapper prepares, signs and seals the plat and attests direction,
+  supervision and compliance with survey requirements of the part. The plat carries printed professional
+  and applicable entity details.
+classification: legal
+applicability: Florida · Plats offered for recording under Part I
+exceptions:
+- Independent practitioners include their address.
+locator: § 177.061
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Florida
+  activity: Plats for recording
+  actors:
+  - Surveyors and mappers
+  trigger: Plats offered for recording under Part I
+  exemptions:
+  - Independent practitioners include their address.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

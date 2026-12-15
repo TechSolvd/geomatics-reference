@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-GA-LAW-02
+author: codex-south
+source: SRC-GA-LAW
+section: § 43-15-2(6)(F)–(G)
+page: 165–166
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial boundary services
+finding: The definition names aerial photogrammetry, geodetic positioning and land information systems
+  in evaluating or locating property, easement or right-of-way boundaries. It also covers records representing
+  survey services.
+classification: fact
+applicability: Georgia · 2025 supplement, boundary applications
+exceptions: []
+locator: § 43-15-2(6)(F)–(G)
+limitations:
+- Textual scope only. Commencement unresolved.
+- No inference for acquisition alone or every GIS product.
+provision:
+  jurisdiction: Georgia
+  activity: Geospatial boundary services
+  actors:
+  - Survey practitioners
+  trigger: 2025 supplement, boundary applications
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: e55ebfb3f426c573ea742ca326e640c04a47c8714c906a1a30269c92a98f8879

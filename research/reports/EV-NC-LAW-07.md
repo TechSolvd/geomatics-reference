@@ -20,13 +20,14 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis.
+    Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis. The online compilation displays the former cohort split. S.L. 2022-1 §1(b), (g) conflicts with that reading across all three routes, including the treatment of supervised experience. S.L. 2026-41 §38A.1(b) names (b)(1), not (b)(1a). Do not use these figures to advise applicants. Claude checked selected original passages at 3db3d3dd. Applicability unresolved. Excluded from synthesis.
 
 ## Limitations
 
     [
       "Approved bachelor’s or equivalent, approved associate and secondary routes list total/supervised years of 2/2, 8/4 and 16/9 respectively. Earlier cohorts, comity and engineer pathways differ. Commencement unresolved.",
-      "Effective date unresolved. Keep pending."
+      "Effective date unresolved. Keep pending.",
+      "S.L. 2026-41 § 38A.1(f) also revisits § 89C-13, including the (1a) lead-in and item h for professional engineers. Check full scope and commencement before interpreting any route."
     ]
 
 ## Replaces
@@ -47,7 +48,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    G.S. 89C-13(b)(1a)a
+    G.S. 89C-13(b)(1a)a, b, d and 89C-15(b)(3)–(4)
 
 ## Discipline
 
@@ -63,7 +64,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    For entrants passing Fundamentals after January 1, 2013, degree or school routes require progressive experience under varying supervision plus examinations including North Carolina content.
+    The online compilation displays the earlier exam-cohort split for bachelor, associate and secondary routes alongside examination requirements. The 2022 enactment changes cohort language for all three. The displayed figures cannot be assumed current.
 
 ## Classification
 
@@ -71,7 +72,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    North Carolina · Licensure and entry. Approved bachelor’s or equivalent, approved associate and secondary routes list total/supervised years of 2/2, 8/4 and 16/9 respectively. Earlier cohorts, comity and engineer pathways differ. Commencement unresolved.
+    North Carolina · prior pilot reading of the online compilation only. Not established for current applicants.
 
 ## Exceptions
 
@@ -85,7 +86,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "actors": [
         "Practitioners, applicants or firms within the cited route"
       ],
-      "trigger": "For entrants passing Fundamentals after January 1, 2013, degree or school routes require progressive experience under varying supervision plus examinations including North Carolina content.",
+      "trigger": "Comparison of examination cohorts in the compiled text only.",
       "exemptions": [],
       "incorporated": [],
       "binding": "unknown"
@@ -97,4 +98,6 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Conflicts
 
-    []
+    [
+      "EV-NC-2022-ROUTE"
+    ]

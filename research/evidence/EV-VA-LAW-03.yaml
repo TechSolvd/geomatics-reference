@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-LAW-03
+author: codex-ridge
+source: SRC-VA-LAW
+section: § 54.1-406(A), second paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice license
+finding: A valid license generally precedes practice of land surveying.
+classification: legal
+applicability: Virginia · Engaging in land surveying
+exceptions:
+- Check §§ 54.1-401, -402 and -402.1, including supervised employees, federal work and conditional state
+  or local arrangements.
+locator: § 54.1-406(A), second paragraph
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Virginia
+  activity: Practice license
+  actors:
+  - Practitioners
+  trigger: Engaging in land surveying
+  exemptions:
+  - Check §§ 54.1-401, -402 and -402.1, including supervised employees, federal work and conditional state
+    or local arrangements.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

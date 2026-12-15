@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DE-ACT-02
+author: codex-capital
+source: SRC-DE-ACT
+section: 72 Del. Laws c. 265 § 1, substituted § 2702(5)(a)–(c)
+page: 468–469
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Improvement layout
+finding: The enactment included proposed improvement layout and measuring and mapping existing improvements
+  after construction within professional land surveying work using mathematics, related sciences and law.
+classification: fact
+applicability: Delaware · Land use and development work in this enactment
+exceptions:
+- The plan-design clause withholds authority for specified facilities and construction plans for engineering
+  or architectural projects.
+locator: 72 Del. Laws c. 265 § 1, substituted § 2702(5)(a)–(c)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical version only. Approval in 2000 does not establish continued effect. Recheck the current code.
+provision:
+  jurisdiction: Delaware
+  activity: Improvement layout
+  actors:
+  - Land surveyors
+  trigger: Land use and development work in this enactment
+  exemptions:
+  - The plan-design clause withholds authority for specified facilities and construction plans for engineering
+    or architectural projects.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 60529df79846feb3650ded387eaa641c66f330586f4bcac69ec984e386cf1bc2

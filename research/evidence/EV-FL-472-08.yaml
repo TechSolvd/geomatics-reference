@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-472-08
+author: codex-south
+source: SRC-FL-472
+section: § 472.003(3)(a)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Construction layout
+finding: The exception covers listed transport contractors and incidental utility or service work, Chapter
+  489 Part I certified or registered contractors, Chapter 471 registered professional engineers and specified
+  subordinates doing layout from boundary, horizontal and vertical controls established by a registered
+  professional surveyor and mapper.
+classification: legal
+applicability: Florida · Construction layout from established controls
+exceptions:
+- Contractor subordinates cannot offer independently or contract outside employment. Engineer subordinates
+  are entity employees under the engineer in responsible charge. No control establishment inferred.
+locator: § 472.003(3)(a)–(c)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Florida
+  activity: Construction layout
+  actors:
+  - Listed contractors, engineers and qualifying staff
+  trigger: Construction layout from established controls
+  exemptions:
+  - Contractor subordinates cannot offer independently or contract outside employment. Engineer subordinates
+    are entity employees under the engineer in responsible charge. No control establishment inferred.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

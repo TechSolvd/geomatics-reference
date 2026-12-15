@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: CMP-SE-ELLIPSE
+subject: Reading boundary error ellipses
+subject_id: SUB-ACCURACY
+evidence:
+- EV-MD-RULE-02
+- EV-VA-RULE-06
+- EV-VA-RULE-09
+method: Compare the statistic, confidence description, separation, classification and site exceptions
+  before inspecting the coefficients.
+analysis: Maryland defines a semi-major axis at 95 percent confidence. Virginia addresses both axes of
+  a relative 95 percent ellipse in network adjustment. Within Virginia the urban and suburban expression
+  has smaller fixed and proportional terms than the rural expression in the same unit system.
+disagreements:
+- Different classes govern different work. No cross-state ranking follows from a shared percentage. Preserve
+  the stated unit alternatives and investigate GPS clauses and site qualifications separately.
+limitations:
+- Selected versions only. Confirm current scope, local classifications and intervening rules.

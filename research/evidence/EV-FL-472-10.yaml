@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-FL-472-10
+author: codex-south
+source: SRC-FL-472
+section: § 472.003(5)(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Contract supervision
+finding: A person contracted with a chapter registrant or certified legal entity falls within the contract
+  exception only under supervision and subordinate to a registered person in responsible charge, to the
+  extent supervision satisfies board rules.
+classification: legal
+applicability: Florida · Chapter 472 contract exception
+exceptions: []
+locator: § 472.003(5)(d)
+limitations:
+- Version date from chapter 2017-85 §§ 2, 40. Confirm rule compliance separately.
+provision:
+  jurisdiction: Florida
+  activity: Contract supervision
+  actors:
+  - Contract personnel
+  trigger: Chapter 472 contract exception
+  exemptions: []
+  effective: 2017-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: fbc63d41f761662841f6a58ccfe6106e3c792f1b52a8221deeaaa9b0149b5268

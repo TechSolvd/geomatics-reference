@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DE-PE-01
+author: codex-capital
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2803(26)
+page: '347'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: The definition includes public-facing responsible construction supervision involving welfare
+  or protection of life, health or property where engineering principles and data are needed.
+classification: fact
+applicability: Delaware · Professional services to the general public
+exceptions:
+- Excludes ordinary machinery or equipment operation or maintenance work and engineering by an employee
+  of a firm or corporation that does not offer professional engineering to the public.
+locator: 24 Del. C. § 2803(26)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Delaware
+  activity: Engineering scope
+  actors:
+  - Engineering service providers
+  trigger: Professional services to the general public
+  exemptions:
+  - Excludes ordinary machinery or equipment operation or maintenance work and engineering by an employee
+    of a firm or corporation that does not offer professional engineering to the public.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Rechecked against consolidated Title 24 after intermittent access to the individual chapter. Printed
+  page number. Confirm commencement separately. Claude checked selected original passages at 3db3d3dd.
+  Limited to the cited edition and scope.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: de4eded006cee65b142605947f99608ae9f60619766d1df2ae1b8f825f29b899

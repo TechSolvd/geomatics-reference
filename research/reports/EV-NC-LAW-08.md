@@ -1,6 +1,6 @@
 # Research record EV-NC-LAW-08
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,15 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-nc
 
+## Reviewer
+
+    claude-stage02b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    2fc2e3d8ca02182405be37540dc1ac688bda1394cd90f24acc3a4b781ab7c755
+
 ## Notes
 
-    Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis.
+    Stage 01 wording review at 922c278 left commencement open. Date for the employee clause as amended by S.L. 2014-120 §§11(a), 61 (SRC-NC-SL2014N120). In the original HTML, strikeout begins at the first surveyor after professional land and ends at supervision. The insertion completes the clause with surveyor. Compare the earlier definition in SRC-NC-1998 and current §89C-3(10). Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
 
 ## Limitations
 
     [
-      "Check supervising license scope. Other exclusions include qualified nonresident consulting associates under (5), specified government work under (6), and conditional industry work under (7a) and (8). Date of current clause unresolved.",
-      "Effective date unresolved. Keep pending."
+      "Check the supervising professional’s authorized scope and §89C-25.1 separately. This is not independent practice authority or a determination of supervision ratios.",
+      "Version date only. Confirm intervening amendments and local professional scope."
     ]
 
 ## Replaces
@@ -35,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -63,7 +79,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    Employees or assistants may work under professional responsible charge, meaning direct control and personal supervision.
+    The chapter permits engineering or land surveying by an employee or assistant under responsible charge of a professional engineer or professional land surveyor. Responsible charge entails direct control and personal supervision.
 
 ## Classification
 
@@ -71,7 +87,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    North Carolina · Exceptions to licensure. Check supervising license scope. Other exclusions include qualified nonresident consulting associates under (5), specified government work under (6), and conditional industry work under (7a) and (8). Date of current clause unresolved.
+    North Carolina · Employees or assistants under the relevant licensed professional.
 
 ## Exceptions
 
@@ -83,14 +99,13 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "jurisdiction": "North Carolina",
       "activity": "Exceptions to licensure",
       "actors": [
-        "Persons invoking the specified exception"
+        "Employees or assistants under the relevant licensed professional"
       ],
-      "trigger": "Employees or assistants may work under professional responsible charge, meaning direct control and personal supervision.",
-      "exemptions": [
-        "Check supervising license scope. Other exclusions include qualified nonresident consulting associates under (5), specified government work under (6), and conditional industry work under (7a) and (8). Date of current clause unresolved."
-      ],
+      "trigger": "The chapter permits engineering or land surveying by an employee or assistant under responsible charge of a professional engineer or professional land surveyor. Responsible charge entails direct control and personal supervision.",
+      "exemptions": [],
+      "effective": "2014-09-18",
       "incorporated": [],
-      "binding": "unknown"
+      "binding": "conditional"
     }
 
 ## Locator

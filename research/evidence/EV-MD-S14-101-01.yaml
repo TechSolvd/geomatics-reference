@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MD-S14-101-01
+author: codex-capital
+source: SRC-MD-S14-101
+section: Business Occupations and Professions § 14-101(j)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: The engineering definition concerns work requiring education, training and experience in mathematical,
+  physical and engineering sciences and engineering analysis and design. Construction inspection against
+  specifications and drawings is listed.
+classification: fact
+applicability: Maryland · Specified works, projects, utilities and systems
+exceptions:
+- Solely nontechnical management excluded.
+locator: Business Occupations and Professions § 14-101(j)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Maryland
+  activity: Engineering scope
+  actors:
+  - Engineering service providers
+  trigger: Specified works, projects, utilities and systems
+  exemptions:
+  - Solely nontechnical management excluded.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 798bfffaf60bb7cdba73923c45ea7633236a5ff73396e05f3016a74d06348d22

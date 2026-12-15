@@ -1,0 +1,46 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-GA-RULE7-05
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.04(3)(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Elevation accuracy alternatives
+finding: One test allows at most 10% of area in error by more than half the contour interval. Responses
+  to failure include replacement and retesting, identifying unreliable areas or increasing contour interval.
+classification: legal
+applicability: Georgia · Contour and elevation data in drawings or electronic products
+exceptions:
+- An alternative refers to 95% confidence throughout in three-dimensional positioning. No equivalence
+  or error model inferred.
+locator: 180-7-.04(3)(c)
+limitations:
+- Version date from SRC-GA-HIST, latest listed action for the rule. Confirm later amendments before reliance.
+provision:
+  jurisdiction: Georgia
+  activity: Elevation accuracy alternatives
+  actors:
+  - Land surveyors
+  trigger: Contour and elevation data in drawings or electronic products
+  exemptions:
+  - An alternative refers to 95% confidence throughout in three-dimensional positioning. No equivalence
+    or error model inferred.
+  effective: 2022-09-13
+  expires: null
+  binding: conditional
+measurement:
+  value: '10'
+  original: 10%
+  unit: percent of area
+  relation: <=
+  measurement_type: Area with elevation error over half the contour interval
+  conditions: Contour test only. Area is the denominator, not checkpoint count.
+  dimensionality: vertical
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 845ad741c0d16522a3e0555fcd44da2be37200f54ca90c7afa268f8df8a5d9e0

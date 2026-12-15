@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-LAW-06
+author: codex-ridge
+source: SRC-VA-LAW
+section: § 54.1-408
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Incidental engineering
+finding: The additional authority for roads, drainage and sewer or water extensions is tied to subdivisions,
+  site plans or development plans, prescribed standards and an additional exam.
+classification: legal
+applicability: Virginia · Specified plans, plats and profiles
+exceptions:
+- Prior license route in former § 54-17.1(3)(b). Pressure hydraulic, structural, mechanical and electrical
+  system design excluded. No general construction design power follows.
+locator: § 54.1-408
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Virginia
+  activity: Incidental engineering
+  actors:
+  - Surveyors
+  trigger: Specified plans, plats and profiles
+  exemptions:
+  - Prior license route in former § 54-17.1(3)(b). Pressure hydraulic, structural, mechanical and electrical
+    system design excluded. No general construction design power follows.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

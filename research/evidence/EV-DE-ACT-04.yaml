@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-ACT-04
+author: codex-capital
+source: SRC-DE-ACT
+section: 72 Del. Laws c. 265 § 1, substituted § 2709
+page: '472'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Reciprocal entry
+finding: The comparable-standard route included fee, accepted written application, proof of good standing,
+  cross-referenced fitness requirements and the two-hour drainage and Delaware law test.
+classification: legal
+applicability: Delaware · 2000 reciprocity route
+exceptions:
+- For dissimilar state standards the text specifies at least five years of post-license practice and all
+  other reciprocity qualifications.
+locator: 72 Del. Laws c. 265 § 1, substituted § 2709
+limitations:
+- Provision date unresolved.
+- Historical version only. Approval in 2000 does not establish continued effect. Recheck the current code.
+  Detailed fitness criteria outside the selected passage.
+provision:
+  jurisdiction: Delaware
+  activity: Reciprocal entry
+  actors:
+  - Applicants licensed in a state, DC or US territory
+  trigger: 2000 reciprocity route
+  exemptions:
+  - For dissimilar state standards the text specifies at least five years of post-license practice and
+    all other reciprocity qualifications.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-CH3-04
+author: codex-capital
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2722(a)–(c), (f), (h)
+page: '345'
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm authority
+finding: The certificate provision links public practice or offers to a licensed officer or employee designated
+  in responsible charge. It also covers a licensee using a different business name.
+classification: legal
+applicability: Delaware · Public offers or practice
+exceptions:
+- Internal and affiliated services receive separate treatment in (c).
+locator: 24 Del. C. § 2722(a)–(c), (f), (h)
+limitations:
+- Provision date unresolved.
+- Reconcile personnel licensure language with § 2718(4) for supervised work. No waiver of responsibility
+  inferred.
+provision:
+  jurisdiction: Delaware
+  activity: Firm authority
+  actors:
+  - Professional land surveying corporations, partnerships and licensees trading under other names
+  trigger: Public offers or practice
+  exemptions:
+  - Internal and affiliated services receive separate treatment in (c).
+  effective: null
+  expires: null
+  binding: unknown
+notes: Rechecked against consolidated Title 24 after intermittent access to the individual chapter. Printed
+  page number. Confirm commencement separately. Claude checked selected original passages at 3db3d3dd.
+  Commencement unresolved. Excluded from synthesis.

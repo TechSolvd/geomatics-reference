@@ -1,0 +1,27 @@
+schema_version: '2'
+status: verified
+id: EV-FL-ROCKS-01
+source: SRC-FL-ROCKS
+author: codex-cases
+clearance: public
+section: No. 4D09-728, opening facts and disposition
+page: 1, 7
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary survey certificates and reliance
+finding: After clients alleged reliance on repeated boundary and encroachment certifications, the appellate
+  court reversed dismissal and found the professional malpractice claim sufficient at the pleading stage.
+classification: fact
+applicability: Florida · allegations concerning a marina and adjacent county property in the December
+  2010 opinion.
+exceptions: []
+locator: No. 4D09-728, pp. 1 and 7, opening facts and reversal
+limitations:
+- No finding of liability or determination of the true boundary. Opinion carries a rehearing caveat. Later
+  history and current remedies unexamined.
+notes: Historical account of litigation only. Claude checked selected original passages at 3db3d3dd. Limited
+  to the cited edition and scope.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 4b863a845555bfa2e3bddc36eed14346edd4b5601a5bf81ab6c653128cb423e3

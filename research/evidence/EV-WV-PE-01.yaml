@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WV-PE-01
+author: codex-ridge
+source: SRC-WV-PE
+section: § 30-13-3(e), first paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: The engineering definition includes engineering surveys supporting engineered projects from planning
+  through operation, in the context of professional engineering knowledge and safeguarding life, health
+  or property.
+classification: fact
+applicability: West Virginia · Engineering surveys
+exceptions: []
+locator: § 30-13-3(e), first paragraph
+limitations:
+- Textual scope only. Commencement unresolved.
+- Overlap with Article 13A requires separate interpretation.
+provision:
+  jurisdiction: West Virginia
+  activity: Engineering scope
+  actors:
+  - Engineering providers
+  trigger: Engineering surveys
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: a433706ea20af45cb344fa47dcd4d7b177e39cfb75e6069d0fb2816482c84e78

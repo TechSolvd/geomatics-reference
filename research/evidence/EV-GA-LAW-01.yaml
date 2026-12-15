@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-GA-LAW-01
+author: codex-south
+source: SRC-GA-LAW
+section: § 43-15-2(6)(A)–(C), (E)
+page: 165–166
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Survey scope and construction
+finding: The survey definition connects property rights expertise to measurement and volume, boundary
+  monumentation, subdivision layout, control, construction staking and as-builts. Subparagraph (E) refers
+  to property, easement or right-of-way boundaries.
+classification: fact
+applicability: Georgia · 2025 supplement, listed services
+exceptions:
+- Street and road alignment and grades in (C) exclude thoroughfares.
+locator: § 43-15-2(6)(A)–(C), (E)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Check § 43-15-29(f) independently. Extent of the boundary modifier in (E) requires interpretation.
+provision:
+  jurisdiction: Georgia
+  activity: Survey scope and construction
+  actors:
+  - Land survey practitioners
+  trigger: 2025 supplement, listed services
+  exemptions:
+  - Street and road alignment and grades in (C) exclude thoroughfares.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: daf3c8ecf5c13e25d952d8bc5ced6d51273e75b751f4414bbcbce53c0b7e280b

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MD-ACT-01
+author: codex-capital
+source: SRC-MD-ACT
+section: 2021 Md. Laws ch. 432 §§ 1–2
+page: 1, 3–4
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Commencement of surveying amendment
+finding: Chapter 432 amended §§ 15-101(k) and 15-301 with an October 1, 2021 commencement.
+classification: fact
+applicability: Maryland · Version amended by HB 684
+exceptions: []
+locator: 2021 Md. Laws ch. 432 §§ 1–2
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Maryland
+  activity: Commencement of surveying amendment
+  actors:
+  - Survey service providers
+  trigger: Version amended by HB 684
+  exemptions: []
+  effective: 2021-10-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 1baf905c7ffc7ff779d05418f11687c3c70a0d87ffea2575037975a26ad8cdd6

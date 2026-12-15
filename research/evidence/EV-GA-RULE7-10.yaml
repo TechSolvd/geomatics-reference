@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-GA-RULE7-10
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.05(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Corner monumentation
+finding: The rule calls for monuments at boundary corners and a distinct reference monument tied by bearing
+  and distance on the plat if a physical obstacle prevents setting at the corner.
+classification: legal
+applicability: Georgia · Boundary corners
+exceptions:
+- Existing monuments and physical obstructions excepted from ordinary setting.
+locator: 180-7-.05(2)
+limitations:
+- Replacement version date from SRC-GA-HIST. The excerpt does not reproduce the entire subsequent history.
+  Confirm later amendments before reliance.
+provision:
+  jurisdiction: Georgia
+  activity: Corner monumentation
+  actors:
+  - Land surveyors
+  trigger: Boundary corners
+  exemptions:
+  - Existing monuments and physical obstructions excepted from ordinary setting.
+  effective: 2008-03-16
+  expires: null
+  binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: bb1749b1c76b59186fbbcefa798fb56d0a376732befb0d8acd8427ae8068a1a2

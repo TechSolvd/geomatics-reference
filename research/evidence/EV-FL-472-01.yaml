@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-FL-472-01
+author: codex-south
+source: SRC-FL-472
+section: § 472.005(4)(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Survey and mapping scope
+finding: The definition links specialized measurement to topography, volume and legal or geodetic position.
+  It includes boundary and subdivision monumentation, post-construction measurement and plans, layout
+  and subdivision recording maps.
+classification: fact
+applicability: Florida · 2017 version in 2026 chapter
+exceptions:
+- Subdivision road and land grades and elevations include determination but exclude design. Check § 472.003
+  exceptions.
+locator: § 472.005(4)(a)–(b)
+limitations:
+- Version date from chapter 2017-85 §§ 3, 40.
+provision:
+  jurisdiction: Florida
+  activity: Survey and mapping scope
+  actors:
+  - Survey practitioners
+  trigger: 2017 version in 2026 chapter
+  exemptions:
+  - Subdivision road and land grades and elevations include determination but exclude design. Check §
+    472.003 exceptions.
+  effective: 2017-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 5d40dc954b4b3136e938f932b2ad7e3a4db7bcc15d86c82e56808978ff4eb3f8

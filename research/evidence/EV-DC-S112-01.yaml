@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DC-S112-01
+author: codex-capital
+source: SRC-DC-S112
+section: D.C. Code § 47-2853.112(2)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor eligibility
+finding: Applicants demonstrate a relevant accredited degree or acceptable education and experience, a
+  prescribed principles and practice test or acceptable national certifier or state examination, and additional
+  qualifications set by rule.
+classification: legal
+applicability: District of Columbia · Board assessment for licensure
+exceptions: []
+locator: D.C. Code § 47-2853.112(2)–(4)
+limitations:
+- Section version after D.C. Law 23-205 § 4(h) repealed (1). Current rules and accepted examinations require
+  Board checks.
+provision:
+  jurisdiction: District of Columbia
+  activity: Surveyor eligibility
+  actors:
+  - Surveyor applicants
+  trigger: Board assessment for licensure
+  exemptions: []
+  effective: 2021-03-16
+  expires: null
+  binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 933c16b355c0334da7a24c18d7ba080c76f2396095a2f8d005f06c6810d40844

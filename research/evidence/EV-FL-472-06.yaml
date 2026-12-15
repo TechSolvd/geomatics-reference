@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-472-06
+author: codex-south
+source: SRC-FL-472
+section: § 472.021(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm authorization
+finding: The text requires entity authorization for public offers by corporations, partnerships, associations
+  or persons practicing under fictitious names. Corporate or partnership practice also involves individual
+  registration of at least one principal officer or partner and all acting surveyors and mappers.
+classification: legal
+applicability: Florida · Surveying and mapping offered to the public
+exceptions:
+- Individual practice under one’s own given name excepted from this section.
+locator: § 472.021(1)–(2)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Florida
+  activity: Firm authorization
+  actors:
+  - Covered entities
+  trigger: Surveying and mapping offered to the public
+  exemptions:
+  - Individual practice under one’s own given name excepted from this section.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

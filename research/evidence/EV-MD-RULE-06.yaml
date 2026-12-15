@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MD-RULE-06
+author: codex-capital
+source: SRC-MD-RULE
+section: COMAR 09.13.06.07A–D
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: As-constructed surveys
+finding: Field measurements of constructed improvements support a certified representation with accuracy
+  sufficient to evaluate encroachment or proper placement and conformity to approved documents.
+classification: legal
+applicability: Maryland · As-constructed or record survey
+exceptions: []
+locator: COMAR 09.13.06.07A–D
+limitations:
+- Horizontal, vertical or both as applicable. Regulation version date. No numerical tolerance inferred.
+provision:
+  jurisdiction: Maryland
+  activity: As-constructed surveys
+  actors:
+  - Land surveyors
+  trigger: As-constructed or record survey
+  exemptions: []
+  effective: 2025-08-04
+  expires: null
+  binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: be001ac6eef6c6a296d652de64ec8d433dbeb990d43666745ab15cafbff0f378

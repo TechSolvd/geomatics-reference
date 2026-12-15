@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-DE-ACT
+author: codex-capital
+status: verified
+title: 72 Delaware Laws Chapter 265
+publisher: Delaware Public Archives
+source_type: statute
+jurisdiction: Delaware
+edition: 72 Del. Laws c. 265, § 1. Approved February 4, 2000
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://archivesfiles.delaware.gov/laws-of-de/vol_72_pt_1.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: c560146625787499090955183787bf949df3051f12814be10fc31e70190e944f
+notes: Historical enactment only. Approval does not establish commencement or publication. PDF scan OCR
+  loses paragraph labels. Printed pages 468–469 checked visually. Later amendments unresolved. Claude
+  checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 95dd6ed9f794e8afb0118331018feabf942482b57515fa79f3a9a79bc60d1ee4

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-SC-A138-01
+author: codex-south
+source: SRC-SC-A138
+section: §§ 3–4
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exemption amendment history
+finding: Act 138 amended § 40-22-280(B)(2) on buildings on March 12, 2018.
+classification: fact
+applicability: South Carolina · Reconstructing the exemption sequence
+exceptions: []
+locator: §§ 3–4
+limitations:
+- Enactment history only. Check the consolidated text for operative terms.
+provision:
+  jurisdiction: South Carolina
+  activity: Exemption amendment history
+  actors:
+  - Researchers tracing Chapter 22
+  trigger: Reconstructing the exemption sequence
+  exemptions: []
+  effective: 2018-03-12
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 4cc1433152adde9b38b312aae10115ce135a41cbfedaf872da5d384d065a94d9

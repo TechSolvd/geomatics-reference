@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-BOARD-02
+author: codex-south
+source: SRC-GA-BOARD
+section: § 43-15-29(b)(1)
+page: PDF 21–22
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Supervised work
+finding: The compilation excepts specified employees or subordinates under supervision with responsibility
+  assumed by a credential holder or a person practicing lawfully under § 43-15-21.
+classification: legal
+applicability: Georgia · Chapter 15 employee exception
+exceptions:
+- No final design decisions. Check scope of the supervisor’s authorization.
+locator: § 43-15-29(b)(1)
+limitations:
+- Provision date unresolved.
+- Board compilation only. Confirm against the current official code and amendments.
+provision:
+  jurisdiction: Georgia
+  activity: Supervised work
+  actors:
+  - Covered assistants
+  trigger: Chapter 15 employee exception
+  exemptions:
+  - No final design decisions. Check scope of the supervisor’s authorization.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

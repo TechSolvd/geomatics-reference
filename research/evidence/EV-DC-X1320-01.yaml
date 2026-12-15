@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-X1320-01
+author: codex-capital
+source: SRC-DC-X1320
+section: D.C. Code § 1-1320
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Subdivision plat preparation
+finding: For the specified square or lot subdivision, the text permits a plat made by the Surveyor or
+  a registered land surveyor showing dimensions and line lengths needed for ground layout. The proprietor may certify on the plat or an attachment under hand and seal in the presence of at least two credible witnesses.
+classification: legal
+applicability: District of Columbia · Building lots or portions for sale and occupancy and associated
+  alleys
+exceptions: []
+locator: D.C. Code § 1-1320
+limitations:
+- Version per D.C. Law 12-261 § 5005(c). Resolve scope alongside §§ 1-1318 and 1-1329 before relying on
+  private preparation.
+provision:
+  jurisdiction: District of Columbia
+  activity: Subdivision plat preparation
+  actors:
+  - Proprietor of a square or lot
+  trigger: Building lots or portions for sale and occupancy and associated alleys
+  exemptions: []
+  effective: 1999-04-20
+  expires: null
+  binding: conditional
+notes: Claude checked selected original passages at 3db3d3dd. Applicability unresolved. Excluded from
+  synthesis.

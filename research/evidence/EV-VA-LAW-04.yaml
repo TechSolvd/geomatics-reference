@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VA-LAW-04
+author: codex-ridge
+source: SRC-VA-LAW
+section: § 54.1-401(2), (4)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Incidental and subordinate services
+finding: The exemptions distinguish surveying incidental to a licensed professional engineer’s project
+  from employee practice under a licensed land surveyor.
+classification: legal
+applicability: Virginia · Incidental work or employment under the corresponding license
+exceptions:
+- Employee work under (4) excludes responsible charge of design or supervision. The extent of incidental
+  work requires interpretation.
+locator: § 54.1-401(2), (4)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Virginia
+  activity: Incidental and subordinate services
+  actors:
+  - Professional engineers and employees
+  trigger: Incidental work or employment under the corresponding license
+  exemptions:
+  - Employee work under (4) excludes responsible charge of design or supervision. The extent of incidental
+    work requires interpretation.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

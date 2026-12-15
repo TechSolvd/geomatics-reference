@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NC-2022-01
+author: codex-ridge
+source: SRC-NC-2022
+section: S.L. 2022-1 § 1(b), (g)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Application date
+finding: Section 1 dates its survey licensure amendments to July 1, 2022 for applications on or after
+  that date.
+classification: fact
+applicability: North Carolina · Section 1 date only
+exceptions: []
+locator: S.L. 2022-1 § 1(b), (g)
+limitations:
+- S.L. 2026-41 § 38A.1(b), (m) retroactively restores (b)(1). Resolve (1a) separately. No inference about
+  present eligibility.
+provision:
+  jurisdiction: North Carolina
+  activity: Application date
+  actors:
+  - Applicants
+  trigger: Section 1 date only
+  exemptions: []
+  effective: 2022-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 6be63c4da1713d55a1c55b9b62453eab0db61b24658156d6915d0c9004f10858

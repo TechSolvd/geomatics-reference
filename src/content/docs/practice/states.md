@@ -7,6 +7,20 @@ citations: []
 
 These pages cover selected provisions and editions examined in December 2026. Start with a question, then open the research record to check the actors, exceptions, dates and limitations. The [decision archive](/research/) also lists candidates held back from the pages. Silence on an activity leaves its status open. See also the [Plains and Mountain state references](/practice/plains-and-mountain/).
 
+## Mid-Atlantic and Southeast
+
+- [Delaware](/practice/mid-atlantic-and-southeast/de/) — Aerial control and satellite positioning
+- [District of Columbia](/practice/mid-atlantic-and-southeast/dc/) — Maps and professional interpretation
+- [Florida](/practice/mid-atlantic-and-southeast/fl/) — Contract work and supervision
+- [Georgia](/practice/mid-atlantic-and-southeast/ga/) — Boundary applications of mapping
+- [Maryland](/practice/mid-atlantic-and-southeast/md/) — Relative precision between corners
+- [North Carolina](/practice/mid-atlantic-and-southeast/nc/) — Engineering survey limits
+- [South Carolina](/practice/mid-atlantic-and-southeast/sc/) — Supervision in the 2016 revision
+- [Virginia](/practice/mid-atlantic-and-southeast/va/) — Network adjustments by boundary class
+- [West Virginia](/practice/mid-atlantic-and-southeast/wv/) — Authoritative parcel positioning
+
+[Regional comparisons](/practice/mid-atlantic-and-southeast/comparisons/) · [Draft project checks](/practice/mid-atlantic-and-southeast/checks/)
+
 ## Midwest
 
 - [Illinois](/practice/midwest/il/) — Data operations in agency guidance

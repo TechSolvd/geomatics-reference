@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-02
+author: codex-ridge
+source: SRC-WV-SURV
+section: §§ 30-13A-1(a), -8(a)(1), (c), -9(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Individual licensure
+finding: Practice or offers generally require licensure. One route uses an approved surveying degree including
+  at least thirty surveying or related hours, two or more years in responsible charge, fundamentals, principles
+  and practice and state examinations.
+classification: legal
+applicability: West Virginia · Surveying degree route
+exceptions:
+- Other routes in § 8 and individual exemptions in § 11. Additional § 9 qualifications, application requirements
+  and fees apply.
+locator: §§ 30-13A-1(a), -8(a)(1), (c), -9(a)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: West Virginia
+  activity: Individual licensure
+  actors:
+  - Individual applicants
+  trigger: Surveying degree route
+  exemptions:
+  - Other routes in § 8 and individual exemptions in § 11. Additional § 9 qualifications, application
+    requirements and fees apply.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

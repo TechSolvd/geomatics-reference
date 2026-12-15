@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+author: codex-supp
+status: pending
+id: EV-DE-TITLE24-07
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2709(a)–(b)
+locator: 24 Del. C. § 2709(a)–(b)
+page: '342'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Reciprocity qualifications
+finding: The similar-standards route requires a fee, accepted written application, current qualifying
+  licensure in good standing, the referenced section 2708 criteria and a passing two-hour drainage and
+  Delaware law examination. Applicants from states lacking substantially similar standards need at least
+  five years of practice after licensure and all other reciprocity qualifications.
+classification: legal
+applicability: Delaware · Applying for reciprocal licensure
+exceptions: []
+limitations:
+- Provision effective date unresolved.
+- Confirm board assessment of similarity and standing. Subsection (a) addresses states, DC and US territories.
+  Subsection (b) refers to states.
+provision:
+  jurisdiction: Delaware
+  activity: Reciprocity qualifications
+  actors:
+  - Applicants licensed elsewhere
+  trigger: Applying for reciprocal licensure
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

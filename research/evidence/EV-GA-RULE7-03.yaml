@@ -1,0 +1,47 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-GA-RULE7-03
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.03, opening and (a)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Horizontal survey accuracy
+finding: The opening accuracy ratio for rural angle and distance measurement is at least 1:5,000.
+classification: legal
+applicability: Georgia · Rural property surveys
+exceptions:
+- Subject to separate relative corner tolerances. Check heightened rural and narrow-parcel cases. Rural
+  compass retracement of original compass work still calls for nonmagnetic reduction to meet closure.
+locator: 180-7-.03, opening and (a)
+limitations:
+- Replacement version date from SRC-GA-HIST. The excerpt does not reproduce the entire subsequent history.
+  Confirm later amendments before reliance.
+provision:
+  jurisdiction: Georgia
+  activity: Horizontal survey accuracy
+  actors:
+  - Land surveyors
+  trigger: Rural property surveys
+  exemptions:
+  - Subject to separate relative corner tolerances. Check heightened rural and narrow-parcel cases. Rural
+    compass retracement of original compass work still calls for nonmagnetic reduction to meet closure.
+  effective: 2008-03-16
+  expires: null
+  binding: conditional
+measurement:
+  value: '5000'
+  original: 1:5,000
+  unit: ratio denominator
+  relation: '>='
+  measurement_type: Angle and distance accuracy ratio
+  survey_class: rural
+  conditions: Opening rule subject to paragraph (a). No unadjusted or statistical specification inferred.
+  dimensionality: horizontal
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 50b51aac5767e3f303f5e1492289728bb22c29a5cbcf648629f2363939e1a7f1

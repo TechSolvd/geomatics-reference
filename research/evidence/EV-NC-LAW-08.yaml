@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-NC-LAW-08
 author: codex-nc
 source: SRC-NC-LAW
@@ -9,31 +9,35 @@ page: null
 discipline: Land surveying
 subject_id: SUB-EXEMPT
 subject: Exceptions to licensure
-finding: Employees or assistants may work under professional responsible charge, meaning direct control and
-  personal supervision.
+finding: The chapter permits engineering or land surveying by an employee or assistant under responsible
+  charge of a professional engineer or professional land surveyor. Responsible charge entails direct control
+  and personal supervision.
 classification: legal
-applicability: North Carolina · Exceptions to licensure. Check supervising license scope. Other exclusions
-  include qualified nonresident consulting associates under (5), specified government work under (6), and conditional
-  industry work under (7a) and (8). Date of current clause unresolved.
+applicability: North Carolina · Employees or assistants under the relevant licensed professional.
 exceptions: []
 locator: G.S. 89C-25(4) and 89C-3(10)
 limitations:
-- Check supervising license scope. Other exclusions include qualified nonresident consulting associates under
-  (5), specified government work under (6), and conditional industry work under (7a) and (8). Date of current
-  clause unresolved.
-- Effective date unresolved. Keep pending.
+- Check the supervising professional’s authorized scope and §89C-25.1 separately. This is not independent
+  practice authority or a determination of supervision ratios.
+- Version date only. Confirm intervening amendments and local professional scope.
 provision:
   jurisdiction: North Carolina
   activity: Exceptions to licensure
   actors:
-  - Persons invoking the specified exception
-  trigger: Employees or assistants may work under professional responsible charge, meaning direct control and
-    personal supervision.
-  exemptions:
-  - Check supervising license scope. Other exclusions include qualified nonresident consulting associates under
-    (5), specified government work under (6), and conditional industry work under (7a) and (8). Date of current
-    clause unresolved.
-  effective: null
+  - Employees or assistants under the relevant licensed professional
+  trigger: The chapter permits engineering or land surveying by an employee or assistant under responsible
+    charge of a professional engineer or professional land surveyor. Responsible charge entails direct
+    control and personal supervision.
+  exemptions: []
+  effective: 2014-09-18
   expires: null
-  binding: unknown
-notes: Claude checked the wording at 922c278. Effective date unresolved. Excluded from synthesis.
+  binding: conditional
+notes: Stage 01 wording review at 922c278 left commencement open. Date for the employee clause as amended
+  by S.L. 2014-120 §§11(a), 61 (SRC-NC-SL2014N120). In the original HTML, strikeout begins at the first
+  surveyor after professional land and ends at supervision. The insertion completes the clause with surveyor.
+  Compare the earlier definition in SRC-NC-1998 and current §89C-3(10). Claude checked selected original
+  passages at 3db3d3dd. Limited to the cited edition and scope.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 2fc2e3d8ca02182405be37540dc1ac688bda1394cd90f24acc3a4b781ab7c755

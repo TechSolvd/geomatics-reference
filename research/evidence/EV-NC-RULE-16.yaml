@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NC-RULE-16
+author: codex-ridge
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1606(b)
+page: PDF 35
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: FGDC production reference
+finding: The board copy identifies FGDC Geospatial Positioning Accuracy Standard Part 3 for production,
+  including future updates, and directs reporting to Part 1.
+classification: fact
+applicability: North Carolina · Topographic and planimetric mapping production
+exceptions: []
+locator: 21 NCAC 56 .1606(b)
+limitations:
+- Last amendment shown. 2019 necessity finding separate. Adoption wording only. Edition in operation and
+  referenced standards not independently examined.
+provision:
+  jurisdiction: North Carolina
+  activity: FGDC production reference
+  actors:
+  - Surveyors
+  trigger: Topographic and planimetric mapping production
+  exemptions: []
+  effective: 2014-08-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 3749ac90fd393419ac26b777fff6c656698c521761fdeb9d6da9b6fd48ee60eb

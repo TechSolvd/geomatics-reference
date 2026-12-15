@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WV-SURV-06
+author: codex-ridge
+source: SRC-WV-SURV
+section: § 30-13A-11(a)(2), (b)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Government exception
+finding: The government exception addresses exclusive surveying for the relevant governmental unit and
+  preserves board minimum standards.
+classification: legal
+applicability: West Virginia · Exclusive government work
+exceptions:
+- County surveyors first elected or appointed after January 1, 2013 need licensure and good standing.
+  Confirm agent eligibility.
+locator: § 30-13A-11(a)(2), (b)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: West Virginia
+  activity: Government exception
+  actors:
+  - Federal, state or political subdivision personnel and specified agents
+  trigger: Exclusive government work
+  exemptions:
+  - County surveyors first elected or appointed after January 1, 2013 need licensure and good standing.
+    Confirm agent eligibility.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-S15-303-01
+author: codex-capital
+source: SRC-MD-S15-303
+section: Business Occupations and Professions § 15-303(a)–(b)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Subordinate work
+finding: Employees or subordinates of the corresponding licensee, or employees of a person otherwise authorized
+  to work unsupervised, can practice without a license under direct control and personal direction involving
+  initiative, skill and independent judgment.
+classification: legal
+applicability: Maryland · Investigation, design, construction and operation under the applicable land
+  or property line route
+exceptions:
+- Only the specified work under the corresponding authorized person.
+locator: Business Occupations and Professions § 15-303(a)–(b)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Maryland
+  activity: Subordinate work
+  actors:
+  - Eligible employees or subordinates
+  trigger: Investigation, design, construction and operation under the applicable land or property line
+    route
+  exemptions:
+  - Only the specified work under the corresponding authorized person.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

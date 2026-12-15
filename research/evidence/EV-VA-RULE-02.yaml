@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-VA-RULE-02
+author: codex-ridge
+source: SRC-VA-RULE
+section: 18VAC10-20-360(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Interstate endorsement
+finding: An out-of-state land surveyor documents qualifying education, experience and examination and
+  passes the Virginia-specific exam. The photogrammetrist route requires education and experience documentation
+  and Virginia-approved mapping sciences or accepted equivalent.
+classification: legal
+applicability: Virginia · Endorsement applicants satisfying other chapter conditions
+exceptions: []
+locator: 18VAC10-20-360(A)–(B)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Virginia
+  activity: Interstate endorsement
+  actors:
+  - License holders from another jurisdiction
+  trigger: Endorsement applicants satisfying other chapter conditions
+  exemptions: []
+  effective: 2026-05-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: bc802d7777003d8a1c0f777f8815b70d93eb9a2a5a92ccbca0586d65df5ce97c

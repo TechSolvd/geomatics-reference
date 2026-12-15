@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-X1329-01
+author: codex-capital
+source: SRC-DC-X1329
+section: D.C. Code § 1-1329(b)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Private survey procedures
+finding: Privately employed registered surveyors for authorized work follow District Surveyor direction
+  and procedures. The section’s definition combines Title 47 licensure with Surveyor office approval and
+  permission and includes registered civil engineers.
+classification: legal
+applicability: District of Columbia · Chapter 13 surveys or plats at private expense
+exceptions:
+- Reserved functions excluded and subsection (b) excludes District agencies and departments.
+locator: D.C. Code § 1-1329(b)–(c)
+limitations:
+- Provision date unresolved.
+- Latest section date does not resolve subsection dates. Confirm Office permission and reserved scope
+  independently.
+provision:
+  jurisdiction: District of Columbia
+  activity: Private survey procedures
+  actors:
+  - Persons or firms under this section
+  trigger: Chapter 13 surveys or plats at private expense
+  exemptions:
+  - Reserved functions excluded and subsection (b) excludes District agencies and departments.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

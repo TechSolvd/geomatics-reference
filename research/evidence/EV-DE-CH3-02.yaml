@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DE-CH3-02
+author: codex-capital
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2719
+page: '344'
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Technical submissions
+finding: The statute calls for a named Board-authorized seal on technical submissions prepared by the
+  surveyor or under direct supervision and bars sealing outside direct supervision.
+classification: legal
+applicability: Delaware · Delaware-licensed surveyor preparing technical submissions
+exceptions: []
+locator: 24 Del. C. § 2719
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Delaware
+  activity: Technical submissions
+  actors:
+  - Land surveyors
+  trigger: Delaware-licensed surveyor preparing technical submissions
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Rechecked against consolidated Title 24 after intermittent access to the individual chapter. Printed
+  page number. Confirm commencement separately. Claude checked selected original passages at 3db3d3dd.
+  Commencement unresolved. Excluded from synthesis.

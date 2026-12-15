@@ -1,0 +1,45 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-GA-RULE7-02
+author: codex-south
+source: SRC-GA-RULE7
+section: 180-7-.03, opening and (a)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Horizontal survey accuracy
+finding: The opening accuracy ratio for urban or suburban angle and distance measurement is at least 1:10,000.
+classification: legal
+applicability: Georgia · Urban or suburban property surveys
+exceptions: []
+locator: 180-7-.03, opening and (a)
+limitations:
+- Replacement version date from SRC-GA-HIST. The excerpt does not reproduce the entire subsequent history.
+  Confirm later amendments before reliance.
+- Separate corner provisions apply. The narrow-dimension clause is under rural item (a)3(ii). Check scope
+  before applying it elsewhere.
+provision:
+  jurisdiction: Georgia
+  activity: Horizontal survey accuracy
+  actors:
+  - Land surveyors
+  trigger: Urban or suburban property surveys
+  exemptions: []
+  effective: 2008-03-16
+  expires: null
+  binding: conditional
+measurement:
+  value: '10000'
+  original: 1:10,000
+  unit: ratio denominator
+  relation: '>='
+  measurement_type: Angle and distance accuracy ratio
+  survey_class: urban or suburban
+  conditions: Opening rule subject to paragraph (a). No unadjusted or statistical specification inferred.
+  dimensionality: horizontal
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: b347922e607868faca540c19021dacdf4fdbc0c5be74018d15f4f9682d203fd2

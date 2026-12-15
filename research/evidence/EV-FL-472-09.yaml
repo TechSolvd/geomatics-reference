@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-FL-472-09
+author: codex-south
+source: SRC-FL-472
+section: § 472.003(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Appraisal mapping
+finding: The appraisal map exception covers employees of county property appraisers or the Department
+  of Revenue preparing maps solely for appraisal.
+classification: legal
+applicability: Florida · Appraisal-only mapping
+exceptions:
+- Excludes surveying activities in § 472.005(4)(a) and (b). No general GIS exception established.
+locator: § 472.003(4)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Florida
+  activity: Appraisal mapping
+  actors:
+  - Specified appraisal personnel
+  trigger: Appraisal-only mapping
+  exemptions:
+  - Excludes surveying activities in § 472.005(4)(a) and (b). No general GIS exception established.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

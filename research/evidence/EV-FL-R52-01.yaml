@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-FL-R52-01
+author: codex-south
+source: SRC-FL-R52
+section: 5J-17.052(1)(a)–(b), (h)
+page: PDF 1
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary reconciliation
+finding: Record research addresses boundaries and conflicts affecting land or access. Field monument and
+  occupation evidence is reconciled with records, accounting for original versus resurvey law. Significant
+  departures or unclear fundamental decisions call for face notes.
+classification: legal
+applicability: Florida · Boundary surveys
+exceptions:
+- The research clause does not require a title search.
+locator: 5J-17.052(1)(a)–(b), (h)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Florida
+  activity: Boundary reconciliation
+  actors:
+  - Surveyors and mappers
+  trigger: Boundary surveys
+  exemptions:
+  - The research clause does not require a title search.
+  effective: 2018-07-15
+  expires: null
+  binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 73e993d4fab42fa79b9970de383190c3cd2a4cee079d4bd0d685de70837b65a0

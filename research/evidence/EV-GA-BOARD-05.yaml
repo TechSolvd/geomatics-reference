@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-GA-BOARD-05
+author: codex-south
+source: SRC-GA-BOARD
+section: § 43-15-29(f)
+page: PDF 23
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Construction layout
+finding: The compilation describes survey license relief for layout and measurements on the contractor’s
+  own highway or construction project.
+classification: legal
+applicability: Georgia · Work on that contractor’s project
+exceptions:
+- Excludes layout relative to a buffer, setback or property line and provision or offer of other land
+  surveying services.
+locator: § 43-15-29(f)
+limitations:
+- Provision date unresolved.
+- Board compilation only. Confirm against the current official code and amendments.
+provision:
+  jurisdiction: Georgia
+  activity: Construction layout
+  actors:
+  - Contractors and their employees
+  trigger: Work on that contractor’s project
+  exemptions:
+  - Excludes layout relative to a buffer, setback or property line and provision or offer of other land
+    surveying services.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

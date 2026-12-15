@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-GA-LAW-04
+author: codex-south
+source: SRC-GA-LAW
+section: § 43-15-13(a)(1)(A), (2), effective date
+page: 170–171
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey entry
+finding: One route combines an approved bachelor’s curriculum, at least 18 acceptable survey semester
+  hours within or apart from the degree, at least three years of acceptable combined office and field
+  experience and sequential fundamentals, principles and practices, then Georgia laws and history examinations.
+classification: legal
+applicability: Georgia · Bachelor’s route only
+exceptions:
+- Other education and experience routes in (B) and (C). Exams may begin after education.
+locator: § 43-15-13(a)(1)(A), (2), effective date
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Georgia
+  activity: Survey entry
+  actors:
+  - Survey applicants
+  trigger: Bachelor’s route only
+  exemptions:
+  - Other education and experience routes in (B) and (C). Exams may begin after education.
+  effective: 2024-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 9010268083abe28a0bc934b2fb2f03d3ded5c28ed9c0ae3ad32a5eaeae658586

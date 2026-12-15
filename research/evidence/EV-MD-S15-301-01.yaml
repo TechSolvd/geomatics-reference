@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MD-S15-301-01
+author: codex-capital
+source: SRC-MD-S15-301
+section: Business Occupations and Professions § 15-301(a)–(b)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice entry
+finding: The section calls for the corresponding Board license before practicing land surveying or property
+  line surveying.
+classification: legal
+applicability: Maryland · Practice in Maryland
+exceptions:
+- Subject to Title 15 exceptions, including federal officers or employees surveying on official duty,
+  specified employees or subordinates under § 15-303 and qualified topography-only work under (b)(4).
+locator: Business Occupations and Professions § 15-301(a)–(b)
+limitations:
+- Version in SRC-MD-ACT. Recheck the separate conditions for each exception.
+provision:
+  jurisdiction: Maryland
+  activity: Practice entry
+  actors:
+  - Individuals
+  trigger: Practice in Maryland
+  exemptions:
+  - Subject to Title 15 exceptions, including federal officers or employees surveying on official duty,
+    specified employees or subordinates under § 15-303 and qualified topography-only work under (b)(4).
+  effective: 2021-10-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+review_digest: 612343b8f97a6c96da81f6c88a91e62a8e0fad1c1b7d0fe4c73008ce8f34cc6f

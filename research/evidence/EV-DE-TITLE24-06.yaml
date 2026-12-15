@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+author: codex-supp
+status: pending
+id: EV-DE-TITLE24-06
+source: SRC-DE-TITLE24
+section: 24 Del. C. § 2708(a)(1)b.–c. and (2)
+locator: 24 Del. C. § 2708(a)(1)b.–c. and (2)
+page: '341'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Professional entry and supervised experience
+finding: The professional route calls for 8,000 hours as an intern in responsible charge combining field
+  and office experience under an actively practicing professional surveyor’s direct supervision. It requires
+  passing surveying fundamentals and principles tests and the two-hour drainage and Delaware law exam.
+classification: legal
+applicability: Delaware · Demonstrating professional entry qualifications
+exceptions: []
+limitations:
+- Provision effective date unresolved.
+- The experience calculation recognizes Maryland licensed property line surveyor supervision and equivalent
+  other-state provisions. Check remaining qualifications and separate intern entry rules.
+provision:
+  jurisdiction: Delaware
+  activity: Professional entry and supervised experience
+  actors:
+  - Professional surveyor applicants
+  trigger: Demonstrating professional entry qualifications
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-GA-RULE6
+author: codex-south
+status: verified
+title: Board rules, Chapter 180-6
+publisher: Georgia Secretary of State
+source_type: rule
+jurisdiction: Georgia
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://rules.sos.ga.gov/GAC/180-6
+rights: Georgia Secretary of State, public rules and filing dates. Fastcase © 2026 site material excluded.
+  Cite and paraphrase only the law and factual dates.
+sharing: public
+digest: 50ba941e2c49855d118def3cc2f62ef05a25657c7e597bcecf51ce3af0b41bfb
+notes: No single publication or effective date established for the compilation. Check each provision separately.
+  Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02b
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: c7573ec118740d48b7b78303501df4bba9b988f90af620afa551f46955762ba9

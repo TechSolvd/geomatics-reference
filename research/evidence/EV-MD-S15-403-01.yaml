@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MD-S15-403-01
+author: codex-capital
+source: SRC-MD-S15-403
+section: Business Occupations and Professions § 15-403(b)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Permit application
+finding: The application names and gives the address of at least one person in responsible charge and
+  supplies Board-acceptable evidence of a qualifying employee, ownership, director, officer, member or
+  partner relationship.
+classification: legal
+applicability: Maryland · Land or property line services performed or offered through an entity
+exceptions: []
+locator: Business Occupations and Professions § 15-403(b)
+limitations:
+- Provision date unresolved.
+- Does not resolve which entities need permits.
+provision:
+  jurisdiction: Maryland
+  activity: Permit application
+  actors:
+  - Corporation, partnership or LLC seeking a permit
+  trigger: Land or property line services performed or offered through an entity
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.

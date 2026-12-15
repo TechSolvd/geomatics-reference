@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DC-X1318-01
+author: codex-capital
+source: SRC-DC-X1318
+section: D.C. Code § 1-1318
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary changes
+finding: The text reserves the specified subdivision, boundary alteration or survey change to the District
+  Surveyor or Assistant and calls for plat-book entry and certification by the Surveyor, requesting party
+  and two competent witnesses.
+classification: legal
+applicability: District of Columbia · Proprietor seeks subdivision, boundary alteration or changed survey
+  of tract or parcel
+exceptions: []
+locator: D.C. Code § 1-1318
+limitations:
+- Provision date unresolved.
+- Distinguish preparation from official action under §§ 1-1320 and 1-1329. Obtain District interpretation.
+provision:
+  jurisdiction: District of Columbia
+  activity: Boundary changes
+  actors:
+  - Proprietors and District surveying officials
+  trigger: Proprietor seeks subdivision, boundary alteration or changed survey of tract or parcel
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3db3d3dd. Commencement unresolved. Excluded from synthesis.
