@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-RULE-07
+author: codex-coordinator
+source: SRC-TX-RULE
+section: 22 TAC §138.97(c)
+page: '101'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: For §1071.004 the board defines a construction estimate as a planning depiction
+  of a possible easement route.
+classification: legal
+applicability: Texas · Planning a possible easement route under the Surveying Act.
+exceptions: []
+locator: 22 TAC §138.97(c), printed page 101 and source note
+limitations:
+- Read with the statutory conditions. Subsections (a) and (b) separately address easement
+  depictions by registrants and licensees.
+provision:
+  jurisdiction: Texas
+  activity: Easement planning
+  actors:
+  - Persons assessing applicability of §1071.004
+  trigger: Interpreting construction estimate in Occupations Code §1071.004
+  exemptions: []
+  effective: 2021-04-01
+  expires: null
+  binding: conditional
