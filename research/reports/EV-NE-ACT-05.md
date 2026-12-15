@@ -59,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The Act excepts federal surveyors on employee duties and assistants employed by licensed professional surveyors. A separate engineer and directly supervised worker clause addresses property corner or line work and real-estate transfer descriptions, definitions or areas.
+    The Act excepts federal surveyors on employee duties and assistants employed by licensed professional surveyors. The separate engineer and supervised worker clause addresses work that does not involve locating, describing, establishing or reestablishing property corners or lines OR work that does not create descriptions, definitions or areas for real estate transfers.
 
 ## Classification
 

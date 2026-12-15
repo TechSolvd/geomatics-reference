@@ -10,8 +10,9 @@ discipline: Land surveying
 subject_id: SUB-EXEMPT
 subject: Employee and engineering exclusions
 finding: The Act excepts federal surveyors on employee duties and assistants employed by licensed professional
-  surveyors. A separate engineer and directly supervised worker clause addresses property corner or line
-  work and real-estate transfer descriptions, definitions or areas.
+  surveyors. The separate engineer and supervised worker clause addresses work that does not involve locating,
+  describing, establishing or reestablishing property corners or lines OR work that does not create descriptions,
+  definitions or areas for real estate transfers.
 classification: fact
 applicability: Nebraska · Assessing Act applicability
 exceptions: []

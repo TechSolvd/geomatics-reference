@@ -21,7 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "Textual scope only. Commencement unresolved.",
+      "Textual scope only. Confirm current force separately from the historical effective date.",
       "Unofficial copy. Rule histories cite March 25, 2011. Confirm original register text, amendments and current status before applying any exception."
     ]
 

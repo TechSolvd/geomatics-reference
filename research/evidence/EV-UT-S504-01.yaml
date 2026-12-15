@@ -4,18 +4,19 @@ status: pending
 id: EV-UT-S504-01
 author: codex-rockies
 source: SRC-UT-S504
-section: § 17-73-504(1), (8)
+section: § 17-73-504(1), (7)–(8)
 page: 1–2
 discipline: Land surveying
 subject_id: SUB-RECORDS
 subject: Boundary map filing
 finding: File the survey map with the county surveyor or designated office within ninety days of establishing
   or reestablishing a boundary. The office files and indexes the public map. The provision also addresses
-  listed public bodies including federal and state agencies.
+  listed public bodies including federal and state agencies. Failure to file is an infraction with separate
+  violations for each failure. The board may revoke a license for noncompliance under the specified procedures.
 classification: legal
 applicability: Utah · Boundary establishment or reestablishment
 exceptions: []
-locator: § 17-73-504(1), (8)
+locator: § 17-73-504(1), (7)–(8)
 limitations:
 - State text only. Federal applicability may require separate legal analysis.
 provision:
