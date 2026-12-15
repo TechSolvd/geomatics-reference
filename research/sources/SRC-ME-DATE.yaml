@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+author: codex-coast
+id: SRC-ME-DATE
+status: verified
+title: 2013 Laws of Maine volume 1
+publisher: Maine Legislature
+jurisdiction: Maine
+source_type: statute
+edition: 126th Legislature, First Regular Session, 2013 volume 1
+published: null
+effective: null
+accessed: 2026-12-15
+rights: Public legislative or regulatory text. Retain issuer attribution. Reuse limited here to legal
+  passages for verification and original public summaries. No third-party material.
+sharing: public
+digest: 90a62540e29cb677d3a526d70b2066c88c720f4eb78fa67f36a82eb91febcb19
+url: https://legislature.maine.gov/ros/LOM/LOM126th/2013%20Laws%20of%20Maine%20Vol%201.pdf
+limitations:
+- Exact publication date unconfirmed. No common effective date established. Check each provision and subsequent
+  changes.
+notes: Title page only. The Revisor identifies October 9, 2013 as the general date for non-emergency laws.
+  Separate commencement clauses control their own acts. Claude checked selected original passages at 3d59026.
+  Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 06da463698e726a07b8e064379e460ca03b42a709328da33a4be969009ac1616

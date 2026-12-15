@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-ME-ENG-01
+author: codex-coast
+source: SRC-ME-ENG
+section: § 1, 32 MRSA § 1251(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: Engineering practice includes design and responsible construction supervision where the work
+  needs engineering principles and data and concerns public welfare or protection of people or property.
+classification: legal
+applicability: Maine · Covered public or private projects involving safety or welfare.
+exceptions: []
+locator: § 1, 32 MRSA § 1251(3)
+limitations:
+- No inference of an independent geomatics credential. The session law extraction flattens editorial markings.
+  Check SRC-ME-DATE for commencement.
+provision:
+  jurisdiction: Maine
+  activity: Geospatial and engineering activities
+  actors:
+  - Engineering practitioners
+  trigger: Covered public or private projects involving safety or welfare.
+  exemptions: []
+  effective: 2013-10-09
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 42ea3e027804a76d6a66ffe80a366d90550c06dd3699d45467c5101f59477769

@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7208-03
+source: SRC-NY-7208
+section: Education Law § 7208 opening and (e), (m)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The general survey exception for professional engineers reserves real property boundary determination
+  to licensed land surveyors.
+classification: legal
+applicability: New York · Professional engineers · Making surveys
+exceptions:
+- Boundary determination excluded under (e).
+locator: Education Law § 7208 opening and (e), (m)
+limitations:
+- Subject to the opening restriction on misleading representations. The historical project-specific provision
+  in (m) needs separate analysis.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Exceptions to licensure
+  actors:
+  - Professional engineers
+  trigger: Making surveys
+  exemptions:
+  - Boundary determination excluded under (e).
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-RI-RULE-09
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.9.7(A)(9)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plans and certification
+finding: Plans indicate horizontal and vertical measurement classifications and carry the responsible
+  surveyor’s signature, seal and certification.
+classification: legal
+applicability: Rhode Island · Survey plans within the rule.
+exceptions:
+- Read with § 1.8(C)(4) on clearly identified incomplete or preliminary documents.
+locator: § 1.9.7(A)(9)
+limitations: []
+provision:
+  jurisdiction: Rhode Island
+  activity: Plans and certification
+  actors:
+  - Professional land surveyors
+  trigger: Survey plans within the rule.
+  exemptions:
+  - Read with § 1.8(C)(4) on clearly identified incomplete or preliminary documents.
+  effective: 2022-01-04
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: e52c3a040599fe5d96c708914049d550b8e4b475a3f1680c5a70eb65eddac137

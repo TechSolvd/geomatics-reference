@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-GIS-01
+source: SRC-PA-GIS
+section: Southeastern Reprographics, 2235 C.D. 2014, majority, § 2(d)–(f)
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of professional practice
+finding: The court recited survey activities including boundary retracement, easements, road rights-of-way,
+  monument positions and deed descriptions.
+classification: fact
+applicability: Pennsylvania · Parties to this case · 2016 interpretation of the Registration Law
+exceptions: []
+locator: Southeastern Reprographics, 2235 C.D. 2014, majority, § 2(d)–(f) · 7–8
+limitations:
+- Historical judicial account only. Recheck the current statute, Act 32 of 2024 and later case treatment.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 3c464711a983a001b8839086b4f0ea0f42c59b3e3354d3cc8885c6f32ed7e41d

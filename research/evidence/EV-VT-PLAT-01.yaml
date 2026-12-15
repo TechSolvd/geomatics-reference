@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-VT-PLAT-01
+author: codex-north
+source: SRC-VT-PLAT
+section: 27 V.S.A. §§ 1401(b)–(d), 1403(f), 1405
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Digital plat submission
+finding: For a subdivision or parcel boundary change plat filed with a town clerk, the creator submits
+  a PDF to the Vermont Center for Geographic Information. The clerk’s plat remains official.
+classification: legal
+applicability: Vermont · Covered filing
+exceptions:
+- Check § 1405 transportation exclusions. Omission does not itself invalidate the subdivision or adjustment
+  or make title unmarketable.
+locator: 27 V.S.A. §§ 1401(b)–(d), 1403(f), 1405
+limitations:
+- Date applies to 2019 Act 38 amendments to §§ 1401 and 1403.
+provision:
+  jurisdiction: Vermont
+  activity: Digital plat submission
+  actors:
+  - Surveyor creating plat
+  trigger: Covered filing
+  exemptions:
+  - Check § 1405 transportation exclusions. Omission does not itself invalidate the subdivision or adjustment
+    or make title unmarketable.
+  effective: 2020-01-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 0d94e9a4ba4f2ddd9909d05f3b18a181d370927393bf87860dc8b6e08361b4fc

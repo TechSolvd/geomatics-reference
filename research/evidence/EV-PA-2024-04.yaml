@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-2024-04
+source: SRC-PA-2024
+section: Act 32 of 2024 § 2, Registration Law § 11(a)
+page: 5 (PDF)
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The penalty provision covers practicing surveying without the requisite licensure and registration
+  absent exemption.
+classification: legal
+applicability: Pennsylvania · Survey practitioners · Unlicensed surveying
+exceptions:
+- Applicable statutory exemptions.
+locator: Act 32 of 2024 § 2, Registration Law § 11(a) · 5 (PDF)
+limitations:
+- Separate sections define practice and exceptions.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Licensure and entry
+  actors:
+  - Survey practitioners
+  trigger: Unlicensed surveying
+  exemptions:
+  - Applicable statutory exemptions.
+  effective: 2024-08-27
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 4478b7db7889bdf9e8a4cb3cf7f5c68616754a74d34967997e7ea880640ddf96

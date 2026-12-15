@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-RULE-08
+source: SRC-PA-RULE
+section: 49 Pa. Code § 37.60(a)–(c) and section source note
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Seals and signatures
+finding: Digital signatures and seals require linked authentication, uniqueness, verifiability, sole control
+  and invalidation on data change.
+classification: legal
+applicability: Pennsylvania · Registrants · Digital execution of documents
+exceptions: []
+locator: 49 Pa. Code § 37.60(a)–(c) and section source note
+limitations:
+- Check hard-copy facsimile and integrity confirmation requirements.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Seals and signatures
+  actors:
+  - Registrants
+  trigger: Digital execution of documents
+  exemptions: []
+  effective: 2022-12-17
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 15f4c96dc39ba71c4bf508cbfc1aabf0c9a5d5cdb5b8d6f1a6adcbd7c1f9bcf5

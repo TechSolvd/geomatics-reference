@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7208-01
+source: SRC-NY-7208
+section: Education Law § 7208 opening and (a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: For an otherwise qualifying applicant under (b), interim practice lasts only for the reasonable
+  decision period. The applicant intending such practice must declare that intent on the application.
+classification: legal
+applicability: New York · Engineers and surveyors · Pending New York application with qualifying home
+  or prior credentials
+exceptions: []
+locator: Education Law § 7208 opening and (a)–(b)
+limitations:
+- Subject to the opening restriction on misleading representations. Check the six-month arrival clause
+  and distinguish the separate provision on offers.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Exceptions to licensure
+  actors:
+  - Engineers and surveyors
+  trigger: Pending New York application with qualifying home or prior credentials
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

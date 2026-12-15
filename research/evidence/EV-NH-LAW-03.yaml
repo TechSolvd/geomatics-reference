@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NH-LAW-03
+author: codex-north
+source: SRC-NH-LAW
+section: RSA 310-A:53 II
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: License trigger
+finding: Practice, offers and representation of ability to survey generally require a license.
+classification: legal
+applicability: New Hampshire · Practice or holding out
+exceptions:
+- RSA 310-A:74 exceptions apply.
+locator: RSA 310-A:53 II
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: New Hampshire
+  activity: License trigger
+  actors:
+  - Persons offering land surveying
+  trigger: Practice or holding out
+  exemptions:
+  - RSA 310-A:74 exceptions apply.
+  effective: 2024-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 936c7abae16aa5e8bba396ce95fe568a96c361762a02e441c0310467c870a458

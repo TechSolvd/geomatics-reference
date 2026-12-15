@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-15
+author: codex-coordinator
+source: SRC-CT-LAW
+section: § 20-309(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The exemption names regulated corporations and officers and employees of those corporations or
+  affiliated contracting corporations.
+classification: legal
+applicability: Connecticut · Operations under Public Utilities Regulatory Authority jurisdiction
+exceptions: []
+locator: § 20-309(2)
+limitations:
+- Commencement unresolved. Keep pending.
+- Affiliation matters. Do not extend this to every contractor serving a utility.
+provision:
+  jurisdiction: Connecticut
+  activity: Exceptions to licensure
+  actors:
+  - Utility corporations and specified personnel
+  trigger: Operations under Public Utilities Regulatory Authority jurisdiction
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

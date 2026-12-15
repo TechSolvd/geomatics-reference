@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-RI-RULE-05
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.9.3(A)(2)(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: The topographic survey example allows remote sensing, ground measurements or both to establish
+  horizontal and vertical feature relationships.
+classification: legal
+applicability: Rhode Island · Data accumulation for terrain and constructed features.
+exceptions: []
+locator: § 1.9.3(A)(2)(a)
+limitations:
+- No inference that every LiDAR acquisition is regulated or exempt.
+provision:
+  jurisdiction: Rhode Island
+  activity: Geospatial and engineering activities
+  actors:
+  - Professional land surveyors
+  trigger: Data accumulation for terrain and constructed features.
+  exemptions: []
+  effective: 2022-01-04
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 12b69249a34a621a875079fde09e09c18639a5f9818a1b0ff5d0f5c3f5972190

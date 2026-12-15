@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7209-01
+source: SRC-NY-7209
+section: Education Law § 7209(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Seals and signatures
+finding: Plans, specifications, plats and reports prepared by a land surveyor or supervised subordinate
+  call for the seal and personal signature on the original when filed with public officials.
+classification: legal
+applicability: New York · Land surveyors · Public filing
+exceptions: []
+locator: Education Law § 7209(1)
+limitations:
+- Check separate acceptance provisions, subdivision 7 exclusions and electronic filing law.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Seals and signatures
+  actors:
+  - Land surveyors
+  trigger: Public filing
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

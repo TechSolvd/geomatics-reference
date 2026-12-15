@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NH-LAW-05
+author: codex-north
+source: SRC-NH-LAW
+section: RSA 310-A:63 I–II
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure by examination
+finding: Evidence includes six or more years of accumulated experience showing competence and a prescribed
+  proctored exam pass.
+classification: legal
+applicability: New Hampshire · Minimum experience and examination evidence
+exceptions:
+- Qualifying study with surveying coursework can count up to four years. The Board may credit substantial
+  partial years.
+locator: RSA 310-A:63 I–II
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: New Hampshire
+  activity: Licensure by examination
+  actors:
+  - Land surveyor applicants
+  trigger: Minimum experience and examination evidence
+  exemptions:
+  - Qualifying study with surveying coursework can count up to four years. The Board may credit substantial
+    partial years.
+  effective: 2024-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: d4fd502fd4c5f90d58f235c54b9bb91d12338c9a44e6a02382bbd9902fba1890

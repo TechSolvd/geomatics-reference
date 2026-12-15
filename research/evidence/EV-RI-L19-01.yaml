@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-L19-01
+author: codex-coast
+source: SRC-RI-L19
+section: § 5-8.1-19
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plans and certification
+finding: Recorders and specified municipal staff cannot accept or record covered survey documents without
+  the date, personal signature and seal of the registered preparer or direct supervisor.
+classification: legal
+applicability: Rhode Island · Acceptance, filing or recording of maps, plats and other documents within
+  the surveying definition.
+exceptions: []
+locator: § 5-8.1-19
+limitations:
+- No universal duty to file inferred.
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Rhode Island
+  activity: Plans and certification
+  actors:
+  - Deed recorders, title registrars, town and city clerks and their employees
+  trigger: Acceptance, filing or recording of maps, plats and other documents within the surveying definition.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

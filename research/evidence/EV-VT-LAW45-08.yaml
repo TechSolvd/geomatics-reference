@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-VT-LAW45-08
+author: codex-north
+source: SRC-VT-LAW45
+section: 26 V.S.A. § 2595(b)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Government service
+finding: Official federal duties and official State duties are separately addressed. The State exception
+  specifies licensed surveyor supervision.
+classification: legal
+applicability: Vermont · Official duties only
+exceptions: []
+locator: 26 V.S.A. § 2595(b)–(c)
+limitations:
+- Date is the amended section version under Act 116 §§ 34, 71, not the start of these exceptions.
+provision:
+  jurisdiction: Vermont
+  activity: Government service
+  actors:
+  - State and federal employees
+  trigger: Official duties only
+  exemptions: []
+  effective: 2012-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 69bd0174aa6d03decd35c6a7ca811a7390af9f5eeed23b70a4d1011f6068afff

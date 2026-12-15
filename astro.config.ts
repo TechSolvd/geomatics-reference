@@ -56,6 +56,22 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Regulatory framework",
+          items: [
+            { label: "Practice and supervision", link: "/practice/" },
+            { label: "State reference index", link: "/practice/states/" },
+            {
+              label: "Northeast",
+              items: [{ autogenerate: { directory: "practice/northeast" } }],
+            },
+            {
+              label: "Reading the comparisons",
+              link: "/practice/comparisons/",
+            },
+            { label: "Draft project checks", link: "/practice/checks/" },
+          ],
+        },
         { label: "Disclaimer", slug: "disclaimer" },
       ],
     }),

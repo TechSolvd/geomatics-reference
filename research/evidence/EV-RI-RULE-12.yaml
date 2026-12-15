@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-RI-RULE-12
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.9.9(E)(1)–(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Record retention
+finding: The authorization holder maintains field measurements and accuracy evaluation methods. Permanent
+  records include contracts, research, field notes, computations, data files, original maps and reports.
+classification: legal
+applicability: Rhode Island · Survey measurement evidence and project records.
+exceptions: []
+locator: § 1.9.9(E)(1)–(3)
+limitations:
+- Raw collector and electronic notebook files are examples of measurement records.
+provision:
+  jurisdiction: Rhode Island
+  activity: Record retention
+  actors:
+  - Certificate of authorization holder
+  trigger: Survey measurement evidence and project records.
+  exemptions: []
+  effective: 2022-01-04
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 7ee1e4cecf955afca28034dbb40e86e3d903868b38a682ec57b961695c7aff6c

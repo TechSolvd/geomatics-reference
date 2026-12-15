@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-09
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-306a(a), (c)–(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Covered corporations and LLCs need board registration and an in-state licensed person designated
+  in charge. Personnel acting as engineers or surveyors must be licensed or exempt.
+classification: legal
+applicability: Connecticut · Covered corporate practice or offers where the discipline forms a material
+  part of business.
+exceptions: []
+locator: § 20-306a(a), (c)–(d)
+limitations:
+- Check ownership and voting rules for professional corporations and LLCs separately.
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Connecticut
+  activity: Licensure and entry
+  actors:
+  - Corporations and limited liability companies
+  trigger: Covered corporate practice or offers where the discipline forms a material part of business.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

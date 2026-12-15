@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: SRC-NY-7202
+limitations:
+- Check later amendments and transitional provisions. Exact publication date unconfirmed.
+accessed: 2026-12-15
+published: null
+effective: null
+digest: e201eeab6ea071bd2e1443cb75124d01db50410044de70ddf2678b439b4ccccd
+source_type: statute
+rights: Public government edict. Cite the issuing body and paraphrase. Share only the selected operative
+  text or official decision for review. Exclude third-party matter and site content.
+sharing: public
+jurisdiction: New York
+edition: Open Legislation revision 2014-09-22
+title: Education Law § 7202 · Practice of engineering and use of title "professional engineer"
+publisher: New York State Senate
+url: https://www.nysenate.gov/legislation/laws/EDN/7202
+notes: Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete
+  extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256
+  2db82bd3d607735b3b29332e6c56b02493f5697f86e207326e97651d173eb83b. Claude checked selected original passages
+  at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: abe6d30f602d2a407782876f3527d7f97652b6a00a683a968f5005639f9963db

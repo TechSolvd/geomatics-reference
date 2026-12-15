@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE6-04
+author: codex-north
+source: SRC-MA-RULE6
+section: 250 CMR 6.01(5)(h)–(i)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: GIS provenance
+finding: Survey products identify source and positional accuracy for layer-derived features or attributes.
+  The positional standard refers to appropriate national map accuracy at compilation scale.
+classification: legal
+applicability: Massachusetts · Layer provenance under (h) and positional information on a survey or other
+  work product generally under (i).
+exceptions:
+- Only ground markings delivered.
+locator: 250 CMR 6.01(5)(h)–(i)
+limitations:
+- Provision date unresolved.
+- No fixed edition established by this language.
+provision:
+  jurisdiction: Massachusetts
+  activity: GIS provenance
+  actors:
+  - Surveyors
+  trigger: Use of layer information under (h) or display of positional information under (i).
+  exemptions:
+  - Only ground markings delivered.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-10
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-306a(a), final sentence
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plans and certification
+finding: Covered final documents carry a date and the signing professional’s seal and signature. That
+  professional prepared or supervised the work.
+classification: legal
+applicability: Connecticut · Final papers for in-state use, delivery or public record under the corporate-practice
+  provision.
+exceptions: []
+locator: § 20-306a(a), final sentence
+limitations:
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Connecticut
+  activity: Plans and certification
+  actors:
+  - Covered engineers, surveyors and firms
+  trigger: Final papers for in-state use, delivery or public record under the corporate-practice provision.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

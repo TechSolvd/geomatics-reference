@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CT-LAW-04
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-299(2)(J)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: The definition includes evaluating or designing road alignment in either dimension in conjunction
+  with subdivision layout and mapping.
+classification: legal
+applicability: Connecticut · Subdivision road alignment.
+exceptions: []
+locator: § 20-299(2)(J)
+limitations:
+- No general authority for unrelated road design follows.
+provision:
+  jurisdiction: Connecticut
+  activity: Geospatial and engineering activities
+  actors:
+  - Licensed land surveyors
+  trigger: Subdivision road alignment.
+  exemptions: []
+  effective: 2000-07-01
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 48dca90c43c1e62a63f59d840608a985927cf1ec3bbc7fd4e439d462babe5167

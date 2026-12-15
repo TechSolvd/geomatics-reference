@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7208-02
+source: SRC-NY-7208
+section: Education Law § 7208 opening and (c)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The clause covers county or town employees on county roads or town highways and county, city,
+  town or village employees on public works budgeted at no more than $5,000 for the completed project.
+classification: legal
+applicability: New York · Specified local employees · Construction, improvement or maintenance
+exceptions: []
+locator: Education Law § 7208 opening and (c)
+limitations:
+- Subject to the opening restriction on misleading representations. Check separate project supervision
+  rules.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Exceptions to licensure
+  actors:
+  - Specified local employees
+  trigger: Construction, improvement or maintenance
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

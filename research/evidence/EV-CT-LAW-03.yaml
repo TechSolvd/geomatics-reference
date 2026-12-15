@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CT-LAW-03
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-299(2)(D)–(F)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: The definition reaches horizontal marking relative to property or setback lines and vertical
+  reporting against reference surfaces such as base flood elevations.
+classification: legal
+applicability: Connecticut · Existing or proposed buildings, structures and improvements.
+exceptions: []
+locator: § 20-299(2)(D)–(F)
+limitations:
+- Other layout and machine-control tasks require separate analysis.
+provision:
+  jurisdiction: Connecticut
+  activity: Geospatial and engineering activities
+  actors:
+  - Licensed land surveyors
+  trigger: Existing or proposed buildings, structures and improvements.
+  exemptions: []
+  effective: 2000-07-01
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: b78d6ef5963d8ca52dbb9d762bf70c6fbafb0c3da77651bba5ef44b35f6ba034

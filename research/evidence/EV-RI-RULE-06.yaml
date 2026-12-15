@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-RI-RULE-06
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.9.3(C)(1)(e)(1) and § 1.9.9(C), Table II note 1
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: The photogrammetric provision names the Federal Geographic Data Committee’s Geospatial Positioning
+  Accuracy Standards, Part 3, National Standard for Spatial Data Accuracy, FGDC-STD-007.3-1998, with amendment
+  language.
+classification: legal
+applicability: Rhode Island · Aerial topography and photogrammetric surveys including V-4 control.
+exceptions: []
+locator: § 1.9.3(C)(1)(e)(1) and § 1.9.9(C), Table II note 1
+limitations:
+- Adoption wording only. Operative amendments and legal reach require separate verification before applying
+  the referenced standard.
+provision:
+  jurisdiction: Rhode Island
+  activity: Geospatial and engineering activities
+  actors:
+  - Professional land surveyors
+  trigger: Aerial topography and photogrammetric surveys including V-4 control.
+  exemptions: []
+  effective: 2022-01-04
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: a799317003a9dcf01cfbcd7d0ca7d383d2e880a3330268acda83683c100e02ab

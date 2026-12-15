@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: SRC-NY-7209
+limitations:
+- Check later amendments and transitional provisions. Exact publication date unconfirmed.
+accessed: 2026-12-15
+published: null
+effective: null
+digest: 934fdab7ca7cfef6ddc5ed1f321895d2d45c333d661d8f759a23f1078095158a
+source_type: statute
+rights: Public government edict. Cite the issuing body and paraphrase. Share only the selected operative
+  text or official decision for review. Exclude third-party matter and site content.
+sharing: public
+jurisdiction: New York
+edition: Open Legislation revision 2017-08-18
+title: Education Law § 7209 · Special provisions
+publisher: New York State Senate
+url: https://www.nysenate.gov/legislation/laws/EDN/7209
+notes: Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete
+  extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256
+  2956ebad8b7011c10947f29977bdaf25992ada6c08973dac7ac3af9847f44925. Claude checked selected original passages
+  at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 57f75257fc37d4847bdadada992f12a1b5a5b455d91283c25140795f2e2b1df6

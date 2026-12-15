@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-NJ-LAW-05
+source: SRC-NJ-LAW
+section: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(e), first and second paragraphs
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Technology and regulated work
+finding: The provision includes establishing and maintaining base mapping and related control for qualifying
+  land information systems derived from survey practice.
+classification: legal
+applicability: New Jersey · Survey practitioners · Multipurpose public spatial databases based on property
+  boundaries
+exceptions: []
+locator: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(e), first and second paragraphs
+limitations:
+- Do not extend this provision to every GIS database, data collector or sensor.
+provision:
+  jurisdiction: New Jersey
+  activity: Technology and regulated work
+  actors:
+  - Survey practitioners
+  trigger: Multipurpose public spatial databases based on property boundaries
+  exemptions: []
+  effective: 2016-01-11
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: a1b512f74b45329f188f93f2b172d6af2600f5aaca8718eb000878c92b02e275

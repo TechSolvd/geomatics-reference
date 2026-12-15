@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CT-LAW-07
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-302(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The graduate surveying path calls for approved schooling including surveying, three additional
+  years of acceptable active surveying practice and an examination.
+classification: legal
+applicability: Connecticut · Statutory minimum evidence for the graduate route.
+exceptions:
+- Six or more qualifying years can substitute for graduation at agency discretion. A separate discretionary
+  written-test waiver specifies sixteen years of lawful surveying, ten in land surveying, and demonstrated
+  competence in responsible charge.
+locator: § 20-302(3)
+limitations:
+- Check regulations and exam policy before relying on waiver discretion.
+provision:
+  jurisdiction: Connecticut
+  activity: Licensure and entry
+  actors:
+  - Land surveyor applicants
+  trigger: Statutory minimum evidence for the graduate route.
+  exemptions:
+  - Six or more qualifying years can substitute for graduation at agency discretion. A separate discretionary
+    written-test waiver specifies sixteen years of lawful surveying, ten in land surveying, and demonstrated
+    competence in responsible charge.
+  effective: 2016-07-01
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 60e65c52108afa0b4e3fda4bdc12db75dbcba8ed1bc55668de128d229a2e2bf4

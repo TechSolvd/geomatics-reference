@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-GIS-03
+source: SRC-PA-GIS
+section: Southeastern Reprographics, 2235 C.D. 2014, majority, inventory analysis and order
+page: 2, 14–18
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Technology and regulated work
+finding: The court reversed the Board on this mobile GPS/GIS utility inventory, distinguishing it from
+  design and boundary work and declining to let equipment alone decide.
+classification: fact
+applicability: Pennsylvania · Parties to this case · 2016 interpretation of the Registration Law
+exceptions: []
+locator: Southeastern Reprographics, 2235 C.D. 2014, majority, inventory analysis and order · 2, 14–18
+limitations:
+- Historical judicial account only. Recheck the current statute, Act 32 of 2024 and later case treatment.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: cee53cdfe3f0360d64acbcdbec2403b4d3e0cddd19b8351e931934c1dc3db410

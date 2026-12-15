@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE5-01
+author: codex-north
+source: SRC-MA-RULE5
+section: 250 CMR 5.04(1)–(7)
+page: 4–5
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Direct charge
+finding: Written evidence of continuing supervision is required for unlicensed contributions. Unlicensed
+  staff cannot approve final designs or decisions.
+classification: legal
+applicability: Massachusetts · Assistants preparing instruments of service
+exceptions: []
+locator: 250 CMR 5.04(1)–(7)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Direct charge
+  actors:
+  - Registered engineers and surveyors
+  trigger: Assistants preparing instruments of service
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

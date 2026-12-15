@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-NJ-2011-03
+source: SRC-NJ-2011
+section: P.L. 2011 c. 217 § 1, N.J.S. 46:26B-2(a)(1), (b)(4), (8)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Survey documentation and filing
+finding: Major subdivision plats show a graphical reference meridian and the coordinate base, with coordinate
+  values for at least three distributed tract corners.
+classification: legal
+applicability: New Jersey · Map preparers · Major subdivision plat approval
+exceptions: []
+locator: P.L. 2011 c. 217 § 1, N.J.S. 46:26B-2(a)(1), (b)(4), (8)
+limitations:
+- Base can be assumed or use the New Jersey Plane Coordinate System. No accuracy inference.
+provision:
+  jurisdiction: New Jersey
+  activity: Survey documentation and filing
+  actors:
+  - Map preparers
+  trigger: Major subdivision plat approval
+  exemptions: []
+  effective: 2012-05-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: cf252279f2462fc8e907428e22e401d640b0ccf96426f44a638d07578beb5cc9
