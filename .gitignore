@@ -170,3 +170,6 @@ CLAUDE.local.md
 *.py[cod]
 .aws/
 .generated/
+
+# Local Vercel CLI linkage and settings
+.vercel/

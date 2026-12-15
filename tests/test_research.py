@@ -536,16 +536,24 @@ class Publication(unittest.TestCase):
         oid = git("rev-parse", "HEAD")
         git("update-ref", "refs/remotes/origin/main", oid)
 
-        def build(release, ok=True):
+        def build(release, ok=True, **variables):
             result = subprocess.run(
                 ["node_modules/.bin/astro", "build"],
                 cwd=self.root,
                 check=False,
-                env=os.environ | {"MANUAL_RELEASE": str(int(release))},
+                env=os.environ
+                | {
+                    "MANUAL_RELEASE": str(int(release)),
+                    "SITE_URL": "",
+                    "VERCEL_ENV": "preview",
+                }
+                | variables,
                 capture_output=True,
                 text=True,
             )
-            self.assertEqual(result.returncode == 0, ok, result.stderr[-1000:])
+            self.assertEqual(
+                result.returncode == 0, ok, result.stderr[:1200] + result.stderr[-1000:]
+            )
             return result.stderr
 
         build(False)
@@ -556,7 +564,18 @@ class Publication(unittest.TestCase):
         self.assertTrue((self.root / "dist/records/EV-SC.yaml").exists())
         for url in links.urls:
             self.assertNotIn("/blob/", url)
-        build(True)
+        site = "https://manual.example.org"
+        self.assertIn(
+            "release build", build(False, False, VERCEL_ENV="production", SITE_URL=site)
+        )
+        self.assertIn("HTTPS origin", build(True, False, SITE_URL=site + "/unexpected"))
+        build(True, SITE_URL=site, VERCEL_ENV="production")
+        self.assertIn(
+            site + "/sitemap-0.xml", (self.root / "dist/sitemap-index.xml").read_text()
+        )
+        self.assertIn(
+            site + "/observation/", (self.root / "dist/sitemap-0.xml").read_text()
+        )
         draft_html = (self.root / "dist/observation/index.html").read_text()
         self.assertIn("No technical approval", draft_html)
         self.assertIn(f"/blob/{oid}/research/evidence/EV-HISTORY.yaml", draft_html)
