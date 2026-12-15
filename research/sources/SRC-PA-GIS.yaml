@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: SRC-PA-GIS
+limitations:
+- Check subsequent treatment and statutory changes before applying this decision.
+accessed: 2026-12-15
+published: 2016-05-24
+effective: null
+digest: 30877b691b8ee431bd83c9f4c82f50e7e2962a212f7f3bb1633872ec1dee9e05
+source_type: archive
+rights: Public government edict. Cite the issuing body and paraphrase. Share only the selected operative
+  text or official decision for review. Exclude third-party matter and site content.
+sharing: public
+jurisdiction: Pennsylvania
+edition: No. 2235 C.D. 2014, filed May 24, 2016
+title: Southeastern Reprographics, Inc. v. Bureau of Professional and Occupational Affairs
+publisher: Commonwealth Court of Pennsylvania
+url: https://www.pacourts.us/assets/opinions/Commonwealth/out/2235cd14_5-24-16.pdf
+notes: Archive denotes the official judicial opinion and dissent. No statutory commencement. The later
+  Act 32 changed the engineering definition. No current exemption inferred. Claude checked selected original
+  passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: cfbc2d7821c77467273c7782ed1d07ad7596e1a0983dc2227ea1d55d1c384f02

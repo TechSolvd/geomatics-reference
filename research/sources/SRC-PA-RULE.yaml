@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: SRC-PA-RULE
+limitations:
+- Check later amendments and transitional provisions. Exact publication date unconfirmed.
+accessed: 2026-12-15
+published: null
+effective: null
+digest: c562be7f5efcedb3a58d655530fc73cdbc05551d6e11c2b9e47b0adcd88251f8
+source_type: rule
+rights: Public government edict. Cite the issuing body and paraphrase. Share only the selected operative
+  text or official decision for review. Exclude third-party matter and site content. Pennsylvania Code
+  site prohibits reproduction for profit and sale for profit. Do not republish the original.
+sharing: public
+jurisdiction: Pennsylvania
+edition: Online chapter accessed December 15, 2026
+title: 49 Pa. Code, Chapter 37 · State Registration Board for Professional Engineers, Land Surveyors and
+  Geologists
+publisher: Pennsylvania Code
+url: https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter37/chap37toc.html
+notes: Each date refers to the latest section version shown, including corrections. No single commencement.
+  Consult the printed version for layout discrepancies. Claude checked selected original passages at 3d59026.
+  Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 757c62a9a929ee5478ed85d83a1fa1e3c276a3d83c73b3244f4b312b1c00af69

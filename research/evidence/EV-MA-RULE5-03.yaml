@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE5-03
+author: codex-north
+source: SRC-MA-RULE5
+section: 250 CMR 5.03(6), (11)
+page: 3–4
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Digital signing
+finding: Sealed documents need a date and signature. A digital signature uses encryption and verifiable
+  individual authentication tied to the document so edits invalidate it.
+classification: legal
+applicability: Massachusetts · Sealed instruments of service
+exceptions:
+- Legible adjacent handwritten signature is an alternative.
+locator: 250 CMR 5.03(6), (11)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Digital signing
+  actors:
+  - Registered engineers and surveyors
+  trigger: Sealed instruments of service
+  exemptions:
+  - Legible adjacent handwritten signature is an alternative.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

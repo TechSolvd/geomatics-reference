@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE6-07
+author: codex-north
+source: SRC-MA-RULE6
+section: 250 CMR 6.01(6)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Supporting documentation
+finding: Supporting records must substantiate findings and compliance for applicable legal and regulatory
+  periods.
+classification: legal
+applicability: Massachusetts · Lawful inquiry about survey work
+exceptions: []
+locator: 250 CMR 6.01(6)
+limitations:
+- Provision date unresolved.
+- This clause gives no fixed duration.
+provision:
+  jurisdiction: Massachusetts
+  activity: Supporting documentation
+  actors:
+  - Surveyors
+  trigger: Lawful inquiry about survey work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

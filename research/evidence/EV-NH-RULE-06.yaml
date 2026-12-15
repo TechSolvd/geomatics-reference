@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-06
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 503.06(j), tolerance between benchmarks
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Level misclosure between benchmarks
+finding: Tolerance between benchmarks is 0.05 foot times the square root of one-way distance in miles.
+classification: legal
+applicability: New Hampshire · Differential leveling for benchmarks
+exceptions: []
+locator: Lan 503.06(j), tolerance between benchmarks
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+- No confidence level given in this clause.
+provision:
+  jurisdiction: New Hampshire
+  activity: Level misclosure between benchmarks
+  actors:
+  - Surveyors
+  trigger: Differential leveling for benchmarks
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: unknown
+measurement:
+  value: '0.05'
+  original: 0.05' square root of M
+  measurement_type: Level misclosure coefficient
+  unit: feet per square root mile
+  relation: <=
+  conditions: M is one-way distance in miles
+  dimensionality: Vertical
+  procedure: Level run between benchmarks
+  methodology: Differential leveling
+notes: Claude checked selected original passages at 3d59026. Renewal unresolved. Excluded from synthesis.

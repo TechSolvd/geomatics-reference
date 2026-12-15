@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-RULE-07
+source: SRC-PA-RULE
+section: 49 Pa. Code § 37.59(2)–(3), (6)–(7) and section source note
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Survey documentation and filing
+finding: Covered final documents display seal, signature and issue date on the first page, with facsimile
+  or digital seals on subsequent plan or plat pages.
+classification: legal
+applicability: Pennsylvania · Registrants · Final or complete documents for client records or government
+  final review
+exceptions:
+- Segregable work allows separate first-page treatment. Temporary permits carry home-state seal and permit-copy
+  provisions.
+locator: 49 Pa. Code § 37.59(2)–(3), (6)–(7) and section source note
+limitations:
+- Check permitted signing methods.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Survey documentation and filing
+  actors:
+  - Registrants
+  trigger: Final or complete documents for client records or government final review
+  exemptions:
+  - Segregable work allows separate first-page treatment. Temporary permits carry home-state seal and
+    permit-copy provisions.
+  effective: 2022-12-17
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: ca50c61a3368115b13c6fef800bd2af83564460a6dadd06848748f87be3818a0

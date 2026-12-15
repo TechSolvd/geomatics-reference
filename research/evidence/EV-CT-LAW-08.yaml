@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CT-LAW-08
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-304, third sentence
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The section limits survey-only licensees to their branch and conditions engineering licensees’
+  surveying practice on a valid combined credential.
+classification: legal
+applicability: Connecticut · Cross-practice under Chapter 391.
+exceptions: []
+locator: § 20-304, third sentence
+limitations: []
+provision:
+  jurisdiction: Connecticut
+  activity: Licensure and entry
+  actors:
+  - Engineers and surveyors
+  trigger: Cross-practice under Chapter 391.
+  exemptions: []
+  effective: 2016-07-01
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: a555ec6e0c7c9774c3099641cc1bcaf22812911337ebaeec08e60e76f49079e6

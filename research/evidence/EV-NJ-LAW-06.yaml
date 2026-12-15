@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-NJ-LAW-06
+source: SRC-NJ-LAW
+section: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(e), first paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Survey documentation and filing
+finding: Survey practice includes preparing and perpetuating manual and computer-coded maps, plats, field
+  notes, records and property descriptions representing the surveys.
+classification: legal
+applicability: New Jersey · Survey practitioners · Documenting the defined work
+exceptions: []
+locator: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(e), first paragraph
+limitations:
+- This scope definition supplies no retention duration.
+provision:
+  jurisdiction: New Jersey
+  activity: Survey documentation and filing
+  actors:
+  - Survey practitioners
+  trigger: Documenting the defined work
+  exemptions: []
+  effective: 2016-01-11
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: bf68b4c154bfad270af60db5c7e567317c31d2fd014befc0513db115815a5dc9

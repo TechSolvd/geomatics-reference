@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+author: codex-atlantic
+id: EV-NY-7209-02
+source: SRC-NY-7209
+section: Education Law § 7209(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Supervision and responsible charge
+finding: For covered political subdivision public works the text requires professional preparation of
+  plans, specifications and estimates and professional supervision of construction and maintenance.
+classification: legal
+applicability: New York · Political subdivisions · Public works involving engineering or surveying
+exceptions:
+- Construction, improvement or maintenance of county roads or town highways.
+- Other public works with contemplated completed project expenditure no greater than $5,000.
+locator: Education Law § 7209(3)
+limitations:
+- Check the separate architect clause.
+- Commencement unresolved. Keep pending.
+provision:
+  jurisdiction: New York
+  activity: Supervision and responsible charge
+  actors:
+  - Political subdivisions
+  trigger: Public works involving engineering or surveying
+  exemptions:
+  - Construction, improvement or maintenance of county roads or town highways.
+  - Other public works with contemplated completed project expenditure no greater than $5,000.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

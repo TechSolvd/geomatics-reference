@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-ME-ACT-11
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA § 18226(1)(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plans and certification
+finding: Issuing surveyors sign and seal final documents under board rules. Altered sealed work carries
+  the altering professional’s signature, seal, alteration attribution, date and specific description.
+classification: legal
+applicability: Maine · Final documents and subsequent alterations.
+exceptions: []
+locator: § 5, 32 MRSA § 18226(1)(A)–(B)
+limitations:
+- Board implementation and electronic formats unverified.
+provision:
+  jurisdiction: Maine
+  activity: Plans and certification
+  actors:
+  - Professional land surveyors
+  trigger: Final documents and subsequent alterations.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 6bc379fa5bef7f3adada691f893c76e5866b776f075f8404b924c75d576dcd0d

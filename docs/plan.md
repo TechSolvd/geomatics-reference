@@ -39,3 +39,7 @@ The eight CMP reports cover scope, exclusions, technology, accuracy, plats, unit
 5. Obtain explicit human release approval, a canonical site URL and publishing arrangements before deploying. Schedule source rechecks with responsible owners when an edition changes or a governing authority issues an update.
 
 Expansion beyond the pilot requires a separate scope decision. Use the [publication outline](../src/content/docs/outline.md) for coverage planning.
+
+## Nationwide research
+
+See the [Stage 02 assignments and coverage contract](stage-02.md) for regional work, scope limits and pilot follow-up.

@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-ME-ACT-07
+author: codex-coast
+source: SRC-ME-ACT
+section: § 5, 32 MRSA §§ 18201(8), 18203(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: An unlicensed person may work under a professional land surveyor’s responsible charge, defined
+  through direct control and personal supervision.
+classification: legal
+applicability: Maine · Work under a professional land surveyor.
+exceptions: []
+locator: § 5, 32 MRSA §§ 18201(8), 18203(4)
+limitations:
+- Independent practice excluded from this reading.
+provision:
+  jurisdiction: Maine
+  activity: Exceptions to licensure
+  actors:
+  - Unlicensed workers
+  trigger: Work under a professional land surveyor.
+  exemptions: []
+  effective: 2014-01-01
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 1be9d75621c213181ccf5ee63e6d2527d0a9d538ce43a8812f6c762ded4dd81a

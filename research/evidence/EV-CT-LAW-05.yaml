@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-05
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-299(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Geospatial and engineering activities
+finding: The professional engineer definition connects technical preparation and experience to services
+  including design and responsible construction supervision where welfare or protection of life, public
+  health or property is involved.
+classification: legal
+applicability: Connecticut · Public and private projects within the definition.
+exceptions: []
+locator: § 20-299(1)
+limitations:
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Connecticut
+  activity: Geospatial and engineering activities
+  actors:
+  - Engineering practitioners
+  trigger: Public and private projects within the definition.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

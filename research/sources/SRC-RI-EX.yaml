@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+author: codex-coast
+id: SRC-RI-EX
+status: verified
+title: 2016 Public Law chapter 363
+publisher: Rhode Island General Assembly
+jurisdiction: Rhode Island
+source_type: statute
+edition: 2016 Public Law 363, H 7844 Substitute A
+published: null
+effective: 2016-07-06
+accessed: 2026-12-15
+rights: Public legislative or regulatory text. Retain issuer attribution. Reuse limited here to legal
+  passages for verification and original public summaries. No third-party material.
+sharing: public
+digest: 61c6c1b04c58bcd873ddf82397e9cb2448fdf17a01c09ffd8982df4aa7304195
+url: https://webserver.rilegislature.gov/PublicLaws/law16/law16363.htm
+limitations:
+- Exact publication date unconfirmed. Effective date identifies the cited version only.
+notes: Sections 2 and 4 and enactment heading date this version. Cross-checked against https://webserver.rilegislature.gov/Statutes/TITLE5/5-8.1/5-8.1-13.htm.
+  Section history also identifies companion chapter 347. No assertion of original commencement. Claude
+  checked selected original passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 0d22917520282ea93bcca6a18509f394dc98eddf857ca9104a316a64b1354420

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-12
+author: codex-coast
+source: SRC-CT-LAW
+section: § 20-309(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: An employee or subordinate of a licensee falls within the exception for work under a licensee’s
+  responsible supervision.
+classification: legal
+applicability: Connecticut · Work under responsible supervision.
+exceptions: []
+locator: § 20-309(1)
+limitations:
+- No independent staking exception inferred.
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Connecticut
+  activity: Exceptions to licensure
+  actors:
+  - Employees and subordinates
+  trigger: Work under responsible supervision.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

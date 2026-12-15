@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-03
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 503.03(h), 503.06(m), (p)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Topographic mapping
+finding: Aerial topographic mapping integrates horizontal and vertical photo control with the respective
+  control systems. Topography uses closed level loops for vertical control.
+classification: legal
+applicability: New Hampshire · Aerial photogrammetric compilation
+exceptions: []
+locator: Lan 503.03(h), 503.06(m), (p)
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+provision:
+  jurisdiction: New Hampshire
+  activity: Topographic mapping
+  actors:
+  - Surveyors
+  trigger: Aerial photogrammetric compilation
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Renewal unresolved. Excluded from synthesis.

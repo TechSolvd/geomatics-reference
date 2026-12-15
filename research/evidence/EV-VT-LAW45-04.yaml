@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-VT-LAW45-04
+author: codex-north
+source: SRC-VT-LAW45
+section: 26 V.S.A. § 2593(a)–(b), § 2502(6)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Entity practice
+finding: A listed business can furnish services with a licensed member or employee in direct control and
+  personal supervision who signs and stamps surveys with their personal seal.
+classification: legal
+applicability: Vermont · Providing surveys as a listed business
+exceptions: []
+locator: 26 V.S.A. § 2593(a)–(b), § 2502(6)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Vermont
+  activity: Entity practice
+  actors:
+  - Firms offering land surveying
+  trigger: Providing surveys as a listed business
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

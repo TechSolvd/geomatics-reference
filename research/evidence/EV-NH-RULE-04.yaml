@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-04
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 503.10(e)–(j)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: GPS records
+finding: Documentation retains raw observations including dilution of precision, rejected data, vector
+  statistics, geoid model and both datums.
+classification: legal
+applicability: New Hampshire · GPS surveying
+exceptions: []
+locator: Lan 503.10(e)–(j)
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+- No retention duration inferred.
+provision:
+  jurisdiction: New Hampshire
+  activity: GPS records
+  actors:
+  - Surveyors
+  trigger: GPS surveying
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Renewal unresolved. Excluded from synthesis.

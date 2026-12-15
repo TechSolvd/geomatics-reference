@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE6-05
+author: codex-north
+source: SRC-MA-RULE6
+section: 250 CMR 6.02(5)(b)
+page: '3'
+discipline: Land surveying
+subject_id: SUB-HISTORY
+subject: Original units
+finding: Evidence analysis uses original creating units instead of modern ones.
+classification: legal
+applicability: Massachusetts · Survey work affecting property rights
+exceptions:
+- Contrary intent indicated by the laws of evidence.
+locator: 250 CMR 6.02(5)(b)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Original units
+  actors:
+  - Surveyors
+  trigger: Survey work affecting property rights
+  exemptions:
+  - Contrary intent indicated by the laws of evidence.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

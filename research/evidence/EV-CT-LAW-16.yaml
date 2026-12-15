@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-CT-LAW-16
+author: codex-coordinator
+source: SRC-CT-LAW
+section: § 20-309(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The corporate exception conditions engineering work on its being incidental to research and development
+  or manufacturing.
+classification: legal
+applicability: Connecticut · Work in the course of the specified employment
+exceptions: []
+locator: § 20-309(3)
+limitations:
+- Commencement unresolved. Keep pending.
+- No independent surveying entitlement inferred.
+provision:
+  jurisdiction: Connecticut
+  activity: Exceptions to licensure
+  actors:
+  - Manufacturing or scientific research and development corporations, officers and employees
+  trigger: Work in the course of the specified employment
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

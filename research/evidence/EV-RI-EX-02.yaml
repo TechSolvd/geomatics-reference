@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-RI-EX-02
+author: codex-coast
+source: SRC-RI-EX
+section: § 2, § 5-8.1-13(a)(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The federal exception specifies surveying for the government on federally owned property within
+  Rhode Island.
+classification: legal
+applicability: Rhode Island · Surveying federal property for the United States.
+exceptions:
+- No extension to other surveying work or automatic registration after government service.
+locator: § 2, § 5-8.1-13(a)(2)
+limitations:
+- Check later amendments before use.
+provision:
+  jurisdiction: Rhode Island
+  activity: Exceptions to licensure
+  actors:
+  - Federal officers and employees
+  trigger: Surveying federal property for the United States.
+  exemptions:
+  - No extension to other surveying work or automatic registration after government service.
+  effective: 2016-07-06
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 1eac8cb9da7f6a19a4d16fd8447a688955b7bd23bcd2d3815dc63075734d038a

@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-2024-01
+source: SRC-PA-2024
+section: Act 32 of 2024 § 1, Registration Law § 2(a)(1)–(4)
+page: 1–2 (PDF)
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of professional practice
+finding: Engineering includes scientific design or analysis of specified systems or works and associated
+  services such as surveys and construction management.
+classification: legal
+applicability: Pennsylvania · Engineering practitioners · Work connected to covered design or analysis
+exceptions:
+- Statutory exemptions and related acts under paragraph (2) require separate review.
+locator: Act 32 of 2024 § 1, Registration Law § 2(a)(1)–(4) · 1–2 (PDF)
+limitations:
+- The amendment changed the wording applied in the 2016 inventory case. Verify later interpretation.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Scope of professional practice
+  actors:
+  - Engineering practitioners
+  trigger: Work connected to covered design or analysis
+  exemptions:
+  - Statutory exemptions and related acts under paragraph (2) require separate review.
+  effective: 2024-08-27
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 8ae4ddf082cd9cab9317c302b25b0f05f17f893340a0ab5fcf5d04c96da2d962

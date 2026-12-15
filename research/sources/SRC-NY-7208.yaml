@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: SRC-NY-7208
+limitations:
+- Check later amendments and transitional provisions. Exact publication date unconfirmed.
+accessed: 2026-12-15
+published: null
+effective: null
+digest: 65bbaf08caaafec2ae8dd547c23b5edd672dd29cde82c11226d9d41c2a0667f4
+source_type: statute
+rights: Public government edict. Cite the issuing body and paraphrase. Share only the selected operative
+  text or official decision for review. Exclude third-party matter and site content.
+sharing: public
+jurisdiction: New York
+edition: Open Legislation revision 2017-08-18
+title: Education Law § 7208 · Exempt persons for the professions of engineering and land surveying
+publisher: New York State Senate
+url: https://www.nysenate.gov/legislation/laws/EDN/7208
+notes: Senate revision label only. Provision commencement unresolved. Dynamic markup, compare complete
+  extracted text. Broker matched the complete visible text despite differing HTML bytes. Visible SHA-256
+  384bba3539e66ef2e63af593214e18ecadcffed2cbd90dd278318d65efe987d4. Claude checked selected original passages
+  at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 253d368d9e623e2d9778bbacd41dfe16a2f1d80c406626c0c1b4557093841a15

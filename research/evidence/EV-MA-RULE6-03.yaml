@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE6-03
+author: codex-north
+source: SRC-MA-RULE6
+section: 250 CMR 6.01(4)(d)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Construction control
+finding: Construction layout ties horizontal and vertical control to boundary, easement and regulatory
+  lines affecting fixed work location.
+classification: legal
+applicability: Massachusetts · Layout involving existing or proposed fixed works
+exceptions: []
+locator: 250 CMR 6.01(4)(d)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Construction control
+  actors:
+  - Surveyors
+  trigger: Layout involving existing or proposed fixed works
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

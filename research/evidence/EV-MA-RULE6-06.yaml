@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-RULE6-06
+author: codex-north
+source: SRC-MA-RULE6
+section: 250 CMR 6.02(6)(a), (7)(i)
+page: '4'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Boundary monuments
+finding: Coordinates cannot substitute for physical monumentation. The work product distinguishes recovered
+  and newly set monuments.
+classification: legal
+applicability: Massachusetts · Survey work affecting property rights
+exceptions: []
+locator: 250 CMR 6.02(6)(a), (7)(i)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Boundary monuments
+  actors:
+  - Surveyors
+  trigger: Survey work affecting property rights
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

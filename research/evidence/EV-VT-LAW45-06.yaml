@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-VT-LAW45-06
+author: codex-north
+source: SRC-VT-LAW45
+section: 26 V.S.A. § 2592a
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Interstate endorsement
+finding: After the Vermont exam portion, the Board may endorse a licensee or registrant in good standing
+  in a substantially equivalent US or Canadian jurisdiction.
+classification: legal
+applicability: Vermont · Endorsement under Act 116 §§ 32, 71
+exceptions:
+- A missing portfolio requirement alone does not bar equivalence.
+locator: 26 V.S.A. § 2592a
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Vermont
+  activity: Interstate endorsement
+  actors:
+  - Land surveyor applicants
+  trigger: Endorsement under Act 116 §§ 32, 71
+  exemptions:
+  - A missing portfolio requirement alone does not bar equivalence.
+  effective: 2012-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 2f8ac3822b8d4847685bf967fa72a76f3dd6e428cac208d996f2389c129bf4f8

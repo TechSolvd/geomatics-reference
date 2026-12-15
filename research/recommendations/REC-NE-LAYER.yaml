@@ -1,0 +1,29 @@
+id: REC-NE-LAYER
+schema_version: '2'
+clearance: public
+author: codex-coordinator
+status: draft
+subject_id: SUB-TECH
+subject: What will the layer support?
+evidence:
+- EV-MA-RULE6-01
+- EV-NJ-LAW-05
+- EV-RI-RULE-08
+- EV-VT-LAW45-02
+- EV-PA-GIS-03
+- EV-PA-GIS-04
+- EV-PA-2024-01
+classification: recommendation
+proposal: At handoff, identify the source, the checks performed and the uses that remain untested. Reassess
+  the assignment before reusing an inventory layer to depict property rights.
+rationale: A change in use can introduce different questions about professional responsibility.
+applicability: Data handoff and reuse.
+alternatives:
+- Commission a separate field determination if the intended use exceeds the source checks.
+jurisdiction_exceptions:
+- Check the Rhode Island compilation disclaimer and Vermont rights language separately.
+limitations:
+- The Massachusetts integration rule and Vermont electronic data definition have unresolved commencement dates.
+- Voluntary discussion draft. Verify the governing local text and document professional judgment.
+pages:
+- practice/checks.md

@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MA-RULE6-01
+author: codex-north
+source: SRC-MA-RULE6
+section: 250 CMR 6.01(1)(b)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Third-party mapping
+finding: The presumption of due care covers provider qualifications, standards conformance and independent
+  checks when integrating others’ photogrammetry, LiDAR or GIS layers.
+classification: fact
+applicability: Massachusetts · Integration into survey work
+exceptions: []
+locator: 250 CMR 6.01(1)(b)
+limitations:
+- Textual scope only. Commencement unresolved.
+- No inference about licensing for acquisition alone.
+provision:
+  jurisdiction: Massachusetts
+  activity: Third-party mapping
+  actors:
+  - Surveyors
+  trigger: Integration into survey work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 91dc918a21bfd15b1078fda15e1206372b4f184dcc01274997b1ccfb0f717c61

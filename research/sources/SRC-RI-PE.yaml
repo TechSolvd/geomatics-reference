@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+author: codex-coast
+id: SRC-RI-PE
+status: verified
+title: General Laws § 5-8-2
+publisher: Rhode Island General Assembly
+jurisdiction: Rhode Island
+source_type: statute
+edition: General Laws § 5-8-2, section history through chapter 162 of 2021
+published: null
+effective: 2021-07-06
+accessed: 2026-12-15
+rights: Public legislative or regulatory text. Retain issuer attribution. Reuse limited here to legal
+  passages for verification and original public summaries. No third-party material.
+sharing: public
+digest: 2a632e288cd1aeadafdeab77f17a9cbab4bc828be2e32e746ea9c5201b386617
+url: https://webserver.rilegislature.gov/Statutes/TITLE5/5-8/5-8-2.HTM
+limitations:
+- Exact publication date unconfirmed. Effective date identifies the cited version only.
+notes: Effective date follows section history for the amended version, not first adoption of subdivision
+  (h). Claude checked selected original passages at 3d59026. Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 483e43e6320850133c2d99be9d21b8d4ad5c47f61e4c6e2bb62cfbdc2713b21c

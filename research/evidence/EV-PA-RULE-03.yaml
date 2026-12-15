@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-RULE-03
+source: SRC-PA-RULE
+section: 49 Pa. Code § 37.61(a)–(d) and section source note
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The temporary permit route limits practice to 30 aggregate days per calendar year for nonresidents
+  without a Pennsylvania business location who hold valid home-state or territorial licenses meeting at
+  least equal standards.
+classification: legal
+applicability: Pennsylvania · Engineers, surveyors and geologists · Application for temporary permit
+exceptions: []
+locator: 49 Pa. Code § 37.61(a)–(d) and section source note
+limitations:
+- Board forms, fee and eligibility review apply. Date follows the 1997 correction.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Licensure and entry
+  actors:
+  - Engineers, surveyors and geologists
+  trigger: Application for temporary permit
+  exemptions: []
+  effective: 1995-09-02
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 50303c629c724ae1b3a496ba974c89d5b83898c4bf4689dbb08062188818ec88

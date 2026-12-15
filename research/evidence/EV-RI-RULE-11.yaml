@@ -1,0 +1,44 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-RI-RULE-11
+author: codex-coast
+source: SRC-RI-RULE
+section: § 1.9.9(C), Table II, V-3 and notes 2–3
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Measurement and accuracy
+finding: V-3 level loop closure is listed as ±0.020 foot where the local project control loop is shorter
+  than one mile.
+classification: legal
+applicability: Rhode Island · Local project control using V-3.
+exceptions: []
+locator: § 1.9.9(C), Table II, V-3 and notes 2–3
+limitations:
+- The table intentionally omits the mileage square root here. Sight distance guidance is suggested.
+provision:
+  jurisdiction: Rhode Island
+  activity: Measurement and accuracy
+  actors:
+  - Professional land surveyors
+  trigger: Local project control using V-3.
+  exemptions: []
+  effective: 2022-01-04
+  expires: null
+  binding: binding
+measurement:
+  value: '0.020'
+  original: +/- 0.020’
+  measurement_type: Level loop closure
+  unit: foot
+  relation: ±
+  conditions: Local project control loop less than 1 mile
+  dimensionality: vertical
+  survey_class: V-3
+  methodology: Level loop
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 41269be96c285849c46024769e8ca746f7a3ae4157284f3e1b63f7f409ae1394

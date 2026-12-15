@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-VT-ACT-01
+author: codex-north
+source: SRC-VT-ACT
+section: Act 116 §§ 32, 71
+page: 41, 78
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Endorsement commencement
+finding: The act adds the endorsement section. Its July 1, 2012 default applies because the express timing
+  exceptions concern other sections.
+classification: fact
+applicability: Vermont · Section 32 commencement only
+exceptions: []
+locator: Act 116 §§ 32, 71
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Vermont
+  activity: Endorsement commencement
+  actors:
+  - Land surveyor applicants
+  trigger: Section 32 commencement only
+  exemptions: []
+  effective: 2012-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: d66b152182212aabb7e27f7595d13d9f0a678de7458deb56b687b83c011eab95

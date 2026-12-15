@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MA-81R-01
+author: codex-north
+source: SRC-MA-81R
+section: c. 112 § 81R(b)–(c)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Temporary practice
+finding: The nonresident exception counts up to 30 days in aggregate per calendar year. Longer practice
+  has separate application and fee conditions during Board consideration.
+classification: legal
+applicability: Massachusetts · Equivalent or higher home registration qualifications
+exceptions: []
+locator: c. 112 § 81R(b)–(c)
+limitations:
+- Provision date unresolved.
+- Read with 250 CMR 3.09 before relying on this route. Clause (c) also addresses recent residents.
+provision:
+  jurisdiction: Massachusetts
+  activity: Temporary practice
+  actors:
+  - Nonresidents without established Massachusetts business premises
+  trigger: Equivalent or higher home registration qualifications
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.
+  Claude rechecked refreshed passages at 06d0f72.

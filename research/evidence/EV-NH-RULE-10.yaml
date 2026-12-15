@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NH-RULE-10
+author: codex-north
+source: SRC-NH-RULE
+section: Lan 503.08(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Corner monumentation
+finding: Each boundary or subdivision corner is physically monumented. When placement there is impossible
+  or impractical, a similar reference monument goes on the line or its extension.
+classification: legal
+applicability: New Hampshire · Boundary and subdivision surveys
+exceptions: []
+locator: Lan 503.08(a)–(b)
+limitations:
+- 2016 version only. Renewal and supersession unresolved.
+- Identify offsets on the plat.
+provision:
+  jurisdiction: New Hampshire
+  activity: Corner monumentation
+  actors:
+  - Surveyors
+  trigger: Boundary and subdivision surveys
+  exemptions: []
+  effective: 2016-11-01
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Renewal unresolved. Excluded from synthesis.

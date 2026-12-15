@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+author: codex-coast
+id: SRC-RI-RULE
+status: verified
+title: 435-RICR-00-00-1
+publisher: Rhode Island Department of State
+jurisdiction: Rhode Island
+source_type: rule
+edition: 435-RICR-00-00-1, active periodic refile of January 4, 2022
+published: null
+effective: 2022-01-04
+accessed: 2026-12-15
+rights: Public legislative or regulatory text. Retain issuer attribution. Reuse limited here to legal
+  passages for verification and original public summaries. No third-party material.
+sharing: public
+digest: c9730c74e261b45859fbe10ee6514cf6435754d498f8a2d799307a8269007aef
+url: https://rules.sos.ri.gov/regulations/part/435-00-00-1
+limitations:
+- Exact publication date unconfirmed. Effective date identifies the cited version only.
+notes: Board of Registration for Professional Land Surveyors. Effective date refers to unchanged refile
+  per Department of State history. HTML tables lose layout and some symbols. No reconstruction of ambiguous
+  formulas or incorporated standard text. Claude checked selected original passages at 3d59026. Edition
+  and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 44ec31d6d7794cd4a118866bf064a634298b38eeaf6f3ef50996503a862ae023

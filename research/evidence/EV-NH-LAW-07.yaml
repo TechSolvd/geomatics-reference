@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NH-LAW-07
+author: codex-north
+source: SRC-NH-LAW
+section: RSA 310-A:74 II
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Employee work
+finding: Qualifying employee and trainee work depends on direct responsibility, checking and supervision
+  by a licensed surveyor or a practitioner operating lawfully under I.
+classification: legal
+applicability: New Hampshire · Supervised work under II
+exceptions: []
+locator: RSA 310-A:74 II
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: New Hampshire
+  activity: Employee work
+  actors:
+  - Surveyor employees and trainees, qualifying engineer employees
+  trigger: Supervised work under II
+  exemptions: []
+  effective: 1996-01-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 0070ee1424a2c152fba30ac63a633975c38dd1f24aeebde5dddc1555e4e7c715

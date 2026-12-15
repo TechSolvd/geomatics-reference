@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-NJ-LAW-08
+source: SRC-NJ-LAW
+section: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(m)(1)–(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Supervision and responsible charge
+finding: Surveyor responsible charge requires effective ongoing supervision, with regular continuous absence
+  from the principal service office among listed failures.
+classification: legal
+applicability: New Jersey · Land surveyors · People materially affecting professional quality and competence
+exceptions:
+- Field work and presence in an exclusive project field office qualify the absence test.
+locator: P.L. 2015 c. 200 § 1, N.J.S.A. 45:8-28(m)(1)–(4)
+limitations:
+- Also assess inspection, review depth and reasonable personal availability.
+provision:
+  jurisdiction: New Jersey
+  activity: Supervision and responsible charge
+  actors:
+  - Land surveyors
+  trigger: People materially affecting professional quality and competence
+  exemptions:
+  - Field work and presence in an exclusive project field office qualify the absence test.
+  effective: 2016-01-11
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: d506b5c33bc884e0d040b3bbfe6f1bccac8429b0b91ac360005880aab39bc6a6

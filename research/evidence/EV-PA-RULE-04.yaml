@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-RULE-04
+source: SRC-PA-RULE
+section: 49 Pa. Code § 37.71(a)–(d) and section source note
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm organization
+finding: The corporate or fictitious name procedure places a Board application identifying ownership interests
+  and professional staffing before the specified state filings.
+classification: legal
+applicability: Pennsylvania · Applicants for name approval · Corporate articles or fictitious name registration
+exceptions: []
+locator: 49 Pa. Code § 37.71(a)–(d) and section source note
+limitations:
+- Check paragraph (c) registration conditions. Name approval alone does not establish scope of practice.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Firm organization
+  actors:
+  - Applicants for name approval
+  trigger: Corporate articles or fictitious name registration
+  exemptions: []
+  effective: 1994-01-22
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 68f8e4e1ed48fb6240082044ab3079abc05a54f14cca3e699ab6d7614212f907

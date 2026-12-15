@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-VT-LAW20-01
+author: codex-north
+source: SRC-VT-LAW20
+section: 26 V.S.A. § 1161(2), (5), (8)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering surveys
+finding: The definition of professional engineering includes qualifying engineering surveys involving
+  specialized engineering knowledge and protection of life, health or property.
+classification: fact
+applicability: Vermont · Engineering surveys and studies
+exceptions: []
+locator: 26 V.S.A. § 1161(2), (5), (8)
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Vermont
+  activity: Engineering surveys
+  actors:
+  - Professional engineers
+  trigger: Engineering surveys and studies
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 0c5c690bcc5e2a05c957f10585ce1ee45469da099aa7ce033b16aaa3aad201eb

@@ -1,0 +1,44 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-VT-RULE-08
+author: codex-north
+source: SRC-VT-RULE
+section: Rule 5.5(a), (b)(2)(C)
+page: 16–17
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Rural traverse precision
+finding: 'Rural minimum traverse precision is 1: 5,000 after balancing angles and calculating closure.'
+classification: legal
+applicability: Vermont · Rural property survey under 5.5(a)(3)
+exceptions:
+- Positional tolerance is the alternative selected according to project needs.
+locator: Rule 5.5(a), (b)(2)(C)
+limitations:
+- No statistical confidence specified for this route.
+provision:
+  jurisdiction: Vermont
+  activity: Rural traverse precision
+  actors:
+  - Surveyors
+  trigger: Rural property survey under 5.5(a)(3)
+  exemptions:
+  - Positional tolerance is the alternative selected according to project needs.
+  effective: 2013-01-07
+  expires: null
+  binding: conditional
+measurement:
+  value: '5000'
+  original: '1: 5,000'
+  measurement_type: Traverse precision
+  unit: ratio denominator
+  relation: '>='
+  conditions: Traverse precision alternative
+  survey_class: Rural
+  procedure: Balance angles and calculate closure
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: e37de62a3882b5cb57ff6f9a240f184c4463139a85cd850e809b0915b292ef8e

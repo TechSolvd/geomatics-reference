@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: SRC-NJ-2019
+limitations:
+- Check later amendments and transitional provisions. Exact publication date unconfirmed.
+accessed: 2026-12-15
+published: null
+effective: 2019-11-01
+digest: 76b5b0f7d02ea9a562a90a3b77cf1e500d270caa4f55303764dcf51349374e50
+source_type: statute
+rights: Public government edict. Cite the issuing body and paraphrase. Share only the selected operative
+  text or official decision for review. Exclude third-party matter and site content.
+sharing: public
+jurisdiction: New Jersey
+edition: Corrected copy, approved May 10, 2019
+title: P.L. 2019, c. 117 · Land surveyor licensing
+publisher: New Jersey Legislature
+url: https://pub.njleg.state.nj.us/Bills/2018/PL19/117_.HTM
+notes: Section 2 sets the first day of the sixth month following enactment for this version. Earlier eligibility
+  dates within the text have separate significance. Claude checked selected original passages at 3d59026.
+  Edition and passage check only.
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: acf0320b693a8d041907d64fc8319b21b4a60c4ce99f2e73995f1bf51028d4c2

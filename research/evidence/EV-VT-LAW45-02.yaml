@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-VT-LAW45-02
+author: codex-north
+source: SRC-VT-LAW45
+section: 26 V.S.A. § 2502(4)(D), electronic data
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Electronic data
+finding: The definition reaches creating, preparing or modifying electronic data used or referenced in
+  conveyance instruments or defining real property rights.
+classification: fact
+applicability: Vermont · Property rights and conveyancing
+exceptions: []
+locator: 26 V.S.A. § 2502(4)(D), electronic data
+limitations:
+- Textual scope only. Commencement unresolved.
+- No general conclusion about GIS collection or scanning alone.
+provision:
+  jurisdiction: Vermont
+  activity: Electronic data
+  actors:
+  - Map and data producers
+  trigger: Property rights and conveyancing
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 465b1a5c67807518b2735e62158efb504e8b80c4ca2f9f0388368836f4ef6c36

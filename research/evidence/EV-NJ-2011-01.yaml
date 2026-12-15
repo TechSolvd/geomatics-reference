@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-NJ-2011-01
+source: SRC-NJ-2011
+section: P.L. 2011 c. 217 § 1, N.J.S. 46:26B-2(a), (b)(2), (6)–(7)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Survey documentation and filing
+finding: Right-of-way parcel maps call for bearings, distances, curve information and ties where applicable,
+  plus dimensions for easements affecting the right-of-way.
+classification: legal
+applicability: New Jersey · Map preparers · Right-of-way parcel maps submitted for approval
+exceptions: []
+locator: P.L. 2011 c. 217 § 1, N.J.S. 46:26B-2(a), (b)(2), (6)–(7)
+limitations:
+- Check separate requirements by map class.
+provision:
+  jurisdiction: New Jersey
+  activity: Survey documentation and filing
+  actors:
+  - Map preparers
+  trigger: Right-of-way parcel maps submitted for approval
+  exemptions: []
+  effective: 2012-05-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 81b0ca3eb45c306ab9ef1b93218bf848487643acfdb0f8ef80cc0178465b9c14

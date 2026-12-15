@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-RI-L9-01
+author: codex-coast
+source: SRC-RI-L9
+section: § 5-8.1-9(c), (e)(i)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: The four-year survey degree route specifies at least four years of verified directly supervised
+  experience, including minimum 20% shares for field work, evidence research and property-line calculation
+  or determination respectively.
+classification: legal
+applicability: Rhode Island · Board assessment before practice and Rhode Island law examinations.
+exceptions: []
+locator: § 5-8.1-9(c), (e)(i)
+limitations:
+- One route only. Separate character, reference, trainee and fundamentals conditions apply.
+- Provision effective date unresolved.
+provision:
+  jurisdiction: Rhode Island
+  activity: Licensure and entry
+  actors:
+  - Applicants under the four-year survey degree route
+  trigger: Board assessment before practice and Rhode Island law examinations.
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Commencement unresolved. Excluded from synthesis.

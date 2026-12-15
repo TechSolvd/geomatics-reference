@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-RI-LAW-02
+author: codex-coast
+source: SRC-RI-LAW
+section: § 5-8.1-2(20)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: Responsible charge combines direct control and personal supervision and is reserved to surveyors
+  professionally registered with the board.
+classification: legal
+applicability: Rhode Island · Land surveying work in Rhode Island.
+exceptions: []
+locator: § 5-8.1-2(20)
+limitations:
+- Date follows the restatement in SRC-RI-ACT.
+provision:
+  jurisdiction: Rhode Island
+  activity: Responsible charge
+  actors:
+  - Individuals in responsible charge
+  trigger: Land surveying work in Rhode Island.
+  exemptions: []
+  effective: 2013-07-15
+  expires: null
+  binding: binding
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 6d44f193c6863bd225549551504dd4d1371b8716ea90caaa01f73cbf8fb43d94

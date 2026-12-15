@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MA-81D-01
+author: codex-north
+source: SRC-MA-81D
+section: c. 112 § 81D, practice of land surveying
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Statutory survey scope
+finding: The definition connects specialist measurement to area and volume, boundary monumentation, fixed
+  works, subdivision layout and related records.
+classification: fact
+applicability: Massachusetts · Specified work or offers under §§ 81D–81T
+exceptions: []
+locator: c. 112 § 81D, practice of land surveying
+limitations:
+- Textual scope only. Commencement unresolved.
+provision:
+  jurisdiction: Massachusetts
+  activity: Statutory survey scope
+  actors:
+  - Practitioners
+  trigger: Specified work or offers under §§ 81D–81T
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope. Claude
+  rechecked refreshed passages at 06d0f72.
+reviewer: claude-ma02a
+reviewer_kind: agent
+reviewed_on: 2026-12-15
+review_digest: 63c691067a3dc2840265aa28695ee4c81d1bc2e89b84cfc637ddbf3bcde85968

@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-PA-RULE-02
+source: SRC-PA-RULE
+section: 49 Pa. Code § 37.20(a)–(c) and section source note
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Endorsement calls for a current good-standing credential from a jurisdiction with substantially
+  equivalent or higher standards, documented licensing law and demonstrated competency.
+classification: legal
+applicability: Pennsylvania · Applicants licensed elsewhere · Endorsement under 63 Pa.C.S. § 3111
+exceptions:
+- Board discretion on certain misconduct or discipline impediments.
+locator: 49 Pa. Code § 37.20(a)–(c) and section source note
+limitations:
+- Check competence routes, application, fees and discipline.
+provision:
+  jurisdiction: Pennsylvania
+  activity: Licensure and entry
+  actors:
+  - Applicants licensed elsewhere
+  trigger: Endorsement under 63 Pa.C.S. § 3111
+  exemptions:
+  - Board discretion on certain misconduct or discipline impediments.
+  effective: 2022-01-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 3022bd3c2ce76bbf5ae699f36450c44b23594fb882cfcb60c43a875f52d9ca12

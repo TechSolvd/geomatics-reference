@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+author: codex-atlantic
+id: EV-NJ-2019-01
+source: SRC-NJ-2019
+section: P.L. 2019 c. 117 § 1, N.J.S.A. 45:8-35, survey application paragraph and (2)a(ii), Qualifications
+  for land surveyors
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: One route specifies an approved surveying curriculum of at least four years, at least three additional
+  years of qualifying experience and all exam parts including the state component.
+classification: legal
+applicability: New Jersey · Survey applicants · Ordinary education and experience route
+exceptions:
+- Graduate surveying degrees and teaching can count under separate credit provisions.
+locator: P.L. 2019 c. 117 § 1, N.J.S.A. 45:8-35, survey application paragraph and (2)a(ii), Qualifications
+  for land surveyors
+limitations:
+- The text refers back to January 1, 1991. The recorded date identifies this chapter version. Check language,
+  character, references and application requirements.
+provision:
+  jurisdiction: New Jersey
+  activity: Licensure and entry
+  actors:
+  - Survey applicants
+  trigger: Ordinary education and experience route
+  exemptions:
+  - Graduate surveying degrees and teaching can count under separate credit provisions.
+  effective: 2019-11-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02a
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 3d59026. Limited to the cited version and scope.
+review_digest: 3a9472ef3c3d9da192ba43d61eac3972d29bb6d8656eff20acc7c7bb10e52681
