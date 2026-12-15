@@ -46,6 +46,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "EV-US-FHWA172-02",
       "EV-US-FAA107-01",
       "EV-US-FAA107-02",
+      "EV-US-FAA107-03",
       "EV-US-FAA89-01"
     ]
 
@@ -63,7 +64,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Analysis
 
-    Direct federal surveying, real-property mapping and federally assisted highway work can take different procurement routes. Identify the purchaser and scope before selecting the procedure. An aircraft operation adds a separate inquiry even when the buyer uses qualifications-based selection.
+    Direct federal surveying, real-property mapping and federally assisted highway work can take different procurement routes. Identify the purchaser and scope before selecting the procedure. A flight in covered airspace adds a separate inquiry even when the buyer uses qualifications-based selection.
 
 ## Disagreements
 

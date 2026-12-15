@@ -19,8 +19,10 @@ method: Compare the test object, independence, statistic, sample and reporting c
   any numerical ordering.
 analysis: Within FGCSVERT 4.1 first order has a higher minimum endpoint check count than the other orders.
   The counts apply to different order classes. Neither is a substitute for a distributed product accuracy
-  sample. Historical lidar calibration control and independent checkpoints serve different roles. Report
-  a tested surface, statistic and method together.
+  sample. Historical lidar calibration control and independent checkpoints serve different roles. The
+  1998 NSSDA minimum of 20 distributed checkpoints and its 95 percent confidence reporting answer different
+  questions from a program RMSEz limit. The 1998 metadata field expresses the estimate in ground meters
+  without selecting a test. Report a tested surface, statistic and method together.
 disagreements: []
 limitations:
 - A program summary error limit cannot be ranked against a confidence statement or a number of observations.

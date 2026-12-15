@@ -40,6 +40,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     [
       "EV-US-FEMA60-01",
+      "EV-US-FEMA60-02",
       "EV-US-FEMA59-01",
       "EV-US-FLOOD-01",
       "EV-US-FLOOD-02",
@@ -57,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Proposal
 
-    For a structure near the crossing, mark the exact point behind each reported elevation. Compare the map and survey datums and identify the height type before selecting a transformation. Attach the source document and calculation record for the certifying professional. Keep the community record entry traceable to that evidence.
+    For a structure near the crossing, confirm the mapped zone before choosing the measurement point. Distinguish the floor from the underside of its supporting member and mark the exact point behind each reported elevation. Compare the map and survey datums and identify the height type before selecting a transformation. Attach the source document and calculation record for the certifying professional. Keep the community record entry traceable to that evidence.
 
 ## Classification
 

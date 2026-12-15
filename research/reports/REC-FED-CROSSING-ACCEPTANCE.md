@@ -68,7 +68,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Rationale
 
-    Within FGCSVERT 4.1 first order has a higher minimum endpoint check count than the other orders. The counts apply to different order classes. Neither is a substitute for a distributed product accuracy sample. Historical lidar calibration control and independent checkpoints serve different roles. Report a tested surface, statistic and method together.
+    Within FGCSVERT 4.1 first order has a higher minimum endpoint check count than the other orders. The counts apply to different order classes. Neither is a substitute for a distributed product accuracy sample. Historical lidar calibration control and independent checkpoints serve different roles. The 1998 NSSDA minimum of 20 distributed checkpoints and its 95 percent confidence reporting answer different questions from a program RMSEz limit. The 1998 metadata field expresses the estimate in ground meters without selecting a test. Report a tested surface, statistic and method together.
 
 ## Applicability
 

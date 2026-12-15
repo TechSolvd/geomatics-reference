@@ -7,6 +7,7 @@ subject_id: SUB-RECORDS
 subject: Who owns the elevation decision?
 evidence:
 - EV-US-FEMA60-01
+- EV-US-FEMA60-02
 - EV-US-FEMA59-01
 - EV-US-FLOOD-01
 - EV-US-FLOOD-02

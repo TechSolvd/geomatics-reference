@@ -54,7 +54,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Proposal
 
-    An old bank survey arrives with eastings and northings labelled feet. Preserve the original pair. Check the originating survey, zone and datum for the foot definition and test a known point before overlaying the design. Identify the output definition explicitly, even where the mapping service offers a convenient default.
+    An old riverbank survey arrives with eastings and northings labelled feet. Preserve the original pair. Check the originating survey, zone and datum for the foot definition and test a known point before overlaying the design. Set the input unit explicitly to prevent an unintended default to meters in the documented State Plane service. Record the output definition separately.
 
 ## Classification
 

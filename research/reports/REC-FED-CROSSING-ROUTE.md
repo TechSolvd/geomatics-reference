@@ -45,6 +45,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "EV-US-FHWA172-02",
       "EV-US-FAA107-01",
       "EV-US-FAA107-02",
+      "EV-US-FAA107-03",
       "EV-US-FAA89-01"
     ]
 
@@ -58,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Proposal
 
-    A transportation team asks for an aerial model of a tidal crossing. Before pricing the survey, identify the buyer, funding agreement and eventual use in construction. Ask which services depend on professional registration and who can authorize the procurement method. Give the flight team a separate decision on operating authority.
+    Consider a federally assisted project and confirm each trigger separately. A transportation team asks for an aerial model of a tidal crossing. Before pricing the survey, identify the buyer, funding agreement and eventual use in construction. Ask which services depend on professional registration and who can authorize the procurement method. Give the flight team a separate decision on operating authority.
 
 ## Classification
 
@@ -66,7 +67,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Rationale
 
-    Direct federal surveying, real-property mapping and federally assisted highway work can take different procurement routes. Identify the purchaser and scope before selecting the procedure. An aircraft operation adds a separate inquiry even when the buyer uses qualifications-based selection.
+    Direct federal surveying, real-property mapping and federally assisted highway work can take different procurement routes. Identify the purchaser and scope before selecting the procedure. A flight in covered airspace adds a separate inquiry even when the buyer uses qualifications-based selection.
 
 ## Applicability
 

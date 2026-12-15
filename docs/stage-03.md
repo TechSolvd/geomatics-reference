@@ -12,7 +12,7 @@ Investigate the path from a community elevation record to the physical point obs
 
 Codex integrated the three December 15, 2026 investigator returns. Only agency text and original summaries are in scope. The Government Publishing Office host was added individually. The broker selected annual-edition pages and the relevant determination text, excluding unrelated notices. No copyrighted standards or forms are reproduced.
 
-## Next federal questions
+## Original research agenda after 03A
 
 1. Reconcile the annual flood insurance text against amendments, current FEMA instructions and datum-specific materials. Trace who can certify which information. Avoid extrapolating from a recordkeeping clause.
 2. Check the NGS transition notice and FAQ, the applicable geodetic leveling specifications and vertical transformation requirements. Distinguish project acceptance from generally applicable law.
