@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import socket
 import subprocess
 import tempfile
 import unittest
@@ -257,14 +258,138 @@ class Independent(unittest.TestCase):
             self.assertEqual(outcome["source_digests"], {key: digest})
             self.assertEqual(provider.call_count, 1)
 
+    def test_broker_failure_receipts(self):
+        key = "SRC-DEMO"
+        name = f"research/sources/{key}.yaml"
+        raw = b"\xff"
+        host = Path("docs/publishers.txt").read_text().splitlines()[0]
+        record = read_yaml(
+            Path("tests/fixtures/valid/sources/SRC-DEMO.yaml").read_text()
+        )
+        record.update(
+            url=f"https://{host}/exercise", digest=hashlib.sha256(raw).hexdigest()
+        )
+        args = Namespace(
+            task="R1",
+            revision=OID,
+            role="research",
+            paths=[name],
+            limit=3,
+            criteria="Audit",
+            decisions=None,
+            image="trusted",
+            source=[key],
+            base=None,
+        )
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch(
+                "scripts.review.git",
+                side_effect=lambda *a: BASE if a[0] == "rev-parse" else "",
+            ),
+            patch(
+                "scripts.review.snapshot",
+                return_value={"revision": OID, "files": {name: yaml.safe_dump(record)}},
+            ),
+            patch("scripts.review.launch") as provider,
+            patch("scripts.source.CACHE", Path(tmp) / "cache"),
+            patch("scripts.source.socket.gethostbyname") as dns,
+            patch("scripts.source.download") as download,
+        ):
+            folder = Path(tmp)
+            for i, (code, mime, kind) in enumerate(
+                [
+                    (socket.EAI_NONAME, None, "source_access"),
+                    (socket.EAI_AGAIN, None, "infrastructure"),
+                    (None, "text/html; charset=utf-8", "source_access"),
+                    (None, "text/html; charset=invalid", "source_access"),
+                ],
+                1,
+            ):
+                dns.side_effect = socket.gaierror(code, "fixture") if code else None
+                dns.return_value = "8.8.8.8"
+                download.return_value = (raw, mime)
+                self.assertEqual(run(args, folder), 3)
+                log = json.loads((folder / f"attempt-{i:04}.json").read_text())
+                self.assertEqual(log["failure_kind"], kind)
+                self.assertEqual(
+                    log.get("source_id"), key if kind == "source_access" else None
+                )
+                self.assertEqual(log["status"], "failed")
+            self.assertEqual(download.call_count, 2)
+            provider.assert_not_called()
+
+    def test_failed_candidate_deletion_requires_ancestry_and_review(self):
+        new = "b" * 64
+        args = Namespace(
+            task="R1",
+            revision=new,
+            role="implementation",
+            paths=["A"],
+            limit=3,
+            criteria="Audit",
+            decisions=None,
+            image="trusted",
+            source=[],
+            base=None,
+        )
+        failed = {
+            "role": args.role,
+            "limit": 3,
+            "revision": OID,
+            "status": "failed",
+            "scope": ["A", "branch-only.txt"],
+        }
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch(
+                "scripts.review.git",
+                side_effect=lambda *a: BASE if a[0] == "rev-parse" else "",
+            ),
+            patch(
+                "scripts.review.snapshot",
+                return_value={"revision": new, "files": {"A": "current"}},
+            ),
+            patch("scripts.review.subprocess.run") as ancestry,
+            patch(
+                "scripts.review.removals", return_value=["branch-only.txt"]
+            ) as removed,
+            patch(
+                "scripts.review.launch",
+                return_value=envelope(RESPONSE | {"revision": new}),
+            ) as provider,
+        ):
+            folder = Path(tmp)
+            (folder / "attempt-0001.json").write_text(json.dumps(failed))
+            ancestry.side_effect = subprocess.CalledProcessError(1, "merge-base")
+            with self.assertRaises(subprocess.CalledProcessError):
+                run(args, folder)
+            self.assertEqual(
+                ancestry.call_args.args[0][-3:], ["--is-ancestor", OID, new]
+            )
+            removed.assert_not_called()
+            provider.assert_not_called()
+            ancestry.side_effect = None
+            self.assertEqual(run(args, folder), 0)
+            removed.assert_called_once_with(OID, new)
+            outcome = json.loads((folder / "attempt-0002.json").read_text())
+            self.assertEqual(outcome["scope"], failed["scope"])
+            self.assertEqual(outcome["removed"], {OID: ["branch-only.txt"]})
+            self.assertIn(b"branch-only.txt", provider.call_args.args[2])
+
     def test_access_does_not_reset_provider_or_legacy_failures(self):
         old = {"status": "failed", "error": "ValueError"}
         access = {"status": "failed", "failure_kind": "source_access"}
         infra = {"status": "failed", "failure_kind": "infrastructure"}
+        preflight = {"status": "failed", "failure_kind": "preflight"}
         self.assertEqual(
-            next_cycle([infra, access, old, access], OID, 3, []), (0, None)
+            next_cycle([infra, access, old, access, preflight], OID, 3, []), (0, None)
         )
-        for history in ([old] * 3, [infra, access, old, access, infra], [infra] * 3):
+        for history in (
+            [old] * 3,
+            [infra, access, old, access, preflight, infra],
+            [infra] * 3,
+        ):
             with self.assertRaisesRegex(ValueError, "provider failures"):
                 next_cycle(history, OID, 3, [])
 

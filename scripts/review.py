@@ -253,26 +253,34 @@ def run(args, folder):
         args.decisions.read_bytes() if args.decisions else b"[]"
     )
     cycle, prior = next_cycle(history, revision, args.limit, decisions)
-    removed = {}
+    # A file introduced only on a failed candidate can still be removed.
+    # Retain its deletion in scope, subject to the same canonical-record guard.
+    bases = set()
+    predecessors = set()
     if args.base:
-        base = git("rev-parse", "--verify", "--end-of-options", args.base + "^{commit}")
-        removed[base] = removals(base, revision)
-    if prior:
-        for base in [*prior.get("removed", {}), prior["revision"]]:
-            removed[base] = removals(base, revision)
-    scope = set(target["files"]).union(*removed.values())
-    if prior:
+        bases.add(
+            git("rev-parse", "--verify", "--end-of-options", args.base + "^{commit}")
+        )
+    for entry in reversed(history):
+        bases.update(entry.get("removed", {}))
+        if entry["revision"] != revision:
+            predecessors.add(entry["revision"])
+        if entry is prior:
+            break
+    for previous in sorted(predecessors):
         subprocess.run(
             [
                 "git",
                 "--no-replace-objects",
                 "merge-base",
                 "--is-ancestor",
-                prior["revision"],
+                previous,
                 revision,
             ],
             check=True,
         )
+    removed = {base: removals(base, revision) for base in sorted(bases | predecessors)}
+    scope = set(target["files"]).union(*removed.values())
     # A failed first transfer must not allow the next attempt to drop files.
     if any(not set(entry["scope"]) <= scope for entry in history):
         raise ValueError("review scope narrowed")

@@ -81,7 +81,7 @@ def download(url, host, address):
         status, _, mime = result.stdout.decode("latin1").partition("\n")
         if result.returncode or status != "200":
             # Keep local write, TLS and tool failures separate from absent content.
-            if result.returncode not in (0, 6, 7, 18, 22, 28, 52, 55, 56, 63):
+            if result.returncode not in (0, 7, 18, 22, 28, 52, 55, 56, 63):
                 raise OSError("broker transport or local tool failure")
             raise SourceUnavailable(
                 f"retrieval failed (HTTP {status[:3]}, curl {result.returncode})"
@@ -160,7 +160,10 @@ def fetch(source):
     try:
         try:
             address = socket.gethostbyname(host)
-        except socket.gaierror:
+        except socket.gaierror as exc:
+            # A temporary resolver failure is infrastructure, not an absent name.
+            if exc.errno != socket.EAI_NONAME:
+                raise
             raise SourceUnavailable("publisher lookup failed") from None
         ip = ipaddress.ip_address(address)
         if not ip.is_global or ip.is_multicast:

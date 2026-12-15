@@ -60,6 +60,8 @@ class Retrieval(unittest.TestCase):
             (22, b"403", SourceUnavailable),
             (22, b"503", SourceUnavailable),
             (28, b"000", SourceUnavailable),
+            (7, b"000", SourceUnavailable),
+            (6, b"000", OSError),  # curl DNS error despite address pinning.
             (23, b"200", OSError),  # Local write failure.
             (60, b"000", OSError),  # TLS trust failure.
         ):
