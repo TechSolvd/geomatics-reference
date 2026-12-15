@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OH-LAW-04
+author: codex-lakes
+source: SRC-OH-LAW
+section: R.C. 4733.011(A)–(C)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Sewage treatment system measurements
+finding: The exclusion covers system or component plans and drawings, area contours for installation or
+  modification, measuring and documenting the lengths and widths of the system or component area, and
+  other measurements necessary for Chapter 3718 and its rules. Land boundary establishment remains reserved
+  to professional surveyors.
+classification: legal
+applicability: Ohio · Installation or modification under the section 3718.01 system definition
+exceptions: []
+locator: R.C. 4733.011(A)–(C)
+limitations:
+- Check system definition separately. No general construction exception.
+provision:
+  jurisdiction: Ohio
+  activity: Sewage treatment system measurements
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Installation or modification under the section 3718.01 system definition
+  exemptions: []
+  effective: 2012-05-22
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 0db77be696d3c6eb64f56493b0e8757ef7d6a65881c2a96fe2fc1e14e0effc3b

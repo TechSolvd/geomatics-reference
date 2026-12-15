@@ -1,0 +1,27 @@
+schema_version: '2'
+status: verified
+id: EV-OH-TWISM-01
+source: SRC-OH-TWISM
+author: codex-cases
+clearance: public
+section: 2022-Ohio-4677, ¶¶ 1–4, 60–63
+page: 1–2, 19–21
+discipline: Professional practice
+subject_id: SUB-FIRM
+subject: Engineering firm manager and responsible charge
+finding: The court found that R.C. 4733.16(D) did not require W-2 employment for the full-time manager
+  in responsible charge. It found this firm qualified for engineering authorization and remanded to the
+  Board.
+classification: fact
+applicability: Ohio · engineering firm application in TWISM Enterprises, decided December 29, 2022.
+exceptions: []
+locator: 2022-Ohio-4677, ¶¶ 1–4 and 60–63
+limitations:
+- No extension to other roles, part-time work or a surveying firm. Check subsequent law, rule changes
+  and later decisions before reliance.
+notes: Case-specific holding. Three justices concurred in judgment only. Claude checked selected original
+  passages at f92aec3e. Limited to the cited edition and scope.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: f88331e1bbb08d82cc6c1c5066d7955fff03b669fe8a6cf519216ae4478838e1

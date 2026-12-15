@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S9-02
+author: codex-prairie
+source: SRC-SD-S9
+section: SDCL 36-18A-9(4), (7), final paragraph
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Supervision and construction
+finding: The employee exception covers technical submissions or construction contract administration for
+  a lawful practice under direct registered supervision. A separate provision covers superintendents executing
+  work designed by a registered architect or professional engineer.
+classification: legal
+applicability: South Dakota · Supervised technical work or qualifying construction supervision
+exceptions: []
+locator: SDCL 36-18A-9(4), (7), final paragraph
+limitations:
+- Provision date unresolved.
+- Title restrictions remain. No general staking exception inferred.
+provision:
+  jurisdiction: South Dakota
+  activity: Supervision and construction
+  actors:
+  - Employees and construction superintendents
+  trigger: Supervised technical work or qualifying construction supervision
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

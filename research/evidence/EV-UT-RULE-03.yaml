@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-RULE-03
+author: codex-rockies
+source: SRC-UT-RULE
+section: R156-22-601(1)(c)–(h)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Electronic authentication
+finding: The rule calls for signature and date across the seal and original authentication at least on
+  the cover or title sheet of a final original set. It permits electronically produced seals and signatures
+  with adequate security by the licensee.
+classification: legal
+applicability: Utah · Final professional deliverables
+exceptions:
+- Later specification sheets have an exception. Check statutory limits on whose work can be sealed.
+locator: R156-22-601(1)(c)–(h)
+limitations:
+- Rule marked current. Reconcile older references with subsequent law before use.
+provision:
+  jurisdiction: Utah
+  activity: Electronic authentication
+  actors:
+  - Licensees
+  trigger: Final professional deliverables
+  exemptions:
+  - Later specification sheets have an exception. Check statutory limits on whose work can be sealed.
+  effective: 2017-08-21
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 352251044599d5f80c6a35131699117c99c1ef965327872fdc692e1682e872da

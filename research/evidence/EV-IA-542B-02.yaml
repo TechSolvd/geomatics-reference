@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IA-542B-02
+author: codex-central
+source: SRC-IA-542B
+section: § 542B.2(5), (9)(a), (10)(b)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering and project surveys
+finding: Engineering includes project surveys and construction conformity reviews involving engineering
+  expertise and protection of life, health or property. Land surveyors may perform engineering surveys.
+classification: fact
+applicability: Iowa · Engineering project support
+exceptions:
+- Engineering surveys exclude real-property surveying to establish boundaries, rights of way or easements
+  and dependent or independent surveys or resurveys of the public land survey system.
+locator: § 542B.2(5), (9)(a), (10)(b)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Engineering and project surveys
+  actors:
+  - Engineering and survey practitioners
+  trigger: Engineering project support
+  exemptions:
+  - Engineering surveys exclude real-property surveying to establish boundaries, rights of way or easements
+    and dependent or independent surveys or resurveys of the public land survey system.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 964cde90d2dda9b7781e8105c28a7cf96a7031253c9dee19e469767ab6cc9cc1

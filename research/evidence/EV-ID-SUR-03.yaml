@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-SUR-03
+author: codex-rockies
+source: SRC-ID-SUR
+section: § 55-1911
+page: '4'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Maximum unadjusted closure error
+finding: Each area bounded by property lines in a boundary survey including public land survey lines has
+  a maximum unadjusted mathematical closure error of one part in five thousand.
+classification: legal
+applicability: Idaho · Surveys involving property boundaries
+exceptions: []
+locator: § 55-1911
+limitations:
+- Provision date unresolved.
+- Legislature reading copy. Confirm effective date and amendments before applying.
+provision:
+  jurisdiction: Idaho
+  activity: Maximum unadjusted closure error
+  actors:
+  - Surveyors
+  trigger: Surveys involving property boundaries
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  value: '5000'
+  original: one (1) part in five thousand (5,000)
+  relation: '>='
+  unit: ratio denominator
+  conditions: Every area bounded by property lines within the survey
+  measurement_type: Unadjusted closure
+  statistic: Denominator of reciprocal mathematical closure error ratio
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

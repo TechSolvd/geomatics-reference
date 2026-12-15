@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IA-542B-05
+author: codex-central
+source: SRC-IA-542B
+section: § 542B.2(6)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: The definition requires direct control and personal supervision and allows responsibility individually
+  or jointly.
+classification: fact
+applicability: Iowa · Engineering or land surveying work
+exceptions: []
+locator: § 542B.2(6)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Responsible charge
+  actors:
+  - Persons directing work
+  trigger: Engineering or land surveying work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 029a76c92635abf46e9a09375e750916c449c0dbd8928d2456a6b3fe3ff7f096

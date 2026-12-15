@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WY-33-02
+author: codex-high
+source: SRC-WY-33
+section: W.S. 33-29-201(a)(xi)–(xii) and W.S. 33-29-401
+page: PDF 486, 490
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: License and charge
+finding: Individuals generally need the appropriate board license. Responsible charge involves direct
+  control or personal supervision by the relevant engineer or surveyor.
+classification: legal
+applicability: Wyoming · Professional practice under the act
+exceptions:
+- Check § 604 exceptions within the statutory definition of this act.
+locator: W.S. 33-29-201(a)(xi)–(xii) and W.S. 33-29-401
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Wyoming
+  activity: License and charge
+  actors:
+  - Engineers and surveyors
+  trigger: Professional practice under the act
+  exemptions:
+  - Check § 604 exceptions within the statutory definition of this act.
+  effective: 2013-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: a6f9f9f6de3748ea1620361e763d1993ba613c0e5a36b317da973e50f11de994

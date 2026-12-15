@@ -1,0 +1,26 @@
+schema_version: '2'
+status: verified
+id: SRC-OH-TWISM
+author: codex-cases
+clearance: public
+title: TWISM Enterprises, L.L.C. v. State Board of Registration for Professional Engineers and Surveyors
+publisher: Supreme Court of Ohio
+jurisdiction: Ohio
+edition: 172 Ohio St.3d 225, 2022-Ohio-4677, No. 2021-1440
+source_type: archive
+published: 2022-12-29
+effective: null
+accessed: 2026-12-15
+rights: Official judicial opinion. Attribute court. Paraphrase only and exclude third-party editorial
+  content.
+sharing: public
+digest: a260d4ae3567ff1273e1f48eaf4832cf1b4aaef4582e8e687559b23c71609377
+url: https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2022/2022-Ohio-4677.pdf
+notes: Judicial opinion. No statutory commencement assigned. Claude checked selected original passages
+  at f92aec3e. Limited to the cited edition and scope.
+limitations:
+- Case-specific appellate decision. No subsequent history or present reliance established.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 4d099688111d39c6fd7dea237ff134a82e2e7fe024aa3e4ddd3a0602fcc5c9c9

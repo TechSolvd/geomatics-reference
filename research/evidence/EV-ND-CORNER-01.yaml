@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ND-CORNER-01
+author: codex-prairie
+source: SRC-ND-CORNER
+section: NDCC 47-20.1-03 and -09
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Public land corner records
+finding: A surveyor establishing, restoring or using a public land survey corner as control must file
+  a signed and sealed corner and accessory record with the county recorder within ninety days. Where filing
+  is required, reconstruct or rehabilitate the monument and accessories for permanence and recovery.
+classification: legal
+applicability: North Dakota · Work on public land survey corners including control use
+exceptions:
+- Corner and accessories substantially as described in an existing compliant record.
+locator: NDCC 47-20.1-03 and -09
+limitations:
+- Provision date unresolved.
+- Other triggering activities also listed.
+provision:
+  jurisdiction: North Dakota
+  activity: Public land corner records
+  actors:
+  - Land surveyors
+  trigger: Work on public land survey corners including control use
+  exemptions:
+  - Corner and accessories substantially as described in an existing compliant record.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

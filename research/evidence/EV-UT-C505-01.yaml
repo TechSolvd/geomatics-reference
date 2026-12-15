@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-UT-C505-01
+author: codex-rockies
+source: SRC-UT-C505
+section: § 17-73-505(1), (5)–(7)
+page: null
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Corner file
+finding: The boundary surveyor using a public land survey corner and accessory for control generally has
+  ninety days to sign and file a corner record with the county surveyor. Include geographic coordinates
+  where reasonably possible. Contact the county surveyor for required records involving reconstruction
+  or rehabilitation.
+classification: legal
+applicability: Utah · Boundary work using public land survey control
+exceptions:
+- Check existing county records for both corner and accessories. The BLM clause concerns filing fees for
+  authorized official cadastral work.
+locator: § 17-73-505(1), (5)–(7)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+- Printed effective date is November 6, 2025. Filename contains 20251106 and 20251206. Check for a later
+  version.
+provision:
+  jurisdiction: Utah
+  activity: Corner file
+  actors:
+  - Land surveyors
+  trigger: Boundary work using public land survey control
+  exemptions:
+  - Check existing county records for both corner and accessories. The BLM clause concerns filing fees
+    for authorized official cadastral work.
+  effective: 2025-11-06
+  expires: null
+  binding: conditional
+notes: Claude checked selected original passages at 4fb5aa3d. Applicability unresolved. Excluded from
+  synthesis.

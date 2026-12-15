@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MO-S1233-01
+author: codex-central
+source: SRC-MO-S1233
+section: § 327.011(9)
+page: 53–54
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Design survey limits
+finding: Design surveys gather project information from conception through construction and operation.
+classification: fact
+applicability: Missouri · Design project support
+exceptions:
+- Excluded are real-property surveys to establish boundaries, rights of way or easements and dependent
+  or independent public land survey system surveys or resurveys.
+locator: § 327.011(9)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Revisor lists 2026-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Design survey limits
+  actors:
+  - Design professionals
+  trigger: Design project support
+  exemptions:
+  - Excluded are real-property surveys to establish boundaries, rights of way or easements and dependent
+    or independent public land survey system surveys or resurveys.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: ff1b70b9c006ee23ee3cf8be0c014fc5935b4af9d74a5f805e62fc23869e2bbb

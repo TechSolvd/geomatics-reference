@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: draft
+author: codex-coordinator
+id: CMP-PM-CORNERS
+subject: What triggers a survey filing
+subject_id: SUB-MONUMENT
+evidence:
+- EV-CO-38-06
+- EV-UT-S504-01
+- EV-KS-2002-01
+- EV-NE-LAW-04
+method: Separate evidence collection, monumentation before control use and filing after a qualifying event.
+analysis: Kansas addresses prior monumentation and Nebraska addresses evidence. Colorado and Utah describe
+  different events for electronic monument records and boundary maps.
+disagreements:
+- A period in months and a period in days relate to different acts and exceptions. A single shortest deadline
+  would obscure the trigger.
+limitations:
+- Selected versions only. Confirm current scope, local classifications and intervening rules.

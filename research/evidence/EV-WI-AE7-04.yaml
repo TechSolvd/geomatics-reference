@@ -1,0 +1,45 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WI-AE7-04
+author: codex-north
+source: SRC-WI-AE7
+section: Wis. Admin. Code A-E 7.06(1), (1m), (3)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Adjacent corner uncertainty
+finding: The maximum deviation between adjacent property corners is plus or minus 0.13 foot plus 100 parts
+  per million at 95 percent confidence for random measurement error.
+classification: legal
+applicability: Wisconsin · Property surveys, adjacent corner pairs
+exceptions: []
+locator: Wis. Admin. Code A-E 7.06(1), (1m), (3)
+limitations:
+- Rule version date. Confirm the distance basis and statistical method before comparison.
+provision:
+  jurisdiction: Wisconsin
+  activity: Adjacent corner uncertainty
+  actors:
+  - Professional land surveyors
+  trigger: Property surveys, adjacent corner pairs
+  exemptions: []
+  effective: 2021-06-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.13'
+  original: plus or minus 0.13 foot plus 100 parts per million
+  unit: ft
+  measurement_type: Relative positional accuracy
+  relation: ±
+  conditions: Value is only the constant term. Include the 100 parts per million component. Adjacent property
+    corners only.
+  confidence: 95 percent
+  statistic: Relative uncertainty from random measurement error
+  survey_class: Property survey
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 2539ce9ebe6f960b17c130814f77280f19b8ba14e6fe3575f7154d98ab3a73b9

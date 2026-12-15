@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-L7-01
+author: codex-prairie
+source: SRC-SD-L7
+section: SDCL 43-18-7
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Original monument evidence
+finding: Follow original boundaries and monuments. Avoid giving undue weight to partial doubtful evidence
+  or apparent monuments implying marked original errors, and describe those apparent monuments exactly.
+classification: legal
+applicability: South Dakota · Retracing lines or making a survey
+exceptions: []
+locator: SDCL 43-18-7
+limitations:
+- Provision date unresolved.
+- Weight depends on the evidence. No modern precision threshold stated.
+provision:
+  jurisdiction: South Dakota
+  activity: Original monument evidence
+  actors:
+  - Land surveyors
+  trigger: Retracing lines or making a survey
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

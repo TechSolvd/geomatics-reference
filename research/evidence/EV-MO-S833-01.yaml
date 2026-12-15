@@ -1,0 +1,42 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MO-S833-01
+author: codex-central
+source: SRC-MO-S833
+section: § 327.272(1)(1)–(4), (2), (4)–(5)
+page: 6–8
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Land surveying scope
+finding: The definition reaches professional services affecting real property rights including boundary
+  and US public land system retracement, monumentation, subdivision, property descriptions, rights of
+  way and easements.
+classification: fact
+applicability: Missouri · Professional work affecting a recordable real estate interest as it bears on
+  boundary location
+exceptions:
+- Rights of way and easements fall in the conditional exclusivity group. Other professional practice,
+  law and title insurance provisions remain relevant.
+locator: § 327.272(1)(1)–(4), (2), (4)–(5)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Revisor lists 2016-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Land surveying scope
+  actors:
+  - Survey practitioners
+  trigger: Professional work affecting a recordable real estate interest as it bears on boundary location
+  exemptions:
+  - Rights of way and easements fall in the conditional exclusivity group. Other professional practice,
+    law and title insurance provisions remain relevant.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: baa536b141138414dc5e258bffb79d6b6c6ce79469c1541ab17d34f7d343c3f1

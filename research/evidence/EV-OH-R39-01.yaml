@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-OH-R39-01
+author: codex-lakes
+source: SRC-OH-R39
+section: O.A.C. 4733-39-02(A)–(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Full-time and responsible charge
+finding: The rule describes control, accountability and direct or indirect supervision. Full-time means
+  more than thirty hours weekly or substantially all engineering or surveying hours for a certificate
+  holder.
+classification: legal
+applicability: Ohio · Evaluating firm responsibility under R.C. 4733.16(D)
+exceptions: []
+locator: O.A.C. 4733-39-02(A)–(B)
+limitations:
+- Reconcile with EV-OH-TWISM-01. Not a stand-alone test of employee status or permission to seal.
+provision:
+  jurisdiction: Ohio
+  activity: Full-time and responsible charge
+  actors:
+  - Designated principals
+  trigger: Evaluating firm responsibility under R.C. 4733.16(D)
+  exemptions: []
+  effective: 2014-11-30
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: cb8b60654c3f154e6303a695f9bfbd354f91cdb56e64c6ba0f059b8b80af647a

@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ID-SUR-01
+author: codex-rockies
+source: SRC-ID-SUR
+section: § 55-1904 and 55-1908
+page: 2, 4
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Filing triggers
+finding: File with the county recorder where the land lies within ninety days after completing surveys
+  triggering the discrepancy, new line or corner, monument, public land evidence or easement or lease
+  corner conditions.
+classification: legal
+applicability: Idaho · Record of survey triggers
+exceptions:
+- Exceptions address preliminary work, other qualifying map recording, mineral claims and principally
+  nonboundary work such as layout when no § 55-1904 condition exists.
+locator: § 55-1904 and 55-1908
+limitations:
+- Provision date unresolved.
+- Legislature reading copy. Confirm effective date and amendments before applying.
+provision:
+  jurisdiction: Idaho
+  activity: Filing triggers
+  actors:
+  - Surveyors
+  trigger: Record of survey triggers
+  exemptions:
+  - Exceptions address preliminary work, other qualifying map recording, mineral claims and principally
+    nonboundary work such as layout when no § 55-1904 condition exists.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

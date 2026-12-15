@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WI-S443-07
+author: codex-north
+source: SRC-WI-S443
+section: Wis. Stat. § 443.14(17)–(18)
+page: 10–11
+discipline: Land surveying
+subject_id: SUB-GIS
+subject: GIS and temporary use mapping
+finding: Employees or agents of the listed agencies have a specific GIS map exception within their work
+  scope. A different exception for maps of temporary trails, easements or other uses calls for a prescribed
+  boundary disclaimer.
+classification: legal
+applicability: Wisconsin · Only the listed agencies for (18), qualifying maps with exact notice for (17)
+exceptions: []
+locator: Wis. Stat. § 443.14(17)–(18)
+limitations:
+- Act 358 §§ 132m, 132s and 154. Resolve the reach of the temporary-use language before applying it to
+  a parcel map.
+provision:
+  jurisdiction: Wisconsin
+  activity: GIS and temporary use mapping
+  actors:
+  - Listed agency employees or agents and qualifying map preparers
+  trigger: Only the listed agencies for (18), qualifying maps with exact notice for (17)
+  exemptions: []
+  effective: 2014-08-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 59114628725ff2053cc867f45a561ec7a1372ddaeb9749aaa2b9f64a7caf1b6e

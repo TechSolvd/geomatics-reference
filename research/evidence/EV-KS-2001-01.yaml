@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-KS-2001-01
+author: codex-high
+source: SRC-KS-2001
+section: K.S.A. 58-2001(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Exterior subdivision corners
+finding: Monument exterior subdivision corners before recording with metal bar or pipe meeting Kansas
+  law at the time of survey.
+classification: legal
+applicability: Kansas · Subdivision plats submitted for recording after the statutory applicability date
+exceptions: []
+locator: K.S.A. 58-2001(a)
+limitations:
+- Date tracks the 2011 section version, not the earliest covered plat. Check prior law for historical
+  records.
+provision:
+  jurisdiction: Kansas
+  activity: Exterior subdivision corners
+  actors:
+  - Professional surveyors
+  trigger: Subdivision plats submitted for recording after the statutory applicability date
+  exemptions: []
+  effective: 2011-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 6b779f32f119891208e20f24700abc742016d0637f4fcf21d7fe758ebf76978f

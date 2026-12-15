@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-UT-RULE
+author: codex-rockies
+status: verified
+title: R156-22
+publisher: Utah Office of Administrative Rules
+source_type: rule
+jurisdiction: Utah
+edition: R156-22, August 21, 2017 with May 19, 2022 continuation
+published: null
+effective: 2017-08-21
+accessed: 2026-12-15
+url: https://adminrules.utah.gov/Rule/261
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 2d5ebde6bc1684347d7a1d49e12daadbd96ba1e5f94f54fde87a79f253289157
+notes: State marks this version current. Check subsequent law against older cross-references, particularly
+  § 58-22-302. Publication date unknown. Claude checked selected original passages at 4fb5aa3d. Limited
+  to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 35fc4fbc6d6861f55b8c6014daf48fd91c72fa335fad3a947f92800697b2aba7

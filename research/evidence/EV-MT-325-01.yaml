@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MT-325-01
+author: codex-high
+source: SRC-MT-325
+section: MCA 37-67-325(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveyor licensing routes
+finding: Approved surveying bachelor graduates need at least four combined office and field years including
+  three progressive years. The associate and bachelor-with-surveying-minor paths require six including
+  four and a half progressive years. These routes also include licensed supervision, fundamentals passage,
+  references and exhibits.
+classification: legal
+applicability: Montana · Admission to principles and practices and Montana-specific examinations, both
+  required for licensure
+exceptions:
+- The separate ten-year route in (d) is limited to before October 1, 2022.
+locator: MCA 37-67-325(1)–(2)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Montana
+  activity: Surveyor licensing routes
+  actors:
+  - Applicants
+  trigger: Admission to principles and practices and Montana-specific examinations, both required for
+    licensure
+  exemptions:
+  - The separate ten-year route in (d) is limited to before October 1, 2022.
+  effective: 2015-02-12
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 0d8a8111a587f80e8770bde383b819d520bcc780f3d80819a796760811263214

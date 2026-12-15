@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-C305-01
+author: codex-rockies
+source: SRC-UT-C305
+section: § 58-22-305(1)(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Offers before local licensure
+finding: A current license from a recognized authority may support an offer if the practitioner notifies
+  the division in writing and discloses in writing to the prospective client the missing Utah license,
+  inability to serve until licensed and potential delay.
+classification: legal
+applicability: Utah · Offers of professional services
+exceptions:
+- This route does not allow Utah practice before licensing.
+locator: § 58-22-305(1)(a)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Offers before local licensure
+  actors:
+  - Externally licensed professionals
+  trigger: Offers of professional services
+  exemptions:
+  - This route does not allow Utah practice before licensing.
+  effective: 2022-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 5601c8f9855a8166568d7b40c2fe7bf4ef8875bba9e0b986f51a279ffecb89c1

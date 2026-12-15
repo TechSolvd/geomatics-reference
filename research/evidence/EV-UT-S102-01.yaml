@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-S102-01
+author: codex-rockies
+source: SRC-UT-S102
+section: § 58-22-102(9)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Professional engineering
+finding: Services requiring engineering knowledge and training include engineering surveys, studies and
+  construction review to monitor compliance with drawings and specifications.
+classification: fact
+applicability: Utah · Engineering services
+exceptions:
+- Incidental architecture work is distinguished from architecture practice.
+locator: § 58-22-102(9)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Professional engineering
+  actors:
+  - Engineering practitioners
+  trigger: Engineering services
+  exemptions:
+  - Incidental architecture work is distinguished from architecture practice.
+  effective: 2022-05-04
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 9adcfebf6222752f3277e256e6f623cb8e874ce681b3b3ad3f4c5a10f6ca7ab3

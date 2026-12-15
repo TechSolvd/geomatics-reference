@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MT-S403-01
+author: codex-high
+source: SRC-MT-S403
+section: MCA 76-3-403(1)–(2)
+page: null
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Monument replacement
+finding: The board prescribes uniform monument and record standards including accuracy. The governing
+  body requires replacement of monuments removed during construction.
+classification: legal
+applicability: Montana · Chapter 3 survey requirements
+exceptions: []
+locator: MCA 76-3-403(1)–(2)
+limitations:
+- Provision date unresolved.
+- The statute delegates accuracy standards. It does not supply a numerical limit here.
+provision:
+  jurisdiction: Montana
+  activity: Monument replacement
+  actors:
+  - Board and governing bodies
+  trigger: Chapter 3 survey requirements
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

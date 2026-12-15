@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-C305-03
+author: codex-rockies
+source: SRC-UT-C305
+section: § 58-22-305(1)(g)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Organization exception
+finding: The organization exception requires employing a principal and having all employees engaged in
+  the listed professional practices licensed or exempt.
+classification: legal
+applicability: Utah · Engineering or land surveying practice
+exceptions: []
+locator: § 58-22-305(1)(g)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Organization exception
+  actors:
+  - Organizations
+  trigger: Engineering or land surveying practice
+  exemptions: []
+  effective: 2022-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 80b75ee0bcb073f33e3fe31f60fda3ec138e42e64372917bd2cbc135460e601c

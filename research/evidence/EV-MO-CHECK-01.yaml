@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MO-CHECK-01
+author: codex-central
+source: SRC-MO-CHECK
+section: Checklist items 15–20
+page: '2'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Historic plat review checks
+finding: The 2017 checklist asks reviewers to check controlling and exterior corners, material discrepancies
+  including possession lines, research references, adjoining title sources, property-based accuracy and
+  a compliance statement.
+classification: fact
+applicability: Missouri · September 2017 agency checklist
+exceptions: []
+locator: Checklist items 15–20
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical review prompts only. Confirm current rules and coordinate system before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Historic plat review checks
+  actors:
+  - Reviewers
+  trigger: September 2017 agency checklist
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 819a2e354883d083595da9182117154828120187b324c73771d8dfea99101dc8

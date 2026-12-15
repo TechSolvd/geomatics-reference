@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-CO-12-05
+author: codex-rockies
+source: SRC-CO-12
+section: § 12-120-302(5)(a)(VI)
+page: '459'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Boundary control mapping
+finding: Preparing the boundary control portions of geographic and land information systems is listed
+  within professional land surveying.
+classification: fact
+applicability: Colorado · Preparing boundary control
+exceptions:
+- The clause expressly references § 38-51-109.3 for exceptions.
+locator: § 12-120-302(5)(a)(VI)
+limitations:
+- Provision version from the statutory source history. Confirm applicable board rules.
+provision:
+  jurisdiction: Colorado
+  activity: Boundary control mapping
+  actors:
+  - Mapping practitioners
+  trigger: Preparing boundary control
+  exemptions:
+  - The clause expressly references § 38-51-109.3 for exceptions.
+  effective: 2019-10-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 306ab30155921de390875472747867d472c9b8e35e1b92a7f6971b7b3f51744b

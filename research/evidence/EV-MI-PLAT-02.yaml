@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MI-PLAT-02
+author: codex-north
+source: SRC-MI-PLAT
+section: MCL 560.143(a)–(f)
+page: 21–22
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Final plat certification
+finding: The certificate addresses direction, exterior and subdivision representation, description, monumentation
+  or security, closure and bearing compliance. A survey firm also requires a partner or principal officer.
+classification: legal
+applicability: Michigan · Final subdivision plats
+exceptions: []
+locator: MCL 560.143(a)–(f)
+limitations:
+- Check timing and security provisions before relying on deferred monumentation.
+provision:
+  jurisdiction: Michigan
+  activity: Final plat certification
+  actors:
+  - Surveyor and applicable firm representative
+  trigger: Final subdivision plats
+  exemptions: []
+  effective: 1969-08-14
+  expires: null
+  binding: conditional
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 065a8dfa7d202be571e6a4a51aab35c3aefe0c1a9b3276f86df092e95a3292a9

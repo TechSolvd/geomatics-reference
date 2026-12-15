@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MO-S809-01
+author: codex-central
+source: SRC-MO-S809
+section: § 327.181(1)–(3)
+page: 16–17
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Professional engineering
+finding: The definition covers rendering, offering or holding out to do work requiring engineering expertise
+  including design surveys and construction observation and inspection for conformance. It also addresses
+  titles.
+classification: fact
+applicability: Missouri · Engineering services or representation
+exceptions:
+- Vocational use of engineer terminology without implying professional engineer or practice status has
+  disciplinary protection here.
+locator: § 327.181(1)–(3)
+limitations:
+- Version date per SRC-MO-D14. Check later amendments.
+provision:
+  jurisdiction: Missouri
+  activity: Professional engineering
+  actors:
+  - Engineering practitioners
+  trigger: Engineering services or representation
+  exemptions:
+  - Vocational use of engineer terminology without implying professional engineer or practice status has
+    disciplinary protection here.
+  effective: 2014-08-28
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 7d57e4f2d9d38653a78c6c73d5cf7909ee485f4cb2c229443538fb3811910095

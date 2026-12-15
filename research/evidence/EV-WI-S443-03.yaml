@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WI-S443-03
+author: codex-north
+source: SRC-WI-S443
+section: Wis. Stat. § 443.02(4) and § 443.015(1m)(c)
+page: '3'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice and titles
+finding: Professional land surveying practice, offers and representations generally require licensure.
+  Retired credential holders may use appropriately qualified titles but may not practice under that status.
+classification: legal
+applicability: Wisconsin · Chapter 443 services
+exceptions:
+- Check §§ 443.134 and 443.14 before applying.
+locator: Wis. Stat. § 443.02(4) and § 443.015(1m)(c)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Wisconsin
+  activity: Practice and titles
+  actors:
+  - Professional service providers
+  trigger: Chapter 443 services
+  exemptions:
+  - Check §§ 443.134 and 443.14 before applying.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

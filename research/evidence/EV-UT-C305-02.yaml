@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-UT-C305-02
+author: codex-rockies
+source: SRC-UT-C305
+section: § 58-22-305(1)(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Staff preparation
+finding: Unlicensed employees, subordinates, associates and drafters of a licensee have an exception for
+  preparing listed materials including maps, plats and reports under specified professional supervision.
+classification: legal
+applicability: Utah · Supervised document preparation
+exceptions: []
+locator: § 58-22-305(1)(d)
+limitations:
+- Section-specific version. Confirm companion rules and later changes.
+provision:
+  jurisdiction: Utah
+  activity: Staff preparation
+  actors:
+  - Personnel of chapter licensees
+  trigger: Supervised document preparation
+  exemptions: []
+  effective: 2022-07-01
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: a168666eb10f65e5381e30cdd19739c41d36ddf4e78b07bb3c171c467149c8de

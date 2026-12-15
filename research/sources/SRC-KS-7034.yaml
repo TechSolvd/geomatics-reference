@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-KS-7034
+author: codex-high
+status: verified
+title: K.S.A. 74-7034
+publisher: Kansas Office of Revisor of Statutes
+source_type: statute
+jurisdiction: Kansas
+edition: Kansas online statutes at access, history through 2014
+published: null
+effective: 2014-07-01
+accessed: 2026-12-15
+url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_070_0034.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: e4732fa05e9c638d9d586b86233716e5a594f3753f4b69d01f03aa08b0a55648
+notes: Date tracks the final session year and July 1 notation in the section history. Confirm subsequent
+  laws. Publication day unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: d552eaed714fba1539bbc94747d22290f8e1c886efcddb47bc9e20535b221be5

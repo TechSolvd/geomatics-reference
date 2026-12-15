@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-L9-01
+author: codex-prairie
+source: SRC-SD-L9
+section: SDCL 43-18-9
+page: null
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Field notes and plats
+finding: Record the land, requester, notified and present owners, date, chainmen and required approval
+  and oath information. Reference courses to the true meridian and note compass variation and material
+  changes.
+classification: legal
+applicability: South Dakota · Recording field notes and plats
+exceptions: []
+locator: SDCL 43-18-9
+limitations:
+- Provision date unresolved.
+- Resolve modern application of the historical terminology.
+provision:
+  jurisdiction: South Dakota
+  activity: Field notes and plats
+  actors:
+  - Land surveyors
+  trigger: Recording field notes and plats
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

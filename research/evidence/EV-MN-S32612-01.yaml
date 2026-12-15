@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-S32612-01
+author: codex-north
+source: SRC-MN-S32612
+section: Minn. Stat. § 326.12, subds. 2–3
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Seal and certified signature
+finding: The statute permits seals during licensure and separately requires the preparer or direct supervisor’s
+  certified signature, credential number and date on covered documents. Electronic signatures accurately
+  depicting the actual signature have equivalent force.
+classification: legal
+applicability: Minnesota · Professional documents within subdivisions 2 and 3
+exceptions:
+- Specified internal and preliminary materials excepted from subdivision 3. Check page placement, status
+  of credential and separate plat certifications.
+locator: Minn. Stat. § 326.12, subds. 2–3
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Minnesota
+  activity: Seal and certified signature
+  actors:
+  - Licensees and certificate holders
+  trigger: Professional documents within subdivisions 2 and 3
+  exemptions:
+  - Specified internal and preliminary materials excepted from subdivision 3. Check page placement, status
+    of credential and separate plat certifications.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

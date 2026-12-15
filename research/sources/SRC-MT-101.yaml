@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-MT-101
+author: codex-high
+status: verified
+title: Montana Code Annotated § 37-67-101
+publisher: Montana Legislature
+source_type: statute
+jurisdiction: Montana
+edition: Montana Code Annotated 2025
+published: null
+effective: 2015-02-12
+accessed: 2026-12-15
+url: https://mca.legmt.gov/bills/2025/mca/title_0370/chapter_0670/part_0010/section_0010/0370-0670-0010-0010.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 9315d7311de133224f7be8434235dc76b91da5008b5a242798ec497eb6e83c13
+notes: HTML bytes vary. Recheck the entire visible text. Printed code prevails. Publication date unknown.
+  Version follows history and 2015 chapter 4 § 18. Claude checked selected original passages at 4fb5aa3d.
+  Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 7eabe18f3a7032c1b9e01c12d726fa297bb6d5f9c10724ad0fb30479d0eacd99

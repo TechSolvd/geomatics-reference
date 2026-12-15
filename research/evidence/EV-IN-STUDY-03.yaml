@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IN-STUDY-03
+author: codex-lakes
+source: SRC-IN-STUDY
+section: Multiple choice · Indiana Survey Standards and ALTA/NSPS
+page: '2'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Study references
+finding: The guide identifies Rule 12 and the current ALTA/NSPS title survey requirements as study material.
+classification: fact
+applicability: Indiana · Part 2B preparation
+exceptions: []
+locator: Multiple choice · Indiana Survey Standards and ALTA/NSPS
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Study references alone cannot establish regulatory
+  incorporation.
+provision:
+  jurisdiction: Indiana
+  activity: Study references
+  actors:
+  - Surveyor candidates
+  trigger: Part 2B preparation
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 119cf44a22de3e127f9cff28fb666e22b9f7df6c9142fd933588cb7424b4d6b8

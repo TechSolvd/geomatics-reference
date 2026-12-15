@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-MI-LAW-04
+author: codex-north
+source: SRC-MI-LAW
+section: MCL 339.2001(d)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: The definition combines licensure, technical decisions, client advice, subordinate supervision,
+  personal professional judgment in deliverables and oversight of construction review.
+classification: fact
+applicability: Michigan · Responsible charge under article 20
+exceptions: []
+locator: MCL 339.2001(d)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Michigan
+  activity: Responsible charge
+  actors:
+  - Licensees under article 20
+  trigger: Responsible charge under article 20
+  exemptions: []
+  effective: 1998-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 5d0268d1457103c3519121c90475273235be24a0698e9e761a6aa38671d5aaec

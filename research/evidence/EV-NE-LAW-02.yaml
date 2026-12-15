@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NE-LAW-02
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC ch. 12 (B)(3)
+page: PDF 25
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Title survey engagement
+finding: The standards direct application of the relevant ALTA/NSPS land title instructions on engagement
+  under the current minimum standard detail requirements.
+classification: legal
+applicability: Nebraska · Client contract under the current ALTA/NSPS requirements
+exceptions: []
+locator: 234 NAC ch. 12 (B)(3)
+limitations:
+- Version effective date from board cover, not original enactment. Check subsequent rules. Current wording
+  is conditional on the engagement. Edition and contract terms need separate review.
+provision:
+  jurisdiction: Nebraska
+  activity: Title survey engagement
+  actors:
+  - Land surveyors
+  trigger: Client contract under the current ALTA/NSPS requirements
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 41b2b1e0f6677e81c86948bd3bcd27190cf82d5181e6c8f486f1203ded9ac2dd

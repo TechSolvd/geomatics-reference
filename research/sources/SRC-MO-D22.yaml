@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-MO-D22
+author: codex-central
+status: verified
+title: Bill history HB2149
+publisher: Missouri Senate
+source_type: agency
+jurisdiction: Missouri
+edition: 2022 regular session
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.senate.mo.gov/22info/bills/HB2149.HTM
+rights: Missouri Senate. Attribute and paraphrase only. Limit review to brief factual extracts.
+sharing: excerpt-only
+digest: 4b93f40a6bc242b9e20bc3ef307be4fcbbf21cea34016f75f1e4092be6de5e78
+notes: Bill status only. Emergency flag concerns a different section per HB 2149 section B. No single
+  effective date. Publication date uncertain. Claude checked selected original passages at f92aec3e. Limited
+  to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 33a239c33db9e0ffdc2bccf9b9e89e12f49ed1799f29ca5207b14c06899f39bc

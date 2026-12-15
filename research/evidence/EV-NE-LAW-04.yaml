@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-NE-LAW-04
+author: codex-prairie
+source: SRC-NE-LAW
+section: 234 NAC ch. 12 (E), (F)(1)–(3)
+page: PDF 29
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Evidence research
+finding: Analyze existing evidence before survey, search for controlling monuments and physical evidence,
+  explain nonuse of monuments and investigate possible testimony on obliterated monuments.
+classification: legal
+applicability: Nebraska · Nebraska land surveys
+exceptions: []
+locator: 234 NAC ch. 12 (E), (F)(1)–(3)
+limitations:
+- Version effective date from board cover, not original enactment. Check subsequent rules. List supporting
+  data on the plat in the specified difficult cases.
+provision:
+  jurisdiction: Nebraska
+  activity: Evidence research
+  actors:
+  - Land surveyors
+  trigger: Nebraska land surveys
+  exemptions: []
+  effective: 2022-09-28
+  expires: null
+  binding: conditional
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: ff46ef66de6192b4999f30f036087b011eae25fe7a35ca653f20ad2b95fd736e

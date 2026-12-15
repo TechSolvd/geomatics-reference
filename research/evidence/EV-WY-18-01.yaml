@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-WY-18-01
+author: codex-high
+source: SRC-WY-18
+section: 2018 Wyo. Sess. Laws ch. 107 §§ 2 and 4
+page: PDF 201–216
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: License amendment date
+finding: Chapter 107 addressed the applicant provisions in §§ 33-29-402(b)(i), -403(c)(i) and -406(a)(i)
+  and (b)(i), effective July 1, 2018.
+classification: fact
+applicability: Wyoming · Selected intern, professional and comity provisions
+exceptions: []
+locator: 2018 Wyo. Sess. Laws ch. 107 §§ 2 and 4
+limitations:
+- Use current compilation for operative text. This is not the date of first adoption of all eligibility
+  requirements.
+provision:
+  jurisdiction: Wyoming
+  activity: License amendment date
+  actors:
+  - Applicants
+  trigger: Selected intern, professional and comity provisions
+  exemptions: []
+  effective: 2018-07-01
+  expires: null
+  binding: unknown
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+review_digest: 5b7c39c193a074cd027d19e847da481e761cd5e55a1735d8677db502fb6c4376

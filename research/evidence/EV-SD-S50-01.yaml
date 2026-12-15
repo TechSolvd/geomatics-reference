@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SD-S50-01
+author: codex-prairie
+source: SRC-SD-S50
+section: SDCL 36-18A-50
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Certificate limits
+finding: The authorization certificate is nontransferable. Exempt businesses do not need a certificate.
+classification: legal
+applicability: South Dakota · Evaluating authorization requirements
+exceptions: []
+locator: SDCL 36-18A-50
+limitations:
+- Provision date unresolved.
+- Exempt business definition requires separate review.
+provision:
+  jurisdiction: South Dakota
+  activity: Certificate limits
+  actors:
+  - Businesses
+  trigger: Evaluating authorization requirements
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at 4fb5aa3d. Commencement unresolved. Excluded from synthesis.

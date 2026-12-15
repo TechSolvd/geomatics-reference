@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-IA-542B-03
+author: codex-central
+source: SRC-IA-542B
+section: § 542B.2(10)(a)(1)–(5), (c)
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of land surveying
+finding: The definition links measurement and mapping to boundaries and includes monument work, land division,
+  metes and bounds descriptions and specified geodetic positioning of permanent survey monuments. It also
+  addresses offers and representations.
+classification: fact
+applicability: Iowa · Professional land surveying
+exceptions:
+- The monument and reference point clause carves out engineering responsibilities under § 314.8.
+locator: § 542B.2(10)(a)(1)–(5), (c)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Scope of land surveying
+  actors:
+  - Survey practitioners
+  trigger: Professional land surveying
+  exemptions:
+  - The monument and reference point clause carves out engineering responsibilities under § 314.8.
+  effective: null
+  expires: null
+  binding: unknown
+reviewer: claude-stage02d
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+notes: Claude checked selected original passages at f92aec3e. Limited to the cited edition and scope.
+review_digest: 81651ebf09b45020875b439037cd1d114405432073d15dd49e97a47f026ac8b2

@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-542B-09
+author: codex-central
+source: SRC-IA-542B
+section: § 542B.26(2)
+page: '9'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: US government and assistant exceptions
+finding: This chapter excludes professional engineers and surveyors working for the US government and
+  those assisting an Iowa licensee without responsible charge.
+classification: legal
+applicability: Iowa · Federal work or qualifying assistance
+exceptions:
+- Consider separate standards in § 355.2 and questions of federal authority.
+locator: § 542B.26(2)
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: US government and assistant exceptions
+  actors:
+  - Engineers and surveyors
+  trigger: Federal work or qualifying assistance
+  exemptions:
+  - Consider separate standards in § 355.2 and questions of federal authority.
+  effective: null
+  expires: null
+  binding: unknown
+notes: Claude checked selected original passages at f92aec3e. Commencement unresolved. Excluded from synthesis.

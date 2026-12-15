@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: SRC-KS-1434
+author: codex-high
+status: verified
+title: K.S.A. 19-1434
+publisher: Kansas Office of Revisor of Statutes
+source_type: statute
+jurisdiction: Kansas
+edition: Kansas online statutes at access, history through 2011
+published: null
+effective: 2011-07-01
+accessed: 2026-12-15
+url: https://www.ksrevisor.gov/statutes/chapters/ch19/019_014_0034.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 945f6730bd136f3b2d96979c481484e8a94600f2545b16824fe5b2cd7a7bb79a
+notes: Date tracks the final session year and July 1 notation in the section history. Confirm subsequent
+  laws. Publication day unknown. Claude checked selected original passages at 4fb5aa3d. Limited to the
+  cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: 1c30857de979535a8440500f28616a066ee414d25298b1a6d17f116101416c4a

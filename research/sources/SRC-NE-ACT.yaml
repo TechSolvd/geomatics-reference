@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: SRC-NE-ACT
+author: codex-prairie
+status: verified
+title: Land Surveyors Regulation Act
+publisher: Nebraska State Board of Examiners for Land Surveyors
+source_type: statute
+jurisdiction: Nebraska
+edition: Survey board statutory selection labelled September 1, 2024
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://nbels.nebraska.gov/statutes.html
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: afcf0b220cde5c58b71cbecad040c002ae00d6f22b1b9ef72f41c6619ab24b20
+notes: Board compilation date only. Publication and individual provision dates unresolved. Check intervening
+  laws. Claude checked selected original passages at 4fb5aa3d. Limited to the cited edition and scope.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.
+reviewer: claude-stage02e
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+review_digest: b9f7a1c3767fbb9fd6bdc237f83ce6610a914e738fc82186c5d381b142da0d08
