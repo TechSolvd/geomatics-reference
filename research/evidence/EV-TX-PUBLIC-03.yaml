@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-PUBLIC-03
+author: codex-tx
+source: SRC-TX-PUBLIC
+section: §21.072(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: The coordinate-system subchapter preserves established corners and surveys.
+classification: legal
+applicability: Texas · Retracement and period evidence. Use is optional under this subchapter except as provided
+  by §21.041. Resolve specific disputed evidence separately.
+exceptions: []
+locator: §21.072(b)
+limitations:
+- Use is optional under this subchapter except as provided by §21.041. Resolve specific disputed evidence separately.
+provision:
+  jurisdiction: Texas
+  activity: Retracement and period evidence
+  actors:
+  - Surveyors working under the cited land system
+  trigger: The coordinate-system subchapter preserves established corners and surveys.
+  exemptions: []
+  effective: 1987-09-01
+  expires: null
+  binding: conditional

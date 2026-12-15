@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-SC-RULE
+title: South Carolina Code of Regulations, Chapter 49, Engineers and Surveyors
+publisher: South Carolina General Assembly
+source_type: rule
+jurisdiction: South Carolina
+edition: Chapter 49, Article 4, cited sections as amended by Doc. 5076
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.scstatehouse.gov/coderegs/Chapter%2049.pdf
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: 4cc162975f68ea8bd295cb918a3e7533eda9ec999d846eef6305c8b2cc916086
+author: codex-sc
+notes: The regulation index at https://www.scstatehouse.gov/coderegs/statmast permits copying rule text, numbering
+  and history. It identifies both issues 10 and 11 of volume 50 with October 23, 2026. Check subsequent registers.
+  PDF page numbers count from one. Mathematical symbols degrade in extraction. Dates follow section amendment
+  histories.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

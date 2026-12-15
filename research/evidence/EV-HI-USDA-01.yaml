@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-USDA-01
+author: codex-hi
+source: SRC-HI-USDA
+section: Table 10
+page: '38'
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Measurement units
+finding: The Gunter chain in this table spans 66 feet in 100 links of 7.92 inches.
+classification: historical
+applicability: United States · Measurement units. Identify the chain convention before conversion.
+exceptions: []
+locator: Table 10, Surveyors Measure, p. 38 (PDF 40)
+limitations:
+- Identify the chain convention before conversion.
+measurement:
+  value: '66'
+  original: 66 feet
+  unit: ft
+  measurement_type: Chain length
+  conditions: Identify the chain convention before conversion.
+  relation: '='

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-PUBLIC-04
+author: codex-tx
+source: SRC-TX-PUBLIC
+section: §21.077(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: In the coordinate-system subchapter one vara is exactly 33-1/3 inches.
+classification: legal
+applicability: Texas · Retracement and period evidence. Retain this exact fraction. Earlier surveyors may have
+  used a different length. Do not impose the modern value on a grant without checking its origin.
+exceptions: []
+locator: §21.077(3)
+limitations:
+- Retain this exact fraction. Earlier surveyors may have used a different length. Do not impose the modern
+  value on a grant without checking its origin.
+provision:
+  jurisdiction: Texas
+  activity: Retracement and period evidence
+  actors:
+  - Surveyors working under the cited land system
+  trigger: In the coordinate-system subchapter one vara is exactly 33-1/3 inches.
+  exemptions: []
+  effective: 2021-09-01
+  expires: null
+  binding: conditional

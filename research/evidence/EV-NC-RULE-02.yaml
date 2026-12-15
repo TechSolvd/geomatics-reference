@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-RULE-02
+author: codex-nc
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1603(1) ratio of precision
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary accuracy
+finding: Class AA permits closure error up to one foot per 20,000 feet of parcel perimeter (1:20,000).
+classification: legal
+applicability: North Carolina · Boundary accuracy. Class AA (local control networks) boundary surveys. Report
+  preadjustment precision ratio or positional accuracy.
+exceptions: []
+locator: 21 NCAC 56 .1603(1) ratio of precision
+limitations:
+- Class AA (local control networks) boundary surveys. Report preadjustment precision ratio or positional accuracy.
+provision:
+  jurisdiction: North Carolina
+  activity: Boundary accuracy
+  actors:
+  - Surveyor responsible for the selected service or class
+  trigger: Class AA permits closure error up to one foot per 20,000 feet of parcel perimeter (1:20,000).
+  exemptions: []
+  effective: 2020-07-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '20000'
+  original: 1:20,000
+  unit: ratio denominator
+  measurement_type: Linear closure
+  conditions: Class AA (local control networks) boundary surveys. Report preadjustment precision ratio or positional
+    accuracy.
+  relation: '>='
+  survey_class: AA
+  statistic: Unadjusted precision ratio

@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-NC-LAW
+title: North Carolina General Statutes, Chapter 89C. Engineering and Land Surveying
+publisher: North Carolina General Assembly
+source_type: statute
+jurisdiction: North Carolina
+edition: Online consolidation including S.L. 2026-41
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_89C.html
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: e432050e733464f62ad7967b35ea9dd55761e3eb545a2341578cda69961a2af5
+author: codex-nc
+notes: The Assembly labels its website compilation unofficial. Dates concern cited text versions, not first
+  enactment. See S.L. 1998-118 §§1, 2, 26, S.L. 2013-98 §§2–4 and S.L. 2026-41 §38A.1(c), (f), (k), (n). Unknown
+  dates need enactment checks.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

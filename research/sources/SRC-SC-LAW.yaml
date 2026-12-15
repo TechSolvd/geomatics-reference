@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-SC-LAW
+title: South Carolina Code of Laws, Title 40, Chapter 22, Engineers and Surveyors
+publisher: South Carolina General Assembly
+source_type: statute
+jurisdiction: South Carolina
+edition: Unannotated online code through 2026 session
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.scstatehouse.gov/code/t40c022
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: b30b15813a1a02602b6b41bdf974e88701bdac8a5ff417ebe32830ac1cc9978c
+author: codex-sc
+notes: The code index at https://www.scstatehouse.gov/code/statmast allows copying code text and history. Consult
+  the official printed volumes and intervening acts. Dates follow enactments for cited versions, including
+  renumbering by Act 259 in 2016. Publication varies by provision.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

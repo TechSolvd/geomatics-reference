@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-GLO-01
+author: codex-hi
+source: SRC-HI-GLO
+section: Of Measurements
+page: '2'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: Where needle variation was inconsistent, crews were directed to use a solar compass or equivalent
+  independent instrument.
+classification: historical
+applicability: United States · Retracement and period evidence. Ordinary compass use was allowed for subdivision
+  and meanders when reliable.
+exceptions: []
+locator: Of Measurements, Chaining, and Marking, item 1, p. 2 (PDF 8)
+limitations:
+- Ordinary compass use was allowed for subdivision and meanders when reliable.

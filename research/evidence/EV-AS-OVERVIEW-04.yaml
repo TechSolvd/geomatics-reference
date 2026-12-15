@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AS-OVERVIEW-04
+author: codex-as
+source: SRC-AS-OVERVIEW
+section: pp. 250–251
+page: 250–251
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: For horizontal and nonvegetated assessments, 30 points is the starting recommendation through 1000
+  square kilometres. Larger areas warrant more. Vegetated assessment separately starts at 30.
+classification: fact
+applicability: International · Digital positional accuracy. The parties may adapt sampling for project conditions.
+  Reduced tests require explicit qualification.
+exceptions: []
+locator: pp. 250–251, Accuracy Assessment, Table 4 and following discussion
+limitations:
+- The parties may adapt sampling for project conditions. Reduced tests require explicit qualification.

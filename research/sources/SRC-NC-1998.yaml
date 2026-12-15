@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-NC-1998
+title: North Carolina Session Law 1998-118
+publisher: North Carolina General Assembly
+source_type: statute
+jurisdiction: North Carolina
+edition: Enacted session law
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1997-1998/SL1998-118.html
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: 230125442b9fcde8c132a4d529dee5fba15f80b9a14c57a86300ef357a260269
+author: codex-nc
+notes: Commencement evidence for the cited amendments only. The consolidated code supplies the reading text.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

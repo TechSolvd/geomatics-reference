@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-RULE-05
+author: codex-sc
+source: SRC-SC-RULE
+section: R. 49-440(A)
+page: 24–25
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary accuracy
+finding: Relative positional accuracy may replace the unadjusted ratio. Tests include an independent higher-accuracy
+  survey or a correctly weighted minimally constrained least-squares adjustment.
+classification: legal
+applicability: South Carolina · Boundary accuracy. Check original formula visually. The option states 95% confidence.
+  Angular and improvement-tie criteria use separate rows.
+exceptions: []
+locator: R. 49-440(A), (C), PDF pp. 24–25
+limitations:
+- Check original formula visually. The option states 95% confidence. Angular and improvement-tie criteria use
+  separate rows.
+provision:
+  jurisdiction: South Carolina
+  activity: Boundary accuracy
+  actors:
+  - Surveyor responsible for the selected service or class
+  trigger: Relative positional accuracy may replace the unadjusted ratio. Tests include an independent higher-accuracy
+    survey or a correctly weighted minimally constrained least-squares adjustment.
+  exemptions: []
+  effective: 2022-05-27
+  expires: null
+  binding: conditional

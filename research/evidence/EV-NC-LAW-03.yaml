@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-03
+author: codex-nc
+source: SRC-NC-LAW
+section: G.S. 89C-3(7)a.5
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Mapping and construction
+finding: Photogrammetry applied with line and angle measurement to determine terrain or fixed-object positions
+  falls within surveying.
+classification: legal
+applicability: North Carolina · Mapping and construction. Check §89C-25. This clause does not resolve every
+  imagery workflow.
+exceptions: []
+locator: G.S. 89C-3(7)a.5
+limitations:
+- Check §89C-25. This clause does not resolve every imagery workflow.
+provision:
+  jurisdiction: North Carolina
+  activity: Mapping and construction
+  actors:
+  - Providers of the specified mapping or layout work
+  trigger: Photogrammetry applied with line and angle measurement to determine terrain or fixed-object positions
+    falls within surveying.
+  exemptions: []
+  effective: 2026-10-01
+  expires: null
+  binding: conditional

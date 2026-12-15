@@ -1,0 +1,25 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-USDA-02
+author: codex-hi
+source: SRC-HI-USDA
+section: Table 10
+page: '38'
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Measurement units
+finding: The engineer’s chain in this table is 100 feet.
+classification: historical
+applicability: United States · Measurement units. A shared unit name can conceal different instrument lengths.
+exceptions: []
+locator: Table 10, Engineer’s Chain, p. 38 (PDF 40)
+limitations:
+- A shared unit name can conceal different instrument lengths.
+measurement:
+  value: '100'
+  original: 100 feet
+  unit: ft
+  measurement_type: Chain length
+  conditions: A shared unit name can conceal different instrument lengths.
+  relation: '='

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-RULE-06
+author: codex-tx
+source: SRC-TX-RULE
+section: 22 TAC §138.93
+page: '100'
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plats and certification
+finding: For subdivision plats sent to a political subdivision for review and recording, the Act and board
+  rules govern perimeter delineation.
+classification: legal
+applicability: Texas · Plats and certification. Other platting requirements depend on state and local codes
+  and ordinances.
+exceptions: []
+locator: 22 TAC §138.93, p. 100
+limitations:
+- Other platting requirements depend on state and local codes and ordinances.
+provision:
+  jurisdiction: Texas
+  activity: Plats and certification
+  actors:
+  - Surveyor preparing or certifying the identified plat
+  trigger: For subdivision plats sent to a political subdivision for review and recording, the Act and board
+    rules govern perimeter delineation.
+  exemptions: []
+  effective: 2021-04-01
+  expires: null
+  binding: conditional

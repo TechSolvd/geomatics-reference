@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-LAW-07
+author: codex-sc
+source: SRC-SC-LAW
+section: § 40-22-20(26)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Mapping and construction
+finding: Photogrammetric terrain or fixed-object determination from remote data and related GIS data production
+  are distinct licensed disciplines.
+classification: legal
+applicability: South Carolina · Mapping and construction. Screen GIS analysis, reporting and § 40-22-290 exclusions.
+  The text does not classify LiDAR by name.
+exceptions: []
+locator: § 40-22-20(26), (b)–(c)
+limitations:
+- Screen GIS analysis, reporting and § 40-22-290 exclusions. The text does not classify LiDAR by name.
+provision:
+  jurisdiction: South Carolina
+  activity: Mapping and construction
+  actors:
+  - Providers of the specified mapping or layout work
+  trigger: Photogrammetric terrain or fixed-object determination from remote data and related GIS data production
+    are distinct licensed disciplines.
+  exemptions: []
+  effective: 2016-06-03
+  expires: null
+  binding: conditional

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-LAW-03
+author: codex-tx
+source: SRC-TX-LAW
+section: §1071.251(a)–(d)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Practice requires registration, licensure or certification under this chapter. Offering professional
+  surveying requires registration or licensure.
+classification: legal
+applicability: Texas · Licensure and entry. Certification alone does not authorize an offer. Check separate
+  supervision and entity provisions.
+exceptions: []
+locator: §1071.251(a)–(d)
+limitations:
+- Certification alone does not authorize an offer. Check separate supervision and entity provisions.
+provision:
+  jurisdiction: Texas
+  activity: Licensure and entry
+  actors:
+  - Practitioners, applicants or firms within the cited route
+  trigger: Practice requires registration, licensure or certification under this chapter. Offering professional
+    surveying requires registration or licensure.
+  exemptions: []
+  effective: 2003-06-01
+  expires: null
+  binding: conditional

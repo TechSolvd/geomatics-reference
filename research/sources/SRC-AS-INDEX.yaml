@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-AS-INDEX
+title: Standards Documents
+publisher: American Society for Photogrammetry and Remote Sensing
+source_type: agency
+jurisdiction: International
+edition: Online catalogue, Published Standards
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://community.asprs.org/leadership-restricted/leadership-content/public-documents/standards
+rights: © ASPRS. Cite public bibliographic facts and announcement or short technical excerpts for research
+  only. No standard, tables or journal text redistributed.
+sharing: excerpt-only
+digest: 0598db7c965f6794c451dd58d9b07d55337aa985b31d1976b2d94f4d53237ed5
+author: codex-as
+notes: Issuer catalogue listing. No catalogue publication date identified. This is metadata about a standard,
+  not the full normative text.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+- Descriptive material only. Full normative provisions and project adoption are outside this evidence.

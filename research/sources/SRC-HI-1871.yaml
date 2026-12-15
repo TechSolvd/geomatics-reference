@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-HI-1871
+title: Manual of Instructions for the Survey of the Public Lands of the United States
+publisher: General Land Office
+source_type: archive
+jurisdiction: United States
+edition: '1871'
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.ntc.blm.gov/system/files/legacy/uploads/14246/1871_Instructions_to_the_S_G.pdf
+rights: Public historical or agency reference. Credit the named publisher. Only original paraphrases and citations
+  in the repository. Exclude scans and later editorial additions.
+sharing: public
+digest: 57a8e565c4a31c789c4731b95712ee2e484759c7a363019ab3c6854d3823af57
+author: codex-hi
+notes: Historical U.S. instructions. BLM-hosted digitization. Check OCR against page. Preserve attribution
+  and avoid reproduction.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

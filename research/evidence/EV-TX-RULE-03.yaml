@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-RULE-03
+author: codex-tx
+source: SRC-TX-RULE
+section: 22 TAC §138.85(1)–(5)
+page: '99'
+discipline: Land surveying
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: Boundary delineation requires retracing original survey work with attention to seniority, title records,
+  physical evidence, intent and priority of calls.
+classification: legal
+applicability: Texas · Retracement and period evidence. Where requisite monuments are absent, document other
+  appropriate physical support in a sketch or report. Texas statutes and case law apply.
+exceptions: []
+locator: 22 TAC §138.85(1)–(5), p. 99
+limitations:
+- Where requisite monuments are absent, document other appropriate physical support in a sketch or report.
+  Texas statutes and case law apply.
+provision:
+  jurisdiction: Texas
+  activity: Retracement and period evidence
+  actors:
+  - Surveyors working under the cited land system
+  trigger: Boundary delineation requires retracing original survey work with attention to seniority, title
+    records, physical evidence, intent and priority of calls.
+  exemptions: []
+  effective: 2021-04-01
+  expires: null
+  binding: conditional

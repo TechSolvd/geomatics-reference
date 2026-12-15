@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-LAW-07
+author: codex-tx
+source: SRC-TX-LAW
+section: §1071.351(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plats and certification
+finding: A registrant or licensee can endorse an uncredentialed preparer’s plat only under the directly supervised
+  employee exception.
+classification: legal
+applicability: Texas · Plats and certification. Uncredentialed personnel cannot control the final surveying
+  product.
+exceptions: []
+locator: §1071.351(a), (d)–(e)
+limitations:
+- Uncredentialed personnel cannot control the final surveying product.
+provision:
+  jurisdiction: Texas
+  activity: Plats and certification
+  actors:
+  - Surveyor preparing or certifying the identified plat
+  trigger: A registrant or licensee can endorse an uncredentialed preparer’s plat only under the directly supervised
+    employee exception.
+  exemptions: []
+  effective: 2003-06-01
+  expires: null
+  binding: conditional

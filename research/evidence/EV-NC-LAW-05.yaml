@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-05
+author: codex-nc
+source: SRC-NC-LAW
+section: G.S. 89C-2
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Practice, offers and professional surveyor representations generally require personal licensure.
+classification: legal
+applicability: North Carolina · Licensure and entry. See §89C-25 exceptions and separate firm obligations under
+  §89C-24. S.L. 1998-118 §§1, 26.
+exceptions: []
+locator: G.S. 89C-2, second and third sentences
+limitations:
+- See §89C-25 exceptions and separate firm obligations under §89C-24. S.L. 1998-118 §§1, 26.
+provision:
+  jurisdiction: North Carolina
+  activity: Licensure and entry
+  actors:
+  - Practitioners, applicants or firms within the cited route
+  trigger: Practice, offers and professional surveyor representations generally require personal licensure.
+  exemptions: []
+  effective: 1998-08-27
+  expires: null
+  binding: conditional

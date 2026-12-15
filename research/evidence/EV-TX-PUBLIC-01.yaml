@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-PUBLIC-01
+author: codex-tx
+source: SRC-TX-PUBLIC
+section: §21.041(3)–(5)
+page: null
+discipline: Land surveying
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: Texas public-land survey field notes identify land through calls and connections measured in varas
+  and include a diagram and beginning-point state plane coordinates.
+classification: legal
+applicability: Texas · Retracement and period evidence. Public land only. See (5) for systems and reference
+  data and the remainder of the section for full contents.
+exceptions: []
+locator: §21.041(3)–(5)
+limitations:
+- Public land only. See (5) for systems and reference data and the remainder of the section for full contents.
+provision:
+  jurisdiction: Texas
+  activity: Retracement and period evidence
+  actors:
+  - Surveyors working under the cited land system
+  trigger: Texas public-land survey field notes identify land through calls and connections measured in varas
+    and include a diagram and beginning-point state plane coordinates.
+  exemptions: []
+  effective: 2021-09-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AS-OVERVIEW-01
+author: codex-as
+source: SRC-AS-OVERVIEW
+section: pp. 249–250
+page: 249–250
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: Compare mapped planimetric coordinates to more accurate reference coordinates and express the horizontal
+  class using horizontal root mean square error (RMSE).
+classification: fact
+applicability: International · Digital positional accuracy. For orthophotos use unambiguously identifiable
+  points. Class selection depends on project needs.
+exceptions: []
+locator: pp. 249–250, Horizontal Positional Accuracy and Accuracy Assessment
+limitations:
+- For orthophotos use unambiguously identifiable points. Class selection depends on project needs.

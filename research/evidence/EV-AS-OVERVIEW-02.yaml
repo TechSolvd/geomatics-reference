@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AS-OVERVIEW-02
+author: codex-as
+source: SRC-AS-OVERVIEW
+section: pp. 249–250
+page: 249–250
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: Assess vertical error by comparing interpolated elevations with higher-accuracy checkpoints. Nonvegetated
+  vertical RMSE drives acceptance while vegetated performance is reported separately.
+classification: fact
+applicability: International · Digital positional accuracy. Prior agreements may change vegetated acceptance
+  criteria. Separate internal swath consistency from absolute accuracy.
+exceptions: []
+locator: pp. 249–250, Vertical Positional Accuracy and Accuracy Assessment
+limitations:
+- Prior agreements may change vegetated acceptance criteria. Separate internal swath consistency from absolute
+  accuracy.

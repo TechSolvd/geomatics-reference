@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-06
+author: codex-nc
+source: SRC-NC-LAW
+section: G.S. 89C-13(b)(1a) introductory text and final paragraphs of (b)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Applicants need good character, five references including three qualifying knowledgeable referees,
+  supervised work exhibits and an eligible pathway.
+classification: legal
+applicability: North Carolina · Licensure and entry. Additional chapter requirements apply. The 2026 intern
+  reference change is distinct from professional licensure.
+exceptions: []
+locator: G.S. 89C-13(b)(1a) introductory text and final paragraphs of (b)
+limitations:
+- Additional chapter requirements apply. The 2026 intern reference change is distinct from professional licensure.
+provision:
+  jurisdiction: North Carolina
+  activity: Licensure and entry
+  actors:
+  - Practitioners, applicants or firms within the cited route
+  trigger: Applicants need good character, five references including three qualifying knowledgeable referees,
+    supervised work exhibits and an eligible pathway.
+  exemptions: []
+  effective: 2026-10-01
+  expires: null
+  binding: conditional

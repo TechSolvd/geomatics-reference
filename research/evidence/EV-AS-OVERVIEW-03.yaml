@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AS-OVERVIEW-03
+author: codex-as
+source: SRC-AS-OVERVIEW
+section: p. 250
+page: '250'
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: Keep checkpoints independent of image triangulation and LiDAR boresight calibration. Distribute them
+  across the project and target at least twice the product accuracy.
+classification: fact
+applicability: International · Digital positional accuracy. Terrain and access may constrain distribution.
+  Document departures and survey quality.
+exceptions: []
+locator: p. 250, Accuracy Assessment, conditions 1–3
+limitations:
+- Terrain and access may constrain distribution. Document departures and survey quality.

@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-NC-RULE
+title: 21 NCAC 56. Engineers and Surveyors, Section .1600
+publisher: North Carolina State Board of Examiners for Engineers and Surveyors
+source_type: rule
+jurisdiction: North Carolina
+edition: Board copy in March 2023 upload directory, section .1600
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.ncbels.org/wp-content/uploads/2023/03/21-NCAC-56-Board-Rules.pdf
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: 082bbf8afeaeae3e71b7d8559b1bed9881030029723a5ec445bc59fc34f138e2
+author: codex-nc
+notes: Board copy checked against the OAH text for the cited sections. OAH direct retrieval timed out. Dates
+  identify amendment histories in this snapshot. Later amendments and incorporated FGDC editions need confirmation
+  before use.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-HI-NOAA
+title: Why the Four Corners Monument is in Exactly the Right Place
+publisher: NOAA National Geodetic Survey
+source_type: agency
+jurisdiction: United States
+edition: May 15, 2009, updated May 16, 2017
+published: 2009-05-15
+effective: null
+accessed: 2026-12-15
+url: https://geodesy.noaa.gov/INFO/fourcorners.shtml
+rights: Public historical or agency reference. Credit the named publisher. Only original paraphrases and citations
+  in the repository. Exclude scans and later editorial additions.
+sharing: public
+digest: f53ab9e4dc7340cfb3260e0c7154c9ace8b7a790fab1e58a33493915cddf99c2
+author: codex-hi
+notes: Federal retrospective on one monument. No inference about other boundaries or historical survey methods.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

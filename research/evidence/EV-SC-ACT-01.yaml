@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-ACT-01
+author: codex-sc
+source: SRC-SC-ACT
+section: H.3722 action history
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Licensure and entry
+finding: Act 58 recast the licensing prohibition effective June 6, 2007.
+classification: legal
+applicability: South Carolina · Licensure and entry. Historical amendment. Consult the current codification.
+exceptions: []
+locator: H.3722 action history, 6/14/2007 effective-date entry and § 1, § 40-22-30
+limitations:
+- Historical amendment. Consult the current codification.
+provision:
+  jurisdiction: South Carolina
+  activity: Licensure and entry
+  actors:
+  - Practitioners, applicants or firms within the cited route
+  trigger: Act 58 recast the licensing prohibition effective June 6, 2007.
+  exemptions: []
+  effective: 2007-06-06
+  expires: null
+  binding: conditional

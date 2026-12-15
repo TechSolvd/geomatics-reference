@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-HI-NIST
+title: 'U.S. Survey Foot: Revised Unit Conversion Factors'
+publisher: National Institute of Standards and Technology
+source_type: agency
+jurisdiction: United States
+edition: Updated February 3, 2026
+published: 2019-09-23
+effective: null
+accessed: 2026-12-15
+url: https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors
+rights: Public historical or agency reference. Credit the named publisher. Only original paraphrases and citations
+  in the repository. Exclude scans and later editorial additions.
+sharing: public
+digest: a5d59a61fe480f4e4f2eff623ab0e2992f24361f06fdb8afe9024b22905e80d1
+author: codex-hi
+notes: Created September 23, 2019. Federal measurement reference. Retain historic definitions where applicable.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-RULE-14
+author: codex-nc
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1606(a)(3)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Mapping and construction
+finding: Airborne and spaceborne survey methods include LiDAR and photogrammetry for topographic or planimetric
+  work.
+classification: legal
+applicability: North Carolina · Mapping and construction. Classification concerns survey products. Terrestrial
+  scans and sensor-only licensure conclusions fall outside this finding.
+exceptions: []
+locator: 21 NCAC 56 .1606(a)(3)
+limitations:
+- Classification concerns survey products. Terrestrial scans and sensor-only licensure conclusions fall outside
+  this finding.
+provision:
+  jurisdiction: North Carolina
+  activity: Mapping and construction
+  actors:
+  - Providers of the specified mapping or layout work
+  trigger: Airborne and spaceborne survey methods include LiDAR and photogrammetry for topographic or planimetric
+    work.
+  exemptions: []
+  effective: 2014-08-01
+  expires: null
+  binding: conditional

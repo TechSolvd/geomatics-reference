@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-HI-USDA
+title: Chemical Control of Brush Regrowth on Fuel-Breaks
+publisher: USDA Forest Service
+source_type: agency
+jurisdiction: United States
+edition: Fuel-Break Report 11, December 1, 1963
+published: 1963-12-01
+effective: null
+accessed: 2026-12-15
+url: https://www.fs.usda.gov/psw/publications/ff/psw_1963_fuelbreak11.pdf
+rights: Public historical or agency reference. Credit the named publisher. Only original paraphrases and citations
+  in the repository. Exclude scans and later editorial additions.
+sharing: public
+digest: 46d9b6182b95e6af47dc5a0e7179d21d81f32ee14cfcdd8ee15cff6b2c6adefd
+author: codex-hi
+notes: Joint forestry report, selected unit facts from table 10 only. Its SI values are rounded. Preserve original
+  attribution and exclude reproductions.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

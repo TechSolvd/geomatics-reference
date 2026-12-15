@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-RULE-15
+author: codex-nc
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1608(a)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Mapping and construction
+finding: Specified GIS feature surveys require a Board-licensed surveyor absent a §89C-25 exemption.
+classification: legal
+applicability: North Carolina · Mapping and construction. Check the enumerated tasks and later §89C-3 amendment.
+  GIS Class B differs from boundary Class B.
+exceptions: []
+locator: 21 NCAC 56 .1608(a)
+limitations:
+- Check the enumerated tasks and later §89C-3 amendment. GIS Class B differs from boundary Class B.
+provision:
+  jurisdiction: North Carolina
+  activity: Mapping and construction
+  actors:
+  - Providers of the specified mapping or layout work
+  trigger: Specified GIS feature surveys require a Board-licensed surveyor absent a §89C-25 exemption.
+  exemptions: []
+  effective: 2014-08-01
+  expires: null
+  binding: conditional

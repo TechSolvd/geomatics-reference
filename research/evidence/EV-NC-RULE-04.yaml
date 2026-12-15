@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-RULE-04
+author: codex-nc
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1603(2) angular closure
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary accuracy
+finding: Class A angular misclosure limit is 20 arcseconds multiplied by the square root of angles turned.
+classification: legal
+applicability: North Carolina · Boundary accuracy. Class A (urban) boundary surveys. Report preadjustment precision
+  ratio or positional accuracy.
+exceptions: []
+locator: 21 NCAC 56 .1603(2) angular closure
+limitations:
+- Class A (urban) boundary surveys. Report preadjustment precision ratio or positional accuracy.
+provision:
+  jurisdiction: North Carolina
+  activity: Boundary accuracy
+  actors:
+  - Surveyor responsible for the selected service or class
+  trigger: Class A angular misclosure limit is 20 arcseconds multiplied by the square root of angles turned.
+  exemptions: []
+  effective: 2020-07-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '20'
+  original: 20 seconds
+  unit: arcseconds
+  measurement_type: Angular closure coefficient
+  conditions: Multiply by square root of angles turned. Class A (urban) boundary surveys. Report preadjustment
+    precision ratio or positional accuracy.
+  relation: <=
+  survey_class: A

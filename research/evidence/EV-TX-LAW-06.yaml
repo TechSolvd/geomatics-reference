@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-LAW-06
+author: codex-tx
+source: SRC-TX-LAW
+section: §1071.004
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The chapter dispenses with an RPLS for an easement or construction estimate involving no monumentation,
+  delineation or preparation of a metes-and-bounds description.
+classification: legal
+applicability: Texas · Exceptions to licensure. Do not generalize to construction staking or boundary layout.
+  Obtain advice on ambiguous easement applications.
+exceptions: []
+locator: §1071.004
+limitations:
+- Do not generalize to construction staking or boundary layout. Obtain advice on ambiguous easement applications.
+provision:
+  jurisdiction: Texas
+  activity: Exceptions to licensure
+  actors:
+  - Persons invoking the specified exception
+  trigger: The chapter dispenses with an RPLS for an easement or construction estimate involving no monumentation,
+    delineation or preparation of a metes-and-bounds description.
+  exemptions:
+  - Do not generalize to construction staking or boundary layout. Obtain advice on ambiguous easement applications.
+  effective: 2003-06-01
+  expires: null
+  binding: conditional

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-LAW-06
+author: codex-sc
+source: SRC-SC-LAW
+section: § 40-22-20(26)(a)(1)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Mapping and construction
+finding: Fixed-work alignment or elevation layout can fall within land surveying.
+classification: legal
+applicability: South Carolina · Mapping and construction. Assess actual construction tasks and § 40-22-280
+  exceptions separately.
+exceptions: []
+locator: § 40-22-20(26)(a)(1)
+limitations:
+- Assess actual construction tasks and § 40-22-280 exceptions separately.
+provision:
+  jurisdiction: South Carolina
+  activity: Mapping and construction
+  actors:
+  - Providers of the specified mapping or layout work
+  trigger: Fixed-work alignment or elevation layout can fall within land surveying.
+  exemptions: []
+  effective: 2016-06-03
+  expires: null
+  binding: conditional

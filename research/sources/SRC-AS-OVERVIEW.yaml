@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-AS-OVERVIEW
+title: Overview of the ASPRS Positional Accuracy Standards for Digital Geospatial Data
+publisher: American Society for Photogrammetry and Remote Sensing
+source_type: supplement
+jurisdiction: International
+edition: Qassim Abdullah, Photogrammetric Engineering & Remote Sensing 91(5), May 2025, pp. 247–255, DOI 10.14358/PERS.247
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://my.asprs.org/Common/Uploaded%20files/PERS/Full%20Issues/Public/PERS%20Public%202025-05.pdf
+rights: © ASPRS. Cite public bibliographic facts and announcement or short technical excerpts for research
+  only. No standard, tables or journal text redistributed. PE&RS May 2025 copyright notice permits short quotations
+  for technical papers. Credit Qassim Abdullah.
+sharing: excerpt-only
+digest: 1c0cfac5b0145bc5a58dd80a5183ec23dc0708073e9c822539c702d9cb0ad42d
+author: codex-as
+notes: © 2025 ASPRS. Public author overview, not the adopted text. No exact publication day shown. Use original
+  paraphrases only. Check rights before provider processing.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.
+- Descriptive material only. Full normative provisions and project adoption are outside this evidence.

@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-TEXT-02
+author: codex-hi
+source: SRC-HI-TEXT
+section: §§ 716
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: Stanley describes lengthening in use and checking working chains against standards or a reference
+  baseline.
+classification: historical
+applicability: United Kingdom · Retracement and period evidence. No measured correction for a particular chain
+  follows from this account.
+exceptions: []
+locator: §§ 716, 723, Land Chains and Standard Chains
+limitations:
+- No measured correction for a particular chain follows from this account.

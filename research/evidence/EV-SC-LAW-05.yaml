@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-LAW-05
+author: codex-sc
+source: SRC-SC-LAW
+section: § 40-22-280(A)(4)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: Covered full-time, non-temporary federal employees surveying officially for federal government in-state
+  need applicable federal statutory authority for this exception.
+classification: legal
+applicability: South Carolina · Exceptions to licensure. Identify the authorizing federal law in each case.
+exceptions: []
+locator: § 40-22-280(A)(4)
+limitations:
+- Identify the authorizing federal law in each case.
+provision:
+  jurisdiction: South Carolina
+  activity: Exceptions to licensure
+  actors:
+  - Persons invoking the specified exception
+  trigger: Covered full-time, non-temporary federal employees surveying officially for federal government in-state
+    need applicable federal statutory authority for this exception.
+  exemptions:
+  - Identify the authorizing federal law in each case.
+  effective: 2016-06-03
+  expires: null
+  binding: conditional

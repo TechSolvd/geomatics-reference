@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-PUBLIC-02
+author: codex-tx
+source: SRC-TX-PUBLIC
+section: §21.042(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-PLAT
+subject: Plats and certification
+finding: Public-land survey certification addresses correctness, legality, actual fieldwork and the book and
+  page recording the field notes.
+classification: legal
+applicability: Texas · Plats and certification. Deputy surveys also require specified county surveyor certifications.
+exceptions: []
+locator: §21.042(a)–(b)
+limitations:
+- Deputy surveys also require specified county surveyor certifications.
+provision:
+  jurisdiction: Texas
+  activity: Plats and certification
+  actors:
+  - Surveyor preparing or certifying the identified plat
+  trigger: Public-land survey certification addresses correctness, legality, actual fieldwork and the book
+    and page recording the field notes.
+  exemptions: []
+  effective: 1977-09-01
+  expires: null
+  binding: conditional

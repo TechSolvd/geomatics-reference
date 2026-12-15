@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-SC-ACT
+title: Act 58 of 2007 (H.3722), engineers and land surveyors
+publisher: South Carolina General Assembly
+source_type: statute
+jurisdiction: South Carolina
+edition: 2007 Act 58
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.scstatehouse.gov/sess117_2007-2008/bills/3722
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: cf1e7eec42a600843eb322fbf633e3189d3b70f95b7a46907e8ba1ed6bee369b
+author: codex-sc
+notes: Session law for date tracing only. Later amendments and renumbering apply. Use legislative text and
+  citation only.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

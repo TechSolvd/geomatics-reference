@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-NIST-04
+author: codex-hi
+source: SRC-HI-NIST
+section: Conversion table
+page: null
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Measurement units
+finding: A 66-foot chain measures exactly 20.1168 m using international feet and approximately 20.116840234
+  m using U.S. survey feet.
+classification: historical
+applicability: United States · Measurement units. The legacy definition remains relevant to historical work.
+  These conversions cannot establish an original instrument’s length.
+exceptions: []
+locator: Conversion table, foot and chain rows and note (a)
+limitations:
+- The legacy definition remains relevant to historical work. These conversions cannot establish an original
+  instrument’s length.

@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AS-NEWS-03
+author: codex-as
+source: SRC-AS-NEWS
+section: June 28 announcement
+page: null
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: Edition 2 accounts for checkpoint survey accuracy in the product assessment and drops 95% confidence
+  as an accuracy measure.
+classification: fact
+applicability: International · Digital positional accuracy. Do not automatically equate older confidence-based
+  specifications with new classes.
+exceptions: []
+locator: June 28 announcement, significant changes items 1 and 3
+limitations:
+- Do not automatically equate older confidence-based specifications with new classes.

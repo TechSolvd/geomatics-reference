@@ -1,0 +1,19 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AS-OVERVIEW-06
+author: codex-as
+source: SRC-AS-OVERVIEW
+section: Addenda discussion
+page: null
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: UAS guidance distinguishes image-based mapping from airborne laser scanning workflows.
+classification: fact
+applicability: International · Digital positional accuracy. Select assessment by deliverable and sensor. Platform
+  choice alone does not set the class.
+exceptions: []
+locator: Addenda discussion, Addendum V
+limitations:
+- Select assessment by deliverable and sensor. Platform choice alone does not set the class.

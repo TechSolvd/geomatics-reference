@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-TX-LAW
+title: Texas Occupations Code, Chapter 1071, Land Surveyors
+publisher: Texas Legislature
+source_type: statute
+jurisdiction: Texas
+edition: Online codification of Chapter 1071
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://tcss.legis.texas.gov/resources/OC/htm/OC.1071.htm
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: c558e858123784defbf408571512b9d2e1767a9c156584d8d81aab4fe268e841
+author: codex-tx
+notes: Individual dates follow enactment and amendment notes. HB 2179 of 2005 §1 revised §1071.002(6). HB 1523
+  of 2019 §1.51 revised only subdivision (1) of that section. No single chapter commencement or publication
+  date used.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-TX-VARA
+title: The Archives
+publisher: Texas General Land Office
+source_type: agency
+jurisdiction: Texas
+edition: Exhibit announcement of March 16, 2015
+published: 2015-03-16
+effective: null
+accessed: 2026-12-15
+url: https://www.glo.texas.gov/es/node/13016
+rights: Public historical or agency reference. Credit the named publisher. Only original paraphrases and citations
+  in the repository. Exclude scans and later editorial additions.
+sharing: public
+digest: 0ce1b0bfaa28584cc5639f561dd4344ce5b7acedd212784ac01238447282e6a7
+author: codex-tx
+notes: Agency account of an archival item. No direct comparison with the original town survey. No legal commencement
+  applies. Preserve attribution and omit the reproduced survey passage.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-SC-RULE-10
+author: codex-sc
+source: SRC-SC-RULE
+section: R. 49-460(E)(1)–(4)
+page: 29–30
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Mapping and construction
+finding: For covered nonpreliminary photogrammetric products, the rule refers to specified FGDC accuracy standards
+  with ASPRS as fallback.
+classification: legal
+applicability: South Carolina · Mapping and construction. FGDC Chapter 3 incorporation and ASPRS edition need
+  separate tracing. Similar airborne measurement technology may warrant LiDAR review. Avoid blanket adoption.
+exceptions: []
+locator: R. 49-460(E)(1)–(4), PDF pp. 29–30
+limitations:
+- FGDC Chapter 3 incorporation and ASPRS edition need separate tracing. Similar airborne measurement technology
+  may warrant LiDAR review. Avoid blanket adoption.
+provision:
+  jurisdiction: South Carolina
+  activity: Mapping and construction
+  actors:
+  - Providers of the specified mapping or layout work
+  trigger: For covered nonpreliminary photogrammetric products, the rule refers to specified FGDC accuracy
+    standards with ASPRS as fallback.
+  exemptions: []
+  effective: 2022-05-27
+  expires: null
+  binding: conditional

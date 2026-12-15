@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-RULE-01
+author: codex-tx
+source: SRC-TX-RULE
+section: 22 TAC §138.83
+page: '99'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary accuracy
+finding: The chosen measurement equipment and methods must meet the accuracy and tolerances the service demands.
+classification: legal
+applicability: Texas · Boundary accuracy. No fixed ratio appears in this rule. Check service-specific requirements
+  and the scope in §138.81.
+exceptions: []
+locator: 22 TAC §138.83, first sentence, p. 99
+limitations:
+- No fixed ratio appears in this rule. Check service-specific requirements and the scope in §138.81.
+provision:
+  jurisdiction: Texas
+  activity: Boundary accuracy
+  actors:
+  - Surveyor responsible for the selected service or class
+  trigger: The chosen measurement equipment and methods must meet the accuracy and tolerances the service demands.
+  exemptions: []
+  effective: 2021-04-01
+  expires: null
+  binding: conditional

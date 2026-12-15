@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-1871-01
+author: codex-hi
+source: SRC-HI-1871
+section: Process of Chaining
+page: '8'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: Two-pole chaining used ten forward pin placements per five reported chains. Both crew members called
+  and registered the tally.
+classification: historical
+applicability: United States · Retracement and period evidence. This independent count limited opportunities
+  for tally mistakes. It does not establish achieved precision.
+exceptions: []
+locator: Process of Chaining, item 4, p. 8 (PDF 14)
+limitations:
+- This independent count limited opportunities for tally mistakes. It does not establish achieved precision.

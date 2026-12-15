@@ -1,0 +1,19 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AS-NEWS-05
+author: codex-as
+source: SRC-AS-NEWS
+section: June 28 announcement
+page: null
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: LiDAR vegetated vertical accuracy lost its pass/fail criterion in Edition 2.
+classification: fact
+applicability: International · Digital positional accuracy. This does not remove assessment and reporting or
+  displace separately agreed acceptance criteria.
+exceptions: []
+locator: June 28 announcement, significant changes item 4
+limitations:
+- This does not remove assessment and reporting or displace separately agreed acceptance criteria.

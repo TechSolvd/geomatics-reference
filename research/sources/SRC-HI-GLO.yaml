@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-HI-GLO
+title: Instructions to the Surveyors General of Public Lands of the United States
+publisher: General Land Office
+source_type: archive
+jurisdiction: United States
+edition: 1855, Kansas Society of Land Surveyors PDF adaptation 1999
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://az.blm.gov/surveys/Library/1855_Manual.pdf
+rights: Public historical or agency reference. Credit the named publisher. Only original paraphrases and citations
+  in the repository. Exclude scans and later editorial additions.
+sharing: public
+digest: 916673611e3deda83ec80119ec90791967d5873f7a5cc43ba2338f3881788f18
+author: codex-hi
+notes: Original U.S. instructions for districts established in or since 1850. Cite period text only. Exclude
+  later editorial matter.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

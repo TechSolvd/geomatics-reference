@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-GLO-04
+author: codex-hi
+source: SRC-HI-GLO
+section: Diagram A instructions for T. 1 N.
+page: 21–22
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: The example requires retracing when the eastbound trial line strikes the eastern boundary more than
+  three chains and fifty links from the established corner.
+classification: historical
+applicability: United States · Retracement and period evidence. A specific township check, not observed accuracy.
+  The instructions also discuss length discrepancies.
+exceptions: []
+locator: Diagram A instructions for T. 1 N., R. 1 W., points 2–4, pp. 21–22 (PDF 27–28)
+limitations:
+- A specific township check, not observed accuracy. The instructions also discuss length discrepancies.

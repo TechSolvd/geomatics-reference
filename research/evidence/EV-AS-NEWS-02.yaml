@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-AS-NEWS-02
+author: codex-as
+source: SRC-AS-NEWS
+section: June 28 announcement
+page: null
+discipline: Remote sensing
+subject_id: SUB-REMOTE
+subject: Digital positional accuracy
+finding: Six guidance addenda cover general practice, field control and checkpoints, photogrammetry, LiDAR,
+  UAS and oblique imagery.
+classification: fact
+applicability: International · Digital positional accuracy. Applicability depends on product and collection
+  method. This list supplies no sensor-specific acceptance limits.
+exceptions: []
+locator: June 28 announcement, significant changes item 8
+limitations:
+- Applicability depends on product and collection method. This list supplies no sensor-specific acceptance
+  limits.

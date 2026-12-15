@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-LAW-01
+author: codex-tx
+source: SRC-TX-LAW
+section: §1071.002(6)(A)(i)–(iii)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Scope of surveying
+finding: Professional surveying includes specialized measurement for locating property boundaries, laying out
+  land or subdivisions and documenting those surveys.
+classification: legal
+applicability: Texas · Scope of surveying. Examples within a broader definition covering similar professional
+  practices.
+exceptions: []
+locator: §1071.002(6)(A)(i)–(iii)
+limitations:
+- Examples within a broader definition covering similar professional practices.
+provision:
+  jurisdiction: Texas
+  activity: Scope of surveying
+  actors:
+  - Persons performing the defined activity
+  trigger: Professional surveying includes specialized measurement for locating property boundaries, laying
+    out land or subdivisions and documenting those surveys.
+  exemptions: []
+  effective: 2005-06-17
+  expires: null
+  binding: conditional

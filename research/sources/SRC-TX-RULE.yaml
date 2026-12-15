@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: SRC-TX-RULE
+title: Texas Engineering and Land Surveying Practice Acts and Rules, 22 TAC Chapter 138
+publisher: Texas Board of Professional Engineers and Land Surveyors
+source_type: rule
+jurisdiction: Texas
+edition: Compilation effective June 18, 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://pels.texas.gov/downloads/lawrules.pdf
+rights: Public legal text. Original paraphrase and citation only. Preserve publisher attribution. Exclude third-party
+  incorporated materials.
+sharing: public
+digest: ba15ab9571e0a90e818153dcbb3ad82ed696b54e9d8d3581e1b548cf43a2bdb5
+author: codex-tx
+notes: Read the board compilation on printed pages 99–100. Dates from individual rule source notes. Check the
+  Secretary of State for subsequent amendments. No local subdivision ordinances reviewed.
+limitations:
+- No single effective date assigned to this source. Undated fields lack a confirmed exact date or do not apply.

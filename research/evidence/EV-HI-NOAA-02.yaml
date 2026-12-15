@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-NOAA-02
+author: codex-hi
+source: SRC-HI-NOAA
+section: After the Robbins letter
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: NGS estimated an offset of about 1800 feet or less between intended and actual locations, with uncertainty
+  from reference-system changes and starting control.
+classification: historical
+applicability: United States · Retracement and period evidence. A retrospective case estimate cannot establish
+  typical compass or chain precision.
+exceptions: []
+locator: After the Robbins letter, paragraphs estimating offset and discussing geodetic systems
+limitations:
+- A retrospective case estimate cannot establish typical compass or chain precision.

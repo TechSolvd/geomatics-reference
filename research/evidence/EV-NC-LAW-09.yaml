@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-LAW-09
+author: codex-nc
+source: SRC-NC-LAW
+section: G.S. 89C-25(12)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Exceptions to licensure
+finding: The chapter excludes deposition or trial testimony and specified preparatory expert reports.
+classification: legal
+applicability: North Carolina · Exceptions to licensure. Limited to the stated activities and referenced procedural
+  rule. See S.L. 2026-41 §38A.1(k), (n).
+exceptions: []
+locator: G.S. 89C-25(12)
+limitations:
+- Limited to the stated activities and referenced procedural rule. See S.L. 2026-41 §38A.1(k), (n).
+provision:
+  jurisdiction: North Carolina
+  activity: Exceptions to licensure
+  actors:
+  - Persons invoking the specified exception
+  trigger: The chapter excludes deposition or trial testimony and specified preparatory expert reports.
+  exemptions:
+  - Limited to the stated activities and referenced procedural rule. See S.L. 2026-41 §38A.1(k), (n).
+  effective: 2026-10-01
+  expires: null
+  binding: conditional

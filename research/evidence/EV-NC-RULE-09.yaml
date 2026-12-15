@@ -1,0 +1,43 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-NC-RULE-09
+author: codex-nc
+source: SRC-NC-RULE
+section: 21 NCAC 56 .1603(3) positional accuracy
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary accuracy
+finding: Class B positional testing limits each 95% error ellipse axis to 0.12 feet or 0.037 meters plus 90
+  ppm.
+classification: legal
+applicability: North Carolina · Boundary accuracy. Class B control and boundary surveys. Each control point
+  or property corner relative to referenced horizontal control or property corners. Preserve printed equivalents.
+exceptions: []
+locator: 21 NCAC 56 .1603(3) positional accuracy
+limitations:
+- Class B control and boundary surveys. Each control point or property corner relative to referenced horizontal
+  control or property corners. Preserve printed equivalents.
+provision:
+  jurisdiction: North Carolina
+  activity: Boundary accuracy
+  actors:
+  - Surveyor responsible for the selected service or class
+  trigger: Class B positional testing limits each 95% error ellipse axis to 0.12 feet or 0.037 meters plus
+    90 ppm.
+  exemptions: []
+  effective: 2020-07-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.12'
+  original: 0.12 feet
+  unit: ft
+  measurement_type: Axis limit constant
+  conditions: Class B positional testing limits each 95% error ellipse axis to 0.12 feet or 0.037 meters plus
+    90 ppm. Relative to referenced horizontal control.
+  relation: <=
+  survey_class: B
+  confidence: 95%
+  dimensionality: 2D

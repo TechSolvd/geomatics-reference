@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-NOAA-03
+author: codex-hi
+source: SRC-HI-NOAA
+section: Closing discussion of monument acceptance
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: NGS reports GPS coordinates precise to an inch or better for the accepted monument site, while treating
+  its established location as controlling.
+classification: historical
+applicability: United States · Retracement and period evidence. Case-specific agency explanation. Modern coordinate
+  quality alone cannot determine boundary rights elsewhere.
+exceptions: []
+locator: Closing discussion of monument acceptance, rebuilding and GPS surveys
+limitations:
+- Case-specific agency explanation. Modern coordinate quality alone cannot determine boundary rights elsewhere.

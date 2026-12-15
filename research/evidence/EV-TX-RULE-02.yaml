@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-TX-RULE-02
+author: codex-tx
+source: SRC-TX-RULE
+section: 22 TAC §138.83
+page: '99'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Boundary accuracy
+finding: Reported area precision must be compatible with closure precision.
+classification: legal
+applicability: Texas · Boundary accuracy. Only where area is reported. This does not specify a universal rounding
+  increment.
+exceptions: []
+locator: 22 TAC §138.83, second sentence, p. 99
+limitations:
+- Only where area is reported. This does not specify a universal rounding increment.
+provision:
+  jurisdiction: Texas
+  activity: Boundary accuracy
+  actors:
+  - Surveyor responsible for the selected service or class
+  trigger: Reported area precision must be compatible with closure precision.
+  exemptions: []
+  effective: 2021-04-01
+  expires: null
+  binding: conditional

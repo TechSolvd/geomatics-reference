@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HI-GLO-03
+author: codex-hi
+source: SRC-HI-GLO
+section: Levelling the Chain and Plumbing the Pins
+page: 3–4
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: Horizontal chaining depended on tension, levelling, short spans on steep slopes and careful vertical
+  transfer to pins.
+classification: historical
+applicability: United States · Retracement and period evidence. Departures introduce potential distance or
+  endpoint errors. Magnitude requires site evidence.
+exceptions: []
+locator: Levelling the Chain and Plumbing the Pins, item 5, pp. 3–4 (PDF 9–10)
+limitations:
+- Departures introduce potential distance or endpoint errors. Magnitude requires site evidence.
