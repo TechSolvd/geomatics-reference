@@ -8,6 +8,8 @@ subject: Design the check before observing
 evidence:
 - EV-US-NGS-LEVEL-01
 - EV-US-NGS-LEVEL-02
+- EV-US-GEO-FGCS-01
+- EV-US-GEO-FGCS-02
 classification: recommendation
 proposal: Sketch both ends of the leveling line. For each candidate benchmark, collect the published height,
   adjustment information and recovery evidence. Mark the ties that can independently test the connection.
@@ -22,6 +24,7 @@ jurisdiction_exceptions:
 - Apply NGS submission conditions only when relevant. Check the operating window and applicable order
   and class.
 limitations:
+- FGCSVERT 4.1 check criteria are specific to electronic digital bar-code leveling.
 - Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
   Independent professional and editorial decisions remain open.
 pages:

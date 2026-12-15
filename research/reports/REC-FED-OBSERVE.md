@@ -21,6 +21,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
+      "FGCSVERT 4.1 check criteria are specific to electronic digital bar-code leveling.",
       "Voluntary project guidance. Confirm current authority, competence and fitness for the intended use. Independent professional and editorial decisions remain open."
     ]
 
@@ -40,7 +41,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     [
       "EV-US-NGS-LEVEL-01",
-      "EV-US-NGS-LEVEL-02"
+      "EV-US-NGS-LEVEL-02",
+      "EV-US-GEO-FGCS-01",
+      "EV-US-GEO-FGCS-02"
     ]
 
 ## Status
