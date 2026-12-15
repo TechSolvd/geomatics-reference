@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    No common publication or commencement date. Section dates identify latest amendments in this reading copy. Render timestamps may change independently of legislative amendments.
+    Act effective April 1, 1971. No common effective date for amended provisions. Publication date unresolved. Section dates identify latest amendments in this reading copy. Render timestamps may change independently of legislative amendments.
 
 ## Limitations
 
@@ -59,10 +59,6 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Edition
 
     Michigan Compiled Laws through PA 114 of 2026, rendered December 7
-
-## Effective
-
-    2024-02-13
 
 ## Accessed
 

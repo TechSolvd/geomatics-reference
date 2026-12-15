@@ -63,7 +63,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The guide lists FS, PS and Illinois Jurisdiction examinations.
+    The agency guide states that passing FS, PS and Illinois Jurisdiction examinations is required for licensure.
 
 ## Classification
 

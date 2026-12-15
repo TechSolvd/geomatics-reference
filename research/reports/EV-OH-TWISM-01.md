@@ -46,7 +46,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    2022-Ohio-4677, ¶¶ 1–3, 60–63
+    2022-Ohio-4677, ¶¶ 1–4, 60–63
 
 ## Page
 
@@ -82,7 +82,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    2022-Ohio-4677, ¶¶ 1–3 and 60–63
+    2022-Ohio-4677, ¶¶ 1–4 and 60–63
 
 ## Conflicts
 

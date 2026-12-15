@@ -63,7 +63,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The guide requests NCEES evaluation of a foreign baccalaureate and distinguishes state requirements from NCEES criteria.
+    The guide states that an NCEES credential evaluation is required for a baccalaureate earned outside the United States and distinguishes state requirements from NCEES criteria.
 
 ## Classification
 

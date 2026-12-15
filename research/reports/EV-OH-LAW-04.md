@@ -58,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    Area contour measurements for installing or modifying a covered sewage treatment system or its components are outside this chapter. Establishing land boundaries remains reserved to professional surveyors.
+    The exclusion covers system or component plans and drawings, area contours for installation or modification, measuring and documenting the lengths and widths of the system or component area, and other measurements necessary for Chapter 3718 and its rules. Land boundary establishment remains reserved to professional surveyors.
 
 ## Classification
 

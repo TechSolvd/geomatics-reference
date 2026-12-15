@@ -42,7 +42,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    Wis. Admin. Code A-E 7.025 and 7.05 introductory text, (7)–(8)
+    Wis. Admin. Code A-E 7.02(3), 7.025 and 7.05 introductory text, (7)–(8)
 
 ## Page
 
@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    Draw a property survey map unless filing a qualifying report identifying purpose, documents and monument verification measurements. The map requires the controlling surveyor’s seal, identity, address, signature and compliance and correctness statement.
+    Draw a property survey map unless filing a qualifying report identifying purpose, documents and monument verification measurements. That report option presupposes an existing recorded or filed map and no new monuments established during the survey. The map requires the controlling surveyor’s seal, identity, address, signature and compliance and correctness statement.
 
 ## Classification
 
@@ -93,7 +93,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    Wis. Admin. Code A-E 7.025 and 7.05 introductory text, (7)–(8)
+    Wis. Admin. Code A-E 7.02(3), 7.025 and 7.05 introductory text, (7)–(8)
 
 ## Conflicts
 
