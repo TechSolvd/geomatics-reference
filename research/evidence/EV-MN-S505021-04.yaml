@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-S505021-04
+author: codex-north
+source: SRC-MN-S505021
+section: Minn. Stat. § 505.021, subd. 10
+page: null
+discipline: Land surveying
+subject_id: SUB-MONUMENT
+subject: Monument sequence
+finding: Set exterior angle and curve monuments before recording and the other designated corners within
+  one year afterward. Affix the certifying surveyor’s license number to set plat monuments.
+classification: legal
+applicability: Minnesota · Statutory plats under § 505.021
+exceptions:
+- Set witness monuments where ordinary placement is impracticable. A financial guarantee may be required.
+locator: Minn. Stat. § 505.021, subd. 10
+limitations:
+- Provision date unresolved.
+- Check 2008 chapter 225 § 3 commencement separately.
+provision:
+  jurisdiction: Minnesota
+  activity: Monument sequence
+  actors:
+  - Professional land surveyors
+  trigger: Statutory plats under § 505.021
+  exemptions:
+  - Set witness monuments where ordinary placement is impracticable. A financial guarantee may be required.
+  effective: null
+  expires: null
+  binding: unknown

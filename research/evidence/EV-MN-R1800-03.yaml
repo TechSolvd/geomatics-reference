@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-R1800-03
+author: codex-north
+source: SRC-MN-R1800
+section: Minn. R. 1800.4200, subps. 1 and 1a
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Supervision and professional responsibility
+finding: Direct supervision entails professional judgment embodied in the signed document and responsibility
+  for accuracy and adequacy. Certification is limited by credential, competence and responsible charge.
+  Multiple signers designate their respective subject matter.
+classification: legal
+applicability: Minnesota · Professional document certification
+exceptions: []
+locator: Minn. R. 1800.4200, subps. 1 and 1a
+limitations:
+- Provision date unresolved.
+- Check statutory scope and document exceptions. Electronic publication is distinct from commencement.
+provision:
+  jurisdiction: Minnesota
+  activity: Supervision and professional responsibility
+  actors:
+  - Licensees and certificate holders
+  trigger: Professional document certification
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

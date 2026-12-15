@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OH-LAW-01
+author: codex-lakes
+source: SRC-OH-LAW
+section: R.C. 4733.01(G)
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Surveying scope
+finding: Surveying includes professional measurements requiring specialized mathematics, science and law
+  for such purposes as boundary establishment or retracement, land and subdivision plats and mine surveying.
+classification: fact
+applicability: Ohio · Classifying professional measurement services
+exceptions: []
+locator: R.C. 4733.01(G)
+limitations:
+- Test contour and area products against their purpose. No sensor-specific inference.
+provision:
+  jurisdiction: Ohio
+  activity: Surveying scope
+  actors:
+  - Land surveyors
+  trigger: Classifying professional measurement services
+  exemptions: []
+  effective: 2014-06-03
+  expires: null
+  binding: unknown

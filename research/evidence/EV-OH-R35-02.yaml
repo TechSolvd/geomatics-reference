@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OH-R35-02
+author: codex-lakes
+source: SRC-OH-R35
+section: O.A.C. 4733-35-07(A)
+page: null
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Signing and sealing
+finding: Signing or sealing requires personal professional knowledge, direct supervisory control and responsibility,
+  including close involvement in preparation.
+classification: legal
+applicability: Ohio · Signing or sealing professional work
+exceptions: []
+locator: O.A.C. 4733-35-07(A)
+limitations:
+- Distinguish from general firm supervision.
+provision:
+  jurisdiction: Ohio
+  activity: Signing and sealing
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Signing or sealing professional work
+  exemptions: []
+  effective: 2008-11-24
+  expires: null
+  binding: conditional

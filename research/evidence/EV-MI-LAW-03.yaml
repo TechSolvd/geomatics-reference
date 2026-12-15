@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MI-LAW-03
+author: codex-north
+source: SRC-MI-LAW
+section: MCL 339.2001(g)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: The engineering definition includes planning, design and review of materials and completed phases
+  of work on public or private projects when engineering principles or data are required.
+classification: fact
+applicability: Michigan · Professional engineering definition
+exceptions: []
+locator: MCL 339.2001(g)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Michigan
+  activity: Engineering scope
+  actors:
+  - Professional service providers
+  trigger: Professional engineering definition
+  exemptions: []
+  effective: 1998-07-01
+  expires: null
+  binding: unknown

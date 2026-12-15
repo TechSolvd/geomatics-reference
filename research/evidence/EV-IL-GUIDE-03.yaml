@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-GUIDE-03
+author: codex-lakes
+source: SRC-IL-GUIDE
+section: Practice of Land Surveying (g)
+page: '8'
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: GIS and LIS
+finding: The manual connects electronic data or map creation, preparation or modification to activities
+  (a), (b), (d), (e), (f) and (h), distinguishing integration, display, representation or assessment of
+  such data.
+classification: fact
+applicability: Illinois · Classifying GIS and LIS operations
+exceptions: []
+locator: Practice of Land Surveying (g)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Read the referenced activities before classifying
+  a product.
+provision:
+  jurisdiction: Illinois
+  activity: GIS and LIS
+  actors:
+  - Geospatial practitioners
+  trigger: Classifying GIS and LIS operations
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

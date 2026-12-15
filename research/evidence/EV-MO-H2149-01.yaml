@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-H2149-01
+author: codex-central
+source: SRC-MO-H2149
+section: § 327.312(3), 327.331(2)–(3)
+page: 3–4
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Intern enrollment
+finding: Beginning January 1, 2024 high school graduation or equivalency and passing board-required examinations
+  support application for intern enrollment. The section sets a minimum grade of seventy percent on the
+  applicable examination for enrollment or licensure.
+classification: legal
+applicability: Missouri · 2024 and later path
+exceptions: []
+locator: § 327.312(3), 327.331(2)–(3)
+limitations:
+- Provision date unresolved.
+- Revisor lists 2022-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Intern enrollment
+  actors:
+  - Land surveyor intern applicants
+  trigger: 2024 and later path
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

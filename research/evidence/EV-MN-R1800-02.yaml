@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-R1800-02
+author: codex-north
+source: SRC-MN-R1800
+section: Minn. R. 1800.3505, subps. 3(B)(1) and 4
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Survey curriculum
+finding: The bachelor route in B includes at least 22 semester or 32 quarter credits among at least six
+  categories. Choices include GIS, geodesy, construction surveying, photogrammetry and remote sensing.
+classification: fact
+applicability: Minnesota · Approved land surveying credits
+exceptions: []
+locator: Minn. R. 1800.3505, subps. 3(B)(1) and 4
+limitations:
+- Textual scope only. Commencement unresolved.
+- Educational subjects alone do not define regulated services.
+provision:
+  jurisdiction: Minnesota
+  activity: Survey curriculum
+  actors:
+  - Surveyor applicants
+  trigger: Approved land surveying credits
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

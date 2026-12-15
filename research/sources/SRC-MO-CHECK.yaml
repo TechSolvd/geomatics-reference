@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MO-CHECK
+author: codex-central
+status: pending
+title: Survey plat checklist
+publisher: Missouri Department of Agriculture
+source_type: agency
+jurisdiction: Missouri
+edition: September 18, 2017 checklist
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://agriculture.mo.gov/weights/landsurvey/pdf/checklist-plat-review.pdf
+rights: Missouri Department of Agriculture. Attribute and paraphrase only. Limit review to brief factual
+  extracts.
+sharing: excerpt-only
+digest: 25fcf72736b5f35b7752146a154aeae5ce2ee84111135c1384b403168442e41f
+notes: Historical administrative review prompts only. No enactment inferred. Printed version date only.
+  Check current rules independently.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

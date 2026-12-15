@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-PE-01
+author: codex-lakes
+source: SRC-IN-PE
+section: 2011 compilation · IC 25-31-1-2(b), (d)
+page: '5'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering scope
+finding: The 2011 compilation connects PE registration with demonstrated qualifications and includes work
+  requiring engineering training such as planning, design and construction compliance evaluation.
+classification: fact
+applicability: Indiana · Interpreting historical engineering scope
+exceptions: []
+locator: 2011 compilation · IC 25-31-1-2(b), (d)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical unofficial engineering text only. Check current IC 25-31 and IC 25-21.5 independently.
+provision:
+  jurisdiction: Indiana
+  activity: Engineering scope
+  actors:
+  - Engineers
+  trigger: Interpreting historical engineering scope
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

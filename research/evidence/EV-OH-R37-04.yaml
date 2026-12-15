@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OH-R37-04
+author: codex-lakes
+source: SRC-OH-R37
+section: O.A.C. 4733-37-04(B), (D)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Short distance error
+finding: For reported distances below two hundred feet, linear error may not exceed 0.02 feet. Metric
+  work uses the U.S. survey foot conversion factor.
+classification: legal
+applicability: Ohio · Boundary distance under two hundred feet
+exceptions: []
+locator: O.A.C. 4733-37-04(B), (D)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Ohio
+  activity: Short distance error
+  actors:
+  - Land surveyors
+  trigger: Boundary distance under two hundred feet
+  exemptions: []
+  effective: 2022-07-27
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.02'
+  original: '0.02'
+  relation: <=
+  unit: feet
+  measurement_type: Linear error
+  conditions: Reported distance less than two hundred feet
+  survey_class: Boundary
+  methodology: Direct or indirect determination

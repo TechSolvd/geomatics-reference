@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-S833-04
+author: codex-central
+source: SRC-MO-S833
+section: § 327.272(1)(10)–(12), (2)
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Construction and terrain surveys
+finding: The list includes topographic and feature positioning, improvement mapping, measuring and drawing
+  existing improvements after construction and layout of proposed improvements. Exclusivity turns on the
+  real-property-rights test.
+classification: fact
+applicability: Missouri · Determining professional scope on a project
+exceptions: []
+locator: § 327.272(1)(10)–(12), (2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Revisor lists 2016-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Construction and terrain surveys
+  actors:
+  - Mapping and layout practitioners
+  trigger: Determining professional scope on a project
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

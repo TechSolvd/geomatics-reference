@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-S505021-02
+author: codex-north
+source: SRC-MN-S505021
+section: Minn. Stat. § 505.021, subds. 6–7
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Public ways and easements
+finding: Depict existing and dedicated public ways and locate dedicated easements mathematically. Easements
+  created on the plat are limited to drainage, public ways and utility easements. Exclude temporary easements,
+  building setbacks and building floor elevations.
+classification: legal
+applicability: Minnesota · Statutory plats under § 505.021
+exceptions: []
+locator: Minn. Stat. § 505.021, subds. 6–7
+limitations:
+- Provision date unresolved.
+- Subdivision 7 version dates to August 1, 2015 under chapter 7 and § 645.02. Subdivision 6 date unresolved.
+  Check § 505.01 definitions.
+provision:
+  jurisdiction: Minnesota
+  activity: Public ways and easements
+  actors:
+  - Professional land surveyors
+  trigger: Statutory plats under § 505.021
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

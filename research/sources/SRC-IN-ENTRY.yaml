@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-IN-ENTRY
+author: codex-lakes
+status: pending
+title: Surveyors licensing information
+publisher: Indiana Professional Licensing Agency
+source_type: agency
+jurisdiction: Indiana
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.in.gov/pla/professions/surveyors-home/surveyors-licensing-information/
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: cc922a1ac0af178714098691c1211754bd3ff1ffeb61c6a52242d07bf29b369b
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

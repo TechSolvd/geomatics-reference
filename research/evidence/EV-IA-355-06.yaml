@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-355-06
+author: codex-central
+source: SRC-IA-355
+section: § 355.10
+page: '9'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Recording deadline
+finding: The surveyor must record plat and description with the county recorder within thirty days after
+  signing the plat for correction of boundaries and descriptions, land division or retracement of an existing
+  recorded description. Identify land, surveyor and survey date.
+classification: legal
+applicability: Iowa · Surveys for specified purposes
+exceptions:
+- The thirty-day deadline excludes subdivision plats.
+locator: § 355.10
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Recording deadline
+  actors:
+  - Surveyors
+  trigger: Surveys for specified purposes
+  exemptions:
+  - The thirty-day deadline excludes subdivision plats.
+  effective: null
+  expires: null
+  binding: unknown

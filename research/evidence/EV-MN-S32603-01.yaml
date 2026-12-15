@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-S32603-01
+author: codex-north
+source: SRC-MN-S32603
+section: Minn. Stat. § 326.03, subds. 1–4
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Documents, recording and exceptions
+finding: Recording, filing or registering covered land survey or subdivision graphics requires licensed
+  surveyor certification. The section addresses specified building services and persons required to perform
+  professional work in discharging elective office.
+classification: legal
+applicability: Minnesota · Survey and subdivision documents required by law in the designated county records
+exceptions: []
+locator: Minn. Stat. § 326.03, subds. 1–4
+limitations:
+- Provision date unresolved.
+- Examine exceptions for the actual work and office. Do not generalize to all government employees or
+  to building site boundaries.
+provision:
+  jurisdiction: Minnesota
+  activity: Documents, recording and exceptions
+  actors:
+  - Document preparers and officials
+  trigger: Survey and subdivision documents required by law in the designated county records
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

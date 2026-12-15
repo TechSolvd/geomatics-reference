@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MI-SURVEY-03
+author: codex-north
+source: SRC-MI-SURVEY
+section: MCL 54.213(1)(a), (e)–(h), (k)–(l)
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Control, differences and certification
+finding: Show the bearing and distance description from a public survey corner, applicable control ties,
+  right-of-way widths including easements and prescribed notice of differences from listed adjoining records.
+  The surveyor signs, seals and certifies.
+classification: legal
+applicability: Michigan · Certified survey maps
+exceptions: []
+locator: MCL 54.213(1)(a), (e)–(h), (k)–(l)
+limitations:
+- Check platted, condominium and water boundary conditions. Disclosure of disagreement does not adjudicate
+  title.
+provision:
+  jurisdiction: Michigan
+  activity: Control, differences and certification
+  actors:
+  - Professional land surveyors
+  trigger: Certified survey maps
+  exemptions: []
+  effective: 2024-02-13
+  expires: null
+  binding: conditional

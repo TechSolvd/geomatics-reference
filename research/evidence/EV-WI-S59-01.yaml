@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WI-S59-01
+author: codex-north
+source: SRC-WI-S59
+section: Wis. Stat. § 59.45(1)(a)2 and (b)
+page: '35'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Survey copies and field records
+finding: The county surveyor’s duties include preserving original field notes and calculations. Private-party
+  work under (b) calls for a true and correct survey copy filed within 60 days after completion.
+classification: legal
+applicability: Wisconsin · Work within (a)2 or (b)
+exceptions:
+- Under (b), file with the county surveyor or, in counties with at least 750,000 people, with the register
+  of deeds and the regional planning commission acting as county surveyor. Check the distinct (a)2 condition.
+locator: Wis. Stat. § 59.45(1)(a)2 and (b)
+limitations:
+- Provision date unresolved.
+provision:
+  jurisdiction: Wisconsin
+  activity: Survey copies and field records
+  actors:
+  - County surveyors and professional surveyors retained by individuals or corporations
+  trigger: Work within (a)2 or (b)
+  exemptions:
+  - Under (b), file with the county surveyor or, in counties with at least 750,000 people, with the register
+    of deeds and the regional planning commission acting as county surveyor. Check the distinct (a)2 condition.
+  effective: null
+  expires: null
+  binding: unknown

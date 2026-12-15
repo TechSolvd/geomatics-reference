@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-MO-D14
+author: codex-central
+status: pending
+title: Bill history SB809
+publisher: Missouri Senate
+source_type: agency
+jurisdiction: Missouri
+edition: 2014 regular session
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.senate.mo.gov/14info/bills/SB809.HTM
+rights: Missouri Senate. Attribute and paraphrase only. Limit review to brief factual extracts.
+sharing: excerpt-only
+digest: ef6a193cb0f397c44c5aaff6498691663fc88700c6daa6157e609853ee9bd0e6
+notes: Bill status page only. Use for signature and general effective date, not legislative text. Publication
+  date uncertain.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

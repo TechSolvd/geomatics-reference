@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OH-LAW-07
+author: codex-lakes
+source: SRC-OH-LAW
+section: R.C. 4733.18(B)(1)(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Employee and federal exceptions
+finding: The exception covers employees and subordinates of registrants and employees of temporary registrants
+  without responsible charge. Federal officers and employees practicing here for the United States have
+  a separate exception.
+classification: legal
+applicability: Ohio · Employee, subordinate or federal practice
+exceptions: []
+locator: R.C. 4733.18(B)(1)(a)–(b)
+limitations:
+- No general state or local government inference.
+provision:
+  jurisdiction: Ohio
+  activity: Employee and federal exceptions
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Employee, subordinate or federal practice
+  exemptions: []
+  effective: 2023-12-29
+  expires: null
+  binding: conditional

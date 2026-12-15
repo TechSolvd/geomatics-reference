@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-WI-S443
+author: codex-north
+status: pending
+title: Wisconsin Statutes, Chapter 443
+publisher: Wisconsin Legislative Reference Bureau
+source_type: statute
+jurisdiction: Wisconsin
+edition: 2023–24 Wisconsin Statutes through 2025 Wis. Act 247, December 4, 2026
+published: 2026-12-04
+effective: null
+accessed: 2026-12-15
+url: https://docs.legis.wisconsin.gov/statutes/statutes/443.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 07991f5a61c67baa768c175a50c19fbd2e550d5823b22ef6574185576910300f
+notes: Section dates vary. See SRC-WI-358 for specific changes. Distinguish the publication date of this
+  consolidation.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

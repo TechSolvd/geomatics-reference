@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MI-LAW-09
+author: codex-north
+source: SRC-MI-LAW
+section: MCL 339.2013(1)
+page: '8'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Interstate application
+finding: The department issues a license on application under the specified out-of-state or national council
+  credential and board equivalency conditions. Article 20 boards may not issue the temporary license under
+  § 213.
+classification: legal
+applicability: Michigan · Qualifying certificate or registration
+exceptions: []
+locator: MCL 339.2013(1)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Michigan
+  activity: Interstate application
+  actors:
+  - Applicants and boards
+  trigger: Qualifying certificate or registration
+  exemptions: []
+  effective: 1992-09-01
+  expires: null
+  binding: conditional

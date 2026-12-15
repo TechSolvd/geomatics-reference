@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MI-SURVEY
+author: codex-north
+status: pending
+title: Act 132 of 1970
+publisher: Michigan Legislature
+source_type: statute
+jurisdiction: Michigan
+edition: Michigan Compiled Laws through PA 114 of 2026, rendered December 7
+published: null
+effective: 2024-02-13
+accessed: 2026-12-15
+url: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-132-of-1970.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 05690221c3d3a2a45fb79e661b5965e3313e3161dfb7f408509d041e93626cd6
+notes: No common publication or commencement date. Section dates identify latest amendments in this reading
+  copy. Render timestamps may change independently of legislative amendments.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

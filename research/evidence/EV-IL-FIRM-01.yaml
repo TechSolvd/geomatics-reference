@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-FIRM-01
+author: codex-lakes
+source: SRC-IL-FIRM
+section: Professional Design Firm · registration and authorization
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Design firm registration
+finding: IDFPR addresses firm registration for companies offering surveying or professional engineering
+  and says no Illinois office or residency is required.
+classification: fact
+applicability: Illinois · Offering professional design services
+exceptions: []
+locator: Professional Design Firm · registration and authorization
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Read separately from the staffing of existing
+  Illinois offices in EV-IL-FAQ-02. Check entity exceptions.
+provision:
+  jurisdiction: Illinois
+  activity: Design firm registration
+  actors:
+  - Companies
+  trigger: Offering professional design services
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MO-S809
+author: codex-central
+status: pending
+title: SB 809, 2014, truly agreed to and finally passed
+publisher: Missouri Senate
+source_type: statute
+jurisdiction: Missouri
+edition: 2014 SB 809, 4517H.08T
+published: null
+effective: 2014-08-28
+accessed: 2026-12-15
+url: https://www.senate.mo.gov/14info/pdf-bill/tat/SB809.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 8afa80910e3a0213c2085126f2e35006c9f08a957b2f998fcd67366be0518c56
+notes: Use § 327.181 only. See SRC-MO-D14 for signature and effective date. Other sections have changed.
+  Bracketed deletions excluded. Publication date unknown.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

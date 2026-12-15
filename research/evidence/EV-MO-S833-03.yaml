@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-S833-03
+author: codex-central
+source: SRC-MO-S833
+section: § 327.272(1)(5), (2)
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Electronic geographic work
+finding: Electronic data creation, preparation or change connected to activities (1) through (4) is listed,
+  subject to the real-property-rights test for exclusivity.
+classification: fact
+applicability: Missouri · Data supporting boundary, monument, division, description, easement or right-of-way
+  work
+exceptions: []
+locator: § 327.272(1)(5), (2)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Revisor lists 2016-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Electronic geographic work
+  actors:
+  - Geographic data practitioners
+  trigger: Data supporting boundary, monument, division, description, easement or right-of-way work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

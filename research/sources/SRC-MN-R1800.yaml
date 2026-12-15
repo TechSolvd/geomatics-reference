@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MN-R1800
+author: codex-north
+status: pending
+title: Minnesota Rules, Chapter 1800
+publisher: Minnesota Office of the Revisor of Statutes
+source_type: rule
+jurisdiction: Minnesota
+edition: Minnesota Rules at access, parts 1800.3505 and 1800.4200
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.revisor.mn.gov/rules/1800/full
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 46dce3f4222f262a93f4fa11dafac5e7e41eebfc0ed9debbbe0d58a217134a36
+notes: Electronic publication dates in 2023 and 2018 do not establish commencement. No common effective
+  date.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

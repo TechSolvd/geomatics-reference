@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-STUDY-01
+author: codex-lakes
+source: SRC-IN-STUDY
+section: Description writing · caption, IC 25-21.5-9-9
+page: '1'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Survey references
+finding: The exam guide instructs candidates to identify the underlying original survey in the caption
+  of the new parcel description.
+classification: fact
+applicability: Indiana · Part 2B original survey problem
+exceptions: []
+locator: Description writing · caption, IC 25-21.5-9-9
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text.
+provision:
+  jurisdiction: Indiana
+  activity: Survey references
+  actors:
+  - Surveyor candidates
+  trigger: Part 2B original survey problem
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

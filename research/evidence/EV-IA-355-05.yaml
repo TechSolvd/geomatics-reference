@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-355-05
+author: codex-central
+source: SRC-IA-355
+section: § 355.8(15)
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Unadjusted closure for individual subdivision lot
+finding: Maximum unadjusted closure error for an individual subdivision lot is one in five thousand.
+classification: legal
+applicability: Iowa · Subdivision plat, individual lot where applicable
+exceptions: []
+locator: § 355.8(15)
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Unadjusted closure for individual subdivision lot
+  actors:
+  - Surveyors
+  trigger: Subdivision plat, individual lot where applicable
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  measurement_type: Unadjusted closure
+  value: '5000'
+  original: one in five thousand
+  unit: ratio denominator
+  relation: '>='
+  statistic: Denominator of reciprocal closure error ratio
+  conditions: Subdivision plat, individual lot where applicable

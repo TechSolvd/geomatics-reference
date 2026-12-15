@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-STUDY-02
+author: codex-lakes
+source: SRC-IN-STUDY
+section: Description writing · controlling calls, 865 IAC 1-12-13(b)(2)(B)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Monument description
+finding: The exam guide expects controlling physical monuments to be called for and described accurately,
+  including their position relative to the ground surface.
+classification: fact
+applicability: Indiana · Part 2B original survey problem
+exceptions: []
+locator: Description writing · controlling calls, 865 IAC 1-12-13(b)(2)(B)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text.
+provision:
+  jurisdiction: Indiana
+  activity: Monument description
+  actors:
+  - Surveyor candidates
+  trigger: Part 2B original survey problem
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

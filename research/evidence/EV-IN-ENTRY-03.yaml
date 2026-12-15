@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-ENTRY-03
+author: codex-lakes
+source: SRC-IN-ENTRY
+section: Continuing Education Requirements · 865 IAC 1-15-2(a)–(b)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Active renewal
+finding: PLA reproduces a biennial minimum of 24 hours including at least six mandatory and 18 elective
+  hours, with a first-renewal exception for new registrants.
+classification: fact
+applicability: Indiana · Renewing in active status
+exceptions: []
+locator: Continuing Education Requirements · 865 IAC 1-15-2(a)–(b)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Check limits on courses and carryover.
+provision:
+  jurisdiction: Indiana
+  activity: Active renewal
+  actors:
+  - Land surveyors
+  trigger: Renewing in active status
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WI-AE8-01
+author: codex-north
+source: SRC-WI-AE8
+section: Wis. Admin. Code A-E 8.03(5)(a)–(c)
+page: 1–2
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Direct control and remote supervision
+finding: Supervision requires direct, active personal control of document preparation. Functionally equivalent
+  remote technology is included. Casual review, unsupported assumption of charge and delegation of professional
+  judgment do not qualify.
+classification: legal
+applicability: Wisconsin · Supervision under chapter 443 and the indicated A-E chapters
+exceptions: []
+locator: Wis. Admin. Code A-E 8.03(5)(a)–(c)
+limitations:
+- Current version date reflects CR 24-044, including remote oversight.
+provision:
+  jurisdiction: Wisconsin
+  activity: Direct control and remote supervision
+  actors:
+  - Covered professionals
+  trigger: Supervision under chapter 443 and the indicated A-E chapters
+  exemptions: []
+  effective: 2025-06-01
+  expires: null
+  binding: conditional

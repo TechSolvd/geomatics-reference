@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-S32614-01
+author: codex-north
+source: SRC-MN-S32614
+section: Minn. Stat. § 326.14
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm responsible charge
+finding: A firm may undertake covered engineering and surveying where the connected persons in responsible
+  charge hold the corresponding credentials.
+classification: legal
+applicability: Minnesota · Engineering and surveying through firms
+exceptions: []
+locator: Minn. Stat. § 326.14
+limitations:
+- Provision date unresolved.
+- Check separate entity formation, registration and naming laws.
+provision:
+  jurisdiction: Minnesota
+  activity: Firm responsible charge
+  actors:
+  - Corporations, partnerships and other firms
+  trigger: Engineering and surveying through firms
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-ENTRY-02
+author: codex-lakes
+source: SRC-IN-ENTRY
+section: Surveyor Firm
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm applications
+finding: PLA directs surveyor firm applicants to its licensing portal.
+classification: fact
+applicability: Indiana · Applying as a firm
+exceptions: []
+locator: Surveyor Firm
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Does not establish the firms required to
+  register.
+provision:
+  jurisdiction: Indiana
+  activity: Firm applications
+  actors:
+  - Surveyor firms
+  trigger: Applying as a firm
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

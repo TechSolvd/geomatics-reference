@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OH-R37-01
+author: codex-lakes
+source: SRC-OH-R37
+section: O.A.C. 4733-37-01
+page: null
+discipline: Land surveying
+subject_id: SUB-BOUNDARY
+subject: Boundary scope
+finding: Chapter 4733-37 covers boundary establishment and retracement. Comply with more restrictive local
+  standards as well and disclose locally necessary abridgements.
+classification: legal
+applicability: Ohio · Boundary surveys
+exceptions:
+- Only the requested portion where isolable without affecting adjoining owners.
+locator: O.A.C. 4733-37-01
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Ohio
+  activity: Boundary scope
+  actors:
+  - Land surveyors
+  trigger: Boundary surveys
+  exemptions:
+  - Only the requested portion where isolable without affecting adjoining owners.
+  effective: 2022-07-27
+  expires: null
+  binding: conditional

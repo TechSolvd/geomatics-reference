@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WI-S443-06
+author: codex-north
+source: SRC-WI-S443
+section: Wis. Stat. § 443.14(8), (9)
+page: '10'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Employees and owners
+finding: A professional surveyor’s employee doing surveying work under employer supervision is exempt
+  when not in responsible charge. A separate provision covers an owner surveying the owner’s land for
+  purposes other than sale.
+classification: legal
+applicability: Wisconsin · Only as specified for each actor
+exceptions: []
+locator: Wis. Stat. § 443.14(8), (9)
+limitations:
+- Provision date unresolved.
+- Act 358 § 128m addresses (8). Date of (9) unresolved.
+provision:
+  jurisdiction: Wisconsin
+  activity: Employees and owners
+  actors:
+  - Survey employees and owners
+  trigger: Only as specified for each actor
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-PE-06
+author: codex-lakes
+source: SRC-IN-PE
+section: 2011 compilation · IC 25-31-1-20(b)(1)
+page: '11'
+discipline: Land surveying
+subject_id: SUB-EXEMPT
+subject: Owned and leased property
+finding: The 2011 compilation describes an engineering registration exception on the practitioner’s owned
+  or leased property unless public or employee health or safety is involved.
+classification: fact
+applicability: Indiana · Interpreting historical owner practice
+exceptions: []
+locator: 2011 compilation · IC 25-31-1-20(b)(1)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical unofficial engineering text only. Check current IC 25-31 and IC 25-21.5 independently.
+provision:
+  jurisdiction: Indiana
+  activity: Owned and leased property
+  actors:
+  - Individuals or businesses
+  trigger: Interpreting historical owner practice
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

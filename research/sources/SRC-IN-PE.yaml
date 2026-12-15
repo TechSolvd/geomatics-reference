@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-IN-PE
+author: codex-lakes
+status: pending
+title: State Board of Registration for Professional Engineers, Indiana Code and Administrative Code compilation
+publisher: Indiana Professional Licensing Agency
+source_type: statute
+jurisdiction: Indiana
+edition: Agency compilation as of July 1, 2011
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.in.gov/pla/files/SBRPE_2011_Compilation.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 00010cc85ddcb392f745a875e3493df11cae894e6a7ba6603dfa951d2b31fdc4
+notes: Historical unofficial compilation. Only the reproduced statutory provisions and minimal source
+  identifiers for verification. Do not apply as current law. Publication and commencement dates unresolved.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

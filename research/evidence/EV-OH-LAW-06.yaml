@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OH-LAW-06
+author: codex-lakes
+source: SRC-OH-LAW
+section: R.C. 4733.16(D)
+page: null
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Firm responsible charge
+finding: The entity designates at least one full-time Ohio registrant from its partners, managers, members,
+  officers or directors to take responsible charge of activities and decisions. Annual filings identify
+  owners and designees.
+classification: legal
+applicability: Ohio · Providing or offering engineering or surveying
+exceptions: []
+locator: R.C. 4733.16(D)
+limitations:
+- Read with EV-OH-TWISM-01 and O.A.C. 4733-39-02. Do not infer payroll classification.
+provision:
+  jurisdiction: Ohio
+  activity: Firm responsible charge
+  actors:
+  - Firms, partnerships, associations, LLCs and corporations
+  trigger: Providing or offering engineering or surveying
+  exemptions: []
+  effective: 2021-04-12
+  expires: null
+  binding: conditional

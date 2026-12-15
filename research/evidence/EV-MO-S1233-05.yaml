@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-S1233-05
+author: codex-central
+source: SRC-MO-S1233
+section: § 327.411(2)
+page: '66'
+discipline: Land surveying
+subject_id: SUB-ETHICS
+subject: Technical competence
+finding: The licensee must be qualified by education, training and experience in the particular technical
+  area before undertaking services.
+classification: legal
+applicability: Missouri · Acceptance of professional work
+exceptions: []
+locator: § 327.411(2)
+limitations:
+- Provision date unresolved.
+- Revisor lists 2026-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Technical competence
+  actors:
+  - Engineering and surveying licensees
+  trigger: Acceptance of professional work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

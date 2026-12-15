@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OH-R37-07
+author: codex-lakes
+source: SRC-OH-R37
+section: O.A.C. 4733-37-04(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Directional error
+finding: The directional error provision states one-ten thousandths of a radian or twenty-one seconds
+  of arc.
+classification: legal
+applicability: Ohio · Boundary direction determinations
+exceptions: []
+locator: O.A.C. 4733-37-04(B)
+limitations:
+- Preserve twenty-one seconds of arc as the rule’s alternative wording. The two representations do not
+  coincide exactly. Do not infer which governs a close case.
+provision:
+  jurisdiction: Ohio
+  activity: Directional error
+  actors:
+  - Land surveyors
+  trigger: Boundary direction determinations
+  exemptions: []
+  effective: 2022-07-27
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.0001'
+  original: one-ten thousandths
+  unit: radian
+  relation: <=
+  measurement_type: Directional error
+  conditions: Between any two points
+  survey_class: Boundary
+  methodology: Direct or indirect determination

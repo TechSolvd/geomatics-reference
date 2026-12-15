@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MI-LAW-01
+author: codex-north
+source: SRC-MI-LAW
+section: MCL 339.2001(f)(i), (v)
+page: '1'
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Land and cartographic surveying
+finding: Surveying includes professional use of measurements for conveyance descriptions, boundaries and
+  subdivision plotting as well as cartographic work including topographic and hydrographic mapping.
+classification: fact
+applicability: Michigan · Professional surveying definition
+exceptions: []
+locator: MCL 339.2001(f)(i), (v)
+limitations:
+- Check the complete service, qualifications and exceptions before classifying imagery or derived products.
+provision:
+  jurisdiction: Michigan
+  activity: Land and cartographic surveying
+  actors:
+  - Professional service providers
+  trigger: Professional surveying definition
+  exemptions: []
+  effective: 1998-07-01
+  expires: null
+  binding: unknown

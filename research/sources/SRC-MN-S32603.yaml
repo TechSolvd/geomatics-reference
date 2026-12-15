@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MN-S32603
+author: codex-north
+status: pending
+title: Minnesota Statutes, Section 326.03
+publisher: Minnesota Office of the Revisor of Statutes
+source_type: statute
+jurisdiction: Minnesota
+edition: 2026 Minnesota Statutes
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.revisor.mn.gov/statutes/cite/326.03
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: e4584aacb5b1ba018bf883ad25b12c28b2db3dbe03de1f97d326b76ab9bfca55
+notes: No exact publication day identified. Check subdivision amendment dates separately. See SRC-MN-C7,
+  SRC-MN-C236 and SRC-MN-S64502 for selected version dates.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

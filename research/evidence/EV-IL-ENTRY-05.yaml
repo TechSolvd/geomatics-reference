@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-ENTRY-05
+author: codex-lakes
+source: SRC-IL-ENTRY
+section: Required supporting documents · NCEES Record
+page: '3'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: NCEES documentation
+finding: The guide allows an NCEES Record containing the relevant transcripts, exam certifications and
+  experience documentation to substitute for separate submissions, except for the Illinois Jurisdiction
+  exam.
+classification: fact
+applicability: Illinois · Using supplemental documentation
+exceptions: []
+locator: Required supporting documents · NCEES Record
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text.
+provision:
+  jurisdiction: Illinois
+  activity: NCEES documentation
+  actors:
+  - Surveyor applicants
+  trigger: Using supplemental documentation
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-FAQ-02
+author: codex-lakes
+source: SRC-IL-FAQ
+section: Professional Design Firm Registration · planning to do business
+page: '4'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Design firm staffing
+finding: The FAQ identifies an Illinois licensee as managing agent for each offered profession and a resident
+  Illinois-licensed surveyor at each Illinois office when offering land surveying.
+classification: fact
+applicability: Illinois · Offering surveying through Illinois offices
+exceptions: []
+locator: Professional Design Firm Registration · planning to do business
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Check the distinct firm location guidance
+  in EV-IL-FIRM-01.
+provision:
+  jurisdiction: Illinois
+  activity: Design firm staffing
+  actors:
+  - Design firms
+  trigger: Offering surveying through Illinois offices
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-IN-STUDY
+author: codex-lakes
+status: pending
+title: Surveyor study guide
+publisher: Indiana Professional Licensing Agency
+source_type: agency
+jurisdiction: Indiana
+edition: April 2026 version
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.in.gov/pla/files/Surveyor_UpdatedStudyGuide_20260827.pdf
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: e5c654c95f0d687624f9faff9375d0c308d751699285b2789dcf9532e96d825d
+notes: Month of edition only. Exam guidance, not a dated legal text.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-OH-LAW
+author: codex-lakes
+status: pending
+title: Ohio Revised Code Chapter 4733
+publisher: Ohio Legislative Service Commission
+source_type: statute
+jurisdiction: Ohio
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://codes.ohio.gov/ohio-revised-code/chapter-4733
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 58abfc20064f9f48b9534a0db53ba24e7b7e3475937ce20f074cc836b88efc8f
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

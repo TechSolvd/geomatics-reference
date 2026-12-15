@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-S1233-02
+author: codex-central
+source: SRC-MO-S1233
+section: § 327.011(18)
+page: '55'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Responsible charge
+finding: The definition combines independent direct control of the licensee’s work with personal supervision.
+classification: fact
+applicability: Missouri · Engineering and land surveying work
+exceptions: []
+locator: § 327.011(18)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Revisor lists 2026-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Responsible charge
+  actors:
+  - Licensees
+  trigger: Engineering and land surveying work
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

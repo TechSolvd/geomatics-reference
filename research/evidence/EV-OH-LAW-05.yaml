@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-OH-LAW-05
+author: codex-lakes
+source: SRC-OH-LAW
+section: R.C. 4733.16(B)
+page: null
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Firm authorization
+finding: The listed entities need board authorization and filings for providing or holding out engineering
+  or surveying services or using covered professional names.
+classification: legal
+applicability: Ohio · Offering services or using covered business names
+exceptions:
+- Check historical corporation exceptions before August 7, 1943 or November 15, 1982 and the nonprofit
+  membership corporation naming provision.
+locator: R.C. 4733.16(B)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Ohio
+  activity: Firm authorization
+  actors:
+  - Firms, partnerships, associations, LLCs and corporations
+  trigger: Offering services or using covered business names
+  exemptions:
+  - Check historical corporation exceptions before August 7, 1943 or November 15, 1982 and the nonprofit
+    membership corporation naming provision.
+  effective: 2021-04-12
+  expires: null
+  binding: conditional

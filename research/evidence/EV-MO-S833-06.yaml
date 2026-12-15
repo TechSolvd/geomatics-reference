@@ -1,0 +1,33 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-S833-06
+author: codex-central
+source: SRC-MO-S833
+section: § 327.272(3)–(5)
+page: '8'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Survey product responsibility
+finding: Professional land surveyors must exercise responsible charge over maps, drawings, surveys and
+  other products in their scope that can affect public health, safety and welfare.
+classification: legal
+applicability: Missouri · Products affecting public protection
+exceptions:
+- The section preserves specified other professions including engineering.
+locator: § 327.272(3)–(5)
+limitations:
+- Provision date unresolved.
+- Revisor lists 2016-08-28 for this version. The section history requires a query URL. Confirm commencement
+  independently before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Survey product responsibility
+  actors:
+  - Professional land surveyors
+  trigger: Products affecting public protection
+  exemptions:
+  - The section preserves specified other professions including engineering.
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-S809-02
+author: codex-central
+source: SRC-MO-S809
+section: § 327.181(2)
+page: '17'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Engineering design charge
+finding: Professional engineers must take responsible charge of covered engineering design that can affect
+  public health, safety and welfare within their practice scope.
+classification: legal
+applicability: Missouri · Design of buildings, structures, products, machines, processes or systems
+exceptions: []
+locator: § 327.181(2)
+limitations:
+- Version date per SRC-MO-D14. Check later amendments.
+provision:
+  jurisdiction: Missouri
+  activity: Engineering design charge
+  actors:
+  - Professional engineers
+  trigger: Design of buildings, structures, products, machines, processes or systems
+  exemptions: []
+  effective: 2014-08-28
+  expires: null
+  binding: conditional

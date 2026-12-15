@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-355-02
+author: codex-central
+source: SRC-IA-355
+section: § 355.5(1)–(4)
+page: '3'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Closed traverse angular agreement
+finding: Use instruments and methods suited to required accuracy and report consistently with capability.
+  The allowed angular sum difference is at most 30 arcseconds times the square root of the angle count.
+  Plat distances use decimal feet under the federal foot definition at survey time.
+classification: legal
+applicability: Iowa · Closed traverse
+exceptions: []
+locator: § 355.5(1)–(4)
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Closed traverse angular agreement
+  actors:
+  - Surveyors
+  trigger: Closed traverse
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  measurement_type: Angular closure coefficient
+  value: '30'
+  original: thirty seconds times the square root of the number of angles
+  relation: <=
+  unit: arcseconds per square root of angle count
+  conditions: Closed traverse. Multiply coefficient by square root of number of angles.
+  statistic: Magnitude of difference of measured and theoretical angle sums

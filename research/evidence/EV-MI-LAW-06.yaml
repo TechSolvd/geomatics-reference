@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MI-LAW-06
+author: codex-north
+source: SRC-MI-LAW
+section: MCL 339.2007(2)–(3) and MCL 339.2008(1), (3)
+page: 5–6
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Sealing and supervision
+finding: Licensees sign and seal issued plans, specifications, plats or reports filed with a public authority.
+  Listed submissions for government approval or record require the responsible person’s seal. Electronic
+  forms are included.
+classification: legal
+applicability: Michigan · Covered filings and submissions
+exceptions:
+- Do not seal work outside personal preparation or responsible supervision. Check bound submission rules
+  and license status.
+locator: MCL 339.2007(2)–(3) and MCL 339.2008(1), (3)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Michigan
+  activity: Sealing and supervision
+  actors:
+  - Licensees under article 20
+  trigger: Covered filings and submissions
+  exemptions:
+  - Do not seal work outside personal preparation or responsible supervision. Check bound submission rules
+    and license status.
+  effective: 2014-02-25
+  expires: null
+  binding: conditional

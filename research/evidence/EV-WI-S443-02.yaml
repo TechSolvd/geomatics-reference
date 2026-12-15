@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WI-S443-02
+author: codex-north
+source: SRC-WI-S443
+section: Wis. Stat. § 443.01(6) and § 443.08(2)(b)
+page: 2, 5
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Engineering and firms
+finding: Engineering includes responsible construction supervision implicating public welfare or safety
+  and requiring engineering principles and data. Section 443.08(2)(b) addresses registered engineering
+  personnel and firm authorization.
+classification: fact
+applicability: Wisconsin · Engineering practice and offers through firms
+exceptions: []
+locator: Wis. Stat. § 443.01(6) and § 443.08(2)(b)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Check internal operations and exemption provisions. Do not infer the same certificate rule for surveying-only
+  firms.
+provision:
+  jurisdiction: Wisconsin
+  activity: Engineering and firms
+  actors:
+  - Professional service providers
+  trigger: Engineering practice and offers through firms
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-355-04
+author: codex-central
+source: SRC-IA-355
+section: § 355.8(15)
+page: 7–8
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Unadjusted closure for subdivision boundary
+finding: Maximum unadjusted closure error for the subdivision boundary is one in ten thousand.
+classification: legal
+applicability: Iowa · Subdivision plat, exterior boundary where applicable
+exceptions: []
+locator: § 355.8(15)
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Unadjusted closure for subdivision boundary
+  actors:
+  - Surveyors
+  trigger: Subdivision plat, exterior boundary where applicable
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown
+measurement:
+  measurement_type: Unadjusted closure
+  value: '10000'
+  original: one in ten thousand
+  unit: ratio denominator
+  relation: '>='
+  statistic: Denominator of reciprocal closure error ratio
+  conditions: Subdivision plat, exterior boundary where applicable

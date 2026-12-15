@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-ENTRY-02
+author: codex-lakes
+source: SRC-IL-ENTRY
+section: Internationally Educated Applicants
+page: '2'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Foreign degrees
+finding: The guide requests NCEES evaluation of a foreign baccalaureate and distinguishes state requirements
+  from NCEES criteria.
+classification: fact
+applicability: Illinois · Baccalaureate obtained outside the United States
+exceptions: []
+locator: Internationally Educated Applicants
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text.
+provision:
+  jurisdiction: Illinois
+  activity: Foreign degrees
+  actors:
+  - Surveyor applicants
+  trigger: Baccalaureate obtained outside the United States
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

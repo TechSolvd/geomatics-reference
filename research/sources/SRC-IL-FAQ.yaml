@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-IL-FAQ
+author: codex-lakes
+status: pending
+title: Professional engineers FAQ
+publisher: Illinois Department of Financial and Professional Regulation
+source_type: agency
+jurisdiction: Illinois
+edition: Revised March 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/faq/dpr/pe-faq.pdf
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: 5b49d6525b337a1526041b02bf1054b19c8eaea5e9ab02d5c350fc9b3807c51f
+notes: FAQ revision month only. No legal dates inferred.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

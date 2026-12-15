@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-IL-GUIDE
+author: codex-lakes
+status: pending
+title: Illinois Code Enforcement Manual
+publisher: Illinois Department of Financial and Professional Regulation
+source_type: agency
+jurisdiction: Illinois
+edition: Illinois Code Enforcement Manual, revised February 2025
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/dpr/design-code-manual.pdf
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: f214024744d4d22f6fb5bde2203de74b16a4add89c2bdae4cd8623394fd58e28
+notes: Revision month only. IDFPR guidance, not direct legislative verification. Check current Act and
+  Part 1270.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-D22-01
+author: codex-central
+source: SRC-MO-D22
+section: HB 2149, Last Action and Effective Date
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: HB 2149 signature
+finding: The Senate records signature June 8, 2022 and flags an emergency clause.
+classification: fact
+applicability: Missouri · Tracking the 2022 licensure changes
+exceptions: []
+locator: HB 2149, Last Action and Effective Date
+limitations:
+- Textual scope only. Commencement unresolved.
+- Read Section B of SRC-MO-H2149 before assigning any date. The emergency provision names § 324.005 only.
+provision:
+  jurisdiction: Missouri
+  activity: HB 2149 signature
+  actors:
+  - Survey applicants
+  trigger: Tracking the 2022 licensure changes
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

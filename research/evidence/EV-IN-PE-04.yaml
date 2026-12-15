@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-PE-04
+author: codex-lakes
+source: SRC-IN-PE
+section: 2011 compilation · IC 25-31-1-18(a)–(b)
+page: '10'
+discipline: Land surveying
+subject_id: SUB-FIRM
+subject: Engineering firm responsibility
+finding: The 2011 compilation places engineering practice under a full-time registered engineer employee’s
+  responsible direction and supervision, with the engineer in responsible charge signing and sealing documents
+  requiring certification.
+classification: fact
+applicability: Indiana · Interpreting historical business practice
+exceptions: []
+locator: 2011 compilation · IC 25-31-1-18(a)–(b)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical unofficial engineering text only. Check current IC 25-31 and IC 25-21.5 independently.
+provision:
+  jurisdiction: Indiana
+  activity: Engineering firm responsibility
+  actors:
+  - Businesses
+  trigger: Interpreting historical business practice
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-R1800-01
+author: codex-north
+source: SRC-MN-R1800
+section: Minn. R. 1800.3505, subps. 1 and 3(A)–(C)
+page: null
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Surveying examination entry
+finding: The four-year surveying curriculum route for PS admission includes FS passage and at least 160
+  office hours in plat computations among other experience. Qualifying surveying experience requires direct
+  licensed surveyor supervision.
+classification: legal
+applicability: Minnesota · Selected PS examination admission criteria
+exceptions: []
+locator: Minn. R. 1800.3505, subps. 1 and 3(A)–(C)
+limitations:
+- Provision date unresolved.
+- Review the full experience distribution, alternative bachelor path and other examination requirements.
+provision:
+  jurisdiction: Minnesota
+  activity: Surveying examination entry
+  actors:
+  - Surveyor applicants
+  trigger: Selected PS examination admission criteria
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

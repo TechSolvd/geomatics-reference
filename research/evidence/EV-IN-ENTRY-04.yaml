@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-ENTRY-04
+author: codex-lakes
+source: SRC-IN-ENTRY
+section: Continuing Education Requirements · 865 IAC 1-15-7(8)–(12)
+page: null
+discipline: Land surveying
+subject_id: SUB-TECH
+subject: Elective subjects
+finding: PLA lists topographic and hydrographic surveying, construction layout, photogrammetry, LiDAR,
+  remote sensing, GIS, LIS, GPS and laser scanning under elective education.
+classification: fact
+applicability: Indiana · Choosing continuing education
+exceptions: []
+locator: Continuing Education Requirements · 865 IAC 1-15-7(8)–(12)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Does not determine reserved activities or
+  exemptions.
+provision:
+  jurisdiction: Indiana
+  activity: Elective subjects
+  actors:
+  - Land surveyors
+  trigger: Choosing continuing education
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

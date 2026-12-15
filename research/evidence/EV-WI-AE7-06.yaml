@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WI-AE7-06
+author: codex-north
+source: SRC-WI-AE7
+section: Wis. Admin. Code A-E 7.06(5)
+page: '2'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Map reporting precision
+finding: Report bearings or angles to at least the nearest 30 seconds and distances to the nearest hundredth
+  foot.
+classification: legal
+applicability: Wisconsin · Property survey maps
+exceptions: []
+locator: Wis. Admin. Code A-E 7.06(5)
+limitations:
+- Section version date. Subsection (5) history points separately to June 1, 2016.
+provision:
+  jurisdiction: Wisconsin
+  activity: Map reporting precision
+  actors:
+  - Professional land surveyors
+  trigger: Property survey maps
+  exemptions: []
+  effective: 2021-06-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.01'
+  original: 1/100th foot
+  unit: ft
+  measurement_type: Map distance reporting increment
+  relation: '='
+  conditions: Display precision only. Not a field observation tolerance.
+  survey_class: Property survey

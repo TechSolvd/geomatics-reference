@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IA-542B-01
+author: codex-central
+source: SRC-IA-542B
+section: § 542B.1
+page: '1'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Practice restriction
+finding: The chapter requires professional licensure for engineering and land surveying practice.
+classification: legal
+applicability: Iowa · Practice within Iowa
+exceptions:
+- Check § 542B.26. This provision alone does not define overlap between disciplines.
+locator: § 542B.1
+limitations:
+- Provision date unresolved.
+- Iowa Code 2026. Check later session laws and implementing rules.
+provision:
+  jurisdiction: Iowa
+  activity: Practice restriction
+  actors:
+  - Engineering and surveying practitioners
+  trigger: Practice within Iowa
+  exemptions:
+  - Check § 542B.26. This provision alone does not define overlap between disciplines.
+  effective: null
+  expires: null
+  binding: unknown

@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-WI-S59
+author: codex-north
+status: pending
+title: Wisconsin Statutes, Chapter 59
+publisher: Wisconsin Legislative Reference Bureau
+source_type: statute
+jurisdiction: Wisconsin
+edition: 2023–24 Wisconsin Statutes through 2025 Wis. Act 247, December 4, 2026
+published: 2026-12-04
+effective: null
+accessed: 2026-12-15
+url: https://docs.legis.wisconsin.gov/statutes/statutes/59.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 645f6feb6f517a7f876ac9d9bdc954259fe03fdb8b7edc5163a5856c8fa15355
+notes: Section history includes multiple amendments. Effective dates need further confirmation.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

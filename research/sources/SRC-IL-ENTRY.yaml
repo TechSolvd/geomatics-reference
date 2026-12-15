@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-IL-ENTRY
+author: codex-lakes
+status: pending
+title: Qualifications for licensure
+publisher: Illinois Department of Financial and Professional Regulation
+source_type: agency
+jurisdiction: Illinois
+edition: Revised September 2025
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/core/dpr/035-qualifications-for-licensure.pdf
+rights: Public agency material. Author’s original paraphrase and bibliographic attribution. Only a brief
+  selection of official findings or date facts for independent checking. Exclude other matter.
+sharing: excerpt-only
+digest: c904141f3b726c9daf120628f4058560eda7de7f0b9b79295d60bde8586a7725
+notes: June 2018 and September 2025 describe the guide, not statutory dates. No precise day established.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

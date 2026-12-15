@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-ENTRY-03
+author: codex-lakes
+source: SRC-IL-ENTRY
+section: Examination · § 1270.20
+page: '2'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Survey examinations
+finding: The guide lists FS, PS and Illinois Jurisdiction examinations.
+classification: fact
+applicability: Illinois · Documenting examinations
+exceptions: []
+locator: Examination · § 1270.20
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text.
+provision:
+  jurisdiction: Illinois
+  activity: Survey examinations
+  actors:
+  - Surveyor applicants
+  trigger: Documenting examinations
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

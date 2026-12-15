@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-S505021-01
+author: codex-north
+source: SRC-MN-S505021
+section: Minn. Stat. § 505.021, subd. 5
+page: null
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Plat mathematical closure
+finding: The mathematical closure tolerance must not exceed 2/100 of a foot for the plat boundary, blocks,
+  lots and outlots.
+classification: legal
+applicability: Minnesota · Statutory plats under § 505.021
+exceptions: []
+locator: Minn. Stat. § 505.021, subd. 5
+limitations:
+- Version date from 2015 chapter 7 and § 645.02. The requirement may predate this version.
+provision:
+  jurisdiction: Minnesota
+  activity: Plat mathematical closure
+  actors:
+  - Professional land surveyors
+  trigger: Statutory plats under § 505.021
+  exemptions: []
+  effective: 2015-08-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '0.02'
+  original: 2/100 of a foot
+  unit: ft
+  measurement_type: Plat mathematical closure
+  relation: <=
+  conditions: Plat boundary, blocks, lots and outlots. No field traverse ratio inferred.
+  survey_class: Statutory plat
+  statistic: Mathematical closure tolerance

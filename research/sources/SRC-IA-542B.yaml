@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-IA-542B
+author: codex-central
+status: pending
+title: Iowa Code chapter 542B, Professional Engineers and Land Surveyors
+publisher: Iowa General Assembly
+source_type: statute
+jurisdiction: Iowa
+edition: Iowa Code 2026
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.legis.iowa.gov/docs/code/2026/542B.pdf
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: a63f44545dcd6aee28a3fa23d1b202f7670d1606b42784bd6f2715784ec9a434
+notes: 2026 compilation. Generation stamp does not establish publication date. Check individual commencement
+  and later enactments.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

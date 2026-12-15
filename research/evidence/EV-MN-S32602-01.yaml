@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MN-S32602-01
+author: codex-north
+source: SRC-MN-S32602
+section: Minn. Stat. § 326.02, subd. 4
+page: null
+discipline: Land surveying
+subject_id: SUB-SCOPE
+subject: Professional surveying and overlap
+finding: The definition links measurement to property boundaries, public survey corners or lines, land
+  and subdivision platting including street grades and topography, and map, record plat and property description
+  work.
+classification: fact
+applicability: Minnesota · Land surveying definition
+exceptions:
+- The saving language for licensed engineers, architects, landscape architects and professional geoscientists
+  covers own-discipline work without establishing or reestablishing property or public survey corners
+  or lines.
+locator: Minn. Stat. § 326.02, subd. 4
+limitations:
+- See 2014 chapter 236 § 2 and § 645.02 for version date. Check the purpose of each map.
+provision:
+  jurisdiction: Minnesota
+  activity: Professional surveying and overlap
+  actors:
+  - Persons providing or offering surveying for others
+  trigger: Land surveying definition
+  exemptions:
+  - The saving language for licensed engineers, architects, landscape architects and professional geoscientists
+    covers own-discipline work without establishing or reestablishing property or public survey corners
+    or lines.
+  effective: 2014-08-01
+  expires: null
+  binding: unknown

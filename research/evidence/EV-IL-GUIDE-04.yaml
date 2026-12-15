@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-GUIDE-04
+author: codex-lakes
+source: SRC-IL-GUIDE
+section: Topographic Survey or Map (2)(B)
+page: '20'
+discipline: Land surveying
+subject_id: SUB-RECORDS
+subject: Topographic map disclosure
+finding: For topography outside a boundary or ALTA/NSPS title survey, the manual describes identifying
+  the boundary information source and placing a land-survey disclaimer near the certificate and seal.
+  Methods include photogrammetry, LiDAR and UAVs.
+classification: fact
+applicability: Illinois · Mapping separately from a boundary or title survey
+exceptions: []
+locator: Topographic Survey or Map (2)(B)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Check exact disclaimer and map context under
+  Part 1270. No acquisition-only conclusion.
+provision:
+  jurisdiction: Illinois
+  activity: Topographic map disclosure
+  actors:
+  - Topographic map makers
+  trigger: Mapping separately from a boundary or title survey
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

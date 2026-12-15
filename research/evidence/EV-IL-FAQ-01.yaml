@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-FAQ-01
+author: codex-lakes
+source: SRC-IL-FAQ
+section: Initial license and Endorsement of license · FE waiver
+page: 2–3
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Engineering examinations
+finding: IDFPR describes FE and PE passage for initial licensure and identifies board consideration of
+  FE waiver requests for endorsement under 1380.280.
+classification: fact
+applicability: Illinois · Comparing initial licensure with endorsement
+exceptions: []
+locator: Initial license and Endorsement of license · FE waiver
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Prior waiver elsewhere does not establish
+  acceptance.
+provision:
+  jurisdiction: Illinois
+  activity: Engineering examinations
+  actors:
+  - Engineers
+  trigger: Comparing initial licensure with endorsement
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

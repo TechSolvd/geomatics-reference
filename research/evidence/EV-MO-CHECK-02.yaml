@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MO-CHECK-02
+author: codex-central
+source: SRC-MO-CHECK
+section: Checklist items 6, 8–10, 29–33
+page: 1, 3
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Historic measurement reporting
+finding: The form checks ground distances in feet or meters, elevation datum and benchmark, and reporting
+  consistent with precision. For the Missouri Coordinate System 1983 it asks about control station identity,
+  coordinates in meters, adjustment or epoch, positioning method and grid factor.
+classification: fact
+applicability: Missouri · September 2017 agency checklist
+exceptions: []
+locator: Checklist items 6, 8–10, 29–33
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical review prompts only. Confirm current rules and coordinate system before reliance.
+provision:
+  jurisdiction: Missouri
+  activity: Historic measurement reporting
+  actors:
+  - Reviewers
+  trigger: September 2017 agency checklist
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

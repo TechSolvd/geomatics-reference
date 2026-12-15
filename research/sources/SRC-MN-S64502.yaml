@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+id: SRC-MN-S64502
+author: codex-north
+status: pending
+title: Minnesota Statutes, Section 645.02
+publisher: Minnesota Office of the Revisor of Statutes
+source_type: statute
+jurisdiction: Minnesota
+edition: 2026 Minnesota Statutes
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://www.revisor.mn.gov/statutes/cite/645.02
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 2125b422d452389c93bda0354ba1537067919a94cd836bf7d047cc6ae8fe071b
+notes: No exact publication day identified. Check subdivision amendment dates separately. See SRC-MN-C7,
+  SRC-MN-C236 and SRC-MN-S64502 for selected version dates.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

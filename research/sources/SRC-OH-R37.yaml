@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-OH-R37
+author: codex-lakes
+status: pending
+title: Ohio Administrative Code Chapter 4733-37
+publisher: Ohio Legislative Service Commission
+source_type: rule
+jurisdiction: Ohio
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://codes.ohio.gov/ohio-administrative-code/chapter-4733-37
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: b544faf753102b473c056c31b602ca0cb88f600b06eb2d66cbd4ab9bb98941d3
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

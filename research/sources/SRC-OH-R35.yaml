@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: SRC-OH-R35
+author: codex-lakes
+status: pending
+title: Ohio Administrative Code Chapter 4733-35
+publisher: Ohio Legislative Service Commission
+source_type: rule
+jurisdiction: Ohio
+edition: Online reading text accessed 2026-12-15
+published: null
+effective: null
+accessed: 2026-12-15
+url: https://codes.ohio.gov/ohio-administrative-code/chapter-4733-35
+rights: Public legal text. Attribute the state. Paraphrase only. Exclude editorial content and third-party
+  material.
+sharing: public
+digest: 3e22fbdfbca50edb250549ab86389bccb00a72144838dcf0fc540d95bdbaa672
+notes: No single publication or effective date confirmed for the whole source. Check individual provisions.
+limitations:
+- Reading copy only. Confirm intervening amendments before reliance.

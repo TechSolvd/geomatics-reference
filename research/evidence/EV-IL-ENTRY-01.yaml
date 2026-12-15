@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-ENTRY-01
+author: codex-lakes
+source: SRC-IL-ENTRY
+section: Education · §§ 1270.14 and 1270.15
+page: '2'
+discipline: Land surveying
+subject_id: SUB-LICENSE
+subject: Degree pathways
+finding: The guide describes approved and non-approved baccalaureate paths with 24 hours of survey coursework,
+  listing photogrammetry among possible topics.
+classification: fact
+applicability: Illinois · Documenting education
+exceptions: []
+locator: Education · §§ 1270.14 and 1270.15
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Check course acceptance individually.
+provision:
+  jurisdiction: Illinois
+  activity: Degree pathways
+  actors:
+  - Surveyor applicants
+  trigger: Documenting education
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

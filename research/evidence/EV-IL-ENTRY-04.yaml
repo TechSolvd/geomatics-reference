@@ -1,0 +1,30 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IL-ENTRY-04
+author: codex-lakes
+source: SRC-IL-ENTRY
+section: Experience · § 1270.13
+page: '2'
+discipline: Land surveying
+subject_id: SUB-CHARGE
+subject: Survey experience
+finding: The guide states a minimum of four years of responsible-charge professional land surveying experience.
+classification: fact
+applicability: Illinois · Documenting qualifying experience
+exceptions: []
+locator: Experience · § 1270.13
+limitations:
+- Textual scope only. Commencement unresolved.
+- Agency publication only. Confirm current controlling text. Check the rule for credit and supervision
+  details.
+provision:
+  jurisdiction: Illinois
+  activity: Survey experience
+  actors:
+  - Surveyor applicants
+  trigger: Documenting qualifying experience
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

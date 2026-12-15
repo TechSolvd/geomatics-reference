@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-IN-PE-03
+author: codex-lakes
+source: SRC-IN-PE
+section: 2011 compilation · IC 25-31-1-16(a)–(b)
+page: '9'
+discipline: Land surveying
+subject_id: SUB-SEAL
+subject: Engineering seal
+finding: The 2011 compilation describes the seal during valid registration as attesting to the engineer’s
+  work, preparation by the engineer or supervised employed subordinate, professional responsibility and
+  acceptable practice.
+classification: fact
+applicability: Indiana · Interpreting historical sealing conditions
+exceptions: []
+locator: 2011 compilation · IC 25-31-1-16(a)–(b)
+limitations:
+- Textual scope only. Commencement unresolved.
+- Historical unofficial engineering text only. Check current IC 25-31 and IC 25-21.5 independently.
+provision:
+  jurisdiction: Indiana
+  activity: Engineering seal
+  actors:
+  - Registered engineers
+  trigger: Interpreting historical sealing conditions
+  exemptions: []
+  effective: null
+  expires: null
+  binding: unknown

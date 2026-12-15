@@ -1,0 +1,39 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-MI-PLAT-01
+author: codex-north
+source: SRC-MI-PLAT
+section: MCL 560.126(1)–(3)
+page: '16'
+discipline: Land surveying
+subject_id: SUB-ACCURACY
+subject: Subdivision closure
+finding: Relative closure error must be strictly below 1 part in 5,000. The plat states the source for
+  bearings tied to true or previously established reference directions.
+classification: legal
+applicability: Michigan · Subdivision surveys under the Land Division Act
+exceptions: []
+locator: MCL 560.126(1)–(3)
+limitations:
+- Limited to the identified version and activity. Check later amendments.
+provision:
+  jurisdiction: Michigan
+  activity: Subdivision closure
+  actors:
+  - Surveyors
+  trigger: Subdivision surveys under the Land Division Act
+  exemptions: []
+  effective: 1968-01-01
+  expires: null
+  binding: conditional
+measurement:
+  value: '5000'
+  original: 1 part in 5,000
+  unit: ratio denominator
+  measurement_type: Relative error of closure
+  relation: '>'
+  conditions: Normalized as 1:n. Strict error inequality reversed when expressing the denominator. No
+    adjustment method inferred.
+  survey_class: Subdivision
+  statistic: Relative closure error
