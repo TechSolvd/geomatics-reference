@@ -67,7 +67,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The compilation excepts specified employees or subordinates under supervision with responsibility assumed by a credential holder or lawful temporary practitioner.
+    The compilation excepts specified employees or subordinates under supervision with responsibility assumed by a credential holder or a person practicing lawfully under § 43-15-21.
 
 ## Classification
 

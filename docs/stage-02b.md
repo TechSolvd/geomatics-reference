@@ -12,10 +12,10 @@ Counts include three revisited pilot findings. Source counts exclude previously 
 | -------------------- | ----------: | ----------------: | ---------------: |
 | Delaware             |           2 |                 7 |                9 |
 | District of Columbia |          14 |                11 |                3 |
-| Florida              |           8 |                16 |                8 |
+| Florida              |           8 |                15 |                9 |
 | Georgia              |           6 |                19 |                5 |
 | Maryland             |           7 |                15 |                2 |
-| North Carolina       |           4 |                11 |                4 |
+| North Carolina       |           4 |                10 |                5 |
 | South Carolina       |           6 |                11 |                0 |
 | Virginia             |           2 |                19 |                5 |
 | West Virginia        |           3 |                10 |                5 |
@@ -191,3 +191,5 @@ Claude’s review at 1d0c868 identified the full scope of the North Carolina con
 At 3db3d3d Claude compared all 160 findings against passages from 57 independently retrieved originals. Florida’s three dynamic chapters matched on full visible text. Verification covers the cited versions and the text of undated factual descriptions. It does not confirm continued force, full-text negative searches or legal conclusions. The District subdivision record was expanded to include the proprietor’s certification and remains pending.
 
 The evidence supports the cited historical versions of EV-SC-LAW-04 and EV-NC-LAW-08. EV-NC-LAW-07 and EV-NC-2022-ROUTE remain pending for all three education routes. The consolidated statutory PDF replaced the unstable individual Delaware chapter endpoints. Revisit the seven deferred Rule 2700 records from the original Mid-Atlantic and Southeast work package at final consolidation. Preserve their pending status until independent review of reproducible originals.
+
+The integrated review at 31bbf00 prompted a check of S.L. 2026-41 § 38A.1(f), including the (1a) lead-in and a separate professional engineer route. The passage cuts off item h. Check that full route and the October 2026 commencement provisions before relying on a cohort interpretation. The coordinator reopened EV-FL-2017-01 to distinguish approval from effectiveness and EV-NC-RULE-19 to expand the locator. Georgia § 43-15-21 remains a cross-reference pending direct examination.

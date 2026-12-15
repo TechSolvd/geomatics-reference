@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: verified
+status: pending
 id: EV-FL-2017-01
 author: codex-south
 source: SRC-FL-2017
@@ -9,8 +9,8 @@ page: 3–4, 9, 29
 discipline: Land surveying
 subject_id: SUB-SCOPE
 subject: Florida amendment chronology
-finding: The July 1, 2017 enactment added the contract exception in § 472.003(5)(d) and amended § 472.005(4),
-  (10) and § 472.025(1).
+finding: The act approved June 9, 2017 and effective July 1, 2017 added the contract exception in § 472.003(5)(d)
+  and amended § 472.005(4), (10) and § 472.025(1).
 classification: fact
 applicability: Florida · Version dates of amended provisions
 exceptions: []
@@ -27,8 +27,4 @@ provision:
   effective: 2017-07-01
   expires: null
   binding: unknown
-reviewer: claude-stage02b
-reviewed_on: 2026-12-15
-reviewer_kind: agent
-notes: Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
-review_digest: 70bf6666167e2658dbf4afebf53d8693cf0d21b7b38de76ae34dc69df9134812
+notes: Reopened after the review at 31bbf00 to clarify the locator or date. Excluded from synthesis.

@@ -1,6 +1,6 @@
 # Research record EV-NC-RULE-19
 
-Disposition **verified**
+Disposition **pending**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,25 +18,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-ridge
 
-## Reviewer
-
-    claude-stage02b
-
-## Reviewer kind
-
-    agent
-
-## Reviewed on
-
-    2026-12-15
-
-## Review digest
-
-    6b4573e6d75c3a18e77dd1519efa6ae90c02a447a2bc60852bd92fd448af7d24
-
 ## Notes
 
-    Claude checked selected original passages at 3db3d3dd. Limited to the cited edition and scope.
+    Reopened after the review at 31bbf00 to clarify the locator or date. Excluded from synthesis.
 
 ## Limitations
 
@@ -50,7 +34,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    verified
+    pending
 
 ## Id
 
@@ -62,7 +46,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Section
 
-    21 NCAC 56 .1608(a)(1)(C), (b)–(c)
+    21 NCAC 56 .1608(a) opening, (a)(1)(C), (b)–(c)
 
 ## Page
 
@@ -131,7 +115,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    21 NCAC 56 .1608(a)(1)(C), (b)–(c)
+    21 NCAC 56 .1608(a) opening, (a)(1)(C), (b)–(c)
 
 ## Conflicts
 

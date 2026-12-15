@@ -26,7 +26,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     [
       "Approved bachelor’s or equivalent, approved associate and secondary routes list total/supervised years of 2/2, 8/4 and 16/9 respectively. Earlier cohorts, comity and engineer pathways differ. Commencement unresolved.",
-      "Effective date unresolved. Keep pending."
+      "Effective date unresolved. Keep pending.",
+      "S.L. 2026-41 § 38A.1(f) also revisits § 89C-13, including the (1a) lead-in and item h for professional engineers. Check full scope and commencement before interpreting any route."
     ]
 
 ## Replaces
