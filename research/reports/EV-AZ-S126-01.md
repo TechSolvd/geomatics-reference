@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+    Claude flagged wording at 6f474bae and confirmed the correction at d1e770bf. Commencement unresolved. Excluded from synthesis.
 
 ## Limitations
 

@@ -31,4 +31,4 @@ provision:
   effective: null
   expires: null
   binding: unknown
-notes: Claude checked selected original passages at 6f474bae. Commencement unresolved. Excluded from synthesis.
+notes: Claude flagged wording at 6f474bae and confirmed the correction at d1e770bf. Commencement unresolved. Excluded from synthesis.

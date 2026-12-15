@@ -40,7 +40,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     [
       "EV-NM-MIN-07",
-      "EV-NV-RULE-06"
+      "EV-NV-RULE-06",
+      "EV-NM-MIN-05",
+      "EV-WA-WAC130-07"
     ]
 
 ## Status
@@ -57,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Analysis
 
-    The New Mexico text refers to current ASPRS standards and distinguishes map statements by test status. Nevada addresses control data, coordinate system, project certainty and documentation of results.
+    The New Mexico text refers to current ASPRS standards and distinguishes map statements by test status. Nevada addresses control data, coordinate system, project certainty and documentation of results. New Mexico also describes a contour test with a separate statement exception. Washington addresses the intended use, sources, accuracy and limitations of maps with topographic elements. A share of tested points within a vertical tolerance does not define a statistical confidence level.
 
 ## Disagreements
 
