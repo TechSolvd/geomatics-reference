@@ -25,7 +25,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "No common provision commencement assigned. Verify amendments and transition dates separately."
+      "Deprecation date in the Implementation Summary on page 62706. Distinguish January 1, 2023 guidance for subsequent data and separate legacy processing."
     ]
 
 ## Replaces
@@ -63,6 +63,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Published
 
     2020-10-05
+
+## Effective
+
+    2022-12-31
 
 ## Accessed
 

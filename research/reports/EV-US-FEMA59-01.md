@@ -22,7 +22,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     [
       "The designation provision does not identify a named local official. Compare the printed cross-reference in § 60.3.",
-      "2025 edition wording only. Provision-level commencement, current effect, local ordinance and specific record custodian unresolved."
+      "2025 edition wording only. Provision-level commencement, current effect, local ordinance and specific record custodian unresolved.",
+      "Do not infer a specific map datum from that reference."
     ]
 
 ## Replaces
@@ -63,7 +64,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    The community application includes a commitment to keep specified floodproofing certificates and lowest floor, basement and applicable floodproofing information available for public inspection and on request for insurance rating. Paragraph (b)(1) separately addresses legislative designation of the implementing agency or official.
+    The community application includes a commitment to keep specified floodproofing certificates and lowest floor, basement and applicable floodproofing information available for public inspection and on request for insurance rating. Paragraph (b)(1) separately addresses legislative designation of the implementing agency or official. Both the lowest floor and applicable floodproofing elevations refer to mean sea level.
 
 ## Classification
 

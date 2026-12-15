@@ -9,7 +9,7 @@ source_type: agency
 jurisdiction: United States
 edition: Final determination, 85 FR 62698–62708
 published: 2020-10-05
-effective: null
+effective: 2022-12-31
 accessed: 2026-12-15
 url: https://www.govinfo.gov/content/pkg/FR-2020-10-05/pdf/2020-21902.pdf
 rights: US government text. Attribute the issuing agencies. Exclude adjacent notices, third-party works,
@@ -17,5 +17,6 @@ rights: US government text. Attribute the issuing agencies. Exclude adjacent not
 sharing: public
 digest: 5a1fbdd27151c9092962b4e3e46051beef9c3db96d83e4fec3e662c77e0b9ca9
 limitations:
-- No common provision commencement assigned. Verify amendments and transition dates separately.
+- Deprecation date in the Implementation Summary on page 62706. Distinguish January 1, 2023 guidance for
+  subsequent data and separate legacy processing.
 notes: Edition-specific research. Check subsequent action and applicable project instructions before reliance.
