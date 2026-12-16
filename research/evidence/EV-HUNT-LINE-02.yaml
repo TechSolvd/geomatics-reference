@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-HUNT-LINE-02
+author: codex-line
+source: SRC-DOC-LEVEL
+section: Precise leveling
+page: '7'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Leveling method and equipment on the Huntington line
+finding: The U.S. Geological Survey reports use of double simultaneous leveling with a Van Orden
+  type of precise level and special rods on the Huntington–Ontario line.
+classification: historical
+applicability: United States · Route through Idaho in the Birch Creek and Weiser quadrangles,
+  Bulletin 567 (1915).
+exceptions: []
+locator: Birch Creek and Weiser quadrangles, second paragraph under Canyon and Washington counties
+  on p. 7 (PDF 8), between the route description and the credit to Semper
+limitations:
+- The method paragraph does not explicitly assign the equipment to a particular campaign or setup.
+  It gives no instrument serial number, calibration results or measured accuracy.
+notes: The investigator compared the method and equipment wording in the PDF text with the printed page image.
