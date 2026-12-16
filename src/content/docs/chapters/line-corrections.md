@@ -14,6 +14,10 @@ citations:
 
 **Draft proposal** Turn to the Malheur County heading on page 32. Here the bulletin reports a +8.4-foot correction on Semper’s line and describes H stamps as 8 feet low. The reference to Huntington does not identify either of the two Huntington iron posts in Bulletin 567. (REC-ORE-LINES)
 
+**Draft proposal** Compare that statement with Biglows on page 33. Its listed elevation of 2,225.028 ft is below its 2236 H stamp. Preserve the unexplained exception. (REC-ORE-LINES)
+
+**Draft proposal** Why consider the Malheur account at all? It names Semper’s 1903 marks at Weiser, Ontario and Vale. Bulletin 567 credits him with the 1903 leveling from Huntington to Ontario through Idaho. The shared surveyor and route connection at Weiser make the comparison worth testing, but neither supplies a correction for each post. (REC-ORE-LINES)
+
 ## Test the transfer
 
 **Draft proposal** Try each amount as a hypothetical uniform addition to the earlier unrounded heights of the twelve stamped iron posts in the precise list on pages 7–8 of Bulletin 567. Treat the printed numbers as exact for this exercise. Exclude rail entries and the primary list. Assume the earlier heights were stamped to the nearest foot as described on page 6. (REC-ORE-LINES)
