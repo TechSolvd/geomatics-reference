@@ -17,6 +17,7 @@ from pydantic import Field, TypeAdapter
 from scripts.agent import git, launch, snapshot
 from scripts.excerpts import Selection, excerpt
 from scripts.public_guard import inspect_file
+from scripts.refresh import Refresh, control_diffs, verify_refresh
 from scripts.research import TYPES, Model, Source, Text, dependencies, read_yaml
 from scripts.source import SourceUnavailable, fetch
 
@@ -182,7 +183,7 @@ Return only a JSON object matching this schema. Echo the exact task and full rev
 """
 
 
-def next_cycle(history, revision, limit, decisions):
+def next_cycle(history, revision, limit, decisions, *, refresh=None):
     # A source outage neither spends nor restores provider attempts. Older
     # unclassified failures still count. Only a completed review ends the streak.
     previous = None
@@ -203,11 +204,11 @@ def next_cycle(history, revision, limit, decisions):
         raise ValueError("task stopped by blocked review")
     if previous["revision"] == revision:
         raise ValueError("revision already reviewed")
-    if previous["cycle"] >= limit:
+    if refresh is None and previous["cycle"] >= limit:
         raise ValueError("task stopped at remediation limit")
     if sorted(x["id"] for x in previous["findings"]) != sorted(x.id for x in decisions):
         raise ValueError("investigate every prior finding")
-    return previous["cycle"] + 1, previous
+    return previous["cycle"] + int(refresh is None), previous
 
 
 def removals(base, revision):
@@ -252,15 +253,32 @@ def run(args, folder):
     decisions = TypeAdapter(list[Resolution]).validate_json(
         args.decisions.read_bytes() if args.decisions else b"[]"
     )
-    cycle, prior = next_cycle(history, revision, args.limit, decisions)
+    refresh = None
+    refresh_file = getattr(args, "base_refresh", None)
+    base_oid = None
+    if args.base:
+        base_oid = git(
+            "rev-parse", "--verify", "--end-of-options", args.base + "^{commit}"
+        )
+    if refresh_file:
+        if args.base != "origin/main" or any(a["task"] != task for a in history):
+            raise ValueError("refresh requires same task and --base origin/main")
+        prior = next((a for a in reversed(history) if a["status"] == "completed"), None)
+        refresh = verify_refresh(
+            history,
+            prior,
+            revision,
+            Refresh.model_validate_json(refresh_file.read_bytes()),
+            set(target["files"]),
+            base_oid,
+        )
+    cycle, prior = next_cycle(history, revision, args.limit, decisions, refresh=refresh)
     # A file introduced only on a failed candidate can still be removed.
     # Retain its deletion in scope, subject to the same canonical-record guard.
     bases = set()
     predecessors = set()
-    if args.base:
-        bases.add(
-            git("rev-parse", "--verify", "--end-of-options", args.base + "^{commit}")
-        )
+    if base_oid:
+        bases.add(base_oid)
     for entry in reversed(history):
         bases.update(entry.get("removed", {}))
         if entry["revision"] != revision:
@@ -299,6 +317,10 @@ def run(args, folder):
         "started": datetime.now(UTC).isoformat(),
         "decisions": [x.model_dump() for x in decisions],
     }
+    if base_oid:
+        log["base"] = base_oid
+    if refresh:
+        log["refresh"] = refresh
     inspect_file("review.json", json.dumps(log).encode())
     try:
         packets = (
@@ -328,8 +350,18 @@ def run(args, folder):
             "previous": prior and prior["findings"],
             "investigation": log["decisions"],
         }
+        criteria = CRITERIA
+        if refresh:
+            bundle["base_refresh"] = refresh
+            bundle["upstream_control_changes"] = control_diffs(refresh)
+            criteria += (
+                "Independently assess the base refresh, every upstream impact, "
+                "the dependency inventory, changes to shared policy and task equivalence. "
+                "Block if dependencies are affected, evidence is insufficient or the "
+                "refresh is substantive. Review the full candidate afresh.\n"
+            )
         payload = (
-            CRITERIA
+            criteria
             + json.dumps(Result.model_json_schema())
             + "\n"
             + json.dumps(bundle, ensure_ascii=False)
@@ -416,6 +448,9 @@ def main():
     parser.add_argument("--source", action="append", default=[])
     parser.add_argument("--limit", type=int, choices=range(11), default=3)
     parser.add_argument("--decisions", type=Path)
+    parser.add_argument(
+        "--base-refresh", type=Path, help="Private base-only assessment JSON"
+    )
     args = parser.parse_args()
     os.umask(0o077)
     task = TypeAdapter(Identifier).validate_python(args.task)
