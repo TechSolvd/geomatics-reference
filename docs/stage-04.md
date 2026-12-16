@@ -146,3 +146,18 @@ The [route exercise](../src/content/docs/chapters/line-corrections.md) follows t
 On December 16, 2026 the broker retrieved both USGS editions. The coordinator and the assigned investigators checked the Oregon page images. Claude reviewed selected Oregon text at 0cbd2c1. The image resolves the name Riley and the plus sign on page 16. Review prompted reciprocal references and an image check of the two 2236 H entries. Both printed pairs stand as found. Text review excludes image layout. The PR records the integrated review.
 
 Under #103, seek the original observations, adjustment sheets and mark histories before explaining either the Biglows entry or the different corrections. Compare the possible 2154 H and 2308 H pairs on pages 16 and 33 of Bulletin 556. Register each row separately and check the ties before deciding whether the same marks appear twice. The exercise establishes no historical correction for a specific post. The earlier manuscript and reprint questions remain open.
+
+## 04F acceptance
+
+[PR #198](https://github.com/TechSolvd/geomatics-reference/pull/198) merged at 9deb754 with the exact tree reviewed at 87deb54. [Main verification](https://github.com/TechSolvd/geomatics-reference/actions/runs/49842248779) passed on the first attempt. Issues #196 and #197 are complete.
+
+## 04G · Comparing descriptions across routes
+
+The [indexing exercise](../src/content/docs/chapters/post-pairs.md) uses six entries from Bulletin 556. The [comparison](../research/reports/CMP-ORE-PAIRS.md) follows page order for subtraction. The [proposal](../research/reports/REC-ORE-PAIRS.md) keeps separate records for possible matches.
+
+- #199 · EV-PAIR-RD-01 through 04 cover the 2154 H and 2308 H pairs on printed pages 16 and 33. Page 33 minus page 16 gives +0.028 ft west of Ontario and +0.010 ft west of Vale. Preserve the ambiguous north-side reference on page 16.
+- #200 · EV-PAIR-GR-01 and 02 cover the Malheur Canyon and Twin Springs listings on page 33. Equal listed heights accompany different house ties and different printed inscriptions. These descriptions alone cannot establish a common house or post.
+
+On December 16, 2026 the broker retrieved SRC-ORE-LEVEL with its registered digest. Both investigators and the coordinator checked the relevant page images. Claude reviewed the selected original text at c88551d. Review prompted the Griffin height basis and spacing notes and inclusion of both correction accounts in the comparison. The PR records the integrated review. Image layout remains outside text review.
+
+Under #103, check the crew credits on page 33 and the 1905 marking convention on page 32 before attributing a particular row to a campaign. Also inventory the Ontario to Biggs H entries before testing either reported correction across that line. Reuse the registered rows. Seek original field books, mark diagrams and reduction sheets to examine possible matches and the Biglows exception. Manuscript access and reprint metadata remain open.
