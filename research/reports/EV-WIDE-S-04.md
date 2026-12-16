@@ -1,6 +1,6 @@
 # Research record EV-WIDE-S-04
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-south
 
+## Reviewer
+
+    claude-stage04e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    b97e07ac5017d95027dabeb4dbcf687df09add42942bc32d1e14a048ac3fc619
+
 ## Notes
 
-    The enlarged page image shows spaces after the comma and decimal point. Text extraction closes the first gap. A separate dot follows the last digit in the image. Its significance is unknown and it is excluded from the numeric transcription. Both Payette entries carry the same stamp. Their location descriptions distinguish the rows.
+    The enlarged page image shows spaces after the comma and decimal point. Text extraction closes the first gap. A separate dot follows the last digit in the image. Its significance is unknown and it is excluded from the numeric transcription. Both Payette iron post entries carry the same stamp. Their location descriptions distinguish the rows. Listed elevation less 2139 feet gives +7.848 feet. This difference exceeds the illustration on page 6 (EV-DOC-LEVEL-01). Its cause remains open. Claude checked the selected original text at e64d1ebb3e. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

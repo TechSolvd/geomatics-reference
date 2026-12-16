@@ -1,6 +1,6 @@
 # Research record EV-WIDE-N-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-north
 
+## Reviewer
+
+    claude-stage04e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    1cd49e807592f2ae4ec1451009c54110ac167702c888a576c4afc31234035f05
+
 ## Notes
 
-    The enlarged page image shows spaces after the comma and decimal point. Text extraction omits the first space. The listed elevation less the numeric part of the stamp is 2093.865 − 2086 = 7.865 feet. This comparison alone supplies no correction to the field observations.
+    The enlarged page image shows spaces after the comma and decimal point. Text extraction omits the first space. The listed elevation less the numeric part of the stamp is 2093.865 − 2086 = 7.865 feet. This comparison alone supplies no correction to the field observations. This difference exceeds the illustration on page 6 (EV-DOC-LEVEL-01). Its cause remains open. Claude checked the selected original text at e64d1ebb3e. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

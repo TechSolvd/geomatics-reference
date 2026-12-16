@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-WIDE-S-04
 author: codex-south
 source: SRC-DOC-LEVEL
@@ -9,22 +9,23 @@ page: '8'
 discipline: Survey history
 subject_id: SUB-HISTORY
 subject: Published elevation of a stamped iron post
-finding: The bulletin lists 2,146.848 feet for the iron post stamped 2139 H, 0.9 mile north of
-  Payette. The description places the post at the fence line west of the track, 27 feet south of
-  milepost 506.
+finding: The bulletin lists 2,146.848 feet for the iron post stamped 2139 H, 0.9 mile north of Payette.
+  The description places the post at the fence line west of the track, 27 feet south of milepost 506.
 classification: historical
 applicability: United States · U.S. Geological Survey Idaho leveling compilation for 1896–1914, published
   in 1915.
 exceptions: []
-locator: Weiser quadrangle, precise leveling from Eaton along the Oregon Short Line Railroad,
-  iron post row 0.9 mile north of Payette and Feet column on p. 8 (PDF 9)
+locator: Weiser quadrangle, precise leveling from Eaton along the Oregon Short Line Railroad, iron post
+  row 0.9 mile north of Payette and Feet column on p. 8 (PDF 9)
 limitations:
 - The entry does not explain the letter H or the difference between the stamp and published elevation.
   The printed precision cannot establish field accuracy or the present elevation.
-notes: The enlarged page image shows spaces after the comma and decimal point. Text extraction
-  closes the first gap. A separate dot follows the last digit in the image. Its significance is
-  unknown and it is excluded from the numeric transcription. Both Payette entries carry the same
-  stamp. Their location descriptions distinguish the rows.
+notes: The enlarged page image shows spaces after the comma and decimal point. Text extraction closes
+  the first gap. A separate dot follows the last digit in the image. Its significance is unknown and it
+  is excluded from the numeric transcription. Both Payette iron post entries carry the same stamp. Their
+  location descriptions distinguish the rows. Listed elevation less 2139 feet gives +7.848 feet. This
+  difference exceeds the illustration on page 6 (EV-DOC-LEVEL-01). Its cause remains open. Claude checked
+  the selected original text at e64d1ebb3e. Review excludes image layout and professional approval.
 measurement:
   value: '2146.848'
   original: 2, 146. 848
@@ -35,3 +36,7 @@ measurement:
   reference_frame: Historical mean sea level reference described on p. 6 and line adjustment described
     on p. 7.
   survey_class: Precise leveling
+reviewed_on: 2026-12-16
+reviewer: claude-stage04e
+reviewer_kind: agent
+review_digest: b97e07ac5017d95027dabeb4dbcf687df09add42942bc32d1e14a048ac3fc619

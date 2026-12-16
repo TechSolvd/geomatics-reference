@@ -1,6 +1,6 @@
 # Research record EV-WIDE-S-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-south
 
+## Reviewer
+
+    claude-stage04e
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    6822508fc02c93a6509be68af2de2be061463f67604e91ec64d6b14c3fc71449
+
 ## Notes
 
-    The enlarged page image shows spaces after the comma and decimal point. Text extraction closes the first gap.
+    The enlarged page image shows spaces after the comma and decimal point. Text extraction closes the first gap. Listed elevation less 2123 feet gives +8.266 feet. This difference exceeds the illustration on page 6 (EV-DOC-LEVEL-01). Its cause remains open. Claude checked the selected original text at e64d1ebb3e. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
