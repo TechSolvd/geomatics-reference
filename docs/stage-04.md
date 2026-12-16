@@ -131,3 +131,18 @@ The coordinator reused EV-DOC-LEVEL-03 and EV-HUNT-POST-01 for Huntington. The i
 On December 16, 2026 the broker retrieved the registered SRC-DOC-LEVEL bytes. Both investigators inspected the page image (PDF 9). Claude checked the ten observations against the extracted text at e64d1eb. Review prompted an explicit comparison with page 6, the five southern differences and a distinction between the Payette iron posts and the rail entry. Spacing and isolated dots rely on image inspection. Text review cannot establish their significance. The PR identifies the integrated review.
 
 The largest and smallest gaps differ by 1.546 feet. One common addition to earlier heights plus nearest-foot rounding cannot account for all twelve pairs under the stated assumptions. Retain the station entry even though eleven others fit the trial addition. Under #103, seek original observations and reduction sheets for the Weiser and Eaton marks before explaining the difference. The printed list alone cannot identify a mistaken mark or a historical correction.
+
+## 04E acceptance
+
+[PR #195](https://github.com/TechSolvd/geomatics-reference/pull/195) merged at 20fb256 with the exact tree reviewed at f9a920c. [Main verification](https://github.com/TechSolvd/geomatics-reference/actions/runs/49839332263) passed on the first attempt. Issues #193 and #194 are complete.
+
+## 04F · Oregon correction accounts
+
+The [route exercise](../src/content/docs/chapters/line-corrections.md) follows the Oregon reference in Bulletin 567. The [comparison](../research/reports/CMP-ORE-LINES.md) tests each reported amount against the twelve earlier pairs. The [proposal](../research/reports/REC-ORE-LINES.md) keeps the half-foot tie separate.
+
+- #196 · SRC-ORE-LEVEL registers USGS Bulletin 556 (1914). EV-ORE-ONT-01 and 02 separate the Ontario to Biggs height basis from the reported +8.3 feet to the original.
+- #197 · EV-ORE-MAL-01 and 02 separate the reported +8.4 feet on Semper’s line from a whole-foot statement about H stamps. The Biglows entry on page 33 runs counter to that statement.
+
+On December 16, 2026 the broker retrieved both USGS editions. The coordinator and the assigned investigators checked the Oregon page images. Claude reviewed selected Oregon text at 0cbd2c1. The image resolves the name Riley and the plus sign on page 16. Review prompted reciprocal references and an image check of the two 2236 H entries. Both printed pairs stand as found. Text review excludes image layout. The PR records the integrated review.
+
+Under #103, seek the original observations, adjustment sheets and mark histories before explaining either the Biglows entry or the different corrections. Compare the possible 2154 H and 2308 H pairs on pages 16 and 33 of Bulletin 556. Register each row separately and check the ties before deciding whether the same marks appear twice. The exercise establishes no historical correction for a specific post. The earlier manuscript and reprint questions remain open.
