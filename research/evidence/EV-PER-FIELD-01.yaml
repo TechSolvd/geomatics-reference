@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-PER-FIELD-01
+author: codex-field
+source: SRC-HI-1871
+section: Of Field Books
+page: '17'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Retracement and period evidence
+finding: The 1871 instructions put observations in the order of fieldwork. The date followed the notes
+  for that day. Needle variation occupied a separate line before the measurement entries.
+classification: historical
+applicability: United States · General Land Office public land field records under the 1871 instructions
+  for surveying districts established in 1850 or later (title page, PDF 7). Confirm the actual instructions
+  for the survey in question.
+exceptions: []
+locator: Of Field Books, paragraph immediately after the list of separate field books, p. 17 (PDF 23)
+limitations:
+- The placement of an entry cannot establish whether a particular crew applied a correction to a bearing.
+notes: The investigator checked the scan visually because OCR contains errors. The instructions describe
+  intended practice and cannot establish compliance by a particular crew. Claude checked the selected
+  original at ea8f06ffc4. Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+review_digest: 18d4f9d0587c1e1bd02c9662aabe63902a6c684f80dbc73ff5f1cdc20e5a8f60

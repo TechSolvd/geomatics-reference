@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: REC-PER-HANDOFF
+author: codex-coordinator
+status: draft
+subject_id: SUB-HISTORY
+subject: Show what would change the reconstruction
+evidence:
+- EV-PER-FIELD-03
+- EV-PER-INST-02
+- EV-PER-UNIT-01
+classification: recommendation
+proposal: Return the transcription, both sketches and a table of candidate readings. For each candidate
+  record what agrees, what conflicts and the next observation that could distinguish it. A modern position
+  can test the geometry of a surviving mark. Its precision alone cannot establish the mark’s identity
+  or justify discarding the earlier record.
+rationale: A reviewer needs the chain of reasoning as well as the plotted result.
+applicability: Technical handoff for a disputed reconstruction.
+alternatives:
+- Seek an independent retracement if surviving evidence cannot discriminate between alternatives.
+jurisdiction_exceptions:
+- No general precision threshold or conclusion on ownership follows from this example.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/field-book.md

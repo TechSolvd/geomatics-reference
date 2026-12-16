@@ -47,3 +47,7 @@ See the [Stage 02 assignments and coverage contract](stage-02.md) for regional w
 ## Federal research
 
 See the [Stage 03 ledger](stage-03.md) for the first federal investigations and open questions.
+
+## Historical research
+
+[Stage 04](stage-04.md) begins with interpretation of field books, instrument checks and dimensional consistency. Use the pilot record identifiers for earlier studies and keep documentary verification separate from a decision on an actual boundary.

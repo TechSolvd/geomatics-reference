@@ -1,0 +1,34 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-PER-UNIT-04
+author: codex-coordinator
+source: SRC-HI-TEXT
+section: § 722
+page: null
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Reading a metre-chain teller
+finding: Stanley doubles the teller sign for the metre chains described. The ordinary 1 or 10 marking
+  indicates two metres and the 2 marking indicates four metres.
+classification: historical
+applicability: United Kingdom · Stanley’s 1914 description of 20- and 25-metre chains.
+exceptions: []
+measurement:
+  value: '4'
+  original: '4'
+  unit: metres
+  relation: '='
+  measurement_type: Distance indicated by the second teller
+  conditions: The 2 marking in the example in § 722.
+  methodology: Read the maker’s example for this metre-chain pattern.
+locator: § 722, Metre Chains, reading rule and two examples, extracted lines 13907–13911
+limitations:
+- Identify the actual marking pattern before applying this example. It is not an instruction to double
+  every numeral in a notebook.
+notes: The registered transcription lacks printed page numbers. Claude checked the selected original at
+  1593a8d838. Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+review_digest: f8e2a9b4e2dfa3f53807a222a718fb66a94d31540fab8c29deeb422877aa7b9a

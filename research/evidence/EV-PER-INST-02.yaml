@@ -1,0 +1,38 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-PER-INST-02
+author: codex-inst
+source: SRC-HI-TEXT
+section: § 461
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Historical telescope checks
+finding: For a transit theodolite, the observer turned the telescope through a half revolution about its
+  transverse axis and the horizontal circle through a half revolution. The test for vertical collimation
+  was whether the webs still intersected the same distant point.
+classification: historical
+applicability: United Kingdom · Stanley, fourth edition (1914). The distant-point test assumes no parallax,
+  correct circle division and centering, and properly set verniers.
+exceptions:
+- Stanley excludes the plain theodolite from this adjustment and also describes a collimator alternative
+  for the transit.
+locator: § 461, Adjustment of the Telescope to Vertical Collimation, first paragraph, extracted lines
+  8306–8328
+limitations:
+- The angle describes the reversal. It gives no allowable sighting error or achieved field accuracy.
+measurement:
+  value: '180'
+  original: 180°
+  unit: degree
+  measurement_type: Telescope reversal angle
+  relation: '='
+  conditions: Transit theodolite, telescope rotated about the transverse axis as read on the vernier.
+  procedure: Distant-point vertical collimation test in § 461.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+notes: Claude checked the selected original at ea8f06ffc4. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: f82a79aeac90d9eb4d1877a734cda1e63fbb8143ada4f395726c5d060db99186

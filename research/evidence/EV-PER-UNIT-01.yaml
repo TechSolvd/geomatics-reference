@@ -1,0 +1,37 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-PER-UNIT-01
+author: codex-unit
+source: SRC-HI-TEXT
+section: §§ 716–717
+page: null
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Land chain teller readings
+finding: On Stanley’s 100-link land chain, brass markers called tellers occur every ten links. Beyond
+  the midpoint the reading from the starting end equals 100 minus the remaining links to the opposite
+  end.
+classification: historical
+applicability: United Kingdom · Stanley’s 1914 description of the land chain with suspended tellers.
+exceptions: []
+measurement:
+  value: '10'
+  original: ten
+  measurement_type: Teller spacing
+  unit: links
+  relation: '='
+  conditions: Suspended tellers on the 100-link land chain in § 717.
+  dimensionality: Linear
+  methodology: Count links along the chain from the chosen end.
+locator: § 716, Land Chains, opening lines, and § 717, Tellers, opening paragraph and subtraction examples
+limitations:
+- Stanley describes a type of chain and warns that suspended tellers can detach. The text cannot identify
+  the reading direction or equipment used in a particular survey.
+notes: No printed page numbers in the registered transcription. Section numbers identify the passages.
+  Claude checked the selected original at ea8f06ffc4. Limited to the cited text and edition. Confirm current
+  applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+review_digest: fea752b2da1e91e37f5d79f0ffaf153388ef6c775f559d66a34a7e2b6ba73afd
