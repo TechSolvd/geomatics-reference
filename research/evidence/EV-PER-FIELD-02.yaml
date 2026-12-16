@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PER-FIELD-02
 author: codex-field
 source: SRC-HI-1871
@@ -12,12 +12,18 @@ subject: Retracement and period evidence
 finding: For each line run, the instructions called for its precise length and a record of any necessary
   offsets, including why and how the crew made them.
 classification: historical
-applicability: United States · General Land Office public land field records under the 1871 instructions for surveying districts established in 1850 or later (title page, PDF 7).
-  Confirm the actual instructions for the survey in question.
+applicability: United States · General Land Office public land field records under the 1871 instructions
+  for surveying districts established in 1850 or later (title page, PDF 7). Confirm the actual instructions
+  for the survey in question.
 exceptions: []
 locator: Summary of Objects and Data Required to Be Noted, item 1, p. 18 (PDF 24)
 limitations:
 - This entry rule gives no tolerance or basis for assuming the actual route or length of an undocumented
   offset.
 notes: The investigator checked the scan visually because OCR contains errors. The instructions describe
-  intended practice and cannot establish compliance by a particular crew.
+  intended practice and cannot establish compliance by a particular crew. Claude checked the selected
+  original at ea8f06ffc4. Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+review_digest: e51a6e95cf2de13cbe671284a0aa119dcdd876e4d00ce4f0e77ea18297f0af70

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PER-INST-03
 author: codex-inst
 source: SRC-HI-TEXT
@@ -29,3 +29,9 @@ measurement:
   relation: '='
   conditions: Residual discrepancy in the described reversal test, with no parallax.
   procedure: Correct and recheck under § 461.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+notes: Claude checked the selected original at ea8f06ffc4. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 5b02a4349afeccc1eb631fb2ec154c9f1d177ae638dbacad53a6396fd60cbd3a

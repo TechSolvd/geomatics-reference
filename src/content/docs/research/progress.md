@@ -16,18 +16,20 @@ Start with the [publication outline](/outline/) for practical chapters. Use the 
 
 The [interstate study](/practice/interstate/) excludes unresolved conflicts. North Carolina licensing routes, North Dakota monument units, Nebraska precision criteria and New Mexico filing triggers still need reconciliation. Delaware rule dates and two Kansas retrievals also need follow-up. Completion describes the research scope. It cannot establish current law or professional approval.
 
-## Stage 03 · Federal consolidation
+## Completed investigation · Stage 03 federal consolidation
 
-The three federal batches cover 27 sources and 47 observations. Their independent checks apply to selected passages and editions. Follow-up work remains open on amendment dates, agency services, source access and contract-specific application.
+[Eleven federal follow-ups](https://github.com/TechSolvd/geomatics-reference/issues/21) track open checks. The three federal batches cover 27 sources and 47 observations. Their independent checks apply to selected passages and editions. Follow-up work remains open on amendment dates, agency services, source access and contract-specific application.
 
 - [Elevation records, control and units](/federal/) opened the federal review. The annual regulatory text leaves provision dates and local applicability open.
 - [Public lands and geodetic services](/federal/land-control/) covers survey authority, datum handling, leveling checks and [certificate roles](/federal/certificates/). Verify the applicable form edition and project instructions.
 - [Programs, procurement and flight rules](/federal/programs/) and [accuracy and metadata](/federal/quality/) cover separate project decisions. The current USGS specification and Corps survey manuals remain open retrieval gaps.
 - The [tidal crossing exercise](/chapters/tidal-crossing/) connects five draft comparisons across the three federal batches. Review each project’s governing documents before applying it. The [lidar delivery chapter](/chapters/lidar-checks/) illustrates how to separate a product test from a program summary.
 
-## Next investigation · Stage 04
+## Current investigation · Stage 04
 
-Reconstruct instruments, units and field procedures by period. Distinguish field observations from later reductions and transcription. The historical pilot remains the starting point.
+[Reconstructing a line from a field book](/chapters/field-book/) follows a copied survey through an offset, a tree tie, a disputed chain reading and an instrument check. Nine new observations from three existing sources extend the [historical pilot](/pilots/chains/). The four comparisons and six project proposals remain drafts.
+
+The next questions concern original notebooks, differences between instruction editions and evidence of actual instrument performance. An equipment description alone cannot establish which procedure a crew followed.
 
 ## Reading the counts
 

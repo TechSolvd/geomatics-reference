@@ -1,6 +1,6 @@
 # Research record EV-PER-INST-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,6 +18,26 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-inst
 
+## Reviewer
+
+    claude-stage04a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    5b02a4349afeccc1eb631fb2ec154c9f1d177ae638dbacad53a6396fd60cbd3a
+
+## Notes
+
+    Claude checked the selected original at ea8f06ffc4. Limited to the cited text and edition. Confirm current applicability.
+
 ## Limitations
 
     [
@@ -30,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PER-INST-01
 author: codex-inst
 source: SRC-HI-TEXT
@@ -18,3 +18,9 @@ exceptions: []
 locator: §§ 108–109, eyepiece adjustment and observation for parallax, extracted lines 2091–2125
 limitations:
 - Passing the parallax check alone does not establish alignment of the line of sight.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+notes: Claude checked the selected original at ea8f06ffc4. Limited to the cited text and edition. Confirm
+  current applicability.
+review_digest: 764a6efe50e6d999cfc7042bed1b48ff6f9e75715cf01547ebbec2ad5d6bca39

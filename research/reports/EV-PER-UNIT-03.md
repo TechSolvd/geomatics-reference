@@ -1,6 +1,6 @@
 # Research record EV-PER-UNIT-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-unit
 
+## Reviewer
+
+    claude-stage04a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    e1ab3fc76e8fec9d3034dec8a4130567844dffe0865b12a6173767feb1249ce8
+
 ## Notes
 
-    Unpaginated HTML. The original table confirms the superscript exponents separated by text extraction.
+    Unpaginated HTML. The original table confirms the superscript exponents separated by text extraction. Claude checked the selected original at ea8f06ffc4. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

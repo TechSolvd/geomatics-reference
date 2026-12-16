@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+id: REC-PER-SIGHT
+author: codex-coordinator
+status: draft
+subject_id: SUB-HISTORY
+subject: Decide what an instrument check can explain
+evidence:
+- EV-PER-INST-01
+- EV-PER-INST-02
+- EV-PER-INST-03
+classification: recommendation
+proposal: Suppose a later reviewer attributes a bearing difference to the telescope. First identify the
+  instrument. For a transit theodolite of the kind Stanley described, distinguish an apparent shift when
+  the observer moved the eye from a mismatch when the telescope and circle were reversed on a distant
+  point. Look for a record of the original sight, reversal, adjustment and repeat sight. Stanley’s half-discrepancy
+  correction describes an instrument adjustment. Applying half the modern disagreement to a historic bearing
+  would assume a cause the comparison has yet to establish.
+rationale: Parallax and a reversal discrepancy involve different tests.
+applicability: Interpreting an instrument log or later allegation of instrument error.
+alternatives:
+- Use surviving calibration records and independent lines as corroboration.
+jurisdiction_exceptions:
+- The transit example has specific assumptions. Do not transfer its adjustment to a plain theodolite.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/field-book.md

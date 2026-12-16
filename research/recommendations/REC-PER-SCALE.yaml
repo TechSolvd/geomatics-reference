@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+id: REC-PER-SCALE
+author: codex-coordinator
+status: draft
+subject_id: SUB-UNITS
+subject: Test a reading from both ends
+evidence:
+- EV-PER-UNIT-01
+- EV-PER-UNIT-02
+classification: recommendation
+proposal: Suppose a sketch shows a marker 20 links from one end of a 100-link land chain. From the opposite
+  end the same marker lies 80 links along the chain. Label which end the crew held at the start. Test
+  the two readings against an independent tie before converting either one. Look for the instrument description
+  before treating a marker number as a link count. In Stanley’s metre-chain example a teller marks every
+  two metres, with a plain ring between tellers. Keep that convention separate from the ten-link intervals
+  on his land chain.
+rationale: Teller spacing depends on chain design and the direction of the count.
+applicability: An ambiguous chain reading in an illustrative notebook.
+alternatives:
+- Retain multiple readings until a check distance or equipment description distinguishes them.
+jurisdiction_exceptions:
+- Stanley’s 1914 account is a separate equipment example. It cannot identify an earlier American crew’s
+  tools.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/field-book.md

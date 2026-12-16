@@ -10,7 +10,7 @@ Use the chapters for practical decisions and the [research library](/research/) 
 ## Foundations
 
 1. Introduction and guiding principles
-2. History of land surveying, instruments, units, land systems and practices
+2. [History of land surveying, instruments, units, land systems and practices](/chapters/field-book/)
 3. [Professional practice and regulatory framework](/practice/)
 4. Survey mathematics and measurement science
 5. [Geodesy and coordinate reference systems](/chapters/height-transfer/)
@@ -18,7 +18,7 @@ Use the chapters for practical decisions and the [research library](/research/) 
 ## Survey design and field practice
 
 6. [Survey control](/chapters/height-transfer/#design-the-check-before-observing)
-7. Instrumentation and calibration
+7. Instrumentation and calibration · [Historical sight checks](/chapters/field-book/#decide-what-an-instrument-check-can-explain)
 8. [Boundary and cadastral surveying](/chapters/retracement/)
 9. [Topographic and engineering surveying](/chapters/tidal-crossing/)
 10. Construction surveying

@@ -1,6 +1,6 @@
 # Research record EV-PER-UNIT-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-unit
 
+## Reviewer
+
+    claude-stage04a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    cb5f07165c6f210ee3c3058f365285872e1ab01f7322c0bd3341fa4cd4fb7108
+
 ## Notes
 
-    The registered transcription lacks printed page numbers.
+    The registered transcription lacks printed page numbers. Claude checked the selected original at ea8f06ffc4. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

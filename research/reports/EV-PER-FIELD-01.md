@@ -1,6 +1,6 @@
 # Research record EV-PER-FIELD-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-field
 
+## Reviewer
+
+    claude-stage04a
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    18d4f9d0587c1e1bd02c9662aabe63902a6c684f80dbc73ff5f1cdc20e5a8f60
+
 ## Notes
 
-    The investigator checked the scan visually because OCR contains errors. The instructions describe intended practice and cannot establish compliance by a particular crew.
+    The investigator checked the scan visually because OCR contains errors. The instructions describe intended practice and cannot establish compliance by a particular crew. Claude checked the selected original at ea8f06ffc4. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

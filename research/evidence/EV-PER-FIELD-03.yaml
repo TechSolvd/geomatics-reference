@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PER-FIELD-03
 author: codex-field
 source: SRC-HI-1871
@@ -13,12 +13,18 @@ finding: The instructions called for the kind and diameter of each bearing tree 
   from its corresponding corner. They also called for the precise position of a witness corner relative
   to the true corner.
 classification: historical
-applicability: United States · General Land Office public land field records under the 1871 instructions for surveying districts established in 1850 or later (title page, PDF 7).
-  Confirm the actual instructions for the survey in question.
+applicability: United States · General Land Office public land field records under the 1871 instructions
+  for surveying districts established in 1850 or later (title page, PDF 7). Confirm the actual instructions
+  for the survey in question.
 exceptions: []
 locator: Summary of Objects and Data Required to Be Noted, item 2, p. 18 (PDF 24)
 limitations:
 - The text distinguishes two relationships. It does not identify any particular surviving tree or settle
   the position of a disputed corner.
 notes: The investigator checked the scan visually because OCR contains errors. The instructions describe
-  intended practice and cannot establish compliance by a particular crew.
+  intended practice and cannot establish compliance by a particular crew. Claude checked the selected
+  original at ea8f06ffc4. Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+review_digest: 1fd17fe41245c5ec9a278631ad610a00da19f665f8e8884db4f965e708b17081
