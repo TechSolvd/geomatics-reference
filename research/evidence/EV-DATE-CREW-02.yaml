@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DATE-CREW-02
+author: codex-crew
+source: SRC-ORE-LEVEL
+section: Birch Creek, Mitchell Butte, and Weiser quadrangles
+page: '33'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Credit for 1905 leveling
+finding: The Malheur County introduction credits Morrow, Higley, Harris and Evans of the Geological Survey
+  with the 1905 leveling.
+classification: historical
+applicability: Oregon, United States. USGS Bulletin 556 (1914), Malheur County primary leveling list introduced
+  on page 32.
+exceptions: []
+locator: Printed page 33 (PDF 34), opening paragraph above the Mitchell Butte quadrangle heading, second
+  clause (1905).
+limitations:
+- The credit gives no division of duties and does not identify who set, observed or stamped any particular
+  mark.
+notes: Checked the four surnames against the page image. The statement about marks set in 1905 at the
+  foot of page 32 concerns marking practice. Claude checked the selected original text at 3e48e5ae26.
+  Review excludes image layout and professional approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04h
+reviewer_kind: agent
+review_digest: de579a270a8121ed201f2cbfe87946312c420a2071a5c3b1a5a0dd556bf07f7b

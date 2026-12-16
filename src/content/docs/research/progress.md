@@ -41,6 +41,8 @@ Stage 04F asks [which line a correction belongs to](/chapters/line-corrections/)
 
 Stage 04G asks [whether two entries describe the same post](/chapters/post-pairs/). Six Oregon listings illustrate how matching heights can hide different location details.
 
+Stage 04H asks [whether a date in an inscription dates the observation](/chapters/stamp-dates/). Five observations distinguish campaign credits from a specific post description and marking convention.
+
 ## Reading the counts
 
 The live register below includes all stages. A pending item is a research question. A verified observation is limited to its cited version. Draft guidance still needs professional and editorial review. See the [verification policy](/research/review/) and [disclaimer](/disclaimer/).

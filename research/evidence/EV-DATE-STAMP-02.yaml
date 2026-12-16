@@ -1,0 +1,40 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DATE-STAMP-02
+author: codex-stamp
+source: SRC-ORE-LEVEL
+section: Primary leveling, Mitchell Butte quadrangle
+page: '33'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Iron post southwest of Griffin ranch on the Twin Springs route
+finding: The Griffin ranch to Twin Springs list gives 2,386.910 feet for the iron post stamped 2386 Adj
+  1903, located 3 miles southwest of Griffin ranch and 10 feet east of the road.
+classification: historical
+applicability: United States · Oregon, Malheur County, U.S. Geological Survey Bulletin 556 (1914).
+exceptions: []
+locator: Printed p. 33 (PDF 34), Griffin ranch to Twin Springs route, second entry, final row of the page
+  and corresponding Feet column
+limitations:
+- The entry gives no separate setting date, observation date, crew attribution or original rod readings.
+  The printed precision cannot establish field accuracy.
+- Page 32 reports a +8.4 ft Coast and Geodetic Survey correction on Semper’s line (EV-ORE-MAL-01). The
+  individual entry gives no calculation showing whether or how that correction affected this post.
+notes: The page image includes 1903 inside the stamp and places the elevation in a separate column. The
+  text layer closes spaces after the comma and decimal point. The distance of 3 miles is measured from
+  Griffin ranch. The route heading locates the ranch relative to Vale. Claude checked the selected original
+  text at 3e48e5ae26. Review excludes image layout and professional approval.
+measurement:
+  value: '2386.910'
+  original: 2, 386. 910
+  measurement_type: Published elevation
+  unit: feet
+  relation: '='
+  conditions: Griffin ranch to Twin Springs list, iron post described with the stamp 2386 Adj 1903.
+  survey_class: Primary leveling
+  reference_frame: Malheur County list based on Semper’s marks at Weiser, Ontario and Vale per page 32.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04h
+reviewer_kind: agent
+review_digest: c62ae1e18a0d3989b398b5cccf2f600b13a06d6fe7876fb9f407e9366f76a30c

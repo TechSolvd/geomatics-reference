@@ -8,11 +8,17 @@ citations:
 
 ## A filing decision
 
-**Draft proposal** Imagine indexing USGS Bulletin 556 for a historical survey collection. You have six entries and three possible matches. Would you combine any of the records? Start a separate card for each row. Copy its page, route, inscription, distance from town, ties to nearby objects and listed height in feet. (REC-ORE-PAIRS)
+**Draft proposal** Imagine indexing USGS Bulletin 556 for a historical survey collection. You have six entries and three possible matches. Would you combine any of the records? Start a separate card for each row. Copy its page, quadrangle heading, route, inscription, distance from town, ties to nearby objects and listed height in feet. (REC-ORE-PAIRS)
 
 **Draft proposal** For each road pair, subtract the page 16 height from the page 33 height. This order follows the pages. It makes no assumption about when the heights were observed or calculated. (REC-ORE-PAIRS)
 
 **Draft proposal** Keep the route introductions with the cards. The Ontario to Biggs account on pages 15–16 reports +8.3 ft to the original. The Malheur County account on page 32 reports +8.4 ft on Semper’s line. Neither gives the computation for an individual pair. Do not use the difference between these amounts to explain a difference between listings. (REC-ORE-PAIRS)
+
+**Draft proposal** Keep the headings with the 2154 H entries. The stage road entry falls under Birch Creek on page 16. The Nyssa route entry follows the Mitchell Butte heading on page 33. The difference between headings alone cannot resolve the identity of the posts. (REC-ORE-PAIRS)
+
+**Draft proposal** Page 16 credits the Ontario to Biggs leveling to C. H. Semper in 1903 and 1904. This covers the two stage road entries but gives no exact observation date for either. (REC-ORE-PAIRS)
+
+**Draft proposal** For the Malheur County primary list, page 33 credits the Reclamation Service for 1904 and four Geological Survey workers for 1905. The 1911 credit to D. S. Birkett specifies Birch Creek. The account on page 32 describes “Adj 1903” on marks set in 1905. The primary list does not assign its individual paired rows to a particular campaign or observer. (REC-ORE-PAIRS)
 
 ## Matching stamps
 
