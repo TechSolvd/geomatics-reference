@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-COUNT-LATER-02
 author: codex-later
 source: SRC-HI-1871
@@ -9,8 +9,8 @@ page: '8'
 discipline: Survey history
 subject_id: SUB-HISTORY
 subject: Pin inventory and forward count
-finding: The equipment list specified eleven steel tally pins. The forward chainman began a two-pole
-  tally with ten of them.
+finding: The equipment list specified eleven steel tally pins. The forward chainman began a two-pole tally
+  with ten of them.
 classification: historical
 applicability: United States · General Land Office public land surveys under the 1871 instructions for
   districts established in 1850 or later (title page, PDF 7).
@@ -19,7 +19,9 @@ locator: Of Tally Pins, item 3, p. 8 (PDF 14), read with the opening of item 4 o
 limitations:
 - The equipment count alone does not establish where the remaining pin was placed or how far the crew
   travelled.
-notes: Original paraphrase from the digitized 1871 instructions. OCR has transcription defects. Text extraction only. No visual scan check.
+notes: Original paraphrase from the digitized 1871 instructions. OCR has transcription defects. Text extraction
+  only. No visual scan check. Claude checked the selected original at c9087f5762. Limited to the cited
+  text and edition. Confirm current applicability.
 measurement:
   value: '11'
   original: eleven
@@ -27,3 +29,7 @@ measurement:
   unit: tally pins
   relation: '='
   conditions: Total inventory specified for chaining, distinct from the forward count.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04b
+review_digest: ca831529b3b6d7912d9affb45288fc32d7fdcb16833feca054d37329991dadc2

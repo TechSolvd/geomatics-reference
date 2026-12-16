@@ -10,7 +10,7 @@ Use the chapters for practical decisions and the [research library](/research/) 
 ## Foundations
 
 1. Introduction and guiding principles
-2. [History of land surveying, instruments, units, land systems and practices](/chapters/field-book/)
+2. [History of land surveying, instruments, units, land systems and practices](/chapters/field-book/) · [Check a chain tally](/chapters/tally/)
 3. [Professional practice and regulatory framework](/practice/)
 4. Survey mathematics and measurement science
 5. [Geodesy and coordinate reference systems](/chapters/height-transfer/)

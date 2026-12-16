@@ -27,9 +27,11 @@ The [interstate study](/practice/interstate/) excludes unresolved conflicts. Nor
 
 ## Current investigation · Stage 04
 
-[Reconstructing a line from a field book](/chapters/field-book/) follows a copied survey through an offset, a tree tie, a disputed chain reading and an instrument check. Ten new observations from three existing sources extend the [historical pilot](/pilots/chains/). The four comparisons and six project proposals remain drafts.
+[Reconstructing a line from a field book](/chapters/field-book/) follows a copied survey through an offset, a tree tie, a disputed chain reading and an instrument check. Stage 04A is complete. Ten observations from three existing sources extend the [historical pilot](/pilots/chains/). The four comparisons and six project proposals remain drafts.
 
-The next questions concern original notebooks, differences between instruction editions and evidence of actual instrument performance. An equipment description alone cannot establish which procedure a crew followed.
+Stage 04B asks [whether ten lengths equal five chains](/chapters/tally/). Five further observations compare two editions of the General Land Office instructions. Two draft comparisons and two proposed checks help a reader distinguish a recorded distance from an equipment count.
+
+The historical investigation remains open. We still need original notebooks, evidence of actual instrument performance and checks of transcription against page images. An equipment description alone cannot establish which procedure a crew followed.
 
 ## Reading the counts
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-COUNT-EARLY-02
 author: codex-early
 source: SRC-HI-GLO
@@ -9,15 +9,20 @@ page: '3'
 discipline: Survey history
 subject_id: SUB-HISTORY
 subject: Checking recovered pins and exchanging the lead
-finding: After each tally the rear chainman was to count the recovered pins in his partner's
-  presence to check for loss, then take the lead and set those pins. The partners thus led
-  alternate tallies.
+finding: After each tally the rear chainman was to count the recovered pins in his partner's presence
+  to check for loss, then take the lead and set those pins. The partners thus led alternate tallies.
 classification: historical
-applicability: Two-pole chaining under the 1855 United States General Land Office instructions
-  for survey districts established in 1850 or later.
+applicability: Two-pole chaining under the 1855 United States General Land Office instructions for survey
+  districts established in 1850 or later.
 exceptions: []
-locator: Process of Chaining, item 4, sentences on the rear chainman counting and the partners
-  changing places after registering the tally, printed p. 3 (PDF 9).
+locator: Process of Chaining, item 4, sentences on the rear chainman counting and the partners changing
+  places after registering the tally, printed p. 3 (PDF 9).
 limitations:
 - The prescribed cross-check supplies no observed error rate or proof that a particular crew used it.
-notes: Pagination follows the Kansas Society of Land Surveyors 1999 PDF adaptation of its 1996 reprint (PDF 1). No comparison with an original 1855 printing.
+notes: Pagination follows the Kansas Society of Land Surveyors 1999 PDF adaptation of its 1996 reprint
+  (PDF 1). No comparison with an original 1855 printing. Claude checked the selected original at c9087f5762.
+  Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04b
+review_digest: febda6926c557572784e6e0d173b1977ef8ad9f9a1e5bcd80df7446d9003d4dc

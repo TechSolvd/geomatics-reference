@@ -1,6 +1,6 @@
 # Research record EV-COUNT-LATER-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-later
 
+## Reviewer
+
+    claude-stage04b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    c6a76f528430387b57676537896e2ff8a3ccd7b6004869c0cf93f6dfb3b8144b
+
 ## Notes
 
-    Original paraphrase from the digitized 1871 instructions. OCR has transcription defects. Text extraction only. No visual scan check.
+    Original paraphrase from the digitized 1871 instructions. OCR has transcription defects. Text extraction only. No visual scan check. Claude checked the selected original at c9087f5762. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

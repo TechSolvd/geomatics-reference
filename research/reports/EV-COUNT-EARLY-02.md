@@ -1,6 +1,6 @@
 # Research record EV-COUNT-EARLY-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-early
 
+## Reviewer
+
+    claude-stage04b
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-15
+
+## Review digest
+
+    febda6926c557572784e6e0d173b1977ef8ad9f9a1e5bcd80df7446d9003d4dc
+
 ## Notes
 
-    Pagination follows the Kansas Society of Land Surveyors 1999 PDF adaptation of its 1996 reprint (PDF 1). No comparison with an original 1855 printing.
+    Pagination follows the Kansas Society of Land Surveyors 1999 PDF adaptation of its 1996 reprint (PDF 1). No comparison with an original 1855 printing. Claude checked the selected original at c9087f5762. Limited to the cited text and edition. Confirm current applicability.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-COUNT-EARLY-01
 author: codex-early
 source: SRC-HI-GLO
@@ -9,17 +9,22 @@ page: '3'
 discipline: Survey history
 subject_id: SUB-HISTORY
 subject: Pin inventory and placements per tally
-finding: The 1855 instructions specified eleven steel pins for the crew. With a two-pole chain,
-  the lead chainman started with ten pins and completed a tally of five reported chains when
-  he set the tenth.
+finding: The 1855 instructions specified eleven steel pins for the crew. With a two-pole chain, the lead
+  chainman started with ten pins and completed a tally of five reported chains when he set the tenth.
 classification: historical
-applicability: United States General Land Office instructions for survey districts established in
-  1850 or later. The tally described in item 4 assumes a two-pole working chain.
+applicability: United States General Land Office instructions for survey districts established in 1850
+  or later. The tally described in item 4 assumes a two-pole working chain.
 exceptions:
 - Item 2 also allowed a four-pole chain on uniform, level ground.
-locator: Of Tally Pins, item 3, and Process of Chaining, first sentence of item 4,
-  printed p. 3 (PDF 9). See item 2 on the same page for reporting units.
+locator: Of Tally Pins, item 3, and Process of Chaining, first sentence of item 4, printed p. 3 (PDF 9).
+  See item 2 on the same page for reporting units.
 limitations:
 - Items 3 and 4 do not explicitly locate the eleventh pin at the start of the line.
 - A prescribed inventory cannot establish how many placements a particular crew made.
-notes: Pagination follows the Kansas Society of Land Surveyors 1999 PDF adaptation of its 1996 reprint (PDF 1). No comparison with an original 1855 printing.
+notes: Pagination follows the Kansas Society of Land Surveyors 1999 PDF adaptation of its 1996 reprint
+  (PDF 1). No comparison with an original 1855 printing. Claude checked the selected original at c9087f5762.
+  Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04b
+review_digest: 4222df18ca0f2c3555c0b778561212a1242914d1764ffdd3c88a2605c59f41e4
