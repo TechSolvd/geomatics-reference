@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PAIR-RD-01
 author: codex-road
 source: SRC-ORE-LEVEL
@@ -21,7 +21,8 @@ limitations:
 - The printed entry alone cannot establish that another listing describes the same physical post or that
   the heights came from independent observations. Printed digits cannot establish field accuracy.
 notes: The description specifies the south side of the road. Checked the page image for the stamp, ties
-  and elevation. Spacing in the extracted number can differ from the print.
+  and elevation. Spacing in the extracted number can differ from the print. Claude checked the selected
+  original text at c88551d42b. Review excludes image layout and professional approval.
 measurement:
   value: '2162.546'
   original: 2, 162. 546
@@ -31,3 +32,7 @@ measurement:
   conditions: Iron post stamped 2154 H, 3.1 miles west of Ontario.
   survey_class: Precise leveling
   reference_frame: 1912 adjusted heights at Ontario per the line introduction on page 15.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04g
+reviewer_kind: agent
+review_digest: b2e78fbe669740183989cc30c4dcb666417dd36de06dcdb5ab0a833825157c5c

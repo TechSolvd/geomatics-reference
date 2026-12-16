@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PAIR-RD-04
 author: codex-road
 source: SRC-ORE-LEVEL
@@ -21,6 +21,8 @@ limitations:
   the heights came from independent observations. Printed digits cannot establish field accuracy.
 notes: The north side of the road appears before the schoolhouse tie in this description. Checked the
   page image for the stamp, ties and elevation. Spacing in the extracted number can differ from the print.
+  Claude checked the selected original text at c88551d42b. Review excludes image layout and professional
+  approval.
 measurement:
   value: '2316.506'
   original: 2, 316. 506
@@ -30,3 +32,7 @@ measurement:
   conditions: Iron post stamped 2308 H, 7 miles west of Vale.
   survey_class: Primary leveling
   reference_frame: Malheur County list based on Semper’s marks at Weiser, Ontario and Vale per page 32.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04g
+reviewer_kind: agent
+review_digest: dab75151549a657f17caacadf31266c9a790d6ae8b195a6f321adc9a611984e8

@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PAIR-RD-02
 author: codex-road
 source: SRC-ORE-LEVEL
@@ -20,7 +20,8 @@ limitations:
 - The printed entry alone cannot establish that another listing describes the same physical post or that
   the heights came from independent observations. Printed digits cannot establish field accuracy.
 notes: The wording places the post south of the road without a measured offset. Checked the page image
-  for the stamp, ties and elevation. Spacing in the extracted number can differ from the print.
+  for the stamp, ties and elevation. Spacing in the extracted number can differ from the print. Claude
+  checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
 measurement:
   value: '2162.574'
   original: 2, 162. 574
@@ -30,3 +31,7 @@ measurement:
   conditions: Iron post stamped 2154 H, 3.1 miles west of Ontario.
   survey_class: Primary leveling
   reference_frame: Malheur County list based on Semper’s marks at Weiser, Ontario and Vale per page 32.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04g
+reviewer_kind: agent
+review_digest: 7cb47419cdc89e66ea7563ba86be24ff8b1d4e6c896added1f86f99af1171f48

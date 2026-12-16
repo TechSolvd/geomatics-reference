@@ -1,6 +1,6 @@
 # Research record EV-PAIR-GR-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-ranch
 
+## Reviewer
+
+    claude-stage04g
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    db5039ca58bc964ec29c8d18ba89cc4b7ef1d06abd8e71594b6d7d543a063353
+
 ## Notes
 
-    The page image shows the letter H following 2293. The tie to the east side describes alignment. The row gives no side of the road.
+    The page image shows the letter H following 2293. The tie to the east side describes alignment. The row gives no side of the road. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval. The original field follows the spacing of the printed number. The text layer can close these spaces.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -89,6 +105,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "unit": "feet",
       "relation": "=",
       "conditions": "Vale to Malheur Canyon list, iron post described with the stamp 2293 H.",
+      "reference_frame": "Malheur County list based on Semper’s marks at Weiser, Ontario and Vale per page 32.",
       "survey_class": "Primary leveling"
     }
 

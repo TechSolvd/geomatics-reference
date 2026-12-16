@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PAIR-GR-02
 author: codex-ranch
 source: SRC-ORE-LEVEL
@@ -21,7 +21,9 @@ limitations:
 - The printed description cannot establish whether a letter was present on the physical post, whether
   the house or post matches the Malheur Canyon entry or whether this height came from a separate observation.
 notes: The page image shows the closing quotation mark immediately after 2293. The entry names the ranch
-  but gives no householder’s initials or alignment with a wall.
+  but gives no householder’s initials or alignment with a wall. Claude checked the selected original text
+  at c88551d42b. Review excludes image layout and professional approval. The original field follows the
+  spacing of the printed number. The text layer can close these spaces.
 measurement:
   value: '2301.570'
   original: 2, 301. 570
@@ -30,3 +32,8 @@ measurement:
   relation: '='
   conditions: Griffin ranch to Twin Springs list, iron post described with the stamp 2293.
   survey_class: Primary leveling
+  reference_frame: Malheur County list based on Semper’s marks at Weiser, Ontario and Vale per page 32.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04g
+reviewer_kind: agent
+review_digest: 8cac1846fd806efc29bd3aa19e47332fdd4aa865a77c329a06652f7e462c0d75

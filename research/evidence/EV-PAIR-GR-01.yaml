@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PAIR-GR-01
 author: codex-ranch
 source: SRC-ORE-LEVEL
@@ -21,7 +21,9 @@ limitations:
 - This entry alone cannot establish the identity of the house or post relative to the Twin Springs route
   description, the original rod readings or the precision of the fieldwork.
 notes: The page image shows the letter H following 2293. The tie to the east side describes alignment.
-  The row gives no side of the road.
+  The row gives no side of the road. Claude checked the selected original text at c88551d42b. Review excludes
+  image layout and professional approval. The original field follows the spacing of the printed number.
+  The text layer can close these spaces.
 measurement:
   value: '2301.570'
   original: 2, 301. 570
@@ -30,3 +32,8 @@ measurement:
   relation: '='
   conditions: Vale to Malheur Canyon list, iron post described with the stamp 2293 H.
   survey_class: Primary leveling
+  reference_frame: Malheur County list based on Semper’s marks at Weiser, Ontario and Vale per page 32.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04g
+reviewer_kind: agent
+review_digest: db5039ca58bc964ec29c8d18ba89cc4b7ef1d06abd8e71594b6d7d543a063353

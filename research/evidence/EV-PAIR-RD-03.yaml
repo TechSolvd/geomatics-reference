@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PAIR-RD-03
 author: codex-road
 source: SRC-ORE-LEVEL
@@ -21,7 +21,8 @@ limitations:
   the heights came from independent observations. Printed digits cannot establish field accuracy.
 notes: The phrase about the north side of the road immediately follows the schoolhouse reference. Whether
   it locates the post or the schoolhouse remains ambiguous. Checked the page image for the stamp, ties
-  and elevation. Spacing in the extracted number can differ from the print.
+  and elevation. Spacing in the extracted number can differ from the print. Claude checked the selected
+  original text at c88551d42b. Review excludes image layout and professional approval.
 measurement:
   value: '2316.496'
   original: 2, 316. 496
@@ -31,3 +32,7 @@ measurement:
   conditions: Iron post stamped 2308 H, 7 miles west of Vale.
   survey_class: Precise leveling
   reference_frame: 1912 adjusted heights at Ontario per the line introduction on page 15.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04g
+reviewer_kind: agent
+review_digest: 85507af5610d55597ed8c745fb2c14ecb0af78e8432849c24629c85152ec5b18
