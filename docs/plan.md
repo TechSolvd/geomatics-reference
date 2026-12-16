@@ -1,4 +1,8 @@
-# Research workstreams and roadmap
+# Geomatics Reference roadmap
+
+## Track R — Research and publication
+
+Codex_Main retains the research stages, records, ledgers, chapter assignments and delivery reconciliation. Continue the pilot and nationwide state work, outstanding jurisdiction checks, federal studies and follow-ups, historical investigations, industry standards, technical methods and measurement science. Preserve the existing dependencies for consolidation, technical writing, original illustrations and worked examples, professional review, editorial proof, publication and maintenance. See the [lifecycle](https://github.com/TechSolvd/geomatics-reference/issues/16) and [verification backlog](https://github.com/TechSolvd/geomatics-reference/issues/21).
 
 ## Stage planning and handoff
 
@@ -51,3 +55,42 @@ See the [Stage 03 ledger](stage-03.md) for the first federal investigations and 
 ## Historical research
 
 [Stage 04](stage-04.md) begins with interpretation of field books, instrument checks and dimensional consistency. Use the pilot record identifiers for earlier studies and keep documentary verification separate from a decision on an actual boundary.
+
+## Track A — Application and education development
+
+Codex_PM coordinates platform planning. A0 covers documentation and coordination only. A1–A11 await architecture approval and explicit assignment. A merged planning PR alone grants no implementation authority. Coordinate shared edits with the current owner before changing any chapter or ledger.
+
+Review the proposed [platform](adr/0005-platform.md), [services](adr/0006-services.md), [SurveyCalc](adr/0007-surveycalc.md), [curriculum](adr/0008-education.md), [data boundaries](adr/0009-data.md) and [release controls](adr/0010-application-release.md) together. Only acceptance of 0006 would amend the runtime decision in 0001.
+
+| Milestone                                                        | Prerequisites for the selected scope | Acceptance                                                                                                                                         |
+| ---------------------------------------------------------------- | ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A0 — Architecture approval and application planning              | Maintainer direction                 | Record the charter, roadmap, six proposals, independent review and explicit maintainer dispositions. Stop before implementation.                   |
+| A1 — SurveyCalc inventory and integration design                 | A0                                   | Confirm the source revision, rights and build inputs. Document reuse decisions, migration sequence and first method boundary.                      |
+| A2 — Go computational library and tests                          | A1                                   | Reproduce independent reference cases for each supported method, including units, invalid inputs, edge cases and justified tolerances.             |
+| A3 — API contracts and application services                      | A2                                   | Verify the versioned OpenAPI contract against the Go service, including invalid requests, limits and error responses.                              |
+| A4 — Interactive calculator frontend integration                 | A3                                   | Demonstrate accessible standalone and embedded use with equivalent results. Prove static reading survives service and script failure.              |
+| A5 — Citation and methodology integration                        | A2                                   | Resolve each method to current evidence and assumptions. Detect stale references and withdraw affected claims.                                     |
+| A6 — Surveying fundamentals curriculum                           | A0                                   | Map objectives, prerequisites and assessed skills to existing subjects and supported manual passages. Identify gaps separately.                    |
+| A7 — Interactive lessons and practice questions                  | A6                                   | Independently check original solutions, accessible interactions and reproducible variants. Require A4 and A5 for embedded calculators.             |
+| A8 — FS examination preparation                                  | A7                                   | Verify the applicable official blueprint, coverage, original practice forms, scoring and independent technical and editorial reviews.              |
+| A9 — Optional accounts, progress tracking and saved calculations | A0 and approved need                 | Document necessity, privacy, retention, access control and deletion. Test isolation and recovery before enabling storage.                          |
+| A10 — Advanced geomatics computational tools                     | A2 and A5                            | Validate each advanced method, domain limits and data rights against independent cases. Require A3 and A4 for interactive delivery.                |
+| A11 — Professional review and application release readiness      | Selected deliverables only           | Bind independent reviews, CI, accessibility, security, provenance and rollback evidence to the exact release. Obtain separate human authorization. |
+
+Dependencies apply to the selected calculation, lesson or subject. A2 and A6 can progress independently once their own prerequisites are met. Require verified support, rights and a bounded assignment for each technical claim. For example, a missing transformation grid blocks the affected operation while a supported plane geometry exercise can proceed. Keep authentication, personalization and storage deferred until A9 is justified. A11 applies per release, including A5 for released calculators and the relevant education gates for lessons.
+
+### Proposed evidence dependencies
+
+Use these links to existing work when scoping a future assignment. Numbers in the middle column refer to the [unchanged publication outline](../src/content/docs/outline.md). Curriculum sequencing belongs to A6. Issue numbers identify related work, not verified support. Check the applicable records and editions first. Refer uncovered questions to Codex_Main for deduplication and authorization.
+
+| Topic and evidence needed                                                                                | Subjects            | Related issues                                      |
+| -------------------------------------------------------------------------------------------------------- | ------------------- | --------------------------------------------------- |
+| Coordinate geometry and trigonometry — axes, bearing conventions, quadrants and degenerate cases         | 4, 6, 9             | #105, #116, #118, #121                              |
+| Units and dimensional analysis — lineage, powers and independent conversions                             | 2, 4, 5, 25         | #103, #106, #116, #140, #165                        |
+| Traverse computations and adjustments — closure, weights and residuals                                   | 4, 6, 11, 21        | #106, #116, #118, #123, #133                        |
+| Leveling — reductions, misclosure, datums and applicable checks                                          | 4, 5, 6, 7, 21      | #117, #118, #119, #133, #154                        |
+| Curve geometry — stationing, horizontal and vertical conventions                                         | 4, 9, 10            | #105, #116, #121, #122                              |
+| Area and volume — orientation, surfaces and dimensional assumptions                                      | 4, 9, 19            | #116, #121, #131, #165                              |
+| Probability, statistics and measurement uncertainty — estimators, confidence, covariance and propagation | 4, 7, 14, 21, 24    | #106, #119, #126, #133, #139                        |
+| Geodesy and transformations — frames, epochs, grids, coverage and test points                            | 5, 6, 16, 20        | #117, #118, #128, #132, #154, #155                  |
+| Professional practice and boundary principles — jurisdiction, date, adoption and tract context           | 2, 3, 8, 22, 23, 24 | #21, #103, #104, #115, #120, #137, #138, #139, #156 |
