@@ -1,6 +1,6 @@
 ---
 title: Can one adjustment explain twelve posts?
-description: Use a repeated stamp near Payette and two incompatible heights to test a proposed explanation of a historical level list.
+description: Distinguish two Payette posts with the same stamp, then compare the gaps between stamps and listed elevations at Eaton and Weiser.
 kind: proposal
 citations:
   - REC-WIDE-SHIFT
@@ -16,7 +16,7 @@ citations:
 
 **Draft proposal** Extend the Huntington exercise to all twelve stamped iron posts in the precise list on pages 7–8. Keep the full inscriptions and descriptions. For arithmetic only, read the number on each post as a whole number of feet. Leave out the rail elevations and the separate primary leveling list. (REC-WIDE-SHIFT)
 
-**Draft proposal** Suppose the number on each stamp came from rounding an earlier height to the nearest foot. Suppose also that adding one constant to every earlier, unrounded height produced the listed elevations. Treat the printed values as exact inputs for this test. (REC-WIDE-SHIFT)
+**Draft proposal** On page 6 the bulletin describes stamping the levelman’s elevation to the nearest foot. Assume that convention applied to each of these posts. For this exercise, add a hypothesis of our own. Could adding the same constant to every earlier, unrounded height produce the listed elevations? Treat the printed values as exact inputs for this test. (REC-WIDE-SHIFT)
 
 **Draft proposal** Calculate the gap at each post by subtracting its numeric stamp from its listed elevation. This gap equals the proposed addition plus the difference between the earlier height and its rounded value. Rounding can contribute at most half a foot either way. Even allowing both halfway cases, two gaps can differ by at most 1 ft under this model. (REC-WIDE-SHIFT)
 
