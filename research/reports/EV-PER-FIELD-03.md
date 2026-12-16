@@ -74,7 +74,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    United States · General Land Office public land field records under the 1871 instructions. Confirm the actual instructions for the survey in question.
+    United States · General Land Office public land field records under the 1871 instructions for surveying districts established in 1850 or later (title page, PDF 7). Confirm the actual instructions for the survey in question.
 
 ## Exceptions
 
