@@ -63,7 +63,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Analysis
 
-    The 1904 credit names the Reclamation Service. The 1905 credit names Morrow, Higley, Harris and Evans of the Geological Survey. The 1911 Birkett credit is limited to Birch Creek. The Mitchell Butte list prints 2293 at Griffin ranch and 2386 Adj 1903 three miles southwest. For the second entry, listed height less numeric elevation figure is 2386.910 − 2386 = +0.910 ft. The +8.4 ft correction reported on Semper’s line supplies no individual computation here.
+    Page 32 links the list to marks established by C. H. Semper in 1903 at Weiser, Ontario and Vale. The page 33 credits list no 1903 leveling. The bulletin does not explain the year in this stamp, so a connection to those base marks remains conjectural. The 1904 credit names the Reclamation Service. The 1905 credit names Morrow, Higley, Harris and Evans of the Geological Survey. The 1911 Birkett credit is limited to Birch Creek. The Mitchell Butte list prints 2293 at Griffin ranch and 2386 Adj 1903 three miles southwest. For the second entry, listed height less numeric elevation figure is 2386.910 − 2386 = +0.910 ft. The +8.4 ft correction reported on Semper’s line supplies no individual computation here.
 
 ## Disagreements
 

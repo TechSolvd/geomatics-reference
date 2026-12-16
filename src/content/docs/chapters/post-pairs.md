@@ -16,7 +16,9 @@ citations:
 
 **Draft proposal** Keep the headings with the 2154 H entries. The stage road entry falls under Birch Creek on page 16. The Nyssa route entry follows the Mitchell Butte heading on page 33. The difference between headings alone cannot resolve the identity of the posts. (REC-ORE-PAIRS)
 
-**Draft proposal** Page 33 credits the Reclamation Service for 1904 and four Geological Survey workers for 1905. The 1911 credit to D. S. Birkett specifies Birch Creek. The account on page 32 describes “Adj 1903” on marks set in 1905. These statements leave the year and observer of each paired entry unresolved. (REC-ORE-PAIRS)
+**Draft proposal** Page 16 credits the Ontario to Biggs leveling to C. H. Semper in 1903 and 1904. This covers the two stage road entries but gives no exact observation date for either. (REC-ORE-PAIRS)
+
+**Draft proposal** For the Malheur County primary list, page 33 credits the Reclamation Service for 1904 and four Geological Survey workers for 1905. The 1911 credit to D. S. Birkett specifies Birch Creek. The account on page 32 describes “Adj 1903” on marks set in 1905. The primary list does not assign its individual paired rows to a particular campaign or observer. (REC-ORE-PAIRS)
 
 ## Matching stamps
 

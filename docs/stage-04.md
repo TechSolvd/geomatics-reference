@@ -173,7 +173,7 @@ The [catalog exercise](../src/content/docs/chapters/stamp-dates.md) separates a 
 - #202 · EV-DATE-CREW-01 through 03 record the 1904, 1905 and 1911 credits in Bulletin 556. Keep the Birch Creek qualification with the 1911 credit.
 - #203 · EV-DATE-STAMP-01 and 02 record the convention for marks set in 1905 and the 2386 Adj 1903 entry. The printed height exceeds the numeric elevation figure by 0.910 ft. This difference supplies no individual correction.
 
-The updated [pair exercise](../src/content/docs/chapters/post-pairs.md), CMP-ORE-PAIRS and REC-ORE-PAIRS now carry the campaign limits and both quadrangle headings for 2154 H. The underlying six observations remain unchanged. The Nyssa route follows the Mitchell Butte heading on page 33. The difference from the heading on page 16 leaves identity unresolved.
+The updated [pair exercise](../src/content/docs/chapters/post-pairs.md), CMP-ORE-PAIRS and REC-ORE-PAIRS now carry the campaign limits and both quadrangle headings for 2154 H. The six findings and measurements stand. The locator for EV-PAIR-RD-02 now names the Mitchell Butte heading following a separate review at d036e13. The Nyssa route follows the Mitchell Butte heading on page 33. The difference from the heading on page 16 leaves identity unresolved.
 
 On December 16, 2026 the broker retrieved SRC-ORE-LEVEL with the registered digest. The investigators and coordinator checked the relevant images of printed pages 32–33. Claude reviewed selected original text at 3e48e5a. Review prompted a limitation distinguishing the reported correction on Semper’s line from the individual post calculation. Image inspection and report rendering were checked separately. The PR records integrated review.
 
