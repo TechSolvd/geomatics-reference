@@ -1,0 +1,24 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DATE-STAMP-01
+author: codex-stamp
+source: SRC-ORE-LEVEL
+section: Birch Creek, Mitchell Butte, and Weiser quadrangles
+page: '32'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Marking convention for bench marks set in 1905
+finding: The Malheur County introduction reports that bench marks set in 1905 carried the stamp Adj 1903
+  alongside numbers representing field elevations.
+classification: historical
+applicability: United States · Oregon, Malheur County list in U.S. Geological Survey Bulletin 556 (1914).
+exceptions: []
+locator: Printed p. 32 (PDF 33), second paragraph under Malheur County, last two lines of text
+limitations:
+- The statement describes marks set in 1905. It does not say that only marks set that year carried this
+  inscription or identify the observation dates of individual marks.
+- The paragraph gives no explanation of the year within the stamp or the procedure for deriving the figures
+  from field elevations.
+notes: The page image places 1905 in the description of setting and 1903 within the inscription. This
+  paragraph follows a separate discussion of H stamps.

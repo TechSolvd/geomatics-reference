@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-DATE-CREW-01
+author: codex-crew
+source: SRC-ORE-LEVEL
+section: Birch Creek, Mitchell Butte, and Weiser quadrangles
+page: '33'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Credit for 1904 leveling
+finding: The Malheur County introduction credits the Reclamation Service with the 1904 leveling.
+classification: historical
+applicability: Oregon, United States. USGS Bulletin 556 (1914), Malheur County primary leveling list introduced
+  on page 32.
+exceptions: []
+locator: Printed page 33 (PDF 34), opening paragraph above the Mitchell Butte quadrangle heading, first
+  clause (1904).
+limitations:
+- The agency credit names no individual observer and assigns no specific mark to the 1904 work.
+notes: Text extraction adds a caret before Reclamation. The printed agency name has no caret.
