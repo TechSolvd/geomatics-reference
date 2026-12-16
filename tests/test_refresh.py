@@ -97,6 +97,12 @@ class RefreshTest(unittest.TestCase):
             self.check()
 
     def test_exact_reapproval_at_limit(self):
+        self.run_refresh("approved", 0)
+
+    def test_changes_required_at_limit(self):
+        self.run_refresh("changes_required", 3)
+
+    def run_refresh(self, disposition, expected):
         folder = Path(self.enterContext(tempfile.TemporaryDirectory()))
         first = folder / "attempt-0001.json"
         original = json.dumps(self.prior)
@@ -120,8 +126,18 @@ class RefreshTest(unittest.TestCase):
             task="demo",
             revision=self.head,
             summary="Reviewed",
-            disposition="approved",
-            findings=[],
+            disposition=disposition,
+            findings=[]
+            if expected == 0
+            else [
+                dict(
+                    id="F1",
+                    severity="medium",
+                    summary="Incorrect",
+                    evidence="Target",
+                    recommendation="Recheck",
+                )
+            ],
             examined_sources=[],
         )
         envelope = json.dumps(
@@ -134,7 +150,7 @@ class RefreshTest(unittest.TestCase):
             }
         ).encode()
         with patch.object(review, "launch", return_value=envelope) as launch:
-            self.assertEqual(review.run(args, folder), 0)
+            self.assertEqual(review.run(args, folder), expected)
             self.assertIn(self.head.encode(), launch.call_args.args[2])
             self.assertIn(b"base_refresh", launch.call_args.args[2])
             self.assertIn(b"upstream_control_changes", launch.call_args.args[2])
@@ -147,6 +163,7 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual(fresh["revision"], self.head)
         self.assertEqual(fresh["refresh"]["number"], 1)
         self.assertEqual(fresh["status"], "completed")
+        self.assertEqual(fresh["disposition"], disposition)
 
     def test_retry_limits(self):
         failed = {"status": "failed", "revision": self.head, "refresh": {}}
@@ -275,3 +292,68 @@ class RefreshTest(unittest.TestCase):
             self.assertRaisesRegex(ValueError, "merge resolution"),
         ):
             self.check()
+
+    def test_real_conflicting_appends(self):
+        git("switch", "-q", "--detach", self.base)
+        text = Path("AGENTS.md").read_text() + "\n## Task\n"
+        task = self.commit({"AGENTS.md": text, "work": "approved"})
+        self.plan.approved = self.prior["revision"] = task
+        Path("AGENTS.md").write_text(text + "\n## New\nText\n")
+        git("restore", "--source", self.main, "--staged", "--worktree", "--", "other")
+        git("add", "AGENTS.md")
+        conflict = git(
+            "commit-tree",
+            git("write-tree"),
+            "-p",
+            task,
+            "-p",
+            self.main,
+            "-m",
+            "manual",
+        )
+        with self.assertRaises(subprocess.CalledProcessError) as exc:
+            self.check(revision=conflict)
+        self.assertIn("merge-tree", exc.exception.cmd)
+        self.assertEqual(exc.exception.returncode, 1)
+
+    def test_attributes_and_dependency_paths(self):
+        for p in ("../dep", "/dep", "dep/", "./dep"):
+            self.plan.dependencies = [p]
+            with self.assertRaisesRegex(ValueError, "repository-relative"):
+                self.check()
+        self.plan.dependencies = ["dep"]
+        self.main = self.commit({".gitattributes": "* text=auto\n"})
+        git("update-ref", "refs/remotes/origin/main", self.main)
+        self.plan.base = self.main
+        self.scope.append(".gitattributes")
+        self.plan.impact[".gitattributes"] = "New attributes"
+        git("switch", "-q", "fix/test")
+        git("merge", "-qm", "reconstruct", "--no-ff", self.main)
+        # Build the exact expected tree with the original approved parent.
+        new = git(
+            "commit-tree",
+            "HEAD^{tree}",
+            "-p",
+            self.approved,
+            "-p",
+            self.main,
+            "-m",
+            "fixture",
+        )
+        with self.assertRaisesRegex(ValueError, "attribute changes"):
+            self.check(revision=new)
+
+    def test_shallow_and_divergent_history(self):
+        with patch.object(
+            refresh,
+            "git",
+            side_effect=lambda *a: (
+                "true" if "--is-shallow-repository" in a else git(*a)
+            ),
+        ):
+            with self.assertRaisesRegex(ValueError, "full history"):
+                self.check()
+        self.prior["removed"][self.head] = []
+        with self.assertRaises(subprocess.CalledProcessError) as exc:
+            self.check()
+        self.assertIn("--is-ancestor", exc.exception.cmd)
