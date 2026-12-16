@@ -114,3 +114,20 @@ The [level book exercise](../src/content/docs/chapters/level-book.md) now asks w
 On December 16, 2026 the broker retrieved SRC-DOC-LEVEL with its registered digest. Both investigators checked printed page 7 (PDF 8) against the image. Claude examined the selected text at 93dd8ce. Review prompted the page 6 comparison and an explicit distinction between the 1903 credit and the adjusted list. Text review excludes image layout. The PR records the integrated review.
 
 The next check under #103 is to seek unrounded records for both marks and compare the computations across campaigns. Bulletin 567 points to Bulletin 556 for Oregon results. That separate publication remains unexamined here. The manuscript access gap from 04C and the 1996 reprint metadata follow-up remain open.
+
+## 04D acceptance
+
+[PR #192](https://github.com/TechSolvd/geomatics-reference/pull/192) merged at b5e0111 with the exact tree reviewed at 1ba0d05. [Main verification](https://github.com/TechSolvd/geomatics-reference/actions/runs/49835368229) passed on the first attempt. Issues #190 and #191 are complete.
+
+## 04E · Testing all twelve stamped posts
+
+The [stamp exercise](../src/content/docs/chapters/stamp-test.md) extends the Huntington pair to every numerically stamped iron post in the precise leveling list on printed pages 7–8 of Bulletin 567. The [comparison](../research/reports/CMP-WIDE-SHIFT.md) preserves all twelve differences in printed order. The [proposal](../research/reports/REC-WIDE-SHIFT.md) asks how much variation nearest-foot rounding alone could explain.
+
+- #193 · EV-WIDE-N-01 through 05 cover the two Old’s Ferry posts, both Eaton posts and the post near Weiser station.
+- #194 · EV-WIDE-S-01 through 05 cover the two posts south of Weiser, one south of Crystal and the two Payette posts. Keep both 2139 H entries, using their ties to distinguish them.
+
+The coordinator reused EV-DOC-LEVEL-03 and EV-HUNT-POST-01 for Huntington. The investigators excluded top-of-rail entries and stopped before the primary leveling section. The example on page 6 concerns the marking convention. It supplies no tolerance. The 1903 leveling attribution in EV-HUNT-LINE-01 remains separate from the later work in EV-DOC-LEVEL-02.
+
+On December 16, 2026 the broker retrieved the registered SRC-DOC-LEVEL bytes. Both investigators inspected the page image (PDF 9). Claude checked the ten observations against the extracted text at e64d1eb. Review prompted an explicit comparison with page 6, the five southern differences and a distinction between the Payette iron posts and the rail entry. Spacing and isolated dots rely on image inspection. Text review cannot establish their significance. The PR identifies the integrated review.
+
+The largest and smallest gaps differ by 1.546 feet. One common addition to earlier heights plus nearest-foot rounding cannot account for all twelve pairs under the stated assumptions. Retain the station entry even though eleven others fit the trial addition. Under #103, seek original observations and reduction sheets for the Weiser and Eaton marks before explaining the difference. The printed list alone cannot identify a mistaken mark or a historical correction.
