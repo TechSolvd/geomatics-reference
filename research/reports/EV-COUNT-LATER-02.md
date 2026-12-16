@@ -20,7 +20,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Notes
 
-    Original paraphrase from the digitized 1871 instructions. OCR has transcription defects. Check the cited passage against the scan during independent review.
+    Original paraphrase from the digitized 1871 instructions. OCR has transcription defects. Text extraction only. No visual scan check.
 
 ## Limitations
 
@@ -62,7 +62,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Subject
 
-    Retracement and period evidence
+    Pin inventory and forward count
 
 ## Finding
 

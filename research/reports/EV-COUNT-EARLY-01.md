@@ -18,6 +18,10 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-early
 
+## Notes
+
+    Pagination follows the Kansas Society of Land Surveyors 1999 PDF adaptation of its 1996 reprint (PDF 1). No comparison with an original 1855 printing.
+
 ## Limitations
 
     [
