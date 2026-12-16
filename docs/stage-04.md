@@ -6,13 +6,13 @@ How can a reader distinguish a line actually observed from a later copy, reducti
 
 [Stage 03](stage-03.md) closed its defined federal investigation through #151. [Federal acceptance](https://github.com/TechSolvd/geomatics-reference/issues/20) links the eleven follow-ups under #21. Their outstanding questions do not determine the historical practice examined here.
 
-The coordinator reserved distinct evidence identifiers under #103. Investigators reused three registered sources and excluded the earlier pin tally, trial-line, compass and chain wear studies. These nine additional observations extend the eighteen historical pilot records. Separate Texas research remains outside this example.
+The coordinator reserved distinct evidence identifiers under #103. Investigators reused three registered sources and excluded the earlier pin tally, trial-line, compass and chain wear studies. These ten additional observations extend the eighteen historical pilot records. Separate Texas research remains outside this example.
 
 | Package             | Evidence                                           | Comparative report                                                                               |
 | ------------------- | -------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | #163 · Sighting     | EV-PER-INST-01 through 03                          | [Focus and reversal](../research/reports/CMP-PER-SIGHT.md)                                       |
 | #164 · Field record | EV-PER-FIELD-01 through 03                         | [Offsets and ties](../research/reports/CMP-PER-TIES.md)                                          |
-| #165 · Units        | EV-PER-UNIT-01 through 03 and the pilot linear rod | [Markings](../research/reports/CMP-PER-SCALE.md) and [area](../research/reports/CMP-PER-AREA.md) |
+| #165 · Units        | EV-PER-UNIT-01 through 04 and the pilot linear rod | [Markings](../research/reports/CMP-PER-SCALE.md) and [area](../research/reports/CMP-PER-AREA.md) |
 
 ### Field records · 1871
 
@@ -37,3 +37,9 @@ The investigator checked the registered bytes for Stanley and NIST. The independ
 Claude checked the nine new records and EV-HI-NIST-01 against independently retrieved selections at db1e84d. Review of the 1871 title page prompted the district qualification on all three field records. Claude rechecked the revised observations at ea8f06ffc4. The NIST retrieval used a complete visible text comparison when HTML bytes differed. The reporting tool checks generated text separately. No claim of professional, legal or editorial approval follows.
 
 The four draft comparisons and six draft proposals share verified evidence. Further research should distinguish original field notes from later copies using a permission-cleared example, compare additional instruction editions and document actual instrument checks. Leave equipment identity, missing dimensions and attainable precision open where the record does not settle them.
+
+### Integrated chapter review
+
+At 8daa9fe Claude identified a mismatch between a bearing example and a vertical collimation test. The revised example uses a vertical sight and explains the separate evidence needed for a horizontal bearing. The detour is a scenario assumption. The British instrument examples cannot identify a particular survey crew’s equipment.
+
+The coordinator added EV-PER-UNIT-04 to distinguish a teller sign from the distance it represents. Claude rechecked that rule against § 722 alongside the earlier observations at 1593a8d. Only the applicable pattern supports doubling the sign.

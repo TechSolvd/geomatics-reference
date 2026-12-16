@@ -41,7 +41,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     [
       "EV-PER-UNIT-01",
-      "EV-PER-UNIT-02"
+      "EV-PER-UNIT-02",
+      "EV-PER-UNIT-04"
     ]
 
 ## Status
@@ -58,7 +59,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Analysis
 
-    Teller spacing depends on chain design and the direction of the count. The land chain teller uses ten-link spacing and the far-side complement depends on orientation. The metre chain has two-metre spacing and a different intermediate mark. Similar marks need not represent the same distance.
+    Teller spacing depends on chain design and the direction of the count. The land chain teller uses ten-link spacing and the far-side complement depends on orientation. The metre chain has two-metre spacing, a different intermediate mark and a doubling convention for the teller sign. Similar marks need not represent the same distance.
 
 ## Disagreements
 

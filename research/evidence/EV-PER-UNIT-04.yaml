@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-PER-UNIT-04
 author: codex-coordinator
 source: SRC-HI-TEXT
@@ -26,4 +26,9 @@ locator: § 722, Metre Chains, reading rule and two examples, extracted lines 13
 limitations:
 - Identify the actual marking pattern before applying this example. It is not an instruction to double
   every numeral in a notebook.
-notes: The registered transcription lacks printed page numbers.
+notes: The registered transcription lacks printed page numbers. Claude checked the selected original at
+  1593a8d838. Limited to the cited text and edition. Confirm current applicability.
+reviewed_on: 2026-12-15
+reviewer_kind: agent
+reviewer: claude-stage04a
+review_digest: f8e2a9b4e2dfa3f53807a222a718fb66a94d31540fab8c29deeb422877aa7b9a

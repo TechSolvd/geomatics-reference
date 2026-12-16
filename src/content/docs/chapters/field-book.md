@@ -29,7 +29,7 @@ citations:
 
 **Draft proposal** Stanley’s 1914 British fourth edition illustrates equipment. It cannot identify what an earlier American crew carried. Confirm the chain length and number of links first. Suppose a sketch shows a marker 20 links from one end of a 100-link land chain. From the opposite end the same marker lies 80 links along the chain. Label which end the crew held at the start. Test the two readings against an independent tie before converting either one. (REC-PER-SCALE)
 
-**Draft proposal** Look for the instrument description before treating a marker number as a link count. In Stanley’s metre-chain example a teller marks every two metres, with a plain ring between tellers. Keep that convention separate from the ten-link intervals on his land chain. (REC-PER-SCALE)
+**Draft proposal** Look for the instrument description before treating a marker number as a link count. In Stanley’s metre-chain example a teller marks every two metres, with a plain ring between tellers. For that pattern, double the teller sign. A teller marked 2 indicates four metres. Keep that convention separate from the ten-link intervals on his land chain. (REC-PER-SCALE)
 
 ## Check whether a number describes length or area
 
