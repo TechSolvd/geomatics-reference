@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-HUNT-POST-01
 author: codex-post
 source: SRC-DOC-LEVEL
@@ -22,7 +22,9 @@ limitations:
   The printed precision cannot establish field accuracy or the present elevation.
 notes: The enlarged page image shows spaces after the comma and decimal point. Text extraction closes
   the first gap. The listed elevation less the numeric part of the stamp is 2077.832 − 2070 = 7.832 feet.
-  This comparison alone supplies no correction to the field observations.
+  This comparison alone supplies no correction to the field observations. The gap exceeds the one or two
+  feet illustrated on p. 6 (EV-DOC-LEVEL-01). Its cause remains open. Claude checked the selected original
+  text at 93dd8ced5b. Review excludes image layout and professional approval.
 measurement:
   value: '2077.832'
   original: 2, 077. 832
@@ -33,3 +35,7 @@ measurement:
   reference_frame: Historical mean sea level reference described on p. 6 and line adjustment described
     on p. 7.
   survey_class: Precise leveling
+reviewed_on: 2026-12-16
+reviewer: claude-stage04d
+reviewer_kind: agent
+review_digest: 26ec84831071332243515bd69f44d130f3589c7e34286f0318a09f824a02f03a

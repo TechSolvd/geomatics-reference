@@ -1,6 +1,6 @@
 # Research record EV-HUNT-LINE-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-line
 
+## Reviewer
+
+    claude-stage04d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    de60b1921a4ef0df284befea1b1edc5cca138842c6daad3318a4374e3368578c
+
 ## Notes
 
-    The investigator compared the method and equipment wording in the PDF text with the printed page image.
+    The investigator compared the method and equipment wording in the PDF text with the printed page image. Claude checked the selected original text at 93dd8ced5b. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

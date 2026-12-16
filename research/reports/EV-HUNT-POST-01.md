@@ -1,6 +1,6 @@
 # Research record EV-HUNT-POST-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-post
 
+## Reviewer
+
+    claude-stage04d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    26ec84831071332243515bd69f44d130f3589c7e34286f0318a09f824a02f03a
+
 ## Notes
 
-    The enlarged page image shows spaces after the comma and decimal point. Text extraction closes the first gap. The listed elevation less the numeric part of the stamp is 2077.832 − 2070 = 7.832 feet. This comparison alone supplies no correction to the field observations.
+    The enlarged page image shows spaces after the comma and decimal point. Text extraction closes the first gap. The listed elevation less the numeric part of the stamp is 2077.832 − 2070 = 7.832 feet. This comparison alone supplies no correction to the field observations. The gap exceeds the one or two feet illustrated on p. 6 (EV-DOC-LEVEL-01). Its cause remains open. Claude checked the selected original text at 93dd8ced5b. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

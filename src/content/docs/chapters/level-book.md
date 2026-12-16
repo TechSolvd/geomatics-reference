@@ -4,6 +4,7 @@ description: Compare a stamped benchmark with its published elevation, then test
 kind: proposal
 citations:
   - REC-DOC-RECORD
+  - REC-HUNT-PAIR
 ---
 
 ## Identify the post before using its number
@@ -13,6 +14,22 @@ citations:
 **Draft proposal** Uncover the column. The list gives 2,077.380 feet. Take the numeric part of the stamp as a whole-foot value for comparison. Listed elevation minus stamp gives 2,077.380 ft − 2,069 ft = +8.380 ft. The three decimal places preserve the printed arithmetic. They give no estimate of uncertainty in the stamp. (REC-DOC-RECORD)
 
 **Draft proposal** The bulletin describes stamping a nearest-foot field elevation. It also reports a redetermination of this line and a correction to agree with the 1912 adjustment. The gap exceeds the one or two feet discussed in the introduction. Keep the discrepancy open. Request the original level book, the mark description and the adjustment record before attributing any part of the gap to a particular operation. (REC-DOC-RECORD)
+
+## Would one correction fit both posts?
+
+**Draft proposal** Turn to the next Huntington row on page 7. This iron post bears 2070 H. The bulletin places it 8.1 miles east of Huntington, between the track and milepost 533, 18 feet east of the track. Its listed elevation is 2,077.832 feet. Keep the H in both transcriptions. The entries do not explain the letter. (REC-HUNT-PAIR)
+
+**Draft proposal** Use the same subtraction for both posts. The second gap is 2,077.832 ft − 2,070 ft = +7.832 ft. Subtract the first gap from the second and you get 7.832 ft − 8.380 ft = −0.548 ft. Check the sign another way. The list rises by 0.452 ft between the rows while the stamps increase by 1 ft. Adding exactly 8.380 ft to both stamps would put the second result 0.548 ft too high. (REC-HUNT-PAIR)
+
+**Draft proposal** Now test what whole-foot rounding could hide. Assume each stamp was the nearest foot to an earlier height and that the same amount was added to both unrounded heights to obtain the list. To test a proposed amount, subtract it from each listed elevation and round the results to the nearest foot. Avoid halfway cases. (REC-HUNT-PAIR)
+
+**Draft proposal** Try an invented addition of 8.000 ft. Subtraction gives 2,069.380 ft and 2,069.832 ft, which round to 2,069 ft and 2,070 ft. Try 8.200 ft instead. The heights become 2,069.180 ft and 2,069.632 ft. Both stamps still fit. These are hypothetical inputs. The printed pair cannot identify a unique adjustment or establish that any common addition occurred. (REC-HUNT-PAIR)
+
+## Who measured the line?
+
+**Draft proposal** Keep the line history beside the arithmetic. The bulletin credits C. H. Semper with leveling in 1903. It reports double simultaneous leveling with a Van Orden type of precise level and special rods. The account also describes a Coast and Geodetic Survey redetermination and a correction to agree with the 1912 adjustment. The adjustment year alone cannot date the redetermination. The equipment description does not identify a particular setup. (REC-HUNT-PAIR)
+
+**Draft proposal** To distinguish a shared change from separate revisions, seek the original unrounded entries for both posts, the redetermination returns and the computation sheets. Match the mark descriptions at each step. If either identity or the sequence of reductions is uncertain, keep the alternatives open. (REC-HUNT-PAIR)
 
 ## Read the footnote first
 

@@ -1,6 +1,6 @@
 # Research record EV-HUNT-LINE-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,14 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-line
 
+## Reviewer
+
+    claude-stage04d
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    569f7dd2c338381dd8c738309a47ec638b1b3c18acba9aea7b2f4bcb4f91d7b5
+
 ## Notes
 
-    The investigator compared the name and year in the PDF text with the printed page image.
+    The investigator compared the name and year in the PDF text with the printed page image. Claude checked the selected original text at 93dd8ced5b. Review excludes image layout and professional approval.
 
 ## Limitations
 
     [
-      "The context suggests the original work. The attribution sentence does not explicitly name the campaign, date the redetermination or identify who observed a particular setup."
+      "The context suggests the original work. The attribution sentence does not explicitly name the campaign, date the redetermination or identify who observed a particular setup.",
+      "The credit does not identify the published elevations as Semper’s raw results. See EV-DOC-LEVEL-02 for the redetermination and reference to the 1912 adjustment."
     ]
 
 ## Replaces
@@ -34,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
