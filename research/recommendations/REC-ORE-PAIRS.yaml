@@ -15,7 +15,6 @@ evidence:
 - EV-ORE-ONT-01
 - EV-ORE-ONT-02
 - EV-ORE-MAL-01
-- EV-ORE-MAL-02
 classification: recommendation
 proposal: Imagine indexing USGS Bulletin 556 for a historical survey collection. You have six entries
   and three possible matches. Would you combine any of the records? Start a separate card for each row.

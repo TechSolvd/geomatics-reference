@@ -32,11 +32,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Review digest
 
-    7cb47419cdc89e66ea7563ba86be24ff8b1d4e6c896added1f86f99af1171f48
+    28f6efc0a3bdf5e0d982ea3264fcddd7358857eb45ebe5e2c6a5575c5c95ac8b
 
 ## Notes
 
-    The wording places the post south of the road without a measured offset. Checked the page image for the stamp, ties and elevation. Spacing in the extracted number can differ from the print. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
+    The wording places the post south of the road without a measured offset. Checked the page image for the stamp, ties and elevation. The original field follows the spacing of the printed number. The text layer can close these spaces. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
 
 ## Limitations
 

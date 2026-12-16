@@ -32,11 +32,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Review digest
 
-    dab75151549a657f17caacadf31266c9a790d6ae8b195a6f321adc9a611984e8
+    27e9b7abbf52c47ff0e0730d58ea1f7a3fa3eec9e0bf109472a715d3c31718b8
 
 ## Notes
 
-    The north side of the road appears before the schoolhouse tie in this description. Checked the page image for the stamp, ties and elevation. Spacing in the extracted number can differ from the print. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
+    The north side of the road appears before the schoolhouse tie in this description. Checked the page image for the stamp, ties and elevation. The original field follows the spacing of the printed number. The text layer can close these spaces. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
 
 ## Limitations
 

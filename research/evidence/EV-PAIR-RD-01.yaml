@@ -21,7 +21,7 @@ limitations:
 - The printed entry alone cannot establish that another listing describes the same physical post or that
   the heights came from independent observations. Printed digits cannot establish field accuracy.
 notes: The description specifies the south side of the road. Checked the page image for the stamp, ties
-  and elevation. Spacing in the extracted number can differ from the print. Claude checked the selected
+  and elevation. The original field follows the spacing of the printed number. The text layer can close these spaces. Claude checked the selected
   original text at c88551d42b. Review excludes image layout and professional approval.
 measurement:
   value: '2162.546'
@@ -35,4 +35,4 @@ measurement:
 reviewed_on: 2026-12-16
 reviewer: claude-stage04g
 reviewer_kind: agent
-review_digest: b2e78fbe669740183989cc30c4dcb666417dd36de06dcdb5ab0a833825157c5c
+review_digest: c5e639335b28a3f407bba55d32e3e74e75a6c5fab1f51768192f22be31783b61

@@ -15,7 +15,6 @@ evidence:
 - EV-ORE-ONT-01
 - EV-ORE-ONT-02
 - EV-ORE-MAL-01
-- EV-ORE-MAL-02
 method: Compare selected iron post descriptions in USGS Bulletin 556 (1914), Oregon, printed pages 16
   and 33 with introductory context on pages 15–16 and 32. Group by distance from town, nearby features
   and inscription. Within each pair subtract the first printed elevation from the second in feet. Page

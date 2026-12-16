@@ -21,7 +21,7 @@ limitations:
   the heights came from independent observations. Printed digits cannot establish field accuracy.
 notes: The phrase about the north side of the road immediately follows the schoolhouse reference. Whether
   it locates the post or the schoolhouse remains ambiguous. Checked the page image for the stamp, ties
-  and elevation. Spacing in the extracted number can differ from the print. Claude checked the selected
+  and elevation. The original field follows the spacing of the printed number. The text layer can close these spaces. Claude checked the selected
   original text at c88551d42b. Review excludes image layout and professional approval.
 measurement:
   value: '2316.496'
@@ -35,4 +35,4 @@ measurement:
 reviewed_on: 2026-12-16
 reviewer: claude-stage04g
 reviewer_kind: agent
-review_digest: 85507af5610d55597ed8c745fb2c14ecb0af78e8432849c24629c85152ec5b18
+review_digest: 94cfec05a6ed7db20e776fd1d72ba1a73327120a38bce8aefd8a560bad781572

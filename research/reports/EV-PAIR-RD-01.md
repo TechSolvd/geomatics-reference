@@ -32,11 +32,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Review digest
 
-    b2e78fbe669740183989cc30c4dcb666417dd36de06dcdb5ab0a833825157c5c
+    c5e639335b28a3f407bba55d32e3e74e75a6c5fab1f51768192f22be31783b61
 
 ## Notes
 
-    The description specifies the south side of the road. Checked the page image for the stamp, ties and elevation. Spacing in the extracted number can differ from the print. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
+    The description specifies the south side of the road. Checked the page image for the stamp, ties and elevation. The original field follows the spacing of the printed number. The text layer can close these spaces. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
 
 ## Limitations
 

@@ -20,7 +20,7 @@ limitations:
 - The printed entry alone cannot establish that another listing describes the same physical post or that
   the heights came from independent observations. Printed digits cannot establish field accuracy.
 notes: The north side of the road appears before the schoolhouse tie in this description. Checked the
-  page image for the stamp, ties and elevation. Spacing in the extracted number can differ from the print.
+  page image for the stamp, ties and elevation. The original field follows the spacing of the printed number. The text layer can close these spaces.
   Claude checked the selected original text at c88551d42b. Review excludes image layout and professional
   approval.
 measurement:
@@ -35,4 +35,4 @@ measurement:
 reviewed_on: 2026-12-16
 reviewer: claude-stage04g
 reviewer_kind: agent
-review_digest: dab75151549a657f17caacadf31266c9a790d6ae8b195a6f321adc9a611984e8
+review_digest: 27e9b7abbf52c47ff0e0730d58ea1f7a3fa3eec9e0bf109472a715d3c31718b8

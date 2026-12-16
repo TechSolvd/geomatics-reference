@@ -48,8 +48,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
       "EV-PAIR-GR-02",
       "EV-ORE-ONT-01",
       "EV-ORE-ONT-02",
-      "EV-ORE-MAL-01",
-      "EV-ORE-MAL-02"
+      "EV-ORE-MAL-01"
     ]
 
 ## Status

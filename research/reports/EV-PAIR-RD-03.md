@@ -32,11 +32,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Review digest
 
-    85507af5610d55597ed8c745fb2c14ecb0af78e8432849c24629c85152ec5b18
+    94cfec05a6ed7db20e776fd1d72ba1a73327120a38bce8aefd8a560bad781572
 
 ## Notes
 
-    The phrase about the north side of the road immediately follows the schoolhouse reference. Whether it locates the post or the schoolhouse remains ambiguous. Checked the page image for the stamp, ties and elevation. Spacing in the extracted number can differ from the print. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
+    The phrase about the north side of the road immediately follows the schoolhouse reference. Whether it locates the post or the schoolhouse remains ambiguous. Checked the page image for the stamp, ties and elevation. The original field follows the spacing of the printed number. The text layer can close these spaces. Claude checked the selected original text at c88551d42b. Review excludes image layout and professional approval.
 
 ## Limitations
 
