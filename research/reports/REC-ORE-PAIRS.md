@@ -69,7 +69,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Rationale
 
-    Separate records retain conflicting details while allowing researchers to investigate a possible match.
+    Separate records retain different details while allowing researchers to investigate a possible match.
 
 ## Applicability
 

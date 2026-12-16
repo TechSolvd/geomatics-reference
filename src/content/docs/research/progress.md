@@ -39,7 +39,7 @@ Stage 04E asks [whether one adjustment can explain twelve posts](/chapters/stamp
 
 Stage 04F asks [which line a correction belongs to](/chapters/line-corrections/). Four observations separate two Oregon accounts and a worked example shows why a rounding tie matters.
 
-Stage 04G asks [whether two entries describe the same post](/chapters/post-pairs/). Six Oregon listings illustrate how matching heights can hide conflicting location details.
+Stage 04G asks [whether two entries describe the same post](/chapters/post-pairs/). Six Oregon listings illustrate how matching heights can hide different location details.
 
 ## Reading the counts
 
