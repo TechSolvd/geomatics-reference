@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-DATE-CREW-03
 author: codex-crew
 source: SRC-ORE-LEVEL
@@ -21,4 +21,9 @@ limitations:
 - This credit cannot be extended to the other quadrangles in the county heading or used to date a particular
   observation.
 notes: The image places Birch Creek in the 1911 clause. The separate Mitchell Butte heading follows the
-  paragraph.
+  paragraph. Claude checked the selected original text at 3e48e5ae26. Review excludes image layout and
+  professional approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04h
+reviewer_kind: agent
+review_digest: 923dbde81e089b12d2dc114cbe15c0909773f11975cacbf265fd384476f9ddb5

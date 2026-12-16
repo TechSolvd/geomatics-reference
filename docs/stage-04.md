@@ -161,3 +161,20 @@ The [indexing exercise](../src/content/docs/chapters/post-pairs.md) uses six ent
 On December 16, 2026 the broker retrieved SRC-ORE-LEVEL with its registered digest. Both investigators and the coordinator checked the relevant page images. Claude reviewed the selected original text at c88551d. Review prompted the Griffin height basis and spacing notes and inclusion of both correction accounts in the comparison. The PR records the integrated review. Image layout remains outside text review.
 
 Under #103, check the crew credits on page 33 and the 1905 marking convention on page 32 before attributing a particular row to a campaign. Also inventory the Ontario to Biggs H entries before testing either reported correction across that line. Reuse the registered rows. Seek original field books, mark diagrams and reduction sheets to examine possible matches and the Biglows exception. Manuscript access and reprint metadata remain open.
+
+## 04G acceptance
+
+[PR #201](https://github.com/TechSolvd/geomatics-reference/pull/201) merged at aad2a32 with the exact tree reviewed at 28fc05e. [Main verification](https://github.com/TechSolvd/geomatics-reference/actions/runs/49849197449) passed on the first attempt. Issues #199 and #200 are complete.
+
+## 04H · Reading dates in inscriptions
+
+The [catalog exercise](../src/content/docs/chapters/stamp-dates.md) separates a year printed in a stamp from a setting year, observation date and crew credit. The [comparison](../research/reports/CMP-ORE-DATES.md) and [proposal](../research/reports/REC-ORE-DATES.md) retain the distinction between the numeric part of the stamp and the listed height.
+
+- #202 · EV-DATE-CREW-01 through 03 record the 1904, 1905 and 1911 credits in Bulletin 556. Keep the Birch Creek qualification with the 1911 credit.
+- #203 · EV-DATE-STAMP-01 and 02 record the convention for marks set in 1905 and the 2386 Adj 1903 entry. The printed height exceeds the numeric elevation figure by 0.910 ft. This difference supplies no individual correction.
+
+The updated [pair exercise](../src/content/docs/chapters/post-pairs.md), CMP-ORE-PAIRS and REC-ORE-PAIRS now carry the campaign limits and both quadrangle headings for 2154 H. The underlying six observations remain unchanged. The Nyssa route follows the Mitchell Butte heading on page 33. The difference from the heading on page 16 leaves identity unresolved.
+
+On December 16, 2026 the broker retrieved SRC-ORE-LEVEL with the registered digest. The investigators and coordinator checked the relevant images of printed pages 32–33. Claude reviewed selected original text at 3e48e5a. Review prompted a limitation distinguishing the reported correction on Semper’s line from the individual post calculation. Image inspection and report rendering were checked separately. The PR records integrated review.
+
+Under #103, the Ontario to Biggs H inventory and conditional tests remain open. Preserve the existing rows and check the remaining page images. Original observations, mark identity, the Biglows exception and reprint metadata remain unresolved.

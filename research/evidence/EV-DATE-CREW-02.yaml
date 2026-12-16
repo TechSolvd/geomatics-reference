@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-DATE-CREW-02
 author: codex-crew
 source: SRC-ORE-LEVEL
@@ -21,4 +21,9 @@ limitations:
 - The credit gives no division of duties and does not identify who set, observed or stamped any particular
   mark.
 notes: Checked the four surnames against the page image. The statement about marks set in 1905 at the
-  foot of page 32 concerns marking practice.
+  foot of page 32 concerns marking practice. Claude checked the selected original text at 3e48e5ae26.
+  Review excludes image layout and professional approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04h
+reviewer_kind: agent
+review_digest: de579a270a8121ed201f2cbfe87946312c420a2071a5c3b1a5a0dd556bf07f7b

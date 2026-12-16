@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-DATE-STAMP-01
 author: codex-stamp
 source: SRC-ORE-LEVEL
@@ -21,4 +21,9 @@ limitations:
 - The paragraph gives no explanation of the year within the stamp or the procedure for deriving the figures
   from field elevations.
 notes: The page image places 1905 in the description of setting and 1903 within the inscription. This
-  paragraph follows a separate discussion of H stamps.
+  paragraph follows a separate discussion of H stamps. Claude checked the selected original text at 3e48e5ae26.
+  Review excludes image layout and professional approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04h
+reviewer_kind: agent
+review_digest: b45b110b69a0c2936fe3031f56b3483c4b2c51d6c9f1e9a60e46d88bd00a4f47

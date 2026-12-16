@@ -1,6 +1,6 @@
 # Research record EV-DATE-CREW-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-crew
 
+## Reviewer
+
+    claude-stage04h
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    ef098fb41637d5c852111c9bd5675b498c2413111557c830b1062c4756f5719e
+
 ## Notes
 
-    Text extraction adds a caret before Reclamation. The printed agency name has no caret.
+    Text extraction adds a caret before Reclamation. The printed agency name has no caret. Claude checked the selected original text at 3e48e5ae26. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

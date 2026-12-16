@@ -1,6 +1,6 @@
 # Research record EV-DATE-STAMP-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,14 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-stamp
 
+## Reviewer
+
+    claude-stage04h
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    c62ae1e18a0d3989b398b5cccf2f600b13a06d6fe7876fb9f407e9366f76a30c
+
 ## Notes
 
-    The page image includes 1903 inside the stamp and places the elevation in a separate column. The text layer closes spaces after the comma and decimal point. The distance of 3 miles is measured from Griffin ranch. The route heading locates the ranch relative to Vale.
+    The page image includes 1903 inside the stamp and places the elevation in a separate column. The text layer closes spaces after the comma and decimal point. The distance of 3 miles is measured from Griffin ranch. The route heading locates the ranch relative to Vale. Claude checked the selected original text at 3e48e5ae26. Review excludes image layout and professional approval.
 
 ## Limitations
 
     [
-      "The entry gives no separate setting date, observation date, crew attribution or original rod readings. The printed precision cannot establish field accuracy."
+      "The entry gives no separate setting date, observation date, crew attribution or original rod readings. The printed precision cannot establish field accuracy.",
+      "Page 32 reports a +8.4 ft Coast and Geodetic Survey correction on Semper’s line (EV-ORE-MAL-01). The individual entry gives no calculation showing whether or how that correction affected this post."
     ]
 
 ## Replaces
@@ -34,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

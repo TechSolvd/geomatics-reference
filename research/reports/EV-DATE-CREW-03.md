@@ -1,6 +1,6 @@
 # Research record EV-DATE-CREW-03
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-crew
 
+## Reviewer
+
+    claude-stage04h
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    923dbde81e089b12d2dc114cbe15c0909773f11975cacbf265fd384476f9ddb5
+
 ## Notes
 
-    The image places Birch Creek in the 1911 clause. The separate Mitchell Butte heading follows the paragraph.
+    The image places Birch Creek in the 1911 clause. The separate Mitchell Butte heading follows the paragraph. Claude checked the selected original text at 3e48e5ae26. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
