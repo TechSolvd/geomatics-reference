@@ -1,0 +1,31 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-PER-INST-03
+author: codex-inst
+source: SRC-HI-TEXT
+section: § 461
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Historical telescope checks
+finding: When the reversed sight missed the point, Stanley described correcting half the discrepancy with
+  the upper and lower collimating screws, then repeating the test while checking for parallax.
+classification: historical
+applicability: United Kingdom · Stanley, fourth edition (1914). Transit theodolite after the distant-point
+  reversal, subject to the circle and vernier assumptions of § 461.
+exceptions:
+- The adjustment does not apply to the plain theodolite.
+locator: § 461, Adjustment of the Telescope to Vertical Collimation, end of first paragraph, extracted
+  lines 8321–8328
+limitations:
+- The fraction describes an adjustment procedure. It does not quantify the error in a historical survey
+  or establish that this procedure was followed.
+measurement:
+  value: '0.5'
+  original: half the error
+  unit: fraction of observed discrepancy
+  measurement_type: Vertical collimation adjustment fraction
+  relation: '='
+  conditions: Residual discrepancy in the described reversal test, with no parallax.
+  procedure: Correct and recheck under § 461.

@@ -1,0 +1,20 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-PER-INST-01
+author: codex-inst
+source: SRC-HI-TEXT
+section: §§ 108–109
+page: null
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Historical telescope checks
+finding: After focusing the eyepiece on the webs and the objective on a small target, the observer moved
+  the eye vertically. Apparent movement of the target relative to the webs called for further focusing.
+classification: historical
+applicability: United Kingdom · Stanley, fourth edition (1914). Focus check before collimation, with the
+  web intersection kept in view.
+exceptions: []
+locator: §§ 108–109, eyepiece adjustment and observation for parallax, extracted lines 2091–2125
+limitations:
+- Passing the parallax check alone does not establish alignment of the line of sight.

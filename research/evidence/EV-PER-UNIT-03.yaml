@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-PER-UNIT-03
+author: codex-unit
+source: SRC-HI-NIST
+section: Units based on the foot
+page: null
+discipline: Survey history
+subject_id: SUB-UNITS
+subject: Square rod and its area equivalents
+finding: NIST groups the square rod, square perch and square pole as one area unit equal to 272.25 square feet or 0.0625 square chain.
+classification: fact
+applicability: United States · NIST customary area definitions in the February 3, 2026 update, including checks on historical records using the same unit conventions.
+exceptions: []
+measurement:
+  value: '272.25'
+  original: '272.25'
+  measurement_type: Area conversion
+  unit: square feet per square rod
+  relation: '='
+  conditions: NIST exact customary definitions with a consistent underlying foot.
+  dimensionality: Area
+  methodology: Compare the area row with the squared linear rod definition.
+locator: Units based on the foot, square rod row, unit type and exact customary definitions columns, with footnote a
+limitations:
+- This modern reference does not identify the historical foot, prove local usage or show whether a bare pole entry denotes length or area. The U.S. survey foot is reserved here for legacy interpretation.
+notes: Unpaginated HTML. The original table confirms the superscript exponents separated by text extraction.
