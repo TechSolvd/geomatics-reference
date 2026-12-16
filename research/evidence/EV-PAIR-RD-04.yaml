@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-PAIR-RD-04
+author: codex-road
+source: SRC-ORE-LEVEL
+section: Primary leveling
+page: '33'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Primary leveling entry for 2308 H
+finding: The list gives 2,316.506 feet for an iron post stamped 2308 H, 7 miles west of Vale. It places
+  the post on the north side of the road opposite the schoolhouse, aligned with the east side of the building.
+classification: historical
+applicability: Oregon, United States. USGS Bulletin 556 (1914), leveling results for 1896–1913.
+exceptions: []
+locator: Page 33 (PDF 34), Mitchell Butte quadrangle, second entry on the Valley Road route from Vale
+  to the schoolhouse, Feet column.
+limitations:
+- The printed entry alone cannot establish that another listing describes the same physical post or that
+  the heights came from independent observations. Printed digits cannot establish field accuracy.
+notes: The north side of the road appears before the schoolhouse tie in this description. Checked the
+  page image for the stamp, ties and elevation. Spacing in the extracted number can differ from the print.
+measurement:
+  value: '2316.506'
+  original: 2, 316. 506
+  measurement_type: Published elevation
+  unit: feet
+  relation: '='
+  conditions: Iron post stamped 2308 H, 7 miles west of Vale.
+  survey_class: Primary leveling
+  reference_frame: Malheur County list based on Semper’s marks at Weiser, Ontario and Vale per page 32.

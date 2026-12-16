@@ -1,0 +1,32 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-PAIR-GR-01
+author: codex-ranch
+source: SRC-ORE-LEVEL
+section: Primary leveling, Mitchell Butte quadrangle
+page: '33'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Iron post near J. M. Griffin’s house on the Malheur Canyon route
+finding: The Vale to Malheur Canyon list gives 2,301.570 feet for an iron post stamped 2293 H. The description
+  places it 7.3 miles southwest of Vale, 150 feet north of J. M. Griffin’s house and aligned with the
+  east side of the house.
+classification: historical
+applicability: United States · Oregon, Malheur County, U.S. Geological Survey Bulletin 556 (1914).
+exceptions: []
+locator: Printed p. 33 (PDF 34), route from Vale southwest to Malheur Canyon, second entry and corresponding
+  Feet column
+limitations:
+- This entry alone cannot establish the identity of the house or post relative to the Twin Springs route
+  description, the original rod readings or the precision of the fieldwork.
+notes: The page image shows the letter H following 2293. The tie to the east side describes alignment.
+  The row gives no side of the road.
+measurement:
+  value: '2301.570'
+  original: 2, 301. 570
+  measurement_type: Published elevation
+  unit: feet
+  relation: '='
+  conditions: Vale to Malheur Canyon list, iron post described with the stamp 2293 H.
+  survey_class: Primary leveling
