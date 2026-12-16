@@ -54,7 +54,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Proposal
 
-    Suppose a later reviewer attributes a bearing difference to the telescope. First identify the instrument. For a transit theodolite of the kind Stanley described, distinguish an apparent shift when the observer moved the eye from a mismatch when the telescope and circle were reversed on a distant point. Look for a record of the original sight, reversal, adjustment and repeat sight. Stanley’s half-discrepancy correction describes an instrument adjustment. Applying half the modern disagreement to a historic bearing would assume a cause the comparison has yet to establish.
+    Suppose a later reviewer attributes a vertical sighting discrepancy to the telescope. First identify the instrument. For a transit theodolite of the kind Stanley described, distinguish an apparent shift when the observer moved the eye from a mismatch when the telescope and circle were reversed on a distant point for the vertical collimation test. Look for a record of the original sight, reversal, adjustment and repeat sight. Stanley’s half-discrepancy adjustment concerns vertical collimation. This check alone cannot explain a horizontal bearing error. For a disputed bearing, look for separate evidence about the horizontal sight and the reference direction.
 
 ## Classification
 
@@ -66,7 +66,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    Interpreting an instrument log or later allegation of instrument error.
+    Interpreting a transit theodolite log for a possible vertical collimation error.
 
 ## Alternatives
 

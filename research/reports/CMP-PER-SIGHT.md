@@ -55,11 +55,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Method
 
-    Interpreting an instrument log or later allegation of instrument error.
+    Interpreting a transit theodolite log for a possible vertical collimation error.
 
 ## Analysis
 
-    Parallax and a reversal discrepancy involve different tests. Eye movement tests the apparent relationship of the image and webs. Reversing the telescope and horizontal circle tests return to the same point under the stated assumptions. A correction fraction from the latter supplies no field tolerance.
+    Parallax and a reversal discrepancy involve different tests. Eye movement tests the apparent relationship of the image and webs. Reversing the telescope and horizontal circle tests vertical collimation under the stated assumptions. The test alone does not diagnose horizontal bearing error. A correction fraction from the latter supplies no field tolerance.
 
 ## Disagreements
 

@@ -21,13 +21,13 @@ citations:
 
 ## Draw the route and the evidence separately
 
-**Draft proposal** Draw the reported line across the marsh. On a second sketch trace the path around it. Label the point of departure, the reason for the detour and the route back. If a distance could belong to either sketch, keep both readings. Adding the detour to the reported length could count the crossing twice. (REC-PER-TIES)
+**Draft proposal** Assume for this example that the crew detoured around the marsh. The instruction to document offsets leaves their geometry open. Draw the reported line across the marsh. On a second sketch trace the path around it. Label the point of departure, the reason for the detour and the route back. If a distance could belong to either sketch, keep both readings. Adding the detour to the reported length could count the crossing twice. (REC-PER-TIES)
 
 **Draft proposal** For the tree entry, draw an arrow from the stated corner to the tree. Record the species or kind, diameter, direction and distance where available. Give a witness corner its own identifier and draw its relationship to the intended corner separately. A tree distance alone cannot locate either end of an unidentified tie. (REC-PER-TIES)
 
 ## Test a reading from both ends
 
-**Draft proposal** Suppose a sketch shows a marker 20 links from one end of a 100-link land chain. From the opposite end the same marker lies 80 links along the chain. Label which end the crew held at the start. Test the two readings against an independent tie before converting either one. (REC-PER-SCALE)
+**Draft proposal** Stanley’s 1914 British fourth edition illustrates equipment. It cannot identify what an earlier American crew carried. Confirm the chain length and number of links first. Suppose a sketch shows a marker 20 links from one end of a 100-link land chain. From the opposite end the same marker lies 80 links along the chain. Label which end the crew held at the start. Test the two readings against an independent tie before converting either one. (REC-PER-SCALE)
 
 **Draft proposal** Look for the instrument description before treating a marker number as a link count. In Stanley’s metre-chain example a teller marks every two metres, with a plain ring between tellers. Keep that convention separate from the ten-link intervals on his land chain. (REC-PER-SCALE)
 
@@ -39,9 +39,9 @@ citations:
 
 ## Decide what an instrument check can explain
 
-**Draft proposal** Suppose a later reviewer attributes a bearing difference to the telescope. First identify the instrument. For a transit theodolite of the kind Stanley described, distinguish an apparent shift when the observer moved the eye from a mismatch when the telescope and circle were reversed on a distant point. (REC-PER-SIGHT)
+**Draft proposal** Suppose a later reviewer attributes a vertical sighting discrepancy to the telescope. First identify the instrument. For a transit theodolite of the kind Stanley described, distinguish an apparent shift when the observer moved the eye from a mismatch when the telescope and circle were reversed on a distant point for the vertical collimation test. (REC-PER-SIGHT)
 
-**Draft proposal** Look for a record of the original sight, reversal, adjustment and repeat sight. Stanley’s half-discrepancy correction describes an instrument adjustment. Applying half the modern disagreement to a historic bearing would assume a cause the comparison has yet to establish. (REC-PER-SIGHT)
+**Draft proposal** Look for a record of the original sight, reversal, adjustment and repeat sight. Stanley’s half-discrepancy adjustment concerns vertical collimation. This check alone cannot explain a horizontal bearing error. For a disputed bearing, look for separate evidence about the horizontal sight and the reference direction. (REC-PER-SIGHT)
 
 ## Show what would change the reconstruction
 

@@ -30,7 +30,7 @@ The author was an instrument manufacturer. This treatise documents a period meth
 
 The December 15, 2026 investigation compared Stanley’s fourth edition, §§ 716–717 and 722, with the distinct United States area definitions in the NIST table updated February 3, 2026. EV-PER-UNIT-01 and 02 distinguish the scale of land-chain and metre-chain markers. EV-PER-UNIT-03 checks the square rod against both area expressions in the exact customary definition. Squaring the linear factors in EV-HI-NIST-01 gives the tabulated 272.25 square feet and 0.0625 square chain per square rod.
 
-The source digests matched the registered originals. The investigator checked the transcribed section labels and HTML exponents. The book describes equipment. Neither source identifies the instrument, orientation or foot used in an individual field book. The investigation excludes local adoption, Texas vara conversions and estimates of field accuracy.
+The investigator checked the registered bytes for Stanley and NIST. The independent Stanley retrieval matched the byte digest. The later NIST retrieval used the visible-text check described below. The investigator checked the transcribed section labels and HTML exponents. The book describes equipment. Neither source identifies the instrument, orientation or foot used in an individual field book. The investigation excludes local adoption, Texas vara conversions and estimates of field accuracy.
 
 ## Verification and limits
 

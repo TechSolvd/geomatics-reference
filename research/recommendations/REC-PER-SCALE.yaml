@@ -9,12 +9,14 @@ evidence:
 - EV-PER-UNIT-01
 - EV-PER-UNIT-02
 classification: recommendation
-proposal: Suppose a sketch shows a marker 20 links from one end of a 100-link land chain. From the opposite
-  end the same marker lies 80 links along the chain. Label which end the crew held at the start. Test
-  the two readings against an independent tie before converting either one. Look for the instrument description
-  before treating a marker number as a link count. In Stanley’s metre-chain example a teller marks every
-  two metres, with a plain ring between tellers. Keep that convention separate from the ten-link intervals
-  on his land chain.
+proposal: Stanley’s 1914 British fourth edition illustrates equipment. It cannot identify what an earlier
+  American crew carried. Confirm the chain length and number of links first. Suppose a sketch shows a
+  marker 20 links from one end of a 100-link land chain. From the opposite end the same marker lies 80
+  links along the chain. Label which end the crew held at the start. Test the two readings against an
+  independent tie before converting either one. Look for the instrument description before treating a
+  marker number as a link count. In Stanley’s metre-chain example a teller marks every two metres, with
+  a plain ring between tellers. Keep that convention separate from the ten-link intervals on his land
+  chain.
 rationale: Teller spacing depends on chain design and the direction of the count.
 applicability: An ambiguous chain reading in an illustrative notebook.
 alternatives:

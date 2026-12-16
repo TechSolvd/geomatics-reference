@@ -53,7 +53,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Proposal
 
-    Draw the reported line across the marsh. On a second sketch trace the path around it. Label the point of departure, the reason for the detour and the route back. If a distance could belong to either sketch, keep both readings. Adding the detour to the reported length could count the crossing twice. For the tree entry, draw an arrow from the stated corner to the tree. Record the species or kind, diameter, direction and distance where available. Give a witness corner its own identifier and draw its relationship to the intended corner separately. A tree distance alone cannot locate either end of an unidentified tie.
+    Assume for this example that the crew detoured around the marsh. The instruction to document offsets leaves their geometry open. Draw the reported line across the marsh. On a second sketch trace the path around it. Label the point of departure, the reason for the detour and the route back. If a distance could belong to either sketch, keep both readings. Adding the detour to the reported length could count the crossing twice. For the tree entry, draw an arrow from the stated corner to the tree. Record the species or kind, diameter, direction and distance where available. Give a witness corner its own identifier and draw its relationship to the intended corner separately. A tree distance alone cannot locate either end of an unidentified tie.
 
 ## Classification
 

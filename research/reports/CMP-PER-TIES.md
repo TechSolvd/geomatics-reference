@@ -58,7 +58,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Analysis
 
-    An offset, an accessory tie and the position of a witness corner describe different geometry. Compare endpoints and direction before computing length. An offset describes the path used to address an obstruction. A bearing tree is an accessory tied to a corner. A witness corner is related to the corner it witnesses.
+    An offset, an accessory tie and the position of a witness corner describe different geometry. Compare endpoints and direction before computing length. In the invented marsh example the crew uses an offset to avoid an obstruction. The instructions call for the reason and method without specifying that geometry. A bearing tree is an accessory tied to a corner. A witness corner is related to the corner it witnesses.
 
 ## Disagreements
 

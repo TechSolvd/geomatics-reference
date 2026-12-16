@@ -10,9 +10,10 @@ evidence:
 - EV-PER-FIELD-03
 method: Reconstructing a route with an obstruction and a corner reference.
 analysis: An offset, an accessory tie and the position of a witness corner describe different geometry.
-  Compare endpoints and direction before computing length. An offset describes the path used to address
-  an obstruction. A bearing tree is an accessory tied to a corner. A witness corner is related to the
-  corner it witnesses.
+  Compare endpoints and direction before computing length. In the invented marsh example the crew uses
+  an offset to avoid an obstruction. The instructions call for the reason and method without specifying
+  that geometry. A bearing tree is an accessory tied to a corner. A witness corner is related to the corner
+  it witnesses.
 disagreements: []
 limitations:
 - Distinguish period recording instructions from local rules for boundary decisions.
