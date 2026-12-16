@@ -1,8 +1,19 @@
 # Project charter
 
-The Survey & Geomatics Reference Manual helps surveying, geomatics, engineering and construction organizations develop their own technical standards. It is an independent research publication. It has no status as a legally adopted national standard or organizational operations manual.
+Geomatics Reference is an independent, vendor-neutral platform for professional research, reference, computation and education in surveying and geomatics. The Survey & Geomatics Reference Manual helps surveying, geomatics, engineering and construction organizations develop their own technical standards. The independent publication has no status as a legally adopted national standard or organizational operations manual.
 
 The [subject outline](src/content/docs/outline.md) defines the provisional scope from historical evidence through field practice, spatial computing, deliverables, quality control and federal, state and professional references. The [disclaimer](src/content/docs/disclaimer.mdx) applies throughout.
+
+## Platform scope
+
+The [platform proposals](docs/plan.md#track-a--application-and-education-development) describe intended capabilities. Implementation, professional acceptance and release require separate decisions.
+
+- **Research.** Investigate primary sources, maintain canonical source and evidence registries, and build federal and state reference collections. Preserve historical and technical investigations, comparisons, limitations, draft recommendations, independent verification and revision history.
+- **Survey & Geomatics Reference Manual.** Explain fundamentals, professional practice, methods, procedures, quality assurance and quality control through technical chapters, worked examples and original illustrations.
+- **SurveyCalc.** Offer standalone surveying calculators and interactive chapter demonstrations using shared mathematical and geospatial libraries. Show methods, evidence, assumptions, units, uncertainty and limits alongside results.
+- **Education.** Organize manual content into learning paths for surveyors in training and independent preparation for the NCEES Fundamentals of Surveying (FS) examination. Develop original worked examples, exercises, question banks and interactive diagrams. Explore professional continuing education separately.
+
+Calculations and lessons support professional judgment. They cannot establish compliance, decide a boundary or confer a qualification. Claim no endorsement, accreditation, approval or education credit from NCEES or any licensing authority without documented authorization.
 
 ## Principles
 
