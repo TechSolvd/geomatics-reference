@@ -21,7 +21,8 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Limitations
 
     [
-      "No original manuscript, adjustment worksheet, surviving mark inspection or calibration record was established. The example supplies no field tolerance or current legal conclusion."
+      "No original manuscript, adjustment worksheet, surviving mark inspection or calibration record was established. The example supplies no field tolerance or current legal conclusion.",
+      "Voluntary project guidance. Confirm current authority, competence and fitness for the intended use. Independent professional and editorial decisions remain open."
     ]
 
 ## Replaces

@@ -95,3 +95,7 @@ A separate check of SRC-TX-RULE found a December 10, 2026 compilation at the URL
 Claude examined text selections from five originals. Review at f36b850 prompted a check of the printed spacing on the Huntington row, explicit calculation of the difference, the preceding 1855 heading, a bibliographic note and fuller context for staff interpolation. At eb0b110 the reviewer distinguished the later staff design from the twenty trial patterns and identified the intermediate reprint. Visual checks by the investigators and automated text review serve different purposes. Neither supplies professional approval or an independent editorial proof.
 
 At 46ef3a9 Claude confirmed the revised evidence. The intermediate reprint remains a metadata follow-up. The discussion of datum markings on page 7 of Bulletin 567 does not identify the H in this entry or explain the difference. Retain the full stamp without interpreting the letter. The PR identifies the integrated review revision.
+
+### Integrated review
+
+At 9295427 Claude checked the worked reductions, tally arithmetic and qualified directions. The coordinator added the voluntary-use limitation to REC-DOC-RECORD and expanded the Stanley selection to include § 720 for the existing chain citation. The next documentary investigation should register the adjacent Huntington post separately and check the date and attribution of the original leveling against the later redetermination. Compare both rows before testing a shared explanation. The first discrepancy supplies no correction for the rest of the line.
