@@ -16,11 +16,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Author
 
-    codex-later
+    codex-directions
 
 ## Reviewer
 
-    claude-stage04b
+    claude-stage04c
 
 ## Reviewer kind
 
@@ -28,20 +28,20 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Reviewed on
 
-    2026-12-15
+    2026-12-16
 
 ## Review digest
 
-    c6a76f528430387b57676537896e2ff8a3ccd7b6004869c0cf93f6dfb3b8144b
+    c251aeb9d6494d053440704d7fcd2202cf8bbc88608bda191cf3f022fd39f29e
 
 ## Notes
 
-    Original paraphrase from the digitized 1871 instructions. OCR has transcription defects. Text extraction only. No visual scan check. Claude checked the selected original at c9087f5762. Limited to the cited text and edition. Confirm current applicability.
+    04C reopens codex-later wording checked by Claude at c9087f5. The earlier past tense could imply observed practice. The coordinator checked the cited page images. Text extraction alone can miss details. Claude checked the selected original text at 46ef3a97a3. Review excludes image layout and professional approval.
 
 ## Limitations
 
     [
-      "The prescribed exchange provides a way to check the sequence of a tally record. It gives neither an observed error rate nor proof that an individual crew followed it."
+      "This prescribed sequence supplies no observation of crew compliance or tally error rate."
     ]
 
 ## Replaces
@@ -82,7 +82,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Finding
 
-    At the end of a two-pole tally the rear chainman counted the recovered pins in front of the other chainman and then took the lead. Each man set the pins he had collected, so one led the odd tallies and the other led the even ones.
+    The 1871 instructions direct the rear chainman to count the recovered pins in view of his partner and then take the lead. Each is to set the pins he collected, alternating the lead between odd and even tallies.
 
 ## Classification
 
@@ -90,7 +90,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    United States · General Land Office public land surveys under the 1871 instructions for districts established in 1850 or later (title page, PDF 7).
+    United States · General Land Office instructions for districts established in 1850 or later. 1871 edition.
 
 ## Exceptions
 
@@ -98,7 +98,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Locator
 
-    Process of Chaining, item 4, last sentence fragment on p. 8 through the first paragraph of p. 9 (PDF 14–15)
+    Process of Chaining, item 4, final lines on p. 8 through the first paragraph of p. 9 (PDF 14–15)
 
 ## Conflicts
 

@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DOC-BOOK-01
+author: codex-archive
+source: SRC-DOC-USGS
+section: Recording
+page: 134–135
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Provenance of notebook examples
+finding: The instructions introduce sample notebook pages. The note on the book 9–903 example identifies
+  its descriptions as fictional and says they do not match the distance entered.
+classification: historical
+applicability: United States · U.S. Geological Survey leveling instructions in Bulletin 788-D. Publication
+  date unconfirmed.
+exceptions: []
+locator: Recording, final sentence on p. 134 and bracketed note below the descriptions on p. 135 (PDF
+  19–20)
+limitations:
+- The note concerns the descriptions. It does not establish the origin of the numerical readings or identify
+  an actual route.
+notes: Original paraphrase after visual inspection of the printed page image in the agency PDF. Claude
+  checked the selected original text at 46ef3a97a3. Review excludes image layout and professional approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04c
+reviewer_kind: agent
+review_digest: 6b0724f089745ca83e9a0e45d1e73e5c6e7230fec93f20bc4132ba0d5f4ac9d8

@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DOC-LEVEL-01
+author: codex-archive
+source: SRC-DOC-LEVEL
+section: Bench marks
+page: '6'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Stamped identifiers and adjusted elevations
+finding: The bulletin describes a stamp based on the levelman’s nearest-foot elevation. It anticipates
+  use of the stamp for identification because office adjustment and reduction to mean sea level could
+  change the elevation.
+classification: historical
+applicability: United States · U.S. Geological Survey Idaho leveling compilation for 1896–1914, published
+  in 1915.
+exceptions: []
+locator: Introduction, Bench marks, second paragraph on p. 6 (PDF 7)
+limitations:
+- The discussion of differences of one or two feet supplies neither a general error bound nor the correction
+  for a particular mark.
+notes: Original paraphrase after visual inspection of the printed page image in the agency PDF. Claude
+  checked the selected original text at 46ef3a97a3. Review excludes image layout and professional approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04c
+reviewer_kind: agent
+review_digest: d9452d913ecb8ba9a9a406bf8b4423e86e644db76372bfa36a249eca7ab411b2

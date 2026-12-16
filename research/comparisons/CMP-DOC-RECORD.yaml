@@ -1,0 +1,27 @@
+schema_version: '2'
+clearance: public
+id: CMP-DOC-RECORD
+author: codex-coordinator
+status: draft
+subject_id: SUB-HISTORY
+subject: Distinguishing a field entry from a later elevation
+evidence:
+- EV-DOC-BOOK-01
+- EV-DOC-BOOK-02
+- EV-DOC-LEVEL-01
+- EV-DOC-LEVEL-02
+- EV-DOC-LEVEL-03
+- EV-DOC-STAFF-01
+- EV-DOC-STAFF-02
+method: Compare the function and provenance of each record. Treat the two USGS publications and the British
+  instrument account separately. Compare numbers only within one record and unit convention.
+analysis: The printed notebook sample illustrates recording conventions even where the descriptions are
+  fictional. The Idaho list reports a processed elevation, while the stamp can help identify the post.
+  Subtracting the numeric stamp from the listed figure gives +8.380 feet. Neither Stanley’s account of
+  his own trial nor his report of Strange’s comparison identifies a source of this difference.
+disagreements:
+- The first Huntington stamp and list differ by more than the illustration on page 6. Preserve both values.
+  The supplied evidence does not identify the cause of the gap.
+limitations:
+- No original manuscript, adjustment worksheet, surviving mark inspection or calibration record was established.
+  The example supplies no field tolerance or current legal conclusion.

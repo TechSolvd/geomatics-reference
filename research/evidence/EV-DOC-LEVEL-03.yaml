@@ -1,0 +1,41 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DOC-LEVEL-03
+author: codex-archive
+source: SRC-DOC-LEVEL
+section: Birch Creek quadrangle
+page: '7'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Published elevation of a stamped iron post
+finding: The first Huntington entry lists 2,077.380 feet for an iron post stamped 2069 H, 5.2 miles east
+  of Huntington. It places the post north of the railroad at the first telegraph pole west of milepost
+  536 and 8 feet from a fence.
+classification: historical
+applicability: United States · U.S. Geological Survey Idaho leveling compilation for 1896–1914, published
+  in 1915.
+exceptions: []
+locator: Birch Creek quadrangle, route toward Eaton, first Huntington row and Feet column on p. 7 (PDF
+  8)
+limitations:
+- The stamp and listed elevation alone cannot explain the discrepancy. The decimal places do not establish
+  field accuracy or the present elevation.
+notes: The enlarged page image shows spaces after both punctuation marks. Text extraction closes the first
+  gap. The listed value less the numeric stamp is 2077.380 − 2069 = 8.380 feet, larger than the illustration
+  on p. 6. Its cause remains open. Claude checked the selected original text at 46ef3a97a3. Review excludes
+  image layout and professional approval.
+measurement:
+  value: '2077.380'
+  original: 2, 077. 380
+  measurement_type: Published elevation
+  unit: feet
+  relation: '='
+  conditions: First Huntington iron post, stamp 2069 H, in the Birch Creek quadrangle list.
+  reference_frame: Historical mean sea level reference described on p. 6 and line adjustment described
+    on p. 7.
+  survey_class: Precise leveling
+reviewed_on: 2026-12-16
+reviewer: claude-stage04c
+reviewer_kind: agent
+review_digest: cb4c66eef6a9603a645210a6a4fc5a5c07329b75bfe726061bb3ee06899a1fee

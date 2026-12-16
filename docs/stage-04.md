@@ -61,3 +61,41 @@ Claude reviewed independent broker extracts. Review of 3149596 prompted explicit
 Continue #103 with original field records and evidence of instrument performance. A wider edition survey, visual checks and professional interpretation remain open.
 
 At c9087f5 Claude confirmed the five observations against both selections. Read the sequence in EV-COUNT-LATER-03 as a prescription. The worked example makes that reading explicit.
+
+## 04B acceptance
+
+[PR #169](https://github.com/TechSolvd/geomatics-reference/pull/169) merged at 4e5494d with the tree reviewed at 5d9bebb. [Main verification](https://github.com/TechSolvd/geomatics-reference/actions/runs/49695726389) passed on that merge. Both #167 and #168 are complete. The follow-up below preserves the earlier decisions.
+
+## 04C · What was actually observed?
+
+The [level book exercise](../src/content/docs/chapters/level-book.md) starts with an iron post, then asks whether a clean copy could hide a correction. The [comparison](../research/reports/CMP-DOC-RECORD.md) and [proposal](../research/reports/REC-DOC-RECORD.md) remain drafts. The fictional readings and local datum are independent of both historical examples.
+
+### #181 · Printed records and manuscript access
+
+On December 16, 2026 the broker returned HTTP 403 for the Library of Congress George Washington Papers list of early maps and surveys. The Texas exhibit announcement in SRC-TX-VARA describes the 1828 San Felipe de Austin survey. It cannot supply a manuscript or permission to use its images. Under #103, seek an archive identifier, recto and verso images, intervening copies, accession history and separate rights clearance. Check bearings, distances, offsets, ties, witness objects, changes of hand and later reductions against the original leaves. Do not infer missing entries from the period instructions.
+
+Two independently retrievable USGS publications answer narrower questions. EV-DOC-BOOK-01 and 02 distinguish sample descriptions from observations and a correction instruction from evidence of an actual edit. The investigator inspected Bulletin 788-D, printed pages 134–135 (PDF 19–20), including the warning below the descriptions. The year on the example does not date the chapter.
+
+EV-DOC-LEVEL-01 through 03 follow Bulletin 567, printed pages 5–7 (PDF 6–8), from field numbering to a published list. The first Huntington post supplies a fence distance and a relationship to railroad features. Its listed elevation exceeds the numeric stamp by 8.380 feet. The example on page 6 does not bound this difference. The cause remains unresolved. Check the original notes, recovery history and the adjustment computation before assigning a correction.
+
+### #183 · Instrument performance
+
+EV-DOC-STAFF-01 and 02 separate Stanley’s reported trial with a 14-inch level from his account of Strange’s comparison. Section 267 in the 1914 edition distinguishes clear markings from the ability to subdivide them. Neither a calibration against a known elevation nor an uncertainty estimate follows. Seek Strange’s own observations, repeated readings and independent reference values. The British trial cannot identify equipment on the Idaho line.
+
+### #184 · Reopened instructions
+
+EV-HI-GLO-02 now states the direction to compare and adjust the chain. The 1855 text passed through the Kansas Society of Land Surveyors reprint in 1996 and PDF adaptation in 1999 (PDF 1). Record the intermediate reprint when the source metadata next undergoes review. EV-HI-1871-01 separates the authors’ expectation for the procedure as a whole from any demonstrated effect of separate registration. EV-COUNT-LATER-03 describes the prescribed exchange. The coordinator checked the adaptation on PDF 9 and the 1871 images on PDF 14–15. Prior agent decisions remain in Git.
+
+The dependency check covered CMP-HISTORY, CMP-UNITS, CMP-COUNT-PINS, CMP-COUNT-SCALE, REC-HISTORY, REC-COUNT-PINS and REC-COUNT-SCALE. These drafts and the proposals and tally pages rely on possible reconstructions, not proof that a crew complied. The pilot chain page needed explicit instructional wording. No professional proof or approved recommendation relied on the prior wording.
+
+A separate check of SRC-TX-RULE found a December 10, 2026 compilation at the URL of the registered June edition. Preserve the dated Texas findings. Register and verify the replacement separately under #21 before current reliance. No change to a Texas rule or legal synthesis is proposed here.
+
+### Evidence review
+
+Claude examined text selections from five originals. Review at f36b850 prompted a check of the printed spacing on the Huntington row, explicit calculation of the difference, the preceding 1855 heading, a bibliographic note and fuller context for staff interpolation. At eb0b110 the reviewer distinguished the later staff design from the twenty trial patterns and identified the intermediate reprint. Visual checks by the investigators and automated text review serve different purposes. Neither supplies professional approval or an independent editorial proof.
+
+At 46ef3a9 Claude confirmed the revised evidence. The intermediate reprint remains a metadata follow-up. The discussion of datum markings on page 7 of Bulletin 567 does not identify the H in this entry or explain the difference. Retain the full stamp without interpreting the letter. The PR identifies the integrated review revision.
+
+### Integrated review
+
+At 9295427 Claude checked the worked reductions, tally arithmetic and qualified directions. The coordinator added the voluntary-use limitation to REC-DOC-RECORD and expanded the Stanley selection to include § 720 for the existing chain citation. The next documentary investigation should register the adjacent Huntington post separately and check the date and attribution of the original leveling against the later redetermination. Compare both rows before testing a shared explanation. The first discrepancy supplies no correction for the rest of the line.

@@ -2,29 +2,28 @@ schema_version: '2'
 clearance: public
 status: verified
 id: EV-COUNT-LATER-03
-author: codex-later
+author: codex-directions
 source: SRC-HI-1871
 section: Process of Chaining
 page: 8–9
 discipline: Survey history
 subject_id: SUB-HISTORY
 subject: Witnessed recovery and exchange of lead
-finding: At the end of a two-pole tally the rear chainman counted the recovered pins in front of the other
-  chainman and then took the lead. Each man set the pins he had collected, so one led the odd tallies
-  and the other led the even ones.
+finding: The 1871 instructions direct the rear chainman to count the recovered pins in view of his partner
+  and then take the lead. Each is to set the pins he collected, alternating the lead between odd and even
+  tallies.
 classification: historical
-applicability: United States · General Land Office public land surveys under the 1871 instructions for
-  districts established in 1850 or later (title page, PDF 7).
+applicability: United States · General Land Office instructions for districts established in 1850 or later.
+  1871 edition.
 exceptions: []
-locator: Process of Chaining, item 4, last sentence fragment on p. 8 through the first paragraph of p.
-  9 (PDF 14–15)
+locator: Process of Chaining, item 4, final lines on p. 8 through the first paragraph of p. 9 (PDF 14–15)
 limitations:
-- The prescribed exchange provides a way to check the sequence of a tally record. It gives neither an
-  observed error rate nor proof that an individual crew followed it.
-notes: Original paraphrase from the digitized 1871 instructions. OCR has transcription defects. Text extraction
-  only. No visual scan check. Claude checked the selected original at c9087f5762. Limited to the cited
-  text and edition. Confirm current applicability.
-reviewed_on: 2026-12-15
+- This prescribed sequence supplies no observation of crew compliance or tally error rate.
+notes: 04C reopens codex-later wording checked by Claude at c9087f5. The earlier past tense could imply
+  observed practice. The coordinator checked the cited page images. Text extraction alone can miss details.
+  Claude checked the selected original text at 46ef3a97a3. Review excludes image layout and professional
+  approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04c
 reviewer_kind: agent
-reviewer: claude-stage04b
-review_digest: c6a76f528430387b57676537896e2ff8a3ccd7b6004869c0cf93f6dfb3b8144b
+review_digest: c251aeb9d6494d053440704d7fcd2202cf8bbc88608bda191cf3f022fd39f29e
