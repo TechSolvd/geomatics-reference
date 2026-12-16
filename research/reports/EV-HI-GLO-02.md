@@ -16,11 +16,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Author
 
-    codex-hi
+    codex-directions
 
 ## Reviewer
 
-    claude-stage01
+    claude-stage04c
 
 ## Reviewer kind
 
@@ -28,20 +28,20 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Reviewed on
 
-    2026-12-15
+    2026-12-16
 
 ## Review digest
 
-    45b72be047c1c33a0f3c38e1617ec27cf59f5de694cddecb21f6ae1e1ec098d6
+    5347015fd2a17c762b001e9b5addf88b14104a1456fbf3f7feaa4e2a03e7465a
 
 ## Notes
 
-    Stage01 at 922c278. Claude checked cited passages and qualifications within the recorded edition.
+    04C reopens codex-hi wording checked by Claude at 922c278. The earlier past tense could imply observed practice. The coordinator checked the cited page images. Text extraction alone can miss details. Claude checked the selected original text at 46ef3a97a3. Review excludes image layout and professional approval.
 
 ## Limitations
 
     [
-      "Four-pole chains were also possible. The implement and recorded unit could differ."
+      "The later adaptation documents a direction. It supplies no record of a crew making the comparison or of any resulting adjustment."
     ]
 
 ## Replaces
@@ -78,11 +78,11 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Subject
 
-    Retracement and period evidence
+    Working chain and daily comparison
 
 ## Finding
 
-    Crews usually measured with 33-foot, 50-link chains but reported full 100-link chains and checked the working chain daily against a standard.
+    For township and subdivision lines the 1855 instructions specify a usual 33-foot working chain of 50 links and reporting in chains of 100 links. They direct the deputy to compare and adjust the working chain daily against a standard.
 
 ## Classification
 
@@ -90,15 +90,17 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Applicability
 
-    United States · Retracement and period evidence. Four-pole chains were also possible. The implement and recorded unit could differ.
+    United States · General Land Office instructions for districts established in 1850 or later. 1855 text in the 1999 Kansas Society of Land Surveyors adaptation.
 
 ## Exceptions
 
-    []
+    [
+      "The instructions permit a four-pole working chain on uniform, level ground. The reporting unit stays the same."
+    ]
 
 ## Locator
 
-    Of Measurements, Chaining, and Marking, item 2, p. 3 (PDF 9)
+    Of Measurements, Chaining, and Marking, heading on PDF 8, item 2, adaptation p. 3 (PDF 9)
 
 ## Conflicts
 

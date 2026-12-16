@@ -1,0 +1,29 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: SRC-DOC-USGS
+author: codex-archive
+title: Topographic Instructions of Geological Survey, D. Leveling
+publisher: U.S. Geological Survey
+source_type: agency
+jurisdiction: United States
+edition: Bulletin 788-D, compiled by E. M. Douglas
+published: null
+effective: null
+accessed: 2026-12-16
+url: https://pubs.usgs.gov/bul/0788d/report.pdf
+rights: U.S. Geological Survey federal publication. Credit the agency and authors. Select only federal
+  text and field entries for review. Exclude third-party material and images from redistribution.
+sharing: public
+digest: bdeeac1b231b48e786e62f707ff6d2b6a11759291f4f9ca95e1a0d65d9ab4efe
+notes: The title combines the running head and chapter heading. The agency URL identifies the bulletin.
+  The chapter opens on printed page 117. Publication date unconfirmed. The sample dates do not date the
+  publication. No legal effective date assigned. The investigator checked selected PDF page images against
+  the broker copy. Claude checked the selected original text at 46ef3a97a3. Review excludes image layout
+  and professional approval.
+limitations:
+- The notebook layout is a printed example. No manuscript custody or crew performance established.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04c
+reviewer_kind: agent
+review_digest: 5d4420b904632eebfb8a19f03ac4b7395d011cb706e542cd308f1a7c72e897f3

@@ -1,0 +1,28 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-DOC-LEVEL-02
+author: codex-archive
+source: SRC-DOC-LEVEL
+section: Precise leveling
+page: '7'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Redetermination of a published line
+finding: The bulletin reports that the Coast and Geodetic Survey redetermined the line from Huntington
+  to Ontario through Idaho and that the line was brought into agreement with the 1912 adjustment.
+classification: historical
+applicability: United States · U.S. Geological Survey Idaho leveling compilation for 1896–1914, published
+  in 1915.
+exceptions: []
+locator: Birch Creek and Weiser quadrangles, first paragraph under Canyon and Washington counties on p.
+  7 (PDF 8)
+limitations:
+- The paragraph describes the line as a whole. It does not separate the effects of redetermination and
+  adjustment at any individual post.
+notes: Original paraphrase after visual inspection of the printed page image in the agency PDF. Claude
+  checked the selected original text at 46ef3a97a3. Review excludes image layout and professional approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04c
+reviewer_kind: agent
+review_digest: 01f83984f598a62fed3dfd96acd103200e8c013404eb2cbe0c71a5d5071fef5a

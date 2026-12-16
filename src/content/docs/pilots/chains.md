@@ -40,11 +40,11 @@ citations:
 
 **Observation** In districts with uneven magnetic variation the 1855 instructions called for a solar compass or an equivalent independent instrument. (EV-HI-GLO-01)
 
-**Observation** A crew could measure with a 33-foot tool and record full chains. The 1855 procedure included a daily length check. (EV-HI-GLO-02)
+**Observation** In districts established from 1850 onward, the 1855 instructions for township and subdivision lines describe a usual 33-foot working chain, reporting in full chains and daily comparison with a standard. A direction to compare the chain supplies no result for a particular crew. (EV-HI-GLO-02)
 
 **Observation** On slopes, keeping the chain level and plumbing the pin helped transfer a horizontal distance. Tension and span mattered. (EV-HI-GLO-03)
 
-**Observation** With a two-pole chain, ten forward pin placements counted as five chains. Both crew members recorded the tally. (EV-HI-1871-01)
+**Observation** For a two-pole chain in districts established from 1850 onward, the 1871 instructions call for a tally at ten forward placements, or five reported chains. One chainman calls it, the other repeats it and each registers it. This shared call leaves the independence of the two records uncertain. (EV-HI-1871-01)
 
 **Observation** A trial-line example calls for retracing after a miss exceeding three chains and fifty links. That example describes a field check. It cannot establish the accuracy actually achieved on another line. (EV-HI-GLO-04)
 
