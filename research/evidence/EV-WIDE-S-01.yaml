@@ -1,0 +1,35 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WIDE-S-01
+author: codex-south
+source: SRC-DOC-LEVEL
+section: Weiser quadrangle
+page: '8'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Published elevation of a stamped iron post
+finding: The bulletin lists 2,120.986 feet for the iron post stamped 2113 H, 3.3 miles south of
+  Weiser. The description places the post west of the track, 4 feet north of milepost 515.
+classification: historical
+applicability: United States · U.S. Geological Survey Idaho leveling compilation for 1896–1914, published
+  in 1915.
+exceptions: []
+locator: Weiser quadrangle, precise leveling from Eaton along the Oregon Short Line Railroad,
+  iron post row 3.3 miles south of Weiser and Feet column on p. 8 (PDF 9)
+limitations:
+- The entry does not explain the letter H or the difference between the stamp and published elevation.
+  The printed precision cannot establish field accuracy or the present elevation.
+notes: The enlarged page image shows spaces after the comma and decimal point. Text extraction
+  closes the first gap. A separate dot follows the last digit in the image. Its significance is
+  unknown and it is excluded from the numeric transcription.
+measurement:
+  value: '2120.986'
+  original: 2, 120. 986
+  measurement_type: Published elevation
+  unit: feet
+  relation: '='
+  conditions: Iron post 3.3 miles south of Weiser, stamp 2113 H, in the Weiser quadrangle list.
+  reference_frame: Historical mean sea level reference described on p. 6 and line adjustment described
+    on p. 7.
+  survey_class: Precise leveling

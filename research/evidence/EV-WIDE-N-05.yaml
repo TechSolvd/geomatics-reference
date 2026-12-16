@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-WIDE-N-05
+author: codex-north
+source: SRC-DOC-LEVEL
+section: Weiser quadrangle
+page: '8'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Published elevation of a stamped iron post
+finding: The bulletin lists 2,116.317 feet for the iron post stamped 2107 H. The entry places the post
+  just inside the park on the fence line, 13.6 feet west of the new Weiser station and 41.3 feet north
+  of the track.
+classification: historical
+applicability: United States · U.S. Geological Survey Idaho leveling compilation for 1896–1914, published
+  in 1915.
+exceptions: []
+locator: Weiser quadrangle, Oregon Short Line Railroad route from Eaton toward Payette, Weiser, new station
+  row and Feet column on p. 8 (PDF 9)
+limitations:
+- The entry does not explain the letter H or the difference between the stamp and published elevation.
+  The printed precision cannot establish field accuracy or the present elevation.
+notes: The enlarged page image shows spaces after the comma and decimal point. Text extraction omits the
+  first space. The listed elevation less the numeric part of the stamp is 2116.317 − 2107 = 9.317 feet.
+  This comparison alone supplies no correction to the field observations.
+measurement:
+  value: '2116.317'
+  original: 2, 116. 317
+  measurement_type: Published elevation
+  unit: feet
+  relation: '='
+  conditions: Weiser, new station, iron post stamped 2107 H in the Weiser quadrangle list.
+  reference_frame: Historical mean sea level reference described on p. 6 and line adjustment described
+    on p. 7.
+  survey_class: Precise leveling
