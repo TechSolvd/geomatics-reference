@@ -25,7 +25,7 @@ evidence:
 - EV-WIDE-S-03
 - EV-WIDE-S-04
 - EV-WIDE-S-05
-method: Compare USGS Bulletin 556 (1914), pages 15–16 and 32, with the precise list in Bulletin 567 (1915),
+method: Compare USGS Bulletin 556 (1914), pages 15–16 and 32–33, with the precise list in Bulletin 567 (1915),
   pages 7–8. Test each amount as a constant addition to earlier unrounded heights. For each stamped iron
   post subtract the addition and numeric stamp from its listed height in feet. Exclude rail entries and
   the separate primary list. For nearest-foot rounding, classify absolute residuals below 0.500 ft as
