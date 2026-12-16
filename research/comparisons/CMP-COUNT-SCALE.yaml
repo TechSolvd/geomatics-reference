@@ -1,0 +1,21 @@
+schema_version: '2'
+clearance: public
+id: CMP-COUNT-SCALE
+author: codex-coordinator
+status: draft
+subject_id: SUB-HISTORY
+subject: Reconstruct the distance
+evidence:
+- EV-HI-GLO-02
+- EV-COUNT-LATER-01
+- EV-HI-1871-01
+- EV-COUNT-EARLY-01
+method: Compare the 1855 and 1871 passages by function. Reconstructing two-pole chaining on a township
+  or subdivision line.
+analysis: Both editions distinguish the usual 50-link implement from the 100-link reporting unit. The
+  level-ground alternative changes the span count needed to cover the same distance. The prescribed daily
+  comparison cannot supply a missing calibration result.
+disagreements: []
+limitations:
+- Check the district and survey date. Both editions allow a four-pole chain on uniform, level ground.
+- Only selected passages were compared. No notebook or field performance data.

@@ -43,3 +43,21 @@ The four draft comparisons and six draft proposals share verified evidence. Furt
 At 8daa9fe Claude identified a mismatch between a bearing example and a vertical collimation test. The revised example uses a vertical sight and explains the separate evidence needed for a horizontal bearing. The detour is a scenario assumption. The British instrument examples cannot identify a particular survey crew’s equipment.
 
 The coordinator added EV-PER-UNIT-04 to distinguish a teller sign from the distance it represents. Claude rechecked that rule against § 722 alongside the earlier observations at 1593a8d. Only the applicable pattern supports doubling the sign.
+
+## 04A acceptance
+
+[PR #166](https://github.com/TechSolvd/geomatics-reference/pull/166) merged at 1a79df5 with the same tree as 31ba87c. [Main verification](https://github.com/TechSolvd/geomatics-reference/actions/runs/49691567937/attempts/2) passed on retry after Socket Firewall could not acquire its release. No controls changed. The three delivery issues above are complete. Historical research #103 and chapters #114 and #119 remain open.
+
+## 04B · Checking a tally across editions
+
+The [tally exercise](../src/content/docs/chapters/tally.md) tests two explanations for an apparent discrepancy. Compare working spans with reported units before counting equipment. A second check follows the transfer of pins between partners.
+
+- #167 covers the [inventory](../research/reports/EV-COUNT-EARLY-01.md) and [exchange of lead](../research/reports/EV-COUNT-EARLY-02.md) in the 1855 instructions. Pagination follows the Kansas Society of Land Surveyors adaptation.
+- #168 covers [working lengths](../research/reports/EV-COUNT-LATER-01.md), [forward count](../research/reports/EV-COUNT-LATER-02.md) and [witnessed recovery](../research/reports/EV-COUNT-LATER-03.md) in the 1871 edition.
+- [Scale](../research/reports/CMP-COUNT-SCALE.md) and [pin accounting](../research/reports/CMP-COUNT-PINS.md) compare selected passages only. The names and notebook entries are invented. No inference about the remaining pin’s starting position or actual crew accuracy follows.
+
+Claude reviewed independent broker extracts. Review of 3149596 prompted explicit reprint and OCR limits and more specific subjects. Text review cannot detect every transcription error. The repository checks report generation separately. In the next pilot revision, qualify EV-HI-GLO-02 as a direction and distinguish the stated benefit of separate registration in EV-HI-1871-01 from an observed effect. Recheck dependent syntheses together. Neither pilot statement serves here as evidence of field performance.
+
+Continue #103 with original field records and evidence of instrument performance. A wider edition survey, visual checks and professional interpretation remain open.
+
+At c9087f5 Claude confirmed the five observations against both selections. Read the sequence in EV-COUNT-LATER-03 as a prescription. The worked example makes that reading explicit.
