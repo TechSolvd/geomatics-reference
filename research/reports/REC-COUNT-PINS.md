@@ -73,7 +73,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 ## Alternatives
 
     [
-      "If names are absent, look for matching tally marks in an independent copy and retain uncertainty."
+      "If names are absent, look for a separately made record. Establish how each copy was made before treating a match as corroboration."
     ]
 
 ## Jurisdiction exceptions
