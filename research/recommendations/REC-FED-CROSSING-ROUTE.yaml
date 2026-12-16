@@ -1,0 +1,36 @@
+schema_version: '2'
+clearance: public
+id: REC-FED-CROSSING-ROUTE
+author: codex-coordinator
+status: draft
+subject_id: SUB-PROCUREMENT
+subject: Identify who is buying the work
+evidence:
+- EV-US-FAR36-01
+- EV-US-FAR36-02
+- EV-US-FHWA172-01
+- EV-US-FHWA172-02
+- EV-US-FAA107-01
+- EV-US-FAA107-02
+- EV-US-FAA107-03
+- EV-US-FAA89-01
+classification: recommendation
+proposal: Consider a federally assisted project and confirm each trigger separately. A transportation
+  team asks for an aerial model of a tidal crossing. Before pricing the survey, identify the buyer, funding
+  agreement and eventual use in construction. Ask which services depend on professional registration and
+  who can authorize the procurement method. Give the flight team a separate decision on operating authority.
+rationale: Direct federal surveying, real-property mapping and federally assisted highway work can take
+  different procurement routes. Identify the purchaser and scope before selecting the procedure. A flight
+  in covered airspace adds a separate inquiry even when the buyer uses qualifications-based selection.
+applicability: Illustrative planning exercise for a federally assisted tidal crossing. Confirm each trigger
+  before use.
+alternatives:
+- Obtain separate determinations from the contracting officer and flight lead.
+jurisdiction_exceptions:
+- Procurement eligibility does not demonstrate operational authority. The annual editions leave current
+  award conditions open.
+limitations:
+- Voluntary project guidance. Confirm current authority, competence and fitness for the intended use.
+  Independent professional and editorial decisions remain open.
+pages:
+- chapters/tidal-crossing.md

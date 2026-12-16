@@ -1,0 +1,26 @@
+schema_version: '2'
+clearance: public
+id: CMP-FED-ROUTE
+author: codex-coordinator
+status: draft
+subject_id: SUB-PROCUREMENT
+subject: Which authority follows the purchase?
+evidence:
+- EV-US-FAR36-01
+- EV-US-FAR36-02
+- EV-US-FHWA172-01
+- EV-US-FHWA172-02
+- EV-US-FAA107-01
+- EV-US-FAA107-02
+- EV-US-FAA107-03
+- EV-US-FAA89-01
+method: Hold the mapping product constant. Vary the purchaser, funding source, connection to construction
+  and means of acquisition.
+analysis: Direct federal surveying, real-property mapping and federally assisted highway work can take
+  different procurement routes. Identify the purchaser and scope before selecting the procedure. A flight
+  in covered airspace adds a separate inquiry even when the buyer uses qualifications-based selection.
+disagreements: []
+limitations:
+- Procurement eligibility does not demonstrate operational authority. The annual editions leave current
+  award conditions open.
+- Edition-specific comparison. Recheck amendments, agency instructions, contract terms and local applicability.

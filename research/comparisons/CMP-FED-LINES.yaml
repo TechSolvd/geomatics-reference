@@ -1,0 +1,23 @@
+schema_version: '2'
+clearance: public
+id: CMP-FED-LINES
+author: codex-coordinator
+status: draft
+subject_id: SUB-BOUNDARY
+subject: Which line is the survey intended to locate?
+evidence:
+- EV-US-LAND-02
+- EV-US-LAND-03
+- EV-US-LAND-06
+- EV-US-CORPS-03
+- EV-US-CORPS-04
+method: Contrast the legal object and supporting evidence of a public land retracement with the precise
+  location of a regulatory tidal limit.
+analysis: A returned corner inquiry starts with survey identity and the evidence linking recovered marks
+  to the return. A precise tidal jurisdiction survey starts with the relevant line and tidal datum. Retain
+  separate features and record the authority, date and method for each even where the plotted lines coincide.
+disagreements: []
+limitations:
+- A regulatory limit by itself cannot settle a private title dispute. Verify tract status and state law
+  independently.
+- Edition-specific comparison. Recheck amendments, agency instructions, contract terms and local applicability.

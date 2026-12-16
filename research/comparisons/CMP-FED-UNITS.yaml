@@ -1,0 +1,19 @@
+schema_version: '2'
+clearance: public
+id: CMP-FED-UNITS
+author: codex-coordinator
+status: draft
+subject_id: SUB-UNITS
+subject: Which foot belongs to the coordinates?
+evidence:
+- EV-US-FOOT-01
+- EV-US-FOOT-02
+- EV-US-GEO-SPCAPI-01
+method: Separate the policy for new output from the input definition of a legacy State Plane pair.
+analysis: The federal deprecation date informs new work. A service that still accepts two definitions
+  can process correctly identified older inputs. Selecting an input unit calls for evidence about the
+  coordinates as supplied. Record the output definition separately.
+disagreements: []
+limitations:
+- A service option establishes neither state adoption nor the unit in an unlabeled file.
+- Edition-specific comparison. Recheck amendments, agency instructions, contract terms and local applicability.
