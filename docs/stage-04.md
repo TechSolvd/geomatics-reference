@@ -99,3 +99,18 @@ At 46ef3a9 Claude confirmed the revised evidence. The intermediate reprint remai
 ### Integrated review
 
 At 9295427 Claude checked the worked reductions, tally arithmetic and qualified directions. The coordinator added the voluntary-use limitation to REC-DOC-RECORD and expanded the Stanley selection to include § 720 for the existing chain citation. The next documentary investigation should register the adjacent Huntington post separately and check the date and attribution of the original leveling against the later redetermination. Compare both rows before testing a shared explanation. The first discrepancy supplies no correction for the rest of the line.
+
+## 04C acceptance
+
+[PR #187](https://github.com/TechSolvd/geomatics-reference/pull/187) merged at c4d9cec. The branch incorporated #186 at 32c0a73 before merge. Its 32-file research patch matches the change reviewed at c4b7c55. Claude reviewed that earlier candidate. [Main verification](https://github.com/TechSolvd/geomatics-reference/actions/runs/49816065507/attempts/3) passed after two Socket Firewall acquisition failures with the original controls. Issues #181, #183 and #184 are complete.
+
+## 04D · Comparing two Huntington posts
+
+The [level book exercise](../src/content/docs/chapters/level-book.md) now asks whether a single correction could explain the two rows. The [comparison](../research/reports/CMP-HUNT-PAIR.md) and [proposal](../research/reports/REC-HUNT-PAIR.md) distinguish a test on whole numbers from a test on possible earlier heights.
+
+- #190 · EV-HUNT-POST-01 records the second post and its ties. The published elevation less the numeric stamp is +7.832 feet. Both gaps exceed the example on page 6 of Bulletin 567. Neither supplies a correction for the line.
+- #191 · EV-HUNT-LINE-01 and 02 record the credit to C. H. Semper in 1903 and the reported double simultaneous method. Read EV-DOC-LEVEL-02 separately for redetermination and adjustment. The line description cannot establish a particular instrument setup or assign every operation to Semper.
+
+On December 16, 2026 the broker retrieved SRC-DOC-LEVEL with its registered digest. Both investigators checked printed page 7 (PDF 8) against the image. Claude examined the selected text at 93dd8ce. Review prompted the page 6 comparison and an explicit distinction between the 1903 credit and the adjusted list. Text review excludes image layout. The PR records the integrated review.
+
+The next check under #103 is to seek unrounded records for both marks and compare the computations across campaigns. Bulletin 567 points to Bulletin 556 for Oregon results. That separate publication remains unexamined here. The manuscript access gap from 04C and the 1996 reprint metadata follow-up remain open.

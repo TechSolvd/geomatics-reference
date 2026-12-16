@@ -33,6 +33,8 @@ Stage 04B examined [whether ten lengths equal five chains](/chapters/tally/). Fi
 
 Stage 04C asks [why a stamped number differs from a published elevation](/chapters/level-book/). Seven observations distinguish printed examples, adjusted results and reported staff trials. Three earlier findings now identify directions and stated benefits explicitly. Original notebooks, the cause of the elevation discrepancy and independent performance measurements remain open.
 
+Stage 04D compares [two Huntington posts](/chapters/level-book/#would-one-correction-fit-both-posts). Three findings cover the second post, the date and attribution of the leveling, and the reported equipment and method. The exercise tests two possible additions before rounding. Neither identifies a historical correction.
+
 ## Reading the counts
 
 The live register below includes all stages. A pending item is a research question. A verified observation is limited to its cited version. Draft guidance still needs professional and editorial review. See the [verification policy](/research/review/) and [disclaimer](/disclaimer/).

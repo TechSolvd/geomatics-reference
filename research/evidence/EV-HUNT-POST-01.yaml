@@ -1,0 +1,41 @@
+schema_version: '2'
+clearance: public
+status: verified
+id: EV-HUNT-POST-01
+author: codex-post
+source: SRC-DOC-LEVEL
+section: Birch Creek quadrangle
+page: '7'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Published elevation of a stamped iron post
+finding: The second Huntington entry lists 2,077.832 feet for the iron post stamped 2070 H. It locates
+  the post 8.1 miles east of Huntington, between the track and milepost 533, 18 feet east of the track.
+classification: historical
+applicability: United States · U.S. Geological Survey Idaho leveling compilation for 1896–1914, published
+  in 1915.
+exceptions: []
+locator: Birch Creek quadrangle, Oregon Short Line Railroad route toward Eaton, second Huntington row
+  and Feet column on p. 7 (PDF 8)
+limitations:
+- The entry does not explain the letter H or the difference between the stamp and published elevation.
+  The printed precision cannot establish field accuracy or the present elevation.
+notes: The enlarged page image shows spaces after the comma and decimal point. Text extraction closes
+  the first gap. The listed elevation less the numeric part of the stamp is 2077.832 − 2070 = 7.832 feet.
+  This comparison alone supplies no correction to the field observations. The gap exceeds the one or two
+  feet illustrated on p. 6 (EV-DOC-LEVEL-01). Its cause remains open. Claude checked the selected original
+  text at 93dd8ced5b. Review excludes image layout and professional approval.
+measurement:
+  value: '2077.832'
+  original: 2, 077. 832
+  measurement_type: Published elevation
+  unit: feet
+  relation: '='
+  conditions: Second Huntington iron post, stamp 2070 H, in the Birch Creek quadrangle list.
+  reference_frame: Historical mean sea level reference described on p. 6 and line adjustment described
+    on p. 7.
+  survey_class: Precise leveling
+reviewed_on: 2026-12-16
+reviewer: claude-stage04d
+reviewer_kind: agent
+review_digest: 26ec84831071332243515bd69f44d130f3589c7e34286f0318a09f824a02f03a
