@@ -4,7 +4,7 @@ Status: Proposed
 
 ## Context
 
-Read-only inspection of SurveyCalc on December 16, 2026 at revision `f6c1e33967428fd243e2b804b7b3c485eadb44a9` (README, web/src/App.svelte, web/package.json, api/pyproject.toml, api/main.py and api/app) found a Svelte, TypeScript and Vite starter. Its example imports a counter absent from tracked files. The Python project declares FastAPI and settings dependencies. Its entry point prints a greeting and the tracked application, route, schema, service and calculation modules are empty. No implemented surveying engine or numerical test suite was identified at this revision. The repository describes licensing as unfinished. This inventory establishes neither build success nor permission to copy.
+Read-only inspection of SurveyCalc on December 16, 2026 at revision `f6c1e33967428fd243e2b804b7b3c485eadb44a9` (README, web/src/App.svelte, web/package.json, api/pyproject.toml, api/main.py and api/app) found a Svelte, TypeScript and Vite starter. Its example imports a counter absent from tracked files. The Python project declares FastAPI and settings dependencies. Its entry point prints a greeting and the tracked application, route, schema, service and calculation modules are empty. No implemented surveying engine or numerical test suite was identified at this revision. The repository describes licensing as unfinished. This provisional inventory establishes neither build success nor permission to copy.
 
 ## Decision
 
