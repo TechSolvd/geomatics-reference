@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-ORE-ONT-01
 author: codex-ontario
 source: SRC-ORE-LEVEL
@@ -19,4 +19,9 @@ limitations:
 - The text distinguishes the connecting Huntington–Weiser–Ontario line. It gives no individual corrections
   for the marks on that line here.
 notes: The printed route reads Riley. The PDF text layer misreads the initial letter as B in the route
-  description. The line description continues on page 16.
+  description. The line description continues on page 16. Claude checked the selected original text at
+  0cbd2c1d4f. Review excludes image layout and professional approval.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04f
+reviewer_kind: agent
+review_digest: fd3c188457799679db46a448730b916f9cd8c7c06f6f5b706dcf57263e6e19af

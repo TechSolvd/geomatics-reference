@@ -1,6 +1,6 @@
 # Research record EV-ORE-MAL-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-malheur
 
+## Reviewer
+
+    claude-stage04f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    232736f19a20503e8b488d49d3344894bf166718d37c72112327aae4b519662a
+
 ## Notes
 
-    The page image distinguishes this sentence from the preceding line correction in EV-ORE-MAL-01. The next paragraph describes a separate marking convention for marks set in 1905.
+    The page image distinguishes this sentence from the preceding line correction in EV-ORE-MAL-01. The next paragraph describes a separate marking convention for marks set in 1905. Claude checked the selected original text at 0cbd2c1d4f. Review excludes image layout and professional approval. Claude flagged the Biglows exception in the text. The coordinator confirmed both printed pairs on the image. Retain the conflict without inferring a cause or changing the figures.
 
 ## Limitations
 
@@ -35,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 
@@ -79,7 +95,9 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Exceptions
 
-    []
+    [
+      "Printed p. 33 (PDF 34), Ontario to Owyhee road, Biglows and Owyhee rows. Both iron posts read 2236 H. Biglows is listed at 2,225.028 feet, below the stamp, while Owyhee is listed at 2,244.279 feet. The Biglows pair contradicts a literal application of the general statement."
+    ]
 
 ## Measurement
 

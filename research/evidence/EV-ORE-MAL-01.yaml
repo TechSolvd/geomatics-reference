@@ -1,6 +1,6 @@
 schema_version: '2'
 clearance: public
-status: pending
+status: verified
 id: EV-ORE-MAL-01
 author: codex-malheur
 source: SRC-ORE-LEVEL
@@ -22,8 +22,11 @@ limitations:
   to 1903 dates the establishment of marks.
 - The mention of Huntington does not identify a particular Huntington mark or establish a uniform correction
   for every elevation in another list.
+- Compare EV-ORE-ONT-02. The figures on pages 16 and 32 differ by 0.1 foot. Neither passage reconciles
+  them or establishes a common set of original values. Keep both.
 notes: The page image spells out the positive sign at the end of one line and prints the magnitude at
-  the start of the next. The preceding Pendleton to Huntington entries lie above the new heading.
+  the start of the next. The preceding Pendleton to Huntington entries lie above the new heading. Claude
+  checked the selected original text at 0cbd2c1d4f. Review excludes image layout and professional approval.
 measurement:
   value: '+8.4'
   original: plus 8.4
@@ -31,3 +34,7 @@ measurement:
   unit: feet
   relation: '='
   conditions: Semper’s line as described in the introduction to the Malheur County list.
+reviewed_on: 2026-12-16
+reviewer: claude-stage04f
+reviewer_kind: agent
+review_digest: 5f541bdd36aba393924e3a25cccf7ca899637344f2ae05bd69d6f5943d636757

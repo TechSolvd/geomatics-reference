@@ -1,6 +1,6 @@
 # Research record SRC-ORE-LEVEL
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-ontario
 
+## Reviewer
+
+    claude-stage04f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    c0baed65baf5237e3d1cee9b9b488dc25b13e4f0d047be868807d4d80b3653f4
+
 ## Notes
 
-    The title page (PDF 1) gives the year only, names the Government Printing Office in Washington and credits state cooperation for 1905–1913. No legal effective date applies. Checked selected PDF page images against the text layer of the USGS copy.
+    The title page (PDF 1) gives the year only, names the Government Printing Office in Washington and credits state cooperation for 1905–1913. No legal effective date applies. Checked selected PDF page images against the text layer of the USGS copy. Claude checked the selected original text at 0cbd2c1d4f. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -35,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

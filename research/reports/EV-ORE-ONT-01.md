@@ -1,6 +1,6 @@
 # Research record EV-ORE-ONT-01
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,9 +18,25 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-ontario
 
+## Reviewer
+
+    claude-stage04f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    fd3c188457799679db46a448730b916f9cd8c7c06f6f5b706dcf57263e6e19af
+
 ## Notes
 
-    The printed route reads Riley. The PDF text layer misreads the initial letter as B in the route description. The line description continues on page 16.
+    The printed route reads Riley. The PDF text layer misreads the initial letter as B in the route description. The line description continues on page 16. Claude checked the selected original text at 0cbd2c1d4f. Review excludes image layout and professional approval.
 
 ## Limitations
 
@@ -34,7 +50,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

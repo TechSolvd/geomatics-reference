@@ -1,6 +1,6 @@
 # Research record EV-ORE-ONT-02
 
-Disposition **pending**
+Disposition **verified**
 
 This report documents a research decision. Only reviewed manual pages provide guidance.
 
@@ -18,14 +18,31 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
     codex-ontario
 
+## Reviewer
+
+    claude-stage04f
+
+## Reviewer kind
+
+    agent
+
+## Reviewed on
+
+    2026-12-16
+
+## Review digest
+
+    ed148fc4d0d6b04ea7a03d8ddb96c577910700c865c9db3cc884ca0ffb2395cc
+
 ## Notes
 
-    The page image shows a plus sign. The extracted text renders it as -j- before 8.3. Keep the correction distinct from the whole-foot description of the stamps.
+    The page image shows a plus sign. The extracted text renders it as -j- before 8.3. Keep the correction distinct from the whole-foot description of the stamps. Claude checked the selected original text at 0cbd2c1d4f. Review excludes image layout and professional approval.
 
 ## Limitations
 
     [
-      "The passage leaves the individual original heights and correction calculations unspecified. It cannot establish a constant difference between each whole stamp and the listed height, a correction for a connecting line or a measure of field accuracy."
+      "The passage leaves the individual original heights and correction calculations unspecified. It cannot establish a constant difference between each whole stamp and the listed height, a correction for a connecting line or a measure of field accuracy.",
+      "Compare EV-ORE-MAL-01. The figures on pages 16 and 32 differ by 0.1 foot. Neither passage reconciles them or establishes a common set of original values. Keep both."
     ]
 
 ## Replaces
@@ -34,7 +51,7 @@ This report documents a research decision. Only reviewed manual pages provide gu
 
 ## Status
 
-    pending
+    verified
 
 ## Id
 

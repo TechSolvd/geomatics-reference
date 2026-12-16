@@ -37,6 +37,8 @@ Stage 04D compares [two Huntington posts](/chapters/level-book/#would-one-correc
 
 Stage 04E asks [whether one adjustment can explain twelve posts](/chapters/stamp-test/). Ten additional observations extend the two-post exercise. Two Payette posts share an inscription, and the Weiser station entry challenges an explanation that fits the Huntington pair.
 
+Stage 04F asks [which line a correction belongs to](/chapters/line-corrections/). Four observations separate two Oregon accounts and a worked example shows why a rounding tie matters.
+
 ## Reading the counts
 
 The live register below includes all stages. A pending item is a research question. A verified observation is limited to its cited version. Draft guidance still needs professional and editorial review. See the [verification policy](/research/review/) and [disclaimer](/disclaimer/).
