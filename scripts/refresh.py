@@ -1,12 +1,13 @@
 """Qualify a signed update of an approved task branch from current main."""
 
+import difflib
 import subprocess
 from pathlib import Path
 from typing import Literal
 
 from pydantic import Field
 
-from scripts.agent import git
+from scripts.agent import git, snapshot
 from scripts.research import Model, Text
 
 MAX_REFRESH_ATTEMPTS = 3
@@ -77,6 +78,31 @@ def unchanged_append(path, old, new, approved, candidate):
         and suffix.startswith(b"\n## ")
         and result == task + suffix
     )
+
+
+def control(path):
+    return not path.startswith(("research/", "src/content/docs/"))
+
+
+def control_diffs(refresh):
+    # Input is cleared by snapshot for both sides. Include this only in the
+    # bounded reviewer payload, never in the journal. New files are already
+    # supplied in full, and deleted controls cannot qualify.
+    result = {}
+    for path in refresh["upstream_delta"]:
+        if control(path) and git("ls-tree", refresh["old_base"], "--", path):
+            old = snapshot(refresh["old_base"], [path])["files"][path]
+            new = snapshot(refresh["base"], [path])["files"][path]
+            result[path] = "".join(
+                difflib.unified_diff(
+                    old.splitlines(keepends=True),
+                    new.splitlines(keepends=True),
+                    fromfile="prior base",
+                    tofile="current base",
+                    n=3,
+                )
+            )
+    return result
 
 
 def verify_current(base):
@@ -163,7 +189,7 @@ def verify_refresh(history, prior, revision, plan, scope, base):
     # Require independent inspection of upstream tooling and policy changes.
     # Never automatically include unrelated research records or private data.
     for path in upstream:
-        if not path.startswith(("research/", "src/content/docs/", "docs/")):
+        if control(path):
             require(path in scope, "include upstream controls for independent review")
     require(
         not any(

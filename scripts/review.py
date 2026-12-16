@@ -17,7 +17,7 @@ from pydantic import Field, TypeAdapter
 from scripts.agent import git, launch, snapshot
 from scripts.excerpts import Selection, excerpt
 from scripts.public_guard import inspect_file
-from scripts.refresh import Refresh, verify_refresh
+from scripts.refresh import Refresh, control_diffs, verify_refresh
 from scripts.research import TYPES, Model, Source, Text, dependencies, read_yaml
 from scripts.source import SourceUnavailable, fetch
 
@@ -353,6 +353,7 @@ def run(args, folder):
         criteria = CRITERIA
         if refresh:
             bundle["base_refresh"] = refresh
+            bundle["upstream_control_changes"] = control_diffs(refresh)
             criteria += (
                 "Independently assess the base refresh, every upstream impact, "
                 "the dependency inventory, changes to shared policy and task equivalence. "

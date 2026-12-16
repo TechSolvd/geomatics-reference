@@ -137,6 +137,8 @@ class RefreshTest(unittest.TestCase):
             self.assertEqual(review.run(args, folder), 0)
             self.assertIn(self.head.encode(), launch.call_args.args[2])
             self.assertIn(b"base_refresh", launch.call_args.args[2])
+            self.assertIn(b"upstream_control_changes", launch.call_args.args[2])
+            self.assertIn(b"-old", launch.call_args.args[2])
         self.assertEqual(first.read_text(), original)
         fresh = json.loads((folder / "attempt-0002.json").read_text())
         self.assertEqual(
@@ -224,5 +226,52 @@ class RefreshTest(unittest.TestCase):
         with (
             patch.object(refresh, "git", side_effect=reject),
             self.assertRaises(subprocess.CalledProcessError),
+        ):
+            self.check()
+
+    def test_governance_and_drivers(self):
+        for path in ("docs/publishers.txt", "docs/research.md", "docs/adr/0011.md"):
+            self.assertTrue(refresh.control(path))
+        git("config", "merge.local.driver", "false")
+        with self.assertRaisesRegex(ValueError, "merge drivers"):
+            self.check()
+
+    def test_two_consecutive_refreshes(self):
+        proof = self.check()
+        previous = self.prior | {
+            "revision": self.head,
+            "base": self.main,
+            "scope": self.scope.copy(),
+            "removed": {self.base: [], self.approved: [], self.main: []},
+            "refresh": proof,
+        }
+        next_base = self.commit({"new-context": "second advance"})
+        git("update-ref", "refs/remotes/origin/main", next_base)
+        git("switch", "-q", "fix/test")
+        git("merge", "--no-ff", "-qm", "second", next_base)
+        next_head = git("rev-parse", "HEAD")
+        self.plan.base = next_base
+        self.plan.approved = self.head
+        self.plan.impact = {"new-context": "Independent"}
+        second = refresh.verify_refresh(
+            [self.prior, previous],
+            previous,
+            next_head,
+            self.plan,
+            set(self.scope) | {"new-context"},
+            next_base,
+        )
+        self.assertEqual(second["number"], 2)
+        self.assertEqual(second["old_base"], self.main)
+
+    def test_tree_check(self):
+        def altered(*args):
+            if args[0] == "merge-tree":
+                return self.base
+            return git(*args)
+
+        with (
+            patch.object(refresh, "git", side_effect=altered),
+            self.assertRaisesRegex(ValueError, "merge resolution"),
         ):
             self.check()
