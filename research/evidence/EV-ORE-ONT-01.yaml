@@ -1,0 +1,22 @@
+schema_version: '2'
+clearance: public
+status: pending
+id: EV-ORE-ONT-01
+author: codex-ontario
+source: SRC-ORE-LEVEL
+section: Precise leveling
+page: '15'
+discipline: Survey history
+subject_id: SUB-HISTORY
+subject: Height basis of the Ontario to Biggs line
+finding: The line from Ontario via Riley and Prineville to Biggs uses the 1912 adjusted heights at Ontario.
+  The bulletin reports only an orthometric correction between Ontario and Biggs.
+classification: historical
+applicability: Oregon, United States. Ontario to Biggs precise leveling in USGS Bulletin 556 (1914).
+exceptions: []
+locator: Page 15 (PDF 16), final two paragraphs under Crook, Harney, Malheur, Sherman, and Wasco counties.
+limitations:
+- The text distinguishes the connecting Huntington–Weiser–Ontario line. It gives no individual corrections
+  for the marks on that line here.
+notes: The printed route reads Riley. The PDF text layer misreads the initial letter as B in the route
+  description. The line description continues on page 16.
